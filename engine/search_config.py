@@ -30,7 +30,7 @@ def default_sources() -> dict:
             "provider_order": ["brave", "serper", "serpapi"],
             "queries_per_run": 3,
             "results_per_query": 20,
-            "freshness_days": 0,
+            "freshness_days": 31,
             "min_interval_minutes": 25,
             "max_post_age_days": 30,
         },
