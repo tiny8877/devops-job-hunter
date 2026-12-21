@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T18:28:48+00:00",
-  "last_successful_scan": "2026-12-21T18:23:59+00:00",
-  "last_run": "2026-12-21T18:23:59+00:00",
+  "generated_at": "2026-12-21T18:30:41+00:00",
+  "last_successful_scan": "2026-12-21T18:30:39+00:00",
+  "last_run": "2026-12-21T18:30:39+00:00",
   "stats": {
     "total_discovered": 478,
     "confirmed_email_jobs": 41,
-    "listed_jobs": 22,
-    "review_jobs": 11,
-    "new_today": 22,
-    "new_7_days": 22,
+    "listed_jobs": 18,
+    "review_jobs": 15,
+    "new_today": 18,
+    "new_7_days": 18,
     "strong_matches": 0,
-    "average_match_score": 69.0,
+    "average_match_score": 69.3,
     "by_classification": {
       "NO_EMAIL_FOUND": 88,
       "EXTERNAL_ATS_ONLY": 306,
@@ -86,13 +86,13 @@
         "last_error": null,
         "last_note": "84 post(s) used search-indexed text because the original page is not fetchable under LinkedIn's robots.txt",
         "discovered": 92,
-        "listed": 22
+        "listed": 18
       },
       {
         "name": "Remote OK",
         "key": "remoteok",
-        "last_run": "2026-12-21T18:19:36+00:00",
-        "last_success": "2026-12-21T18:19:36+00:00",
+        "last_run": "2026-12-21T18:30:39+00:00",
+        "last_success": "2026-12-21T18:30:39+00:00",
         "last_status": "ok",
         "last_error": null,
         "last_note": null,
@@ -368,49 +368,6 @@
       "evidence_excerpt": "Send your resume to jalbarello@kopiustech.com.",
       "evidence_url": "https://www.linkedin.com/posts/josefinaalbarello_us-careers-hiring-activity-7537242280013746176-kNa-",
       "description_excerpt": "US DevOps SRE Platform Engineer Jobs at Kopiustech\nSend your resume to jalbarello@kopiustech.com. You'll work on AI platforms, Kubernetes-based environments, in a fully remote setup across the #US. send your ...",
-      "verification_status": "Email application confirmed"
-    },
-    {
-      "id": "f368daf20fe0031a",
-      "title": "Azure DevOps Engineer",
-      "company": "aquainsys.com (from email domain)",
-      "location": "Location: Remote 💼. Interested candidates, please share your",
-      "work_mode": "remote",
-      "experience_text": "15+ years",
-      "exp_min": 15.0,
-      "exp_max": null,
-      "recruiter_email": "npadala@aquainsys.com",
-      "application_instructions": "Interested candidates, please share your updated resume at: npadala@aquainsys.com … 15+ years of experience ...",
-      "original_url": "https://www.linkedin.com/posts/kartik-sana-5b07a5255_seniorazuredevopswithgithubdevopsengineerexp-activity-7534617114452590592-wnEA",
-      "linkedin_url": "https://www.linkedin.com/posts/kartik-sana-5b07a5255_seniorazuredevopswithgithubdevopsengineerexp-activity-7534617114452590592-wnEA",
-      "career_url": null,
-      "posted_at": "2026-12-04T13:58:26+00:00",
-      "discovered_at": "2026-12-21T18:28:46+00:00",
-      "updated_at": "2026-12-21T18:28:46+00:00",
-      "classification": "EMAIL_APPLICATION_CONFIRMED",
-      "source": "linkedin_posts",
-      "source_type": "linkedin_post",
-      "evidence_type": "search_snippet",
-      "source_label": "LinkedIn posts",
-      "sources_seen": [
-        "LinkedIn posts"
-      ],
-      "skills": [
-        "Azure",
-        "Azure DevOps"
-      ],
-      "match_score": 72,
-      "match_category": "Good Match",
-      "matched_skills": [
-        "Azure",
-        "Azure DevOps"
-      ],
-      "missing_skills": [],
-      "match_explanation": "Skills: Azure, Azure DevOps; title close to 'Azure DevOps Engineer'; needs 15+ yrs (candidate 3.4); remote",
-      "match_gaps": "needs 15+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
-      "evidence_excerpt": "Interested candidates, please share your updated resume at: npadala@aquainsys.com … 15+ years of experience ...",
-      "evidence_url": "https://www.linkedin.com/posts/kartik-sana-5b07a5255_seniorazuredevopswithgithubdevopsengineerexp-activity-7534617114452590592-wnEA",
-      "description_excerpt": "Senior Azure DevOps Engineer Job Dallas Phoenix\nHiring: Azure DevOps Engineer 📍 Location: Remote 💼. Interested candidates, please share your updated resume at: npadala@aquainsys.com … 15+ years of experience ...",
       "verification_status": "Email application confirmed"
     },
     {
@@ -708,49 +665,6 @@
       "verification_status": "Email application confirmed"
     },
     {
-      "id": "486e7df37e6b36bf",
-      "title": "Azure DevOps",
-      "company": "exceltechcomputers.com (from email domain)",
-      "location": "Not specified",
-      "work_mode": "unknown",
-      "experience_text": "9–15 Years",
-      "exp_min": 9.0,
-      "exp_max": 15.0,
-      "recruiter_email": "dev@exceltechcomputers.com",
-      "application_instructions": "Share your CV at dev@exceltechcomputers.com.",
-      "original_url": "https://www.linkedin.com/posts/devesh-kumar122_hiring-yes-hiring-activity-7534476496258715648-iS6J",
-      "linkedin_url": "https://www.linkedin.com/posts/devesh-kumar122_hiring-yes-hiring-activity-7534476496258715648-iS6J",
-      "career_url": null,
-      "posted_at": "2026-12-04T04:39:40+00:00",
-      "discovered_at": "2026-12-21T18:28:46+00:00",
-      "updated_at": "2026-12-21T18:28:46+00:00",
-      "classification": "EMAIL_APPLICATION_CONFIRMED",
-      "source": "linkedin_posts",
-      "source_type": "linkedin_post",
-      "evidence_type": "search_snippet",
-      "source_label": "LinkedIn posts",
-      "sources_seen": [
-        "LinkedIn posts"
-      ],
-      "skills": [
-        "Azure",
-        "Azure DevOps"
-      ],
-      "match_score": 66,
-      "match_category": "Moderate Match",
-      "matched_skills": [
-        "Azure",
-        "Azure DevOps"
-      ],
-      "missing_skills": [],
-      "match_explanation": "Skills: Azure, Azure DevOps; title close to 'Azure DevOps Engineer'; needs 9+ yrs (candidate 3.4); location not stated",
-      "match_gaps": "needs 9+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
-      "evidence_excerpt": "Share your CV at dev@exceltechcomputers.com.",
-      "evidence_url": "https://www.linkedin.com/posts/devesh-kumar122_hiring-yes-hiring-activity-7534476496258715648-iS6J",
-      "description_excerpt": "Devesh Kumar's Post\nBulk hiring for Azure DevOps. Share your CV at dev@exceltechcomputers.com. Experience Required: 9–15 Years Salary Budget: Up to ₹32 LPA Joining: Immediate",
-      "verification_status": "Email application confirmed"
-    },
-    {
       "id": "8d02241c3ac9222c",
       "title": "Kubernetes CyberArk Engineer",
       "company": "centillioninfotech.com (from email domain)",
@@ -789,49 +703,6 @@
       "evidence_excerpt": "Kubernetes CyberArk Engineer Location: Dallas, TX (100% Remote) Please share your resume to Naresh@centillioninfotech.com.",
       "evidence_url": "https://www.linkedin.com/posts/anand-kumar-0634347a_hiring-kubernetes-cyberark-engineer-activity-7533568174995234816-el8g",
       "description_excerpt": "Kubernetes CyberArk Engineer Wanted Dallas TX Remote\nHIRING | Kubernetes CyberArk Engineer Location: Dallas, TX (100% Remote) Please share your resume to Naresh@centillioninfotech.com. Interested candidates, ...",
-      "verification_status": "Email application confirmed"
-    },
-    {
-      "id": "53f6835ca68d2de6",
-      "title": "Terraform GCP DevOps Engineer",
-      "company": "yptllc.com (from email domain)",
-      "location": "Not specified",
-      "work_mode": "onsite",
-      "experience_text": "8+ Years",
-      "exp_min": 8.0,
-      "exp_max": null,
-      "recruiter_email": "ritu@yptllc.com",
-      "application_instructions": "Share your resume at: ritu@yptllc.com HIRING",
-      "original_url": "https://www.linkedin.com/posts/ritu-nagi-95ba78141_hiring-terraform-gcp-activity-7533528693600829441-gPaP",
-      "linkedin_url": "https://www.linkedin.com/posts/ritu-nagi-95ba78141_hiring-terraform-gcp-activity-7533528693600829441-gPaP",
-      "career_url": null,
-      "posted_at": "2026-12-01T13:53:26+00:00",
-      "discovered_at": "2026-12-21T18:28:46+00:00",
-      "updated_at": "2026-12-21T18:28:46+00:00",
-      "classification": "EMAIL_APPLICATION_CONFIRMED",
-      "source": "linkedin_posts",
-      "source_type": "linkedin_post",
-      "evidence_type": "search_snippet",
-      "source_label": "LinkedIn posts",
-      "sources_seen": [
-        "LinkedIn posts"
-      ],
-      "skills": [
-        "Terraform",
-        "GCP"
-      ],
-      "match_score": 66,
-      "match_category": "Moderate Match",
-      "matched_skills": [
-        "GCP",
-        "Terraform"
-      ],
-      "missing_skills": [],
-      "match_explanation": "Skills: GCP, Terraform; title close to 'DevOps Engineer'; needs 8+ yrs (candidate 3.4); location not stated",
-      "match_gaps": "needs 8+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
-      "evidence_excerpt": "Share your resume at: ritu@yptllc.com HIRING",
-      "evidence_url": "https://www.linkedin.com/posts/ritu-nagi-95ba78141_hiring-terraform-gcp-activity-7533528693600829441-gPaP",
-      "description_excerpt": "Terraform GCP DevOps Engineer Job in New Jersey\nShare your resume at: ritu@yptllc.com HIRING | TERRAFORM GCP DEVOPS ENGINEER Location: New Jersey (Onsite) Experience: 8+ Years Mandatory Skills: Strong ...",
       "verification_status": "Email application confirmed"
     },
     {
@@ -877,47 +748,6 @@
       "evidence_excerpt": "AWS / Azure / GCP Workflow Automation & DevOps Interested candidates, please share your updated resume. saibhargavi@infogine.com #Hiring #IBMJobs #DevOps ...",
       "evidence_url": "https://www.linkedin.com/posts/bharathkumar-reddy-n_hiring-devops-devops-activity-7531718737201258496-5OwB",
       "description_excerpt": "Bharath Kumar Reddy N.'s Post\n... AWS / Azure / GCP Workflow Automation & DevOps Interested candidates, please share your updated resume. saibhargavi@infogine.com #Hiring #IBMJobs #DevOps ...",
-      "verification_status": "Email application confirmed"
-    },
-    {
-      "id": "ba6a9580bbe2ab41",
-      "title": "AWS DevOps Engineer",
-      "company": "aceiserv.com (from email domain)",
-      "location": "Remote",
-      "work_mode": "remote",
-      "experience_text": "8–10 Years",
-      "exp_min": 8.0,
-      "exp_max": 10.0,
-      "recruiter_email": "anushi.mishra@aceiserv.com",
-      "application_instructions": "Share your CV: anushi.mishra@aceiserv.com.",
-      "original_url": "https://www.linkedin.com/posts/anushi-mishra-4a3427174_hiring-aws-devops-activity-7531332001535234050-Jfbq",
-      "linkedin_url": "https://www.linkedin.com/posts/anushi-mishra-4a3427174_hiring-aws-devops-activity-7531332001535234050-Jfbq",
-      "career_url": null,
-      "posted_at": "2026-11-25T12:24:34+00:00",
-      "discovered_at": "2026-12-21T18:28:46+00:00",
-      "updated_at": "2026-12-21T18:28:46+00:00",
-      "classification": "EMAIL_APPLICATION_CONFIRMED",
-      "source": "linkedin_posts",
-      "source_type": "linkedin_post",
-      "evidence_type": "search_snippet",
-      "source_label": "LinkedIn posts",
-      "sources_seen": [
-        "LinkedIn posts"
-      ],
-      "skills": [
-        "AWS"
-      ],
-      "match_score": 65,
-      "match_category": "Moderate Match",
-      "matched_skills": [
-        "AWS"
-      ],
-      "missing_skills": [],
-      "match_explanation": "Skills: AWS; title close to 'AWS DevOps Engineer'; needs 8+ yrs (candidate 3.4); remote",
-      "match_gaps": "needs 8+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
-      "evidence_excerpt": "Share your CV: anushi.mishra@aceiserv.com.",
-      "evidence_url": "https://www.linkedin.com/posts/anushi-mishra-4a3427174_hiring-aws-devops-activity-7531332001535234050-Jfbq",
-      "description_excerpt": "AWS DevOps Engineer with SecOps Experience Wanted\nInterested and CV Shared. Share your CV: anushi.mishra@aceiserv.com. Remote Employment: Contract Experience: 8–10 Years",
       "verification_status": "Email application confirmed"
     },
     {
@@ -1096,104 +926,6 @@
       "review_reason": "Email application mentioned but the address could not be verified automatically: email application mentioned but no address present in the readable text"
     },
     {
-      "id": "7c76a1778df4a644",
-      "title": "Principal Consultant (DevOps)",
-      "company": "Xebia",
-      "location": "USA",
-      "work_mode": "remote",
-      "experience_text": "over 20 years",
-      "exp_min": 20.0,
-      "exp_max": null,
-      "recruiter_email": null,
-      "application_instructions": null,
-      "original_url": "https://jobicy.com/jobs/162995-principal-consultant-devops",
-      "linkedin_url": null,
-      "career_url": null,
-      "posted_at": "2026-12-18T02:30:56+00:00",
-      "discovered_at": "2026-12-21T17:10:02+00:00",
-      "updated_at": "2026-12-21T17:10:02+00:00",
-      "classification": "NEEDS_MANUAL_VERIFICATION",
-      "source": "jobicy",
-      "source_type": "public_board",
-      "evidence_type": "api_description",
-      "source_label": "Jobicy",
-      "sources_seen": [
-        "Jobicy"
-      ],
-      "skills": [
-        "Disaster Recovery",
-        "Serverless",
-        "CI/CD",
-        "Infrastructure as Code",
-        "Kubernetes",
-        "Jenkins",
-        "Azure",
-        "Python",
-        "Linux"
-      ],
-      "match_score": 63,
-      "match_category": "Moderate Match",
-      "matched_skills": [
-        "Azure",
-        "CI/CD",
-        "Infrastructure as Code",
-        "Kubernetes",
-        "Jenkins",
-        "Python",
-        "Linux"
-      ],
-      "missing_skills": [],
-      "match_explanation": "Skills: Azure, Kubernetes, Jenkins, Python; needs 20+ yrs (candidate 3.4); remote; relevant experience: healthcare, serverless",
-      "match_gaps": "needs 20+ yrs (candidate 3.4); principal level is above candidate's mid level",
-      "evidence_excerpt": null,
-      "evidence_url": null,
-      "description_excerpt": "Principal Consultant (DevOps)\nXebia is a pioneering Software Engineering and IT consultancy company, transforming and executing at the intersection of Domain and Technology to create digital leaders for our people, clients, partners, and communities.\n\nWith over 20 years of experience, we help the world’s top 250 companies and category leaders overcome digital challenges, embrace innovation, adopt new technology, and implement new business models. In addition to high-quality consulting, we also provide offshoring and nearshoring services.\n\nWe are organized in complementary chapters – teams wit…",
-      "verification_status": "NEEDS_MANUAL_VERIFICATION",
-      "review_reason": "Email application mentioned but the address could not be verified automatically: email application mentioned but no address present in the readable text"
-    },
-    {
-      "id": "912502f74054d517",
-      "title": "AWS DevOps Engineer",
-      "company": "Unknown company",
-      "location": "Not specified",
-      "work_mode": "onsite",
-      "experience_text": "10+ Years",
-      "exp_min": 10.0,
-      "exp_max": null,
-      "recruiter_email": null,
-      "application_instructions": null,
-      "original_url": "https://www.linkedin.com/posts/reyansys_hiringnow-activity-7530680757422407680-U42_",
-      "linkedin_url": "https://www.linkedin.com/posts/reyansys_hiringnow-activity-7530680757422407680-U42_",
-      "career_url": null,
-      "posted_at": "2026-11-23T17:16:45+00:00",
-      "discovered_at": "2026-12-21T18:21:52+00:00",
-      "updated_at": "2026-12-21T18:21:52+00:00",
-      "classification": "NEEDS_MANUAL_VERIFICATION",
-      "source": "linkedin_posts",
-      "source_type": "linkedin_post",
-      "evidence_type": "search_snippet",
-      "source_label": "LinkedIn posts",
-      "sources_seen": [
-        "LinkedIn posts"
-      ],
-      "skills": [
-        "AWS"
-      ],
-      "match_score": 60,
-      "match_category": "Moderate Match",
-      "matched_skills": [
-        "AWS"
-      ],
-      "missing_skills": [],
-      "match_explanation": "Skills: AWS; title close to 'AWS DevOps Engineer'; needs 10+ yrs (candidate 3.4); location not stated",
-      "match_gaps": "needs 10+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
-      "evidence_excerpt": null,
-      "evidence_url": null,
-      "description_excerpt": "AWS DevOps Engineer Hiring in Atlanta GA\nPosition: AWS DevOps engineer Location: Atlanta, GA onsite Experience: 10+ Years Visa: W2 Only. Please share your updated resume or connect with. Email: vamsi@ ...",
-      "verification_status": "NEEDS_MANUAL_VERIFICATION",
-      "review_reason": "Email application mentioned but the address could not be verified automatically: email application mentioned but no address present in the readable text"
-    },
-    {
       "id": "57a384ee81643eef",
       "title": "DevOps Engineer",
       "company": "Braid Technologies",
@@ -1252,6 +984,104 @@
       "description_excerpt": "Braid Technologies | DevOps Engineer | REMOTE (US only) | Full-time | $110k–$135k + equity | https://www.braidfi.com\nBraid makes banks \"developer friendly.\" Partner banks and fintechs use our platform to move money over ACH, wire, FedNow and card networks, so uptime, security and auditability matter every day.\nWe're hiring a DevOps Engineer to own our AWS infrastructure as code (CloudFormation). You'd also own networking (VPCs, VPN, Route 53, TLS, WAF/CloudFront, the FortiGate edge), CI/CD for our Java/Spring Boot and Python services, and the infrastructure controls behind our SOC 1 and SOC 2…",
       "verification_status": "Email application confirmed",
       "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: location not open to the candidate (remote but restricted (REMOTE (US))"
+    },
+    {
+      "id": "7c76a1778df4a644",
+      "title": "Principal Consultant (DevOps)",
+      "company": "Xebia",
+      "location": "USA",
+      "work_mode": "remote",
+      "experience_text": "over 20 years",
+      "exp_min": 20.0,
+      "exp_max": null,
+      "recruiter_email": null,
+      "application_instructions": null,
+      "original_url": "https://jobicy.com/jobs/162995-principal-consultant-devops",
+      "linkedin_url": null,
+      "career_url": null,
+      "posted_at": "2026-12-18T02:30:56+00:00",
+      "discovered_at": "2026-12-21T17:10:02+00:00",
+      "updated_at": "2026-12-21T17:10:02+00:00",
+      "classification": "NEEDS_MANUAL_VERIFICATION",
+      "source": "jobicy",
+      "source_type": "public_board",
+      "evidence_type": "api_description",
+      "source_label": "Jobicy",
+      "sources_seen": [
+        "Jobicy"
+      ],
+      "skills": [
+        "Disaster Recovery",
+        "Serverless",
+        "CI/CD",
+        "Infrastructure as Code",
+        "Kubernetes",
+        "Jenkins",
+        "Azure",
+        "Python",
+        "Linux"
+      ],
+      "match_score": 59,
+      "match_category": "Reject",
+      "matched_skills": [
+        "Azure",
+        "CI/CD",
+        "Infrastructure as Code",
+        "Kubernetes",
+        "Jenkins",
+        "Python",
+        "Linux"
+      ],
+      "missing_skills": [],
+      "match_explanation": "Skills: Azure, Kubernetes, Jenkins, Python; needs 20+ yrs (candidate 3.4); remote; relevant experience: healthcare, serverless",
+      "match_gaps": "needs 20+ yrs (candidate 3.4); principal level is above candidate's mid level",
+      "evidence_excerpt": null,
+      "evidence_url": null,
+      "description_excerpt": "Principal Consultant (DevOps)\nXebia is a pioneering Software Engineering and IT consultancy company, transforming and executing at the intersection of Domain and Technology to create digital leaders for our people, clients, partners, and communities.\n\nWith over 20 years of experience, we help the world’s top 250 companies and category leaders overcome digital challenges, embrace innovation, adopt new technology, and implement new business models. In addition to high-quality consulting, we also provide offshoring and nearshoring services.\n\nWe are organized in complementary chapters – teams wit…",
+      "verification_status": "NEEDS_MANUAL_VERIFICATION",
+      "review_reason": "Email application mentioned but the address could not be verified automatically: email application mentioned but no address present in the readable text"
+    },
+    {
+      "id": "912502f74054d517",
+      "title": "AWS DevOps Engineer",
+      "company": "Unknown company",
+      "location": "Not specified",
+      "work_mode": "onsite",
+      "experience_text": "10+ Years",
+      "exp_min": 10.0,
+      "exp_max": null,
+      "recruiter_email": null,
+      "application_instructions": null,
+      "original_url": "https://www.linkedin.com/posts/reyansys_hiringnow-activity-7530680757422407680-U42_",
+      "linkedin_url": "https://www.linkedin.com/posts/reyansys_hiringnow-activity-7530680757422407680-U42_",
+      "career_url": null,
+      "posted_at": "2026-11-23T17:16:45+00:00",
+      "discovered_at": "2026-12-21T18:21:52+00:00",
+      "updated_at": "2026-12-21T18:21:52+00:00",
+      "classification": "NEEDS_MANUAL_VERIFICATION",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "source_label": "LinkedIn posts",
+      "sources_seen": [
+        "LinkedIn posts"
+      ],
+      "skills": [
+        "AWS"
+      ],
+      "match_score": 59,
+      "match_category": "Reject",
+      "matched_skills": [
+        "AWS"
+      ],
+      "missing_skills": [],
+      "match_explanation": "Skills: AWS; title close to 'AWS DevOps Engineer'; needs 10+ yrs (candidate 3.4); location not stated",
+      "match_gaps": "needs 10+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "evidence_excerpt": null,
+      "evidence_url": null,
+      "description_excerpt": "AWS DevOps Engineer Hiring in Atlanta GA\nPosition: AWS DevOps engineer Location: Atlanta, GA onsite Experience: 10+ Years Visa: W2 Only. Please share your updated resume or connect with. Email: vamsi@ ...",
+      "verification_status": "NEEDS_MANUAL_VERIFICATION",
+      "review_reason": "Email application mentioned but the address could not be verified automatically: email application mentioned but no address present in the readable text"
     },
     {
       "id": "8339a7841bee6ece",
@@ -1334,6 +1164,136 @@
       "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: fewer than 2 matching core skills"
     },
     {
+      "id": "53f6835ca68d2de6",
+      "title": "Terraform GCP DevOps Engineer",
+      "company": "yptllc.com (from email domain)",
+      "location": "Not specified",
+      "work_mode": "onsite",
+      "experience_text": "8+ Years",
+      "exp_min": 8.0,
+      "exp_max": null,
+      "recruiter_email": "ritu@yptllc.com",
+      "application_instructions": "Share your resume at: ritu@yptllc.com HIRING",
+      "original_url": "https://www.linkedin.com/posts/ritu-nagi-95ba78141_hiring-terraform-gcp-activity-7533528693600829441-gPaP",
+      "linkedin_url": "https://www.linkedin.com/posts/ritu-nagi-95ba78141_hiring-terraform-gcp-activity-7533528693600829441-gPaP",
+      "career_url": null,
+      "posted_at": "2026-12-01T13:53:26+00:00",
+      "discovered_at": "2026-12-21T18:28:46+00:00",
+      "updated_at": "2026-12-21T18:28:46+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "source_label": "LinkedIn posts",
+      "sources_seen": [
+        "LinkedIn posts"
+      ],
+      "skills": [
+        "Terraform",
+        "GCP"
+      ],
+      "match_score": 59,
+      "match_category": "Reject",
+      "matched_skills": [
+        "GCP",
+        "Terraform"
+      ],
+      "missing_skills": [],
+      "match_explanation": "Skills: GCP, Terraform; title close to 'DevOps Engineer'; needs 8+ yrs (candidate 3.4); location not stated",
+      "match_gaps": "needs 8+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "evidence_excerpt": "Share your resume at: ritu@yptllc.com HIRING",
+      "evidence_url": "https://www.linkedin.com/posts/ritu-nagi-95ba78141_hiring-terraform-gcp-activity-7533528693600829441-gPaP",
+      "description_excerpt": "Terraform GCP DevOps Engineer Job in New Jersey\nShare your resume at: ritu@yptllc.com HIRING | TERRAFORM GCP DEVOPS ENGINEER Location: New Jersey (Onsite) Experience: 8+ Years Mandatory Skills: Strong ...",
+      "verification_status": "Email application confirmed",
+      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 8+ yrs, candidate has 3.4"
+    },
+    {
+      "id": "ba6a9580bbe2ab41",
+      "title": "AWS DevOps Engineer",
+      "company": "aceiserv.com (from email domain)",
+      "location": "Remote",
+      "work_mode": "remote",
+      "experience_text": "8–10 Years",
+      "exp_min": 8.0,
+      "exp_max": 10.0,
+      "recruiter_email": "anushi.mishra@aceiserv.com",
+      "application_instructions": "Share your CV: anushi.mishra@aceiserv.com.",
+      "original_url": "https://www.linkedin.com/posts/anushi-mishra-4a3427174_hiring-aws-devops-activity-7531332001535234050-Jfbq",
+      "linkedin_url": "https://www.linkedin.com/posts/anushi-mishra-4a3427174_hiring-aws-devops-activity-7531332001535234050-Jfbq",
+      "career_url": null,
+      "posted_at": "2026-11-25T12:24:34+00:00",
+      "discovered_at": "2026-12-21T18:28:46+00:00",
+      "updated_at": "2026-12-21T18:28:46+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "source_label": "LinkedIn posts",
+      "sources_seen": [
+        "LinkedIn posts"
+      ],
+      "skills": [
+        "AWS"
+      ],
+      "match_score": 59,
+      "match_category": "Reject",
+      "matched_skills": [
+        "AWS"
+      ],
+      "missing_skills": [],
+      "match_explanation": "Skills: AWS; title close to 'AWS DevOps Engineer'; needs 8+ yrs (candidate 3.4); remote",
+      "match_gaps": "needs 8+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "evidence_excerpt": "Share your CV: anushi.mishra@aceiserv.com.",
+      "evidence_url": "https://www.linkedin.com/posts/anushi-mishra-4a3427174_hiring-aws-devops-activity-7531332001535234050-Jfbq",
+      "description_excerpt": "AWS DevOps Engineer with SecOps Experience Wanted\nInterested and CV Shared. Share your CV: anushi.mishra@aceiserv.com. Remote Employment: Contract Experience: 8–10 Years",
+      "verification_status": "Email application confirmed",
+      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 8+ yrs, candidate has 3.4"
+    },
+    {
+      "id": "f368daf20fe0031a",
+      "title": "Azure DevOps Engineer",
+      "company": "aquainsys.com (from email domain)",
+      "location": "Location: Remote 💼. Interested candidates, please share your",
+      "work_mode": "remote",
+      "experience_text": "15+ years",
+      "exp_min": 15.0,
+      "exp_max": null,
+      "recruiter_email": "npadala@aquainsys.com",
+      "application_instructions": "Interested candidates, please share your updated resume at: npadala@aquainsys.com … 15+ years of experience ...",
+      "original_url": "https://www.linkedin.com/posts/kartik-sana-5b07a5255_seniorazuredevopswithgithubdevopsengineerexp-activity-7534617114452590592-wnEA",
+      "linkedin_url": "https://www.linkedin.com/posts/kartik-sana-5b07a5255_seniorazuredevopswithgithubdevopsengineerexp-activity-7534617114452590592-wnEA",
+      "career_url": null,
+      "posted_at": "2026-12-04T13:58:26+00:00",
+      "discovered_at": "2026-12-21T18:28:46+00:00",
+      "updated_at": "2026-12-21T18:28:46+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "source_label": "LinkedIn posts",
+      "sources_seen": [
+        "LinkedIn posts"
+      ],
+      "skills": [
+        "Azure",
+        "Azure DevOps"
+      ],
+      "match_score": 59,
+      "match_category": "Reject",
+      "matched_skills": [
+        "Azure",
+        "Azure DevOps"
+      ],
+      "missing_skills": [],
+      "match_explanation": "Skills: Azure, Azure DevOps; title close to 'Azure DevOps Engineer'; needs 15+ yrs (candidate 3.4); remote",
+      "match_gaps": "needs 15+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "evidence_excerpt": "Interested candidates, please share your updated resume at: npadala@aquainsys.com … 15+ years of experience ...",
+      "evidence_url": "https://www.linkedin.com/posts/kartik-sana-5b07a5255_seniorazuredevopswithgithubdevopsengineerexp-activity-7534617114452590592-wnEA",
+      "description_excerpt": "Senior Azure DevOps Engineer Job Dallas Phoenix\nHiring: Azure DevOps Engineer 📍 Location: Remote 💼. Interested candidates, please share your updated resume at: npadala@aquainsys.com … 15+ years of experience ...",
+      "verification_status": "Email application confirmed",
+      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 15+ yrs, candidate has 3.4"
+    },
+    {
       "id": "bdaeafa00b77763b",
       "title": "DevOps",
       "company": "Unknown company",
@@ -1370,6 +1330,50 @@
       "description_excerpt": "Terasync Tech Hiring Full Stack Developer DevOps ...\n**How to Apply:** Do NOT send CVs via LinkedIn DM. ✓ Send your updated CV along with answers to the pre-interview questions. Email: https://lnkd.in ...",
       "verification_status": "NEEDS_MANUAL_VERIFICATION",
       "review_reason": "Email application mentioned but the address could not be verified automatically: email application mentioned but no address present in the readable text"
+    },
+    {
+      "id": "486e7df37e6b36bf",
+      "title": "Azure DevOps",
+      "company": "exceltechcomputers.com (from email domain)",
+      "location": "Not specified",
+      "work_mode": "unknown",
+      "experience_text": "9–15 Years",
+      "exp_min": 9.0,
+      "exp_max": 15.0,
+      "recruiter_email": "dev@exceltechcomputers.com",
+      "application_instructions": "Share your CV at dev@exceltechcomputers.com.",
+      "original_url": "https://www.linkedin.com/posts/devesh-kumar122_hiring-yes-hiring-activity-7534476496258715648-iS6J",
+      "linkedin_url": "https://www.linkedin.com/posts/devesh-kumar122_hiring-yes-hiring-activity-7534476496258715648-iS6J",
+      "career_url": null,
+      "posted_at": "2026-12-04T04:39:40+00:00",
+      "discovered_at": "2026-12-21T18:28:46+00:00",
+      "updated_at": "2026-12-21T18:28:46+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "source_label": "LinkedIn posts",
+      "sources_seen": [
+        "LinkedIn posts"
+      ],
+      "skills": [
+        "Azure",
+        "Azure DevOps"
+      ],
+      "match_score": 59,
+      "match_category": "Reject",
+      "matched_skills": [
+        "Azure",
+        "Azure DevOps"
+      ],
+      "missing_skills": [],
+      "match_explanation": "Skills: Azure, Azure DevOps; title close to 'Azure DevOps Engineer'; needs 9+ yrs (candidate 3.4); location not stated",
+      "match_gaps": "needs 9+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "evidence_excerpt": "Share your CV at dev@exceltechcomputers.com.",
+      "evidence_url": "https://www.linkedin.com/posts/devesh-kumar122_hiring-yes-hiring-activity-7534476496258715648-iS6J",
+      "description_excerpt": "Devesh Kumar's Post\nBulk hiring for Azure DevOps. Share your CV at dev@exceltechcomputers.com. Experience Required: 9–15 Years Salary Budget: Up to ₹32 LPA Joining: Immediate",
+      "verification_status": "Email application confirmed",
+      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 9+ yrs, candidate has 3.4"
     },
     {
       "id": "83b0b2682ddf99a2",

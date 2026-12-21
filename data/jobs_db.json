@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T18:28:48+00:00",
+  "updated_at": "2026-12-21T18:30:40+00:00",
   "jobs": {
     "2981bb0c7ac8d692": {
       "id": "2981bb0c7ac8d692",
@@ -11659,8 +11659,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 65,
-        "category": "Moderate Match",
+        "score": 59,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "Kubernetes",
@@ -11701,12 +11701,15 @@
           "projects": 1.0,
           "certifications": 0.3
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 8+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "Site Reliability Engineer",
         "filter_reasons": [
           "classification EXTERNAL_ATS_ONLY",
           "no verified recruiter email",
-          "no saved evidence sentence"
+          "no saved evidence sentence",
+          "match score 59 < 60"
         ]
       },
       "fingerprints": {
@@ -12356,7 +12359,7 @@
       "posted_at": "2026-12-20T04:00:08+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T18:19:59+00:00",
+      "last_seen_at": "2026-12-21T18:30:39+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-storage-management-platform-dgx-cloud-nvidia-1139306)"
@@ -12445,7 +12448,7 @@
       "posted_at": "2026-12-20T01:00:12+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T18:19:59+00:00",
+      "last_seen_at": "2026-12-21T18:30:39+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://remoteOK.com/remote-jobs/remote-engineering-manager-performance-reliability-feedzai-1139297)"
@@ -12535,7 +12538,7 @@
       "posted_at": "2026-12-20T00:00:08+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T18:19:59+00:00",
+      "last_seen_at": "2026-12-21T18:30:39+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-python-ai-platform-evaluations-gitlab-1139294)"
@@ -12625,7 +12628,7 @@
       "posted_at": "2026-12-19T11:20:07+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T18:19:59+00:00",
+      "last_seen_at": "2026-12-21T18:30:39+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://remoteOK.com/remote-jobs/remote-azure-cloud-engineer-i-rackspace-1139280)"
@@ -12725,7 +12728,7 @@
       "posted_at": "2026-12-18T14:00:12+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T18:19:59+00:00",
+      "last_seen_at": "2026-12-21T18:30:39+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://remoteOK.com/remote-jobs/remote-full-stack-engineer-iii-infrastructure-team-remote-crowdstrike-1139237)"
@@ -12825,7 +12828,7 @@
       "posted_at": "2026-12-18T03:20:06+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T18:19:59+00:00",
+      "last_seen_at": "2026-12-21T18:30:39+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-python-ai-platform-ai-model-services-gitlab-1139129)"
@@ -13536,8 +13539,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 63,
-        "category": "Moderate Match",
+        "score": 59,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "Azure",
@@ -13563,12 +13566,15 @@
           "projects": 0.667,
           "certifications": 0.7
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 20+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "Cloud DevOps Engineer",
         "filter_reasons": [
           "classification NEEDS_MANUAL_VERIFICATION",
           "no verified recruiter email",
-          "no saved evidence sentence"
+          "no saved evidence sentence",
+          "match score 59 < 60"
         ]
       },
       "fingerprints": {
@@ -13721,8 +13727,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 70,
-        "category": "Good Match",
+        "score": 59,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "Azure",
@@ -13758,12 +13764,15 @@
           "projects": 0.667,
           "certifications": 0.7
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 10+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "Infrastructure Engineer",
         "filter_reasons": [
           "classification EXTERNAL_ATS_ONLY",
           "no verified recruiter email",
-          "no saved evidence sentence"
+          "no saved evidence sentence",
+          "match score 59 < 60"
         ]
       },
       "fingerprints": {
@@ -13837,8 +13846,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 70,
-        "category": "Good Match",
+        "score": 59,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "AWS",
@@ -13877,12 +13886,15 @@
           "projects": 0.667,
           "certifications": 0.7
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 15+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "DevOps Engineer",
         "filter_reasons": [
           "classification EXTERNAL_ATS_ONLY",
           "no verified recruiter email",
-          "no saved evidence sentence"
+          "no saved evidence sentence",
+          "match score 59 < 60"
         ]
       },
       "fingerprints": {
@@ -14058,8 +14070,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 72,
-        "category": "Good Match",
+        "score": 59,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "AWS",
@@ -14094,12 +14106,15 @@
           "projects": 0.333,
           "certifications": 0.7
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 8+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "Site Reliability Engineer",
         "filter_reasons": [
           "classification EXTERNAL_ATS_ONLY",
           "no verified recruiter email",
-          "no saved evidence sentence"
+          "no saved evidence sentence",
+          "match score 59 < 60"
         ]
       },
       "fingerprints": {
@@ -14277,8 +14292,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 71,
-        "category": "Good Match",
+        "score": 59,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "AWS",
@@ -14317,12 +14332,15 @@
           "projects": 0.0,
           "certifications": 0.7
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 7+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "Infrastructure Engineer",
         "filter_reasons": [
           "classification EXTERNAL_ATS_ONLY",
           "no verified recruiter email",
-          "no saved evidence sentence"
+          "no saved evidence sentence",
+          "match score 59 < 60"
         ]
       },
       "fingerprints": {
@@ -16015,8 +16033,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 71,
-        "category": "Good Match",
+        "score": 59,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "Azure",
@@ -16055,12 +16073,15 @@
           "projects": 0.0,
           "certifications": 0.7
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 7+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "DevOps Engineer",
         "filter_reasons": [
           "classification EXTERNAL_ATS_ONLY",
           "no verified recruiter email",
-          "no saved evidence sentence"
+          "no saved evidence sentence",
+          "match score 59 < 60"
         ]
       },
       "fingerprints": {
@@ -16633,8 +16654,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 78,
-        "category": "Good Match",
+        "score": 59,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "Azure",
@@ -16663,12 +16684,15 @@
           "projects": 0.0,
           "certifications": 0.7
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 10+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "Azure DevOps Engineer",
         "filter_reasons": [
           "classification EXTERNAL_ATS_ONLY",
           "no verified recruiter email",
-          "no saved evidence sentence"
+          "no saved evidence sentence",
+          "match score 59 < 60"
         ]
       },
       "fingerprints": {
@@ -17074,8 +17098,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 76,
-        "category": "Good Match",
+        "score": 59,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "Azure",
@@ -17131,12 +17155,15 @@
           "projects": 0.667,
           "certifications": 1.0
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 7+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "DevOps Engineer",
         "filter_reasons": [
           "classification EXPIRED_OR_CLOSED",
           "no verified recruiter email",
-          "no saved evidence sentence"
+          "no saved evidence sentence",
+          "match score 59 < 60"
         ]
       },
       "fingerprints": {
@@ -17223,8 +17250,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 76,
-        "category": "Good Match",
+        "score": 59,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "AWS",
@@ -17279,12 +17306,15 @@
           "projects": 0.667,
           "certifications": 1.0
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 8+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "DevOps Engineer",
         "filter_reasons": [
           "classification EXTERNAL_ATS_ONLY",
           "no verified recruiter email",
-          "no saved evidence sentence"
+          "no saved evidence sentence",
+          "match score 59 < 60"
         ]
       },
       "fingerprints": {
@@ -17594,8 +17624,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 70,
-        "category": "Good Match",
+        "score": 59,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "AWS",
@@ -17647,12 +17677,15 @@
           "projects": 0.667,
           "certifications": 0.3
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 7+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "DevOps Engineer",
         "filter_reasons": [
           "classification EXPIRED_OR_CLOSED",
           "no verified recruiter email",
-          "no saved evidence sentence"
+          "no saved evidence sentence",
+          "match score 59 < 60"
         ]
       },
       "fingerprints": {
@@ -17718,8 +17751,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 66,
-        "category": "Moderate Match",
+        "score": 59,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "Azure",
@@ -17753,12 +17786,15 @@
           "projects": 0.667,
           "certifications": 0.7
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 10+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "Azure DevOps Engineer",
         "filter_reasons": [
           "classification EXTERNAL_ATS_ONLY",
           "no verified recruiter email",
-          "no saved evidence sentence"
+          "no saved evidence sentence",
+          "match score 59 < 60"
         ]
       },
       "fingerprints": {
@@ -18040,8 +18076,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 79,
-        "category": "Good Match",
+        "score": 59,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "AWS",
@@ -18075,12 +18111,15 @@
           "projects": 0.333,
           "certifications": 0.7
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 20+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "AWS DevOps Engineer",
         "filter_reasons": [
           "classification EXTERNAL_ATS_ONLY",
           "no verified recruiter email",
-          "no saved evidence sentence"
+          "no saved evidence sentence",
+          "match score 59 < 60"
         ]
       },
       "fingerprints": {
@@ -18989,8 +19028,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 63,
-        "category": "Moderate Match",
+        "score": 59,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "Azure",
@@ -19019,12 +19058,15 @@
           "projects": 0.667,
           "certifications": 0.7
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 8+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "Build and Release Engineer",
         "filter_reasons": [
           "classification EXTERNAL_ATS_ONLY",
           "no verified recruiter email",
-          "no saved evidence sentence"
+          "no saved evidence sentence",
+          "match score 59 < 60"
         ]
       },
       "fingerprints": {
@@ -19432,8 +19474,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 63,
-        "category": "Moderate Match",
+        "score": 59,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "AWS",
@@ -19473,12 +19515,15 @@
           "projects": 0.667,
           "certifications": 0.7
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 10+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "Azure Cloud Architect",
         "filter_reasons": [
           "classification EXTERNAL_ATS_ONLY",
           "no verified recruiter email",
-          "no saved evidence sentence"
+          "no saved evidence sentence",
+          "match score 59 < 60"
         ]
       },
       "fingerprints": {
@@ -19849,8 +19894,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 72,
-        "category": "Good Match",
+        "score": 59,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "AWS",
@@ -19888,12 +19933,15 @@
           "projects": 0.333,
           "certifications": 0.7
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 8+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "DevOps Engineer",
         "filter_reasons": [
           "classification EXTERNAL_ATS_ONLY",
           "no verified recruiter email",
-          "no saved evidence sentence"
+          "no saved evidence sentence",
+          "match score 59 < 60"
         ]
       },
       "fingerprints": {
@@ -21528,8 +21576,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 77,
-        "category": "Good Match",
+        "score": 59,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "Azure",
@@ -21561,12 +21609,15 @@
           "projects": 1.0,
           "certifications": 0.7
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 12+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "Site Reliability Engineer",
         "filter_reasons": [
           "classification EXTERNAL_ATS_ONLY",
           "no verified recruiter email",
-          "no saved evidence sentence"
+          "no saved evidence sentence",
+          "match score 59 < 60"
         ]
       },
       "fingerprints": {
@@ -21855,8 +21906,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 79,
-        "category": "Good Match",
+        "score": 59,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "AWS",
@@ -21896,12 +21947,15 @@
           "projects": 0.667,
           "certifications": 1.0
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 8+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "Site Reliability Engineer",
         "filter_reasons": [
           "classification EXTERNAL_ATS_ONLY",
           "no verified recruiter email",
-          "no saved evidence sentence"
+          "no saved evidence sentence",
+          "match score 59 < 60"
         ]
       },
       "fingerprints": {
@@ -22863,8 +22917,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 75,
-        "category": "Good Match",
+        "score": 59,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "Azure",
@@ -22904,12 +22958,15 @@
           "projects": 1.0,
           "certifications": 0.7
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 10+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "Site Reliability Engineer",
         "filter_reasons": [
           "classification EXTERNAL_ATS_ONLY",
           "no verified recruiter email",
-          "no saved evidence sentence"
+          "no saved evidence sentence",
+          "match score 59 < 60"
         ]
       },
       "fingerprints": {
@@ -23801,8 +23858,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 71,
-        "category": "Good Match",
+        "score": 59,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "AWS",
@@ -23833,12 +23890,15 @@
           "projects": 0.333,
           "certifications": 0.7
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 7+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "Site Reliability Engineer",
         "filter_reasons": [
           "classification EXTERNAL_ATS_ONLY",
           "no verified recruiter email",
-          "no saved evidence sentence"
+          "no saved evidence sentence",
+          "match score 59 < 60"
         ]
       },
       "fingerprints": {
@@ -24475,8 +24535,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 68,
-        "category": "Moderate Match",
+        "score": 59,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "CI/CD",
@@ -24511,12 +24571,15 @@
           "projects": 0.667,
           "certifications": 0.7
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 8+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "Site Reliability Engineer",
         "filter_reasons": [
           "classification EXTERNAL_ATS_ONLY",
           "no verified recruiter email",
-          "no saved evidence sentence"
+          "no saved evidence sentence",
+          "match score 59 < 60"
         ]
       },
       "fingerprints": {
@@ -25148,8 +25211,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 74,
-        "category": "Good Match",
+        "score": 59,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "AWS",
@@ -25183,12 +25246,15 @@
           "projects": 0.667,
           "certifications": 0.7
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 8+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "Site Reliability Engineer",
         "filter_reasons": [
           "classification EXTERNAL_ATS_ONLY",
           "no verified recruiter email",
-          "no saved evidence sentence"
+          "no saved evidence sentence",
+          "match score 59 < 60"
         ]
       },
       "fingerprints": {
@@ -26161,8 +26227,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 60,
-        "category": "Moderate Match",
+        "score": 59,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "AWS",
@@ -26191,12 +26257,15 @@
           "projects": 0.667,
           "certifications": 0.7
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 12+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "Platform Engineer",
         "filter_reasons": [
           "classification EXPIRED_OR_CLOSED",
           "no verified recruiter email",
-          "no saved evidence sentence"
+          "no saved evidence sentence",
+          "match score 59 < 60"
         ]
       },
       "fingerprints": {
@@ -26339,8 +26408,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 74,
-        "category": "Good Match",
+        "score": 59,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "Kubernetes",
@@ -26366,12 +26435,15 @@
           "projects": 1.0,
           "certifications": 0.7
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 8+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "Platform Engineer",
         "filter_reasons": [
           "classification EXTERNAL_ATS_ONLY",
           "no verified recruiter email",
-          "no saved evidence sentence"
+          "no saved evidence sentence",
+          "match score 59 < 60"
         ]
       },
       "fingerprints": {
@@ -26431,8 +26503,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 73,
-        "category": "Good Match",
+        "score": 59,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "AWS",
@@ -26459,12 +26531,15 @@
           "projects": 0.667,
           "certifications": 0.7
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 10+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "Platform Engineer",
         "filter_reasons": [
           "classification EXTERNAL_ATS_ONLY",
           "no verified recruiter email",
-          "no saved evidence sentence"
+          "no saved evidence sentence",
+          "match score 59 < 60"
         ]
       },
       "fingerprints": {
@@ -26861,8 +26936,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 61,
-        "category": "Moderate Match",
+        "score": 59,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "Observability",
@@ -26884,12 +26959,15 @@
           "projects": 0.667,
           "certifications": 0.7
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 10+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "Platform Engineer",
         "filter_reasons": [
           "classification EXTERNAL_ATS_ONLY",
           "no verified recruiter email",
-          "no saved evidence sentence"
+          "no saved evidence sentence",
+          "match score 59 < 60"
         ]
       },
       "fingerprints": {
@@ -27238,8 +27316,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 76,
-        "category": "Good Match",
+        "score": 59,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "AWS",
@@ -27263,12 +27341,15 @@
           "projects": 1.0,
           "certifications": 0.7
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 7+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "Platform Engineer",
         "filter_reasons": [
           "classification EXTERNAL_ATS_ONLY",
           "no verified recruiter email",
-          "no saved evidence sentence"
+          "no saved evidence sentence",
+          "match score 59 < 60"
         ]
       },
       "fingerprints": {
@@ -27875,8 +27956,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 79,
-        "category": "Good Match",
+        "score": 59,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "AWS",
@@ -27917,12 +27998,15 @@
           "projects": 1.0,
           "certifications": 0.7
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 8+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "Platform Engineer",
         "filter_reasons": [
           "classification EXTERNAL_ATS_ONLY",
           "no verified recruiter email",
-          "no saved evidence sentence"
+          "no saved evidence sentence",
+          "match score 59 < 60"
         ]
       },
       "fingerprints": {
@@ -28542,8 +28626,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 69,
-        "category": "Moderate Match",
+        "score": 59,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "AWS",
@@ -28567,12 +28651,15 @@
           "projects": 0.0,
           "certifications": 0.7
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 12+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "Platform Engineer",
         "filter_reasons": [
           "classification EXTERNAL_ATS_ONLY",
           "no verified recruiter email",
-          "no saved evidence sentence"
+          "no saved evidence sentence",
+          "match score 59 < 60"
         ]
       },
       "fingerprints": {
@@ -30090,8 +30177,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 83,
-        "category": "Strong Match",
+        "score": 59,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "AWS",
@@ -30132,12 +30219,15 @@
           "projects": 1.0,
           "certifications": 1.0
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 8+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "Platform Engineer",
         "filter_reasons": [
           "classification EXTERNAL_ATS_ONLY",
           "no verified recruiter email",
-          "no saved evidence sentence"
+          "no saved evidence sentence",
+          "match score 59 < 60"
         ]
       },
       "fingerprints": {
@@ -30571,8 +30661,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 61,
-        "category": "Moderate Match",
+        "score": 59,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "GCP",
@@ -30601,12 +30691,15 @@
           "projects": 1.0,
           "certifications": 0.7
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 12+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "Platform Engineer",
         "filter_reasons": [
           "classification EXTERNAL_ATS_ONLY",
           "no verified recruiter email",
-          "no saved evidence sentence"
+          "no saved evidence sentence",
+          "match score 59 < 60"
         ]
       },
       "fingerprints": {
@@ -30966,7 +31059,9 @@
           "projects": 0.333,
           "certifications": 0.7
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 10+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "Platform Engineer",
         "filter_reasons": [
           "classification EXTERNAL_ATS_ONLY",
@@ -31138,8 +31233,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 73,
-        "category": "Good Match",
+        "score": 59,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "GCP",
@@ -31180,12 +31275,15 @@
           "projects": 0.0,
           "certifications": 0.3
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 10+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "Cloud Engineer",
         "filter_reasons": [
           "classification EXTERNAL_ATS_ONLY",
           "no verified recruiter email",
-          "no saved evidence sentence"
+          "no saved evidence sentence",
+          "match score 59 < 60"
         ]
       },
       "fingerprints": {
@@ -31595,8 +31693,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 74,
-        "category": "Good Match",
+        "score": 59,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "Azure",
@@ -31626,12 +31724,15 @@
           "projects": 0.333,
           "certifications": 1.0
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 12+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "Cloud Engineer",
         "filter_reasons": [
           "classification EXTERNAL_ATS_ONLY",
           "no verified recruiter email",
-          "no saved evidence sentence"
+          "no saved evidence sentence",
+          "match score 59 < 60"
         ]
       },
       "fingerprints": {
@@ -32670,8 +32771,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 77,
-        "category": "Good Match",
+        "score": 59,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "GCP",
@@ -32695,12 +32796,15 @@
           "projects": 0.333,
           "certifications": 0.7
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 7+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "Platform Engineer",
         "filter_reasons": [
           "classification EXTERNAL_ATS_ONLY",
           "no verified recruiter email",
-          "no saved evidence sentence"
+          "no saved evidence sentence",
+          "match score 59 < 60"
         ]
       },
       "fingerprints": {
@@ -33214,8 +33318,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 77,
-        "category": "Good Match",
+        "score": 59,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "AWS",
@@ -33249,12 +33353,15 @@
           "projects": 0.667,
           "certifications": 0.7
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 7+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "Site Reliability Engineer",
         "filter_reasons": [
           "classification EXTERNAL_ATS_ONLY",
           "no verified recruiter email",
-          "no saved evidence sentence"
+          "no saved evidence sentence",
+          "match score 59 < 60"
         ]
       },
       "fingerprints": {
@@ -34626,8 +34733,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 76,
-        "category": "Good Match",
+        "score": 59,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "Azure",
@@ -34655,12 +34762,15 @@
           "projects": 0.667,
           "certifications": 0.7
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 10+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "Cloud Engineer",
         "filter_reasons": [
           "classification EXTERNAL_ATS_ONLY",
           "no verified recruiter email",
-          "no saved evidence sentence"
+          "no saved evidence sentence",
+          "match score 59 < 60"
         ]
       },
       "fingerprints": {
@@ -34845,8 +34955,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 72,
-        "category": "Good Match",
+        "score": 59,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "AWS",
@@ -34892,12 +35002,15 @@
           "projects": 1.0,
           "certifications": 0.3
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 10+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "Cloud Engineer",
         "filter_reasons": [
           "classification EXTERNAL_ATS_ONLY",
           "no verified recruiter email",
-          "no saved evidence sentence"
+          "no saved evidence sentence",
+          "match score 59 < 60"
         ]
       },
       "fingerprints": {
@@ -34961,8 +35074,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 74,
-        "category": "Good Match",
+        "score": 59,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "Azure",
@@ -34993,12 +35106,15 @@
           "projects": 0.0,
           "certifications": 1.0
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 15+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "Cloud Infrastructure Engineer",
         "filter_reasons": [
           "classification EXTERNAL_ATS_ONLY",
           "no verified recruiter email",
-          "no saved evidence sentence"
+          "no saved evidence sentence",
+          "match score 59 < 60"
         ]
       },
       "fingerprints": {
@@ -35146,8 +35262,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 73,
-        "category": "Good Match",
+        "score": 59,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "GCP",
@@ -35175,12 +35291,15 @@
           "projects": 1.0,
           "certifications": 0.7
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 10+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "Cloud Engineer",
         "filter_reasons": [
           "classification EXTERNAL_ATS_ONLY",
           "no verified recruiter email",
-          "no saved evidence sentence"
+          "no saved evidence sentence",
+          "match score 59 < 60"
         ]
       },
       "fingerprints": {
@@ -35468,8 +35587,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 75,
-        "category": "Good Match",
+        "score": 59,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "AWS",
@@ -35514,12 +35633,15 @@
           "projects": 0.333,
           "certifications": 0.3
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 8+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "Cloud Engineer",
         "filter_reasons": [
           "classification EXTERNAL_ATS_ONLY",
           "no verified recruiter email",
-          "no saved evidence sentence"
+          "no saved evidence sentence",
+          "match score 59 < 60"
         ]
       },
       "fingerprints": {
@@ -35720,7 +35842,7 @@
           "certifications": 0.3
         },
         "caps_applied": [
-          "capped at 59: location not open to the candidate (remote but restricted (US Citizen))"
+          "capped at 59: needs 10+ yrs, candidate has 3.4"
         ],
         "closest_target_role": "Cloud Engineer",
         "filter_reasons": [
@@ -35820,7 +35942,7 @@
           "certifications": 0.7
         },
         "caps_applied": [
-          "capped at 59: location not open to the candidate (remote but restricted (Remote - US))"
+          "capped at 59: needs 7+ yrs, candidate has 3.4"
         ],
         "closest_target_role": "Platform Engineer",
         "filter_reasons": [
@@ -36535,8 +36657,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 64,
-        "category": "Moderate Match",
+        "score": 59,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "AWS",
@@ -36561,12 +36683,15 @@
           "projects": 0.0,
           "certifications": 0.7
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 8+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "DevOps Engineer",
         "filter_reasons": [
           "classification EXPIRED_OR_CLOSED",
           "no verified recruiter email",
-          "no saved evidence sentence"
+          "no saved evidence sentence",
+          "match score 59 < 60"
         ]
       },
       "fingerprints": {
@@ -37107,8 +37232,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 60,
-        "category": "Moderate Match",
+        "score": 59,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "AWS"
@@ -37128,12 +37253,15 @@
           "projects": 0.0,
           "certifications": 0.7
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 10+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "AWS DevOps Engineer",
         "filter_reasons": [
           "classification NEEDS_MANUAL_VERIFICATION",
           "no verified recruiter email",
-          "no saved evidence sentence"
+          "no saved evidence sentence",
+          "match score 59 < 60"
         ]
       },
       "fingerprints": {
@@ -37905,7 +38033,10 @@
       "urls_seen": [
         "https://www.linkedin.com/posts/poojitha-k-b-258a29259_actively-hiring-cloud-ops-engineer-activity-7534514323990405121-m8z-"
       ],
-      "notification": {},
+      "notification": {
+        "attempts": 1,
+        "sent_at": "2026-12-21T18:30:40+00:00"
+      },
       "evidence_type": "search_snippet"
     },
     "0d3dc00c7790eedc": {
@@ -38206,9 +38337,9 @@
         "obfuscated": false
       },
       "match": {
-        "score": 66,
-        "category": "Moderate Match",
-        "primary": true,
+        "score": 59,
+        "category": "Reject",
+        "primary": false,
         "matched_skills": [
           "GCP",
           "Terraform"
@@ -38228,9 +38359,13 @@
           "projects": 0.0,
           "certifications": 0.7
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 8+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "DevOps Engineer",
-        "filter_reasons": []
+        "filter_reasons": [
+          "match score 59 < 60"
+        ]
       },
       "fingerprints": {
         "url": "118fe6949939a565ea114c4341250ad0498a0c00",
@@ -38661,7 +38796,10 @@
       "urls_seen": [
         "https://www.linkedin.com/posts/bharathkumar-reddy-n_hiring-devops-devops-activity-7531718737201258496-5OwB"
       ],
-      "notification": {},
+      "notification": {
+        "attempts": 1,
+        "sent_at": "2026-12-21T18:30:40+00:00"
+      },
       "evidence_type": "search_snippet"
     },
     "aba9729c9925a6b9": {
@@ -38859,8 +38997,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 70,
-        "category": "Good Match",
+        "score": 59,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "Azure",
@@ -38882,12 +39020,15 @@
           "projects": 0.0,
           "certifications": 0.7
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 8+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "Cloud DevOps Engineer",
         "filter_reasons": [
           "classification NO_EMAIL_FOUND",
           "no verified recruiter email",
-          "no saved evidence sentence"
+          "no saved evidence sentence",
+          "match score 59 < 60"
         ]
       },
       "fingerprints": {
@@ -39342,8 +39483,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 65,
-        "category": "Moderate Match",
+        "score": 59,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "AWS"
@@ -39363,12 +39504,15 @@
           "projects": 0.0,
           "certifications": 0.7
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 10+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "AWS DevOps Engineer",
         "filter_reasons": [
           "classification NO_EMAIL_FOUND",
           "no verified recruiter email",
-          "no saved evidence sentence"
+          "no saved evidence sentence",
+          "match score 59 < 60"
         ]
       },
       "fingerprints": {
@@ -39429,9 +39573,9 @@
         "obfuscated": false
       },
       "match": {
-        "score": 65,
-        "category": "Moderate Match",
-        "primary": true,
+        "score": 59,
+        "category": "Reject",
+        "primary": false,
         "matched_skills": [
           "AWS"
         ],
@@ -39450,9 +39594,13 @@
           "projects": 0.0,
           "certifications": 0.7
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 8+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "AWS DevOps Engineer",
-        "filter_reasons": []
+        "filter_reasons": [
+          "match score 59 < 60"
+        ]
       },
       "fingerprints": {
         "url": "e5e5f60f469d82fa6b612bc295e8fd6958663241",
@@ -39747,9 +39895,9 @@
         "obfuscated": false
       },
       "match": {
-        "score": 72,
-        "category": "Good Match",
-        "primary": true,
+        "score": 59,
+        "category": "Reject",
+        "primary": false,
         "matched_skills": [
           "Azure",
           "Azure DevOps"
@@ -39769,9 +39917,13 @@
           "projects": 0.0,
           "certifications": 0.7
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 15+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "Azure DevOps Engineer",
-        "filter_reasons": []
+        "filter_reasons": [
+          "match score 59 < 60"
+        ]
       },
       "fingerprints": {
         "url": "dab9730b02693ee8ba62524975b33f8d859c4af9",
@@ -41781,7 +41933,10 @@
       "urls_seen": [
         "https://www.linkedin.com/posts/ranjith-s-a888a5163_immediate-interview-positions-send-resume-activity-7533599304683315200-jPAt"
       ],
-      "notification": {},
+      "notification": {
+        "attempts": 1,
+        "sent_at": "2026-12-21T18:30:40+00:00"
+      },
       "evidence_type": "search_snippet"
     },
     "eb065142c69da9ad": {
@@ -41895,8 +42050,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 61,
-        "category": "Moderate Match",
+        "score": 59,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "AWS",
@@ -41920,12 +42075,15 @@
           "projects": 0.0,
           "certifications": 0.7
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 12+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "DevOps Infrastructure Engineer",
         "filter_reasons": [
           "classification NO_EMAIL_FOUND",
           "no verified recruiter email",
-          "no saved evidence sentence"
+          "no saved evidence sentence",
+          "match score 59 < 60"
         ]
       },
       "fingerprints": {
@@ -42650,7 +42808,10 @@
       "urls_seen": [
         "https://www.linkedin.com/posts/saloni-yadav-06767a26a_hiring-devopsengineer-githubenterprise-activity-7534633628023222272-HH1p"
       ],
-      "notification": {},
+      "notification": {
+        "attempts": 1,
+        "sent_at": "2026-12-21T18:30:40+00:00"
+      },
       "evidence_type": "search_snippet"
     },
     "af673b6d7548c43f": {
@@ -43409,9 +43570,9 @@
         "obfuscated": false
       },
       "match": {
-        "score": 66,
-        "category": "Moderate Match",
-        "primary": true,
+        "score": 59,
+        "category": "Reject",
+        "primary": false,
         "matched_skills": [
           "Azure",
           "Azure DevOps"
@@ -43431,9 +43592,13 @@
           "projects": 0.0,
           "certifications": 0.7
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 9+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "Azure DevOps Engineer",
-        "filter_reasons": []
+        "filter_reasons": [
+          "match score 59 < 60"
+        ]
       },
       "fingerprints": {
         "url": "815aab2a18a55162082a8a84768ff9d2d29de868",
@@ -43682,7 +43847,10 @@
       "urls_seen": [
         "https://www.linkedin.com/posts/telenoc_telenoc-hiring-cloudengineer-activity-7537867171423555584-7krx"
       ],
-      "notification": {},
+      "notification": {
+        "attempts": 1,
+        "sent_at": "2026-12-21T18:30:40+00:00"
+      },
       "evidence_type": "search_snippet"
     },
     "83b0b2682ddf99a2": {
