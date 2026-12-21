@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T18:30:40+00:00",
+  "updated_at": "2026-12-21T23:24:20+00:00",
   "jobs": {
     "2981bb0c7ac8d692": {
       "id": "2981bb0c7ac8d692",
@@ -26,7 +26,7 @@
       "posted_at": "2026-12-16T16:37:54+00:00",
       "discovered_at": "2026-12-21T17:09:59+00:00",
       "updated_at": "2026-12-21T17:09:59+00:00",
-      "last_seen_at": "2026-12-21T18:19:56+00:00",
+      "last_seen_at": "2026-12-21T23:24:18+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -6940,7 +6940,7 @@
       "posted_at": "2026-12-21T15:01:04+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-21T18:19:56+00:00",
+      "last_seen_at": "2026-12-21T23:24:18+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/scalingo/technical-account-manager-cloud-solutions-remote-f-h-berlin-486146)"
@@ -7021,7 +7021,7 @@
       "posted_at": "2026-12-21T15:01:04+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-21T18:19:56+00:00",
+      "last_seen_at": "2026-12-21T23:24:18+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/scalingo/technical-support-engineer-cloud-solution-remote-f-h-berlin-267736)"
@@ -7117,7 +7117,7 @@
       "posted_at": "2026-12-21T14:47:07+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-21T18:19:56+00:00",
+      "last_seen_at": "2026-12-21T23:24:18+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/catapult-sports/senior-devops-engineer-cologne-8269)"
@@ -7215,7 +7215,7 @@
       "posted_at": "2026-12-21T12:31:34+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-21T18:19:56+00:00",
+      "last_seen_at": "2026-12-21T23:24:18+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/eigenblue-gmbh/infrastructure-security-engineer-munich-393568)"
@@ -7303,8 +7303,8 @@
       "posting_id": "arbeitnow:lead-architekt-platform-engineer-frankfurt-am-main-151164",
       "posted_at": "2026-12-21T12:20:09+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
-      "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-21T18:19:56+00:00",
+      "updated_at": "2026-12-21T23:24:18+00:00",
+      "last_seen_at": "2026-12-21T23:24:18+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/lead-architekt-platform-engineer-frankfurt-am-main-151164)"
@@ -7359,7 +7359,8 @@
         "arbeitnow"
       ],
       "urls_seen": [
-        "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/lead-architekt-platform-engineer-frankfurt-am-main-151164"
+        "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/lead-architekt-platform-engineer-frankfurt-am-main-151164",
+        "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-lead-architekt-platform-engineer-frankfurt-am-main-59805"
       ],
       "notification": {},
       "evidence_type": "api_description"
@@ -7400,7 +7401,7 @@
       "posted_at": "2026-12-21T11:01:08+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-21T18:19:57+00:00",
+      "last_seen_at": "2026-12-21T23:24:18+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/k-tronik-gmbh/senior-cloud-platform-engineer-ottobrunn-212808)"
@@ -7492,7 +7493,7 @@
       "posted_at": "2026-12-20T21:40:14+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-21T18:19:56+00:00",
+      "last_seen_at": "2026-12-21T23:24:18+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/harvey/lead-research-engineer-infrastructure-london-239845)"
@@ -7583,7 +7584,7 @@
       "posted_at": "2026-12-20T21:07:48+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-21T18:19:56+00:00",
+      "last_seen_at": "2026-12-21T23:24:18+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/prima/senior-site-reliability-engineer-london-347630)"
@@ -7679,7 +7680,7 @@
       "posted_at": "2026-12-20T21:07:47+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-21T18:19:57+00:00",
+      "last_seen_at": "2026-12-21T23:24:18+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/frontier/it-infrastructure-engineer-cambridge-hybrid-196602)"
@@ -7769,7 +7770,7 @@
       "posted_at": "2026-12-20T21:07:47+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-21T18:19:57+00:00",
+      "last_seen_at": "2026-12-21T23:24:18+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/theodo/cloud-engineer-london-theodo-uk-137262)"
@@ -7858,7 +7859,7 @@
       "posted_at": "2026-12-21T03:27:09+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-21T18:19:57+00:00",
+      "last_seen_at": "2026-12-21T23:24:18+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/pigment/junior-data-automation-engineer-paris-56956)"
@@ -7945,7 +7946,7 @@
       "posted_at": "2026-12-21T03:27:08+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-21T18:19:57+00:00",
+      "last_seen_at": "2026-12-21T23:24:18+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/margo/devops-practice-cloud-transformation-paris-311627)"
@@ -8027,7 +8028,7 @@
       "posted_at": "2026-12-21T03:27:05+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-21T18:19:57+00:00",
+      "last_seen_at": "2026-12-21T23:24:18+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/diabolocom/senior-infrastructure-solutions-architect-paris-83386)"
@@ -8112,7 +8113,7 @@
       "posted_at": "2026-12-21T09:31:29+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-21T18:19:57+00:00",
+      "last_seen_at": "2026-12-21T23:24:18+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-platform-engineer-basel-173766)"
@@ -8201,7 +8202,7 @@
       "posted_at": "2026-12-21T03:27:09+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-21T18:19:57+00:00",
+      "last_seen_at": "2026-12-21T23:24:18+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/jobgether/adoption-specialist-infrastructure-agentic-switzerland-435469)"
@@ -8286,7 +8287,7 @@
       "posted_at": "2026-12-20T03:07:34+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-21T18:19:57+00:00",
+      "last_seen_at": "2026-12-21T23:24:18+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/sonarsource/senior-site-reliability-engineer-code-security-geneva-459697)"
@@ -8387,7 +8388,7 @@
       "posted_at": "2026-12-19T06:20:10+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-21T18:19:57+00:00",
+      "last_seen_at": "2026-12-21T23:24:19+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/crypto-finance/senior-cloud-devops-engineer-zurich-135938)"
@@ -8481,7 +8482,7 @@
       "posted_at": "2026-12-21T03:31:36+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-21T18:19:57+00:00",
+      "last_seen_at": "2026-12-21T23:24:18+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/unive/business-informatie-analist-backend-platform-assen-457663)"
@@ -8558,7 +8559,7 @@
       "posted_at": "2026-12-21T03:31:36+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-21T18:19:57+00:00",
+      "last_seen_at": "2026-12-21T23:24:18+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/unive/it-specialist-backend-platform-assen-100838)"
@@ -8641,7 +8642,7 @@
       "posted_at": "2026-12-20T22:20:11+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-21T18:19:57+00:00",
+      "last_seen_at": "2026-12-21T23:24:19+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/belmont-lavan-ltd/platform-architect-openshift-6-months-contract-amsterdam-55260)"
@@ -8728,7 +8729,7 @@
       "posted_at": "2026-12-20T00:55:25+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-21T18:19:57+00:00",
+      "last_seen_at": "2026-12-21T23:24:18+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/nebius/site-reliability-engineer-gpu-cluster-qualification-performance-amsterdam-312386)"
@@ -8821,7 +8822,7 @@
       "posted_at": "2026-12-21T10:00:37+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-21T18:19:57+00:00",
+      "last_seen_at": "2026-12-21T23:24:18+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/noris-network-ag/senior-it-systems-engineer-linux-berlin-226179)"
@@ -8913,7 +8914,7 @@
       "posted_at": "2026-12-21T13:47:25+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T18:19:57+00:00",
+      "last_seen_at": "2026-12-21T23:24:18+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/twomynds/werkstudent-it-cloud-automatisierung-cologne-53976)"
@@ -8995,7 +8996,7 @@
       "posted_at": "2026-12-21T07:30:45+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T18:19:57+00:00",
+      "last_seen_at": "2026-12-21T23:24:18+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/acoris-ag/m365-cloud-architect-darmstadt-126830)"
@@ -9085,7 +9086,7 @@
       "posted_at": "2026-12-21T03:27:07+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T18:19:57+00:00",
+      "last_seen_at": "2026-12-21T23:24:19+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/skaylink/devops-engineer-leipzig-sachsen-350520)"
@@ -9174,7 +9175,7 @@
       "posted_at": "2026-12-21T03:27:07+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T18:19:57+00:00",
+      "last_seen_at": "2026-12-21T23:24:19+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/skaylink/azure-cloud-architect-hamburg-48126)"
@@ -9264,7 +9265,7 @@
       "posted_at": "2026-12-20T21:07:44+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T18:19:58+00:00",
+      "last_seen_at": "2026-12-21T23:24:19+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/netlight/backend-developer-java-spring-boot-aws-internal-munich-hybrid-218480)"
@@ -9354,7 +9355,7 @@
       "posted_at": "2026-12-20T15:55:49+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T18:19:57+00:00",
+      "last_seen_at": "2026-12-21T23:24:19+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/elastic/software-engineer-ii-kibana-platform-security-439503)"
@@ -9450,7 +9451,7 @@
       "posted_at": "2026-12-20T09:55:22+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T18:19:57+00:00",
+      "last_seen_at": "2026-12-21T23:24:19+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/telnyx/infrastructure-engineer-data-london-48914)"
@@ -9548,7 +9549,7 @@
       "posted_at": "2026-12-20T21:07:46+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T18:19:57+00:00",
+      "last_seen_at": "2026-12-21T23:24:18+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/theodo/tech-lead-google-cloud-cdi-paris-theodo-data-ia-440230)"
@@ -9642,7 +9643,7 @@
       "posted_at": "2026-12-20T21:07:46+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T18:19:57+00:00",
+      "last_seen_at": "2026-12-21T23:24:19+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/theodo/sre-devops-stage-de-fin-detudes-paris-theodo-cloud-343199)"
@@ -9728,7 +9729,7 @@
       "posted_at": "2026-12-20T21:07:46+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T18:19:57+00:00",
+      "last_seen_at": "2026-12-21T23:24:19+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/theodo/site-reliability-engineer-pole-run-cdi-paris-theodo-cloud-56397)"
@@ -9818,7 +9819,7 @@
       "posted_at": "2026-12-20T21:07:46+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T18:19:57+00:00",
+      "last_seen_at": "2026-12-21T23:24:19+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/theodo/lead-sre-devops-cdi-paris-theodo-cloud-441164)"
@@ -9903,7 +9904,7 @@
       "posted_at": "2026-12-19T03:31:24+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T18:19:57+00:00",
+      "last_seen_at": "2026-12-21T23:24:19+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/microsoft-cloud-infrastructure-architect-zurich-240408)"
@@ -9983,7 +9984,7 @@
       "posted_at": "2026-12-19T03:06:50+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T18:19:58+00:00",
+      "last_seen_at": "2026-12-21T23:24:19+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/wingtra-2/reliability-engineer-zurich-241832)"
@@ -10063,7 +10064,7 @@
       "posted_at": "2026-12-18T21:31:36+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T18:19:58+00:00",
+      "last_seen_at": "2026-12-21T23:24:19+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/aveniq-ag/sap-business-ai-platform-integration-development-consultant-baden-108108)"
@@ -10144,7 +10145,7 @@
       "posted_at": "2026-12-18T16:31:12+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T18:19:58+00:00",
+      "last_seen_at": "2026-12-21T23:24:19+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/senior-ai-engineer-genai-engineer-rag-azure-refnr-48631-zurich-499072)"
@@ -10231,7 +10232,7 @@
       "posted_at": "2026-12-18T14:31:10+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T18:19:58+00:00",
+      "last_seen_at": "2026-12-21T23:24:19+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/senior-ai-engineer-python-rag-azure-llmops-zurich-23188)"
@@ -10312,7 +10313,7 @@
       "posted_at": "2026-12-18T12:31:50+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T18:19:58+00:00",
+      "last_seen_at": "2026-12-21T23:24:19+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/ontarget-communications/senior-mechatronics-systems-engineer-stans-178694)"
@@ -10389,7 +10390,7 @@
       "posted_at": "2026-12-18T12:31:49+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T18:19:58+00:00",
+      "last_seen_at": "2026-12-21T23:24:19+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/iot-embedded-systems-engineer-bern-25128)"
@@ -10473,7 +10474,7 @@
       "posted_at": "2026-12-19T03:40:18+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T18:19:58+00:00",
+      "last_seen_at": "2026-12-21T23:24:19+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/clickhouse/cloud-qa-engineer-amsterdam-421894)"
@@ -10562,7 +10563,7 @@
       "posted_at": "2026-12-19T03:40:18+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T18:19:58+00:00",
+      "last_seen_at": "2026-12-21T23:24:19+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/clickhouse/engineering-manager-clickpipes-platform-amsterdam-100859)"
@@ -10645,7 +10646,7 @@
       "posted_at": "2026-12-19T03:40:17+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T18:19:58+00:00",
+      "last_seen_at": "2026-12-21T23:24:19+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/mollie/platform-partner-manager-amsterdam-23563)"
@@ -10725,7 +10726,7 @@
       "posted_at": "2026-12-20T12:55:18+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T18:19:58+00:00",
+      "last_seen_at": "2026-12-21T23:24:19+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/finom/data-platform-lead-110310)"
@@ -11080,7 +11081,7 @@
       "posted_at": "2026-12-20T09:55:18+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T18:19:58+00:00",
+      "last_seen_at": "2026-12-21T23:24:19+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/schonfeld/senior-data-platform-engineer-london-114374)"
@@ -11265,7 +11266,7 @@
       "posted_at": "2026-12-20T21:07:46+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T18:19:58+00:00",
+      "last_seen_at": "2026-12-21T23:24:19+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/theodo/engineering-manager-cdi-paris-theodo-cloud-147858)"
@@ -11361,7 +11362,7 @@
       "posted_at": "2026-12-20T21:07:46+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T18:19:58+00:00",
+      "last_seen_at": "2026-12-21T23:24:19+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/theodo/devops-engineer-cdi-paris-theodo-cloud-397376)"
@@ -11459,7 +11460,7 @@
       "posted_at": "2026-12-18T12:31:49+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T18:19:58+00:00",
+      "last_seen_at": "2026-12-21T23:24:19+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/cloud-and-platform-engineer-zurich-261365)"
@@ -11547,7 +11548,7 @@
       "posted_at": "2026-12-18T12:31:49+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T18:19:58+00:00",
+      "last_seen_at": "2026-12-21T23:24:19+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-infrastructure-engineer-bern-122345)"
@@ -11858,7 +11859,7 @@
       "posted_at": "2026-12-18T10:20:14+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T18:19:58+00:00",
+      "last_seen_at": "2026-12-21T23:24:19+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/huzzle/remote-business-development-manager-data-centre-cloud-infrastructure-netherlands-6784)"
@@ -11936,7 +11937,7 @@
       "posted_at": "2026-12-18T06:55:22+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T18:19:59+00:00",
+      "last_seen_at": "2026-12-21T23:24:19+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/hsogroupbv/technical-architect-power-platform-ce-veenendaal-416294)"
@@ -12017,7 +12018,7 @@
       "posted_at": "2026-12-18T06:55:22+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T18:19:59+00:00",
+      "last_seen_at": "2026-12-21T23:24:19+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/hsogroupbv/team-lead-technical-architect-power-platform-ce-veenendaal-120563)"
@@ -12102,7 +12103,7 @@
       "posted_at": "2026-12-18T06:55:22+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T18:19:59+00:00",
+      "last_seen_at": "2026-12-21T23:24:19+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/hsogroupbv/senior-dynamics-365-power-platform-developer-veenendaal-185732)"
@@ -36969,7 +36970,7 @@
       "posted_at": "2026-12-21T16:01:25+00:00",
       "discovered_at": "2026-12-21T18:19:56+00:00",
       "updated_at": "2026-12-21T18:19:56+00:00",
-      "last_seen_at": "2026-12-21T18:19:56+00:00",
+      "last_seen_at": "2026-12-21T23:24:18+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/px-dynamics-gmbh/systems-engineer-berlin-93251)"
@@ -37692,7 +37693,7 @@
       "title": "Azure DevOps Platform Engineer",
       "company": "Suresh .Yallavula ...",
       "location": "USA",
-      "work_mode": "unknown",
+      "work_mode": "onsite",
       "experience_text": null,
       "exp_min": null,
       "exp_max": null,
@@ -37709,8 +37710,8 @@
       "posting_id": "linkedin:7530730421186265088",
       "posted_at": "2026-11-23T20:34:06+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
-      "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-21T18:28:46+00:00",
+      "updated_at": "2026-12-21T23:24:18+00:00",
+      "last_seen_at": "2026-12-21T23:24:18+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'share your resumes' next to suresh@dataspectron.com",
@@ -37740,7 +37741,7 @@
         "missing_skills": [],
         "matched_certifications": [],
         "missing_certifications": [],
-        "explanation": "Skills: Azure, Azure DevOps; title close to 'Platform Engineer'; experience requirement not stated; unknown outside India",
+        "explanation": "Skills: Azure, Azure DevOps; title close to 'Platform Engineer'; experience requirement not stated; onsite outside India",
         "gaps": "full skill list not visible in the indexed post text: open the post to check",
         "breakdown": {
           "title": 0.95,
@@ -44012,6 +44013,537 @@
       ],
       "notification": {},
       "evidence_type": "search_snippet"
+    },
+    "3d4e6dabf521e599": {
+      "id": "3d4e6dabf521e599",
+      "source": "arbeitnow",
+      "source_type": "public_board",
+      "title": "Software Platform Engineer, EU Traffic",
+      "company": "Deliveroo",
+      "location": "London",
+      "work_mode": "hybrid",
+      "experience_text": "5+ years",
+      "exp_min": 5.0,
+      "exp_max": null,
+      "skills": [
+        "DNS",
+        "Istio",
+        "SRE",
+        "Python",
+        "AWS",
+        "Private Endpoints",
+        "Kubernetes",
+        "Infrastructure as Code",
+        "Terraform",
+        "GitOps",
+        "ArgoCD",
+        "Helm"
+      ],
+      "certifications": [],
+      "description": "Software Platform Engineer, EU Traffic\nOur Global Structure\n\nDeliveroo is now part of DoorDash, bringing together teams with even greater reach, scale, and ambition. Depending on your role, you may collaborate with teammates, systems, and leaders across DoorDash and Wolt. Together, we’re unlocking new possibilities as one global team.\n\nAbout the Company\n\nHelp us build the world's most reliable, on-demand logistics engine for last-mile delivery! We're bringing on experienced engineers to help us create and maintain a 24x7, no downtime, global infrastructure system that powers the company’s three-sided marketplace of consumers, merchants, and riders.\n\nAbout the Role\n\nWe are looking for experienced engineers to join the EU Traffic team, based at Deliveroo, part of DoorDash, and help build the next generation of DoorDash’s Traffic platform. We are building a single, shared platform designed to serve DoorDash, Deliveroo, and Wolt, so your work will shape reliability and security for all three marketplaces. Our team owns the infrastructure that carries every request into and through that platform: the edge, where we manage Cloudflare (CDN, DNS, rate limiting, bot mitigation) and the ingress systems for external traffic, and service-to-service (S2S) communication, where we run the service mesh and the authentication that secures calls between thousands of services across multiple regions.\n\nYou will work on core components of our traffic stack, including our Cloudflare edge configuration (managed as code), and service-to-service authentication and authorization (workload identity, token issuance and validation at the mesh layer). This role sits at the intersection of distributed systems, networking, and security. It includes designing, building, and maintaining systems that must operate reliably and efficiently across some of the most critical and latency-sensitive workloads at DoorDash, from the first byte at the edge to the last hop between services.\n\nYou will report to the Engineering Manager of the EU-Traffic Team within the Infrastructure organization. This role is hybrid working from London.\n\nYou’re excited about this opportunity because you will…\n\nDesign and build large-scale distributed systems that are high RPS and latency sensitive\n\nTroubleshoot, debug, and fix issues that affect production and maintain our SLAs\n\nWork collaboratively with other platform and product engineers to deliver on feature requests and solve their problems\n\nFind ways to improve the team’s productivity and operational capabilities through the use of automation, AI tools, and other avenues\n\nParticipate in a shared on-call rotation and help lead production investigations and incidents, with support from teammates\n\nMentor and learn from teammates through design reviews, pairing, and incident reviews\n\nWe’re excited about you because…\n\nYou have 5+ years of experience as a software engineer in infrastructure, networking, or platform engineering/SRE\n\nExperience operating edge technologies at scale, such as CDN, WAF, proxy layers, and DNS\n\nSolid understanding of networking fundamentals like TCP/IP, HTTP, HTTP/2, gRPC, Load Balancing\n\nBackground working on and debugging high-QPS or latency-sensitive systems\n\nYou’re curious, collaborative, and comfortable making progress in ambiguity\n\nYou work AI-first: you delegate to and orchestrate coding agents (e.g., Claude Code, Codex, Cursor) across design, implementation, testing, incident response, and releases\n\nIf you don’t meet every requirement but are excited about this work, we’d still love to hear from you.\n\nBonus points if you…\n\nExperience with programming languages like Go, C++, Python or Rust\n\nExperience with AWS, especially with networking primitives like LBs, Privatelink, etc. and Kubernetes or other container management tool\n\nExperience with service mesh technologies such as Envoy, Istio or Linkerd\n\nFamiliarity with xDS or control plane architectures\n\nExperience building RPC frameworks or client-side networking libraries\n\nExperience with Infrastructure as Code tooling like Terraform\n\nExperience with Gitops delivery tooling such as ArgoCD, Helm, Atlantis.\n\nTrack record of sharing prompts, tooling, and practices that make a whole team faster with AI\n\nDiversity, Equity and Inclusion\n\nAt Deliveroo, we know that a great workplace reflects the world around us and that true diversity and inclusion make us stronger, more creative, and better at what we do. We’re committed to fostering an environment where everyone can do their best work and feel they belong.\n\nWe believe in equality of opportunity and welcome candidates from all backgrounds regardless of age, gender, ethnicity, disability, sexual orientation, gender identity, socio-economic background, religion, or belief.\n\nIf you have a disability or long-term health condition and need support to apply for one of our roles, or require any reasonable adjustments during the recruitment process, you’ll have the opportunity to let us know once you’ve submitted your application. We’ll share details on how to request support so we can ensure you have a fair and equitable experience.\n\nIf you’re excited about making a real impact in a fast-moving marketplace and growing your career alongside ambitious, supportive teams, we’d love to hear from you!\n\nPrivacy\n\nDeliveroo will process your personal information in accordance with our Candidate Privacy Policy.\n\nBeware of recruitment scams: DASH Brands will never ask you to pay money or share sensitive financial information during hiring — learn more about DASH Brands' legitimate recruiting process at careersatdoordash.com/recruitment-scam-awareness.\n\nFind Jobs in United Kingdom on Arbeitnow",
+      "original_url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/software-platform-engineer-eu-traffic-london-466495",
+      "linkedin_url": null,
+      "career_url": null,
+      "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/software-platform-engineer-eu-traffic-london-466495",
+      "posting_id": "arbeitnow:software-platform-engineer-eu-traffic-london-466495",
+      "posted_at": "2026-12-21T21:55:27+00:00",
+      "discovered_at": "2026-12-21T23:24:18+00:00",
+      "updated_at": "2026-12-21T23:24:18+00:00",
+      "last_seen_at": "2026-12-21T23:24:18+00:00",
+      "classification": "EXTERNAL_ATS_ONLY",
+      "classification_reasons": [
+        "application through external system (https://www.arbeitnow.co.uk/jobs/companies/deliveroo/software-platform-engineer-eu-traffic-london-466495)"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 78,
+        "category": "Good Match",
+        "primary": false,
+        "matched_skills": [
+          "AWS",
+          "DNS",
+          "Python",
+          "Private Endpoints",
+          "Kubernetes",
+          "Infrastructure as Code",
+          "Terraform",
+          "GitOps",
+          "Helm"
+        ],
+        "missing_skills": [
+          "Istio",
+          "ArgoCD"
+        ],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: AWS, DNS, Python, Private Endpoints, Kubernetes, Terraform, GitOps, Helm; title close to 'Platform Engineer'; needs 5+ yrs (candidate 3.4); hybrid outside India; relevant experience: gitops, incident",
+        "gaps": "Missing: Istio, ArgoCD; needs 5+ yrs (candidate 3.4)",
+        "breakdown": {
+          "title": 0.95,
+          "skills": 0.863,
+          "cloud": 1.0,
+          "experience": 0.52,
+          "seniority": 0.8,
+          "location": 0.35,
+          "projects": 0.667,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "Platform Engineer",
+        "filter_reasons": [
+          "classification EXTERNAL_ATS_ONLY",
+          "no verified recruiter email",
+          "no saved evidence sentence"
+        ]
+      },
+      "fingerprints": {
+        "url": "9c9cbd47aa4c24a42075b3c937d2b8279d7e94d4",
+        "posting_id": "3d4e6dabf521e599851318e48bf3075b40c1e52a",
+        "company_title": "75b971565ef46788ee8d1d1918b2e6accc2f9a4c",
+        "description": "0fc12a7658100832d62294aea051c001ca982c28"
+      },
+      "sources_seen": [
+        "arbeitnow"
+      ],
+      "urls_seen": [
+        "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/software-platform-engineer-eu-traffic-london-466495"
+      ],
+      "notification": {},
+      "evidence_type": "api_description"
+    },
+    "dad0384836a60744": {
+      "id": "dad0384836a60744",
+      "source": "arbeitnow",
+      "source_type": "public_board",
+      "title": "Engineering Manager - Unified Platform",
+      "company": "Deliveroo",
+      "location": "London",
+      "work_mode": "hybrid",
+      "experience_text": "3+ years",
+      "exp_min": 3.0,
+      "exp_max": null,
+      "skills": [],
+      "certifications": [],
+      "description": "Engineering Manager - Unified Platform\nOur Global Structure\n\nDeliveroo is now part of DoorDash, bringing together teams with even greater reach, scale, and ambition. Depending on your role, you may collaborate with teammates, systems, and leaders across DoorDash and Wolt. Together, we’re unlocking new possibilities as one global team.\n\nAbout the Team\n\nThe Unified Privacy Platform team’s mission is to earn the trust of every DoorDash user by upholding their right to privacy, consent, and transparency. We are building a common privacy foundation across DoorDash, Wolt, and Deliveroo so Consumers, Dashers, and Merchants can understand how their data is used, control their choices, and exercise their privacy rights through simple, consistent experiences.\n\nOur work is organized around three connected pillars: the Privacy Center, a unified user-facing destination for privacy controls and rights; the Unified Privacy Platform, which captures and enforces consent, policy, jurisdictional requirements, and privacy actions; and Privacy Operations and Intelligence, which gives Legal, Support, Privacy, and engineering operators the workflows, diagnostics, audit history, and automation needed to resolve privacy work safely and efficiently. \n\nTogether, these capabilities turn fragmented, one-off compliance work into reusable platform primitives that can support new products, brands, and emerging regulations.\n\nLocation: London, UK. This is a hybrid role, with 3 days a week in the office.\n\nAbout the Role\n\nDoorDash is looking for an Engineering Manager to lead the Unified Privacy Platform team. You will lead a team of backend and platform engineers responsible for the next generation of privacy and consent infrastructure, including the Privacy Center, the User Consent Platform, privacy-policy decisioning, self-service data-rights experiences, and the operational tooling required to manage privacy cases at global scale.\n\nAs the Engineering Manager, you will own and execute a multi-year vision for privacy at DoorDash. You will balance legal and regulatory correctness, user trust, security, reliability, and developer velocity while building systems that work consistently across DoorDash, Wolt, and Deliveroo. You will be a strategic partner to Product, Legal, Security, Data Governance, Marketing and Communications, and engineering leadership, establishing clear ownership boundaries and turning complex privacy requirements into scalable, self-service capabilities.\n\nWhat you'll be doing\n\nLead and mentor a high-performing team of backend and platform engineers, fostering a culture of ownership, privacy by design, operational excellence, and thoughtful cross-functional partnership\n\nDrive the technical strategy across the Privacy Center, the Unified Privacy Platform, and Privacy Operations and Intelligence\n\nBuild the cross-brand User Consent Platform, including canonical consent state, policy and configuration management, consent SDKs, audit history, and consistent enforcement across products and jurisdictions\n\nDeliver simple, self-service experiences for consent and communication preferences, Right to be Forgotten (RTF), Right to Information (RTI), and Data Subject Access Requests (DSARs)\n\nTurn emerging privacy and regulatory requirements into standardized platform capabilities instead of one-off product implementations\n\nLead the migration from fragmented legacy consent systems to a single source of truth across DoorDash, Wolt, and Deliveroo, while managing compatibility and safe deprecation\n\nDefine clear contracts with data-governance fulfillment systems and downstream product and storage teams so privacy actions are traceable, retryable, auditable, and correctly reflected back to users and operators\n\nProvide architectural guidance for distributed systems that manage sensitive user choices, policy evaluation, orchestration, secure data delivery, reporting, and immutable audit trails\n\nPartner with recruiting to build a diverse and inclusive team, attracting and retaining exceptional engineering talent\n\nWhat You’ll Need to Thrive\n\nA bachelor’s, master’s, or doctoral degree in Computer Science or a related field, or equivalent practical experience\n\n3+ years of experience in people management leading backend or platform teams\n\n8+ years of industry experience\n\nExtensive experience as an engineer or engineering leader in a fast-paced, platform-focused development environment\n\nProven experience designing large-scale distributed systems, service application programming interfaces (APIs), policy or rules engines, workflow orchestration, state machines, data-lifecycle systems, or audit architectures\n\nPreferred experience with privacy, consent, data governance, or regulatory systems, including concepts such as the General Data Protection Regulation (GDPR), California Consumer Privacy Act (CCPA), California Privacy Rights Act (CPRA), data-subject rights, retention, deletion, and legal holds\n\nThe ability to translate ambiguous legal, policy, and product requirements into clear platform boundaries, reusable abstractions, and executable roadmaps\n\nStrong product sense and the ability to partner effectively with Legal, Product, Design, Security, Data, Marketing, Support, and engineering teams across multiple brands and geographies\n\nA growth mindset—you are eager to expand your skills, raise the quality bar, and build enduring systems in a rapidly changing environment\n\nWhy Join Us?\n\nAt Deliveroo, you’ll do work that matters—solving real-world problems in a three-sided marketplace that’s constantly evolving. We’re food lovers, problem solvers, community builders and more, brought together by a shared drive to make things better. Working here you can expect to:\n\n🔧 Solve meaningful problems at real scale Work on a complex, always-on marketplace that impacts millions every day.\n\n🌱 See your impact, fast Ship, test and improve ideas quickly in a low-hierarchy, high-ownership environment.\n\n🧠 Grow through challenge and ownership Take on big, ambiguous problems and accelerate your career with strong support.\n\n🌎 A culture built for builders High standards, collaboration, flexible working and continuous learning.\n\n💰 Share in the success you help create Competitive salary and equity options, so you’re rewarded for the impact you make.\n\n#LI-LW1\n\nDiversity, Equity and Inclusion\n\nAt Deliveroo, we know that a great workplace reflects the world around us and that true diversity and inclusion make us stronger, more creative, and better at what we do. We’re committed to fostering an environment where everyone can do their best work and feel they belong.\n\nWe believe in equality of opportunity and welcome candidates from all backgrounds regardless of age, gender, ethnicity, disability, sexual orientation, gender identity, socio-economic background, religion, or belief.\n\nIf you have a disability or long-term health condition and need support to apply for one of our roles, or require any reasonable adjustments during the recruitment process, you’ll have the opportunity to let us know once you’ve submitted your application. We’ll share details on how to request support so we can ensure you have a fair and equitable experience.\n\nIf you’re excited about making a real impact in a fast-moving marketplace and growing your career alongside ambitious, supportive teams, we’d love to hear from you!\n\nPrivacy\n\nDeliveroo will process your personal information in accordance with our Candidate Privacy Policy.\n\nBeware of recruitment scams: DASH Brands will never ask you to pay money or share sensitive financial information during hiring — learn more about DASH Brands' legitimate recruiting process at careersatdoordash.com/recruitment-scam-awareness.\n\nFind more English Speaking Jobs in United Kingdom on Arbeitnow",
+      "original_url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/engineering-manager-unified-platform-london-330066",
+      "linkedin_url": null,
+      "career_url": null,
+      "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/engineering-manager-unified-platform-london-330066",
+      "posting_id": "arbeitnow:engineering-manager-unified-platform-london-330066",
+      "posted_at": "2026-12-21T21:55:27+00:00",
+      "discovered_at": "2026-12-21T23:24:18+00:00",
+      "updated_at": "2026-12-21T23:24:18+00:00",
+      "last_seen_at": "2026-12-21T23:24:18+00:00",
+      "classification": "EXTERNAL_ATS_ONLY",
+      "classification_reasons": [
+        "application through external system (https://www.arbeitnow.co.uk/jobs/companies/deliveroo/engineering-manager-unified-platform-london-330066)"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 31,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "3.4 yrs fits 3+ yrs; hybrid outside India",
+        "gaps": "manager level is above candidate's mid level",
+        "breakdown": {
+          "title": 0.288,
+          "skills": 0.0,
+          "cloud": 0.5,
+          "experience": 1.0,
+          "seniority": 0.0,
+          "location": 0.35,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "Cloud Engineer",
+        "filter_reasons": [
+          "classification EXTERNAL_ATS_ONLY",
+          "no verified recruiter email",
+          "no saved evidence sentence",
+          "match score 31 < 60"
+        ]
+      },
+      "fingerprints": {
+        "url": "f0360e31261f700589b2999a12d6fe6de6320021",
+        "posting_id": "dad0384836a6074499e111ed720149b652b2a341",
+        "company_title": "af7fedcd029a664328112f5dfc429cba8388abcb",
+        "description": "3dbf6fd95c14eee8a1760319362c44baa97e2c30"
+      },
+      "sources_seen": [
+        "arbeitnow"
+      ],
+      "urls_seen": [
+        "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/engineering-manager-unified-platform-london-330066"
+      ],
+      "notification": {},
+      "evidence_type": "api_description"
+    },
+    "0f64c7d53d33f828": {
+      "id": "0f64c7d53d33f828",
+      "source": "arbeitnow",
+      "source_type": "public_board",
+      "title": "Site Reliability Engineer",
+      "company": "Deepl",
+      "location": "London",
+      "work_mode": "hybrid",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [
+        "SRE",
+        "Kubernetes",
+        "EKS",
+        "AWS",
+        "Grafana",
+        "ArgoCD"
+      ],
+      "certifications": [],
+      "description": "Site Reliability Engineer\nMeet DeepL\n\nDeepL is a global AI product and research company focused on building secure, intelligent solutions to complex business problems. Over 200,000 business customers and millions of individuals across 228 global markets today trust DeepL's Language AI platform for human-like translation, improved writing and real-time voice translation.\nFounded in 2017 by CEO Jaroslaw “Jarek” Kutylowski, DeepL now has around 1,000 passionate employees and is supported by world-renowned investors including Benchmark, IVP, and Index Ventures.\n\nOur goal is to become the global leader in trusted, intelligent AI technology, building products that drive better communication, foster connections, and create a meaningful impact. To achieve this, we need talented people like you to join our journey. If you’re ready to shape the future of AI and grow your career in a fast-moving, purpose-driven environment, DeepL is your next destination.\n\nWhat sets us apart\n\nWhat sets us apart is our blend of cutting-edge AI technology, meaningful work, and a culture where people truly thrive. We’re a team of innovators, researchers, and creators driven by a shared purpose to unlock human potential by making work simpler, smarter, and more connected.\n\nWhen we share what it’s like to work at DeepL, the reactions are overwhelmingly positive. This might be because of our technology that helps millions of people and businesses communicate and work better every day, or because of the trust, curiosity, and care that shape our culture.\n\nWhat we know for sure is this: being part of DeepL means joining a team dedicated to innovation, growth, and well-being. Discover more about life at DeepL onLinkedIn,Instagram, and our Blog.\n\nMeet the team behind this journey\n\nDeepL is not just a translation tool; we are building the Operating System for Global Communication. We are the rare AI company that builds the entire stack in-house: from training next-gen LLMs on our own NVIDIA DGX SuperPODs to delivering real-time Language AI to over 300 million users and 200,000+ businesses globally.\n\nThe SRE track has two teams. SRE: Excellence makes our systems easier to use and provides the tools and services to run and monitor our products. SRE: Accelerate works with product development teams to embed better practice. Both teams keep our services performant and reliable, with the business SLA as a key measure, and work alongside SRE peers in other teams.\n\nWe look for people who care about the reliability of the product our customers depend on. The SRE teams work closely with distinct product squads, so you help shape how we work as we grow.\n\nYour responsibilities\n\nBuild Reliable Systems: You will design, build and run systems that stay performant and reliable, with support from more experienced engineers\n\nBalance Projects and Interrupts: You will split your time between project work and on-call or support requests, and help us keep that balance healthy\n\nCollaborate to Raise the Bar: You will work with product development teams to embed better practice and make systems easier to run\n\nProtect Our Service Levels: You will help define and monitor SLAs and SLOs, and take part in postmortems that turn incidents into lasting improvements\n\nUse Modern Tooling: You will use AI-assisted tools and modern cloud tooling to automate toil and move faster without losing quality\n\nQualities we look for\n\nBuild Reliable Systems: You will design, build and run systems that stay performant and reliable, with support from more experienced engineers\n\nBalance Projects and Interrupts: You will split your time between project work and on-call or support requests, and help us keep that balance healthy\n\nCollaborate to Raise the Bar: You will work with product development teams to embed better practice and make systems easier to run\n\nProtect Our Service Levels: You will help define and monitor SLAs and SLOs, and take part in postmortems that turn incidents into lasting improvements\n\nUse Modern Tooling: You will use AI-assisted tools and modern cloud tooling to automate toil and move faster without losing quality\n\nWhat you'll be working with\n\nKubernetes-at-scale: We run clusters in our own datacenters and on EKS across several AWS regions. You'll work below the managed-service layer as well as on top of it\n\nThousands of GPUs: We build, train and run our own specialist models\n\nMulti-Region: Our services run across Europe, North America and Asia. That keeps latency low and meets data-residency rules, and it brings real cross-region problems to solve\n\nAgentic SRE, for real: We build and run our own SRE agents on Kubernetes. They triage support requests, review alert quality and assess service reliability. Our engineers also work daily with AI coding agents wired into Grafana, ArgoCD, Incident.io. You'll build these tools, not just use them\n\nExperience\n\nYou have successfully worked in an SRE or DevOps environment where collaboration with other teams is as important as within your own team\n\nYou possess a blend of experience in Platform and Cloud Engineering (Virtual and Physical hardware, ideally, blended [I|P|S]aaS) and Site Reliability. You understand how to build systems and processes that are reliable and scalable\n\nFocus on Customer Experience: You have a product mindset and recognise the customer experience is paramount\n\nWhat we offer\n\nDiverse and internationally distributed team: joining our team means becoming part of a large, global community with people of more than 90 nationalities. We're more than just colleagues; we're a group of professionals with a shared mission to connect diverse cultures. Our global presence is growing–we've doubled in size nearly every year, with our employees based in the UK, Germany, the Netherlands, Poland, the US, and Japan, and we continue to expand our network.\n\nOpen communication, regular feedback: as a language-focused company, we value the importance of clear, honest communication. We value smooth collaboration, direct and actionable feedback, and believe that leading with empathy and growth mindset makes us better together.\n\nHybrid work, flexible hours: we offer a hybrid work schedule, with team members coming into the office twice a week. This allows you to engage directly with your team and experience the unique energy of our workspace, while still enjoying the flexibility and comfort of working from home. With flexible working hours and trust in your productivity, we are in sync with your team’s general locations and time zones to foster effective and seamless collaboration.\n\nVirtual Shares - An ownership mindset in every role. We believe everyone should share in our success, and that’s why every employee receives Virtual Shares, linking your contribution directly to DeepL’s growth and rewarding you with a stake in our future.\n\nRegular in-person team events: we bond over vibrant events that are as unique as our team, from local team and business unit gatherings, to new-joiner onboardings, to company-wide events that bring us all together–literally.\n\nMonthly full-day hacking sessions: every month, we have Hack Fridays, where you can spend your time diving into a project you're passionate about and get the opportunity to work with other teams–we value your initiatives, impact, and creativity.\n\n30 days of annual leave: we value your peace of mind. With 30 days off (excluding public holidays) and access to mental health resources, we make sure you're as strong mentally as you are professionally.\n\nCompetitive benefits: just as our team spans the globe, so does our benefits package. We've crafted it to reflect the diversity of our team and tailored it to align with your unique location, to ensure you feel supported every step of the way.\n\nIf this role and our mission resonate with you, but you're hesitant because you don't check all the boxes, don't let that hold you back. At DeepL, it's all about the value you bring and the growth we can foster together. Go ahead, apply—let's discover your potential together. We can't wait to meet you!\n\nWe are an equal opportunity employer\n\nYou are welcome at DeepL for who you are - we appreciate authenticity here. Our product is for everyone, and so is our workplace. The more voices we have represented and amplified in our business, the more we will all succeed, contribute, and think forward! So bring us your personal experience, your perspectives, and your background. It’s in our diversity that we will find the power to break down language barriers in the world.\n\nFind Jobs in United Kingdom on Arbeitnow",
+      "original_url": "https://www.arbeitnow.co.uk/jobs/companies/deepl/site-reliability-engineer-london-318547",
+      "linkedin_url": null,
+      "career_url": null,
+      "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/deepl/site-reliability-engineer-london-318547",
+      "posting_id": "arbeitnow:site-reliability-engineer-london-318547",
+      "posted_at": "2026-12-21T18:40:19+00:00",
+      "discovered_at": "2026-12-21T23:24:18+00:00",
+      "updated_at": "2026-12-21T23:24:18+00:00",
+      "last_seen_at": "2026-12-21T23:24:18+00:00",
+      "classification": "EXTERNAL_ATS_ONLY",
+      "classification_reasons": [
+        "application through external system (https://www.arbeitnow.co.uk/jobs/companies/deepl/site-reliability-engineer-london-318547)"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 66,
+        "category": "Moderate Match",
+        "primary": false,
+        "matched_skills": [
+          "AWS",
+          "Kubernetes",
+          "Grafana"
+        ],
+        "missing_skills": [
+          "EKS",
+          "ArgoCD"
+        ],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: AWS, Kubernetes, Grafana; title close to 'Site Reliability Engineer'; experience requirement not stated; hybrid outside India; relevant experience: ai platform, incident",
+        "gaps": "Missing: EKS, ArgoCD",
+        "breakdown": {
+          "title": 1.0,
+          "skills": 0.442,
+          "cloud": 1.0,
+          "experience": 0.5,
+          "seniority": 0.8,
+          "location": 0.35,
+          "projects": 0.667,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "Site Reliability Engineer",
+        "filter_reasons": [
+          "classification EXTERNAL_ATS_ONLY",
+          "no verified recruiter email",
+          "no saved evidence sentence"
+        ]
+      },
+      "fingerprints": {
+        "url": "aaa7ce13a2445351a15698a406d9a224dd0fb243",
+        "posting_id": "0f64c7d53d33f8281604bf75ccb000cdafe8f29f",
+        "company_title": "ee9d2c6bd47e0ea21d91d0a07ab1c956b71a7c03",
+        "description": "b010c8ee679db9a8209a1c1042831e5c288ef6f0"
+      },
+      "sources_seen": [
+        "arbeitnow"
+      ],
+      "urls_seen": [
+        "https://www.arbeitnow.co.uk/jobs/companies/deepl/site-reliability-engineer-london-318547"
+      ],
+      "notification": {},
+      "evidence_type": "api_description"
+    },
+    "7a1c2c76a9cfb11e": {
+      "id": "7a1c2c76a9cfb11e",
+      "source": "arbeitnow",
+      "source_type": "public_board",
+      "title": "Senior DevOps Engineer – GenAI / RAG",
+      "company": "Callista Group AG",
+      "location": "Zürich, Zürich, Switzerland",
+      "work_mode": "onsite",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [
+        "CI/CD",
+        "Observability",
+        "Azure",
+        "Python",
+        "Bash",
+        "PowerShell"
+      ],
+      "certifications": [],
+      "description": "Senior DevOps Engineer – GenAI / RAG\nDu entwickelst und betreibst moderne GenAI-Lösungen mit Schwerpunkt auf Retrieval-Augmented Generation (RAG). Dabei begleitest du neue AI-Use-Cases von der technischen Konzeption über die Implementierung bis zur Produktionsreife und stellst deren zuverlässigen Betrieb und kontinuierliche Optimierung sicher. Gleichzeitig unterstützt du den Aufbau und die Weiterentwicklung einer skalierbaren GenAI-Plattform.\n\nHauptaufgaben:\n\nEntwicklung, Implementierung und Evaluation robuster, produktionsreifer GenAI-Lösungen mit Schwerpunkt RAG\n\nKontinuierliche Weiterentwicklung und Optimierung bestehender produktiver RAG-Cases\n\nTechnische Konzeption und Umsetzung neuer AI-Use-Cases, RAG-Patterns und Self-Service-Lösungen\n\nAufbau und Wartung skalierbarer Datenpipelines und APIs für GenAI-Anwendungen, Modell-Inferenz und die Echtzeitintegration in Unternehmenssysteme\n\nUnterstützung beim Aufbau und der Weiterentwicklung der GenAI-Plattform zur effizienten Umsetzung und Bereitstellung von AI-Cases\n\nIntegration und Bereitstellung von AI-Modellen sowie Implementierung geeigneter CI/CD- und LLMOps-Prozesse\n\nMonitoring, Tracing, Evaluation und Performance-Tuning der produktiven GenAI-Lösungen hinsichtlich Zuverlässigkeit, Skalierbarkeit und Business-Anforderungen\n\nEnge Zusammenarbeit mit Cloud Engineers, Business Engineers, Data Scientists, DevOps-Teams und Fachbereichen, um Prototypen in stabile und betriebsfähige Lösungen zu überführen\n\nAnforderungen:\n\nTiefgehendes Verständnis moderner GenAI-Technologien, insbesondere Retrieval-Augmented Generation (RAG)\n\nFundierte Erfahrung in Prompt Engineering und Context Engineering\n\nPraxiserfahrung mit GenAI-Frameworks und -Tools wie LangChain, LangFuse oder vergleichbaren Lösungen\n\nFundierte Kenntnisse in Cloud-Plattformen, idealerweise Microsoft Azure, insbesondere Azure App Service, Container Apps, Azure AI Foundry und Azure AI Search\n\nSolide Erfahrung im Aufbau und Betrieb von CI/CD-Pipelines sowie in der API-Entwicklung zur Integration von AI-Modellen\n\nErfahrung mit LLM-Tracing, LLMOps und Evaluationsmethoden zur Qualitätssicherung von GenAI-Anwendungen\n\nSehr gute Programmierkenntnisse in Python sowie Erfahrung mit Scripting (Bash, PowerShell)\n\nErfahrung in der Entwicklung, Operationalisierung und dem Betrieb produktiver AI- bzw. GenAI-Lösungen\n\nSehr gute Deutsch- und Englischkenntnisse zwingend\n\nGenerelle Rahmenbedingungen:\n\nPensum: 100%\n\nEinsatz: ab Februar 2027 bis 31. Dez 2027\n\nArbeitsort: vor Ort beim Kunden in Zürich\n\nSehr gute Deutsch- und Englischkenntnisse zwingend\n\nFind Jobs in Switzerland on Arbeitnow",
+      "original_url": "https://www.arbeitnow.ch/jobs/companies/callista-group-ag/senior-devops-engineer-genai-rag-zurich-22387",
+      "linkedin_url": null,
+      "career_url": null,
+      "apply_url": "https://www.arbeitnow.ch/jobs/companies/callista-group-ag/senior-devops-engineer-genai-rag-zurich-22387",
+      "posting_id": "arbeitnow:senior-devops-engineer-genai-rag-zurich-22387",
+      "posted_at": "2026-12-21T21:31:26+00:00",
+      "discovered_at": "2026-12-21T23:24:18+00:00",
+      "updated_at": "2026-12-21T23:24:18+00:00",
+      "last_seen_at": "2026-12-21T23:24:18+00:00",
+      "classification": "EXTERNAL_ATS_ONLY",
+      "classification_reasons": [
+        "application through external system (https://www.arbeitnow.ch/jobs/companies/callista-group-ag/senior-devops-engineer-genai-rag-zurich-22387)"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 73,
+        "category": "Good Match",
+        "primary": false,
+        "matched_skills": [
+          "Azure",
+          "CI/CD",
+          "Observability",
+          "Python",
+          "Bash",
+          "PowerShell"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: Azure, Python, Bash, PowerShell; title close to 'DevOps Engineer'; experience requirement not stated; onsite outside India",
+        "gaps": "senior level is above candidate's mid level",
+        "breakdown": {
+          "title": 0.95,
+          "skills": 0.825,
+          "cloud": 1.0,
+          "experience": 0.5,
+          "seniority": 0.65,
+          "location": 0.35,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "DevOps Engineer",
+        "filter_reasons": [
+          "classification EXTERNAL_ATS_ONLY",
+          "no verified recruiter email",
+          "no saved evidence sentence"
+        ]
+      },
+      "fingerprints": {
+        "url": "0b28dd8ffaa1962b2d9871d4b50281f20468122e",
+        "posting_id": "7a1c2c76a9cfb11e1840a8c6f93cf3e5a854c6d8",
+        "company_title": "b4093594f83b80e5c499c205e3074d78788896d1",
+        "description": "c7c033b1c298eebe118c4e25ffd2a24149da502b"
+      },
+      "sources_seen": [
+        "arbeitnow"
+      ],
+      "urls_seen": [
+        "https://www.arbeitnow.ch/jobs/companies/callista-group-ag/senior-devops-engineer-genai-rag-zurich-22387"
+      ],
+      "notification": {},
+      "evidence_type": "api_description"
+    },
+    "7b05beed3980d65f": {
+      "id": "7b05beed3980d65f",
+      "source": "arbeitnow",
+      "source_type": "public_board",
+      "title": "Senior Applikations-Entwickler / Business Data Analyst & DevOps (22192 / 80–100%)",
+      "company": "IQ Plus AG",
+      "location": "Winterthur",
+      "work_mode": "remote",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [
+        "Splunk"
+      ],
+      "certifications": [],
+      "description": "Senior Applikations-Entwickler / Business Data Analyst & DevOps (22192 / 80–100%)\nFür unseren Kunden suchen wir einen erfahrenen Senior Applikations-Entwickler / Business Data Analyst & DevOps für die zentrale Verkaufsplattform des Schweizer öffentlichen Verkehrs.\n\nIn dieser Funktion sind Sie für die Datenaufbereitung und Datenpflege sowie das Daten-Releasemanagement inklusive Daten-Hotfixes mitverantwortlich. Im Rahmen des 2nd-Level-Supports analysieren Sie Produktionsstörungen, führen Root-Cause-Analysen durch, klassifizieren Daten- und Softwarefehler und koordinieren deren Behebung mit den zuständigen Fachexperten und Entwicklungsteams. Sie unterstützen das Data-Management-Team durch die Erstellung von Reports und Ad-hoc-Datenauszügen mittels SQL-Skripten und führen Datenmutationen direkt in relationalen Datenbanken durch. Zudem übernehmen Sie die Vorbereitung und Koordination der wöchentlichen Produktiv-Datenreleases sowie die Implementierung, das Testing und die Koordination des Deployments von Hotfixes.\n\nDas Pensum beträgt 80–100%. Nach der Einarbeitung sind wöchentlich 20–40% Homeoffice möglich.\n\nFundierte Kenntnisse und Erfahrung im Schweizer öffentlichen Verkehr (Direkter Verkehr, Tarifverbünde und Transportunternehmen)\n\nGute Kenntnisse der Schweizer Tarifsysteme, Streckennetze und lokalen Geografie\n\nAusgeprägtes analytisches Denkvermögen\n\nErfahrung in der Voranalyse von Incidents mittels Endbenutzer-Anwendungen und technischen Tools wie SoapUI und Splunk\n\nErfahrung in der Entwicklung und Durchführung von Tests zur Qualitätssicherung\n\nTiefgehende SQL-Kenntnisse zur Entwicklung von Skripten für relationale Datenbanken\n\nSehr gute Deutschkenntnisse (mindestens C1) sowie gute Englischkenntnisse\n\nFind more English Speaking Jobs in Switzerland on Arbeitnow",
+      "original_url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/senior-applikations-entwickler-business-data-analyst-devops-22192-80-100-winterthur-195751",
+      "linkedin_url": null,
+      "career_url": null,
+      "apply_url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/senior-applikations-entwickler-business-data-analyst-devops-22192-80-100-winterthur-195751",
+      "posting_id": "arbeitnow:senior-applikations-entwickler-business-data-analyst-devops-22192-80-100-winterthur-195751",
+      "posted_at": "2026-12-21T18:30:57+00:00",
+      "discovered_at": "2026-12-21T23:24:18+00:00",
+      "updated_at": "2026-12-21T23:24:18+00:00",
+      "last_seen_at": "2026-12-21T23:24:18+00:00",
+      "classification": "EXTERNAL_ATS_ONLY",
+      "classification_reasons": [
+        "application through external system (https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/senior-applikations-entwickler-business-data-analyst-devops-22192-80-100-winterthur-195751)"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 38,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [],
+        "missing_skills": [
+          "Splunk"
+        ],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "experience requirement not stated; remote; relevant experience: incident, root-cause",
+        "gaps": "Missing: Splunk; senior level is above candidate's mid level",
+        "breakdown": {
+          "title": 0.263,
+          "skills": 0.0,
+          "cloud": 0.5,
+          "experience": 0.5,
+          "seniority": 0.65,
+          "location": 1.0,
+          "projects": 0.667,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "Platform Engineer",
+        "filter_reasons": [
+          "classification EXTERNAL_ATS_ONLY",
+          "no verified recruiter email",
+          "no saved evidence sentence",
+          "match score 38 < 60"
+        ]
+      },
+      "fingerprints": {
+        "url": "3ac85f63179fe840d5ea97f0e7f35898ef00d037",
+        "posting_id": "7b05beed3980d65ff7d5b9baaa0c3880c25f8a84",
+        "company_title": "5f1f4bebf71c5f69b5ec1644fa32430fedffe201",
+        "description": "f4e68345d22faf17b5c89b85030c152a6f4e510f"
+      },
+      "sources_seen": [
+        "arbeitnow"
+      ],
+      "urls_seen": [
+        "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/senior-applikations-entwickler-business-data-analyst-devops-22192-80-100-winterthur-195751"
+      ],
+      "notification": {},
+      "evidence_type": "api_description"
+    },
+    "362013bbc4833f39": {
+      "id": "362013bbc4833f39",
+      "source": "arbeitnow",
+      "source_type": "public_board",
+      "title": "Backend Engineer, GenAI Platform",
+      "company": "DPG Media",
+      "location": "Amsterdam, Noord-Holland, Nederland",
+      "work_mode": "hybrid",
+      "experience_text": "5 years of backend engineering experience",
+      "exp_min": 5.0,
+      "exp_max": 7.0,
+      "skills": [
+        "Kubernetes",
+        "Python",
+        "Terraform",
+        "EKS",
+        "AWS",
+        "Helm",
+        "ArgoCD",
+        "Observability",
+        "Grafana",
+        "Prometheus",
+        "CI/CD",
+        "GitHub Actions"
+      ],
+      "certifications": [],
+      "description": "Backend Engineer, GenAI Platform\nAmsterdam or Antwerp – As a Backend Engineer within the GenAI Platform team, you help build the foundation that enables AI products across DPG Media. You design and develop scalable backend solutions that support identity, access management and platform insights for a growing portfolio of AI services. Ready to make an impact on the future of AI at DPG Media? Read on!\n\nWhat will you do?\n\nAs a Backend Engineer, you take ownership of the platform capabilities that enable teams across DPG Media to securely use and manage AI products. You build backend services that unify user, access, usage and cost data while making architectural decisions that support the platform's continued growth. Your work ensures that new products and teams can be onboarded efficiently and consistently. You do this by:\n\nDefining how users, roles and permissions are managed centrally and applied consistently across every product on the GenAI Platform.\n\nBuilding backend services that collect, combine and expose usage, cost and user data for the platform portal and reporting.\n\nDesigning scalable platform architecture that continues to perform as the number of products grows.\n\nDefining how platform resources are described so new products and teams can be added through configuration instead of custom development.\n\nWho are we?\n\nWe are a small team that builds and operates the GenAI Platform used across DPG Media. The platform runs on Kubernetes and provides teams throughout the organisation with access to AI products, ranging from workflow automation to model hosting.\n\nWhat makes you the ideal candidate?\n\nFor this role, we are looking for an experienced backend engineer who combines strong technical expertise with ownership and a pragmatic mindset. You are proactive, analytical and enjoy building scalable platform solutions. In addition, you bring:\n\nAround 5 years of backend engineering experience, including designing systems yourself.\n\nProficiency in at least one backend language. We work with Go, TypeScript and Python, and you are willing to work across these technologies.\n\nExperience integrating third-party APIs and combining data from multiple sources into one consistent view.\n\nHands-on experience with OAuth2/OIDC, role-based access models and running services on Kubernetes.\n\nExperience adding metrics and alerts to the services you build.\n\nAdditional experience with Go, Kubernetes controllers or operators, declarative reconcile-based systems, usage metering, FinOps data, Terraform or GenAI systems is considered an advantage.\n\nHow do you work?\n\nYou take ownership of your work from design through delivery and beyond. You focus on delivering practical solutions first and continuously improve them. You proactively identify opportunities for improvement, clearly explain your reasoning and remain open to alternative perspectives. You think ahead when making design decisions and build with long-term scalability in mind.\n\nOur stack\n\nLanguages: Go for the platform control plane, TypeScript and Python for services and APIs.\n\nPlatform: Kubernetes (EKS) on AWS, Terraform, Helm and ArgoCD.\n\nObservability: Grafana, Prometheus and OpenTelemetry.\n\nCI/CD: GitHub Actions.\n\nAt DPG Media, we are open to all talent in society. Regardless of your background, we invite you to apply for this position. It is precisely through the differences between colleagues that surprising insights and innovative solutions emerge. And that fits very well with us as an organisation. We are curious about who you are and what qualities and experience you bring. \n\nWhat do we offer?\n\nAt DPG Media, you will work in an inspiring environment that is constantly evolving. You will collaborate with colleagues who think in possibilities and you will have every opportunity to continue developing yourself through your work and the DPG Academy.\n\n💰 A competitive salary based on your work experience.\n\n📝 A 36-hour work week in the Netherlands or a 38-hour work week in Belgium.\n\n💰 8% holiday allowance and 4% personal choice budget.\n\n💰 Annual profit sharing based on DPG Media's performance.\n\n🎓 Opportunities to develop yourself both on the job and through the DPG Academy / DPG Campus.\n\n🎉 The possibility to personalise your cultural public holidays.\n\n🏢 Hybrid working, with office days agreed together with your team.\n\nEven more reasons to join DPG Media\n\nAt DPG Media, we work for more than 90 leading news brands, magazines, television programmes, radio stations and online services such as Qmusic, NU.nl, Tweakers, Libelle, VTM and many more. Every month we reach more than 90% of people in the Netherlands and 8 out of 10 people in Flanders. We offer a professional working environment where freedom and personal development are highly valued. Through workshops and training, you are given every opportunity to invest in your future. Feel free to be an entrepreneur, a learner, a team player and, above all, yourself. Everyone is welcome at DPG Media.\n\nDiscover everything we have to offer. And while you're at it, you can also find us on Instagram, LinkedIn and X.\n\nApplying, what's next?\n\nAre you ready to get started? Apply directly. You will receive a response to your application within 10 working days and hear whether you have been selected for the first interview. The recruitment process consists of:\n\nHR screening.\n\nInterview with the Head of GenAI Platform.\n\nTechnical interview with engineers from the team.\n\nIf you would like to know more, please contact Leonie via \n\nFind more English Speaking Jobs in Netherlands on Arbeitnow",
+      "original_url": "https://www.arbeitnow.nl/jobs/companies/dpg-media/backend-engineer-genai-platform-amsterdam-15179",
+      "linkedin_url": null,
+      "career_url": null,
+      "apply_url": "https://www.arbeitnow.nl/jobs/companies/dpg-media/backend-engineer-genai-platform-amsterdam-15179",
+      "posting_id": "arbeitnow:backend-engineer-genai-platform-amsterdam-15179",
+      "posted_at": "2026-12-21T18:31:54+00:00",
+      "discovered_at": "2026-12-21T23:24:18+00:00",
+      "updated_at": "2026-12-21T23:24:18+00:00",
+      "last_seen_at": "2026-12-21T23:24:18+00:00",
+      "classification": "EXTERNAL_ATS_ONLY",
+      "classification_reasons": [
+        "application through external system (https://www.arbeitnow.nl/jobs/companies/dpg-media/backend-engineer-genai-platform-amsterdam-15179)"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 66,
+        "category": "Moderate Match",
+        "primary": false,
+        "matched_skills": [
+          "AWS",
+          "Kubernetes",
+          "Python",
+          "Terraform",
+          "Helm",
+          "Observability",
+          "Grafana",
+          "CI/CD",
+          "GitHub Actions"
+        ],
+        "missing_skills": [
+          "EKS",
+          "ArgoCD",
+          "Prometheus"
+        ],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: AWS, Kubernetes, Python, Terraform, Helm, Grafana, GitHub Actions; needs 5+ yrs (candidate 3.4); hybrid outside India; relevant experience: ai platform",
+        "gaps": "Missing: EKS, ArgoCD, Prometheus; needs 5+ yrs (candidate 3.4)",
+        "breakdown": {
+          "title": 0.5,
+          "skills": 0.805,
+          "cloud": 1.0,
+          "experience": 0.52,
+          "seniority": 0.8,
+          "location": 0.35,
+          "projects": 0.333,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "Platform Engineer",
+        "filter_reasons": [
+          "classification EXTERNAL_ATS_ONLY",
+          "no verified recruiter email",
+          "no saved evidence sentence"
+        ]
+      },
+      "fingerprints": {
+        "url": "d2c1f237b76c2bce5da10b33854e379359195a2e",
+        "posting_id": "362013bbc4833f3934f3a4e376a7b34dfc939bd6",
+        "company_title": "e5fed5cd0e16a8c3bb0dfb7fd0d4820889b45a33",
+        "description": "f506d609381b25dbc4d1c54b894b7b027750f2a9"
+      },
+      "sources_seen": [
+        "arbeitnow"
+      ],
+      "urls_seen": [
+        "https://www.arbeitnow.nl/jobs/companies/dpg-media/backend-engineer-genai-platform-amsterdam-15179"
+      ],
+      "notification": {},
+      "evidence_type": "api_description"
     }
   }
 }

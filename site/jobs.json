@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T18:30:41+00:00",
-  "last_successful_scan": "2026-12-21T18:30:39+00:00",
-  "last_run": "2026-12-21T18:30:39+00:00",
+  "generated_at": "2026-12-21T23:24:20+00:00",
+  "last_successful_scan": "2026-12-21T23:24:07+00:00",
+  "last_run": "2026-12-21T23:24:07+00:00",
   "stats": {
-    "total_discovered": 478,
+    "total_discovered": 484,
     "confirmed_email_jobs": 41,
     "listed_jobs": 18,
     "review_jobs": 15,
@@ -14,7 +14,7 @@
     "average_match_score": 69.3,
     "by_classification": {
       "NO_EMAIL_FOUND": 88,
-      "EXTERNAL_ATS_ONLY": 306,
+      "EXTERNAL_ATS_ONLY": 312,
       "EMAIL_CONTACT_FOUND_NOT_APPLICATION_CONFIRMED": 14,
       "EMAIL_APPLICATION_CONFIRMED": 41,
       "EXPIRED_OR_CLOSED": 21,
@@ -25,12 +25,12 @@
       {
         "name": "Arbeitnow",
         "key": "arbeitnow",
-        "last_run": "2026-12-21T18:19:33+00:00",
-        "last_success": "2026-12-21T18:19:33+00:00",
+        "last_run": "2026-12-21T23:24:14+00:00",
+        "last_success": "2026-12-21T23:24:14+00:00",
         "last_status": "ok",
         "last_error": null,
         "last_note": null,
-        "discovered": 62,
+        "discovered": 68,
         "listed": 0
       },
       {
@@ -58,8 +58,8 @@
       {
         "name": "Hacker News",
         "key": "hn_whoishiring",
-        "last_run": "2026-12-21T18:19:25+00:00",
-        "last_success": "2026-12-21T18:19:25+00:00",
+        "last_run": "2026-12-21T23:24:13+00:00",
+        "last_success": "2026-12-21T23:24:13+00:00",
         "last_status": "ok",
         "last_error": null,
         "last_note": null,
@@ -80,11 +80,11 @@
       {
         "name": "LinkedIn posts",
         "key": "linkedin_posts",
-        "last_run": "2026-12-21T18:23:59+00:00",
-        "last_success": "2026-12-21T18:23:59+00:00",
+        "last_run": "2026-12-21T23:24:07+00:00",
+        "last_success": "2026-12-21T23:24:07+00:00",
         "last_status": "ok",
         "last_error": null,
-        "last_note": "84 post(s) used search-indexed text because the original page is not fetchable under LinkedIn's robots.txt",
+        "last_note": "1 post(s) used search-indexed text because the original page is not fetchable under LinkedIn's robots.txt",
         "discovered": 92,
         "listed": 18
       },
@@ -544,7 +544,7 @@
       "title": "Azure DevOps Platform Engineer",
       "company": "Suresh .Yallavula ...",
       "location": "USA",
-      "work_mode": "unknown",
+      "work_mode": "onsite",
       "experience_text": null,
       "exp_min": null,
       "exp_max": null,
@@ -555,7 +555,7 @@
       "career_url": null,
       "posted_at": "2026-11-23T20:34:06+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
-      "updated_at": "2026-12-21T18:28:46+00:00",
+      "updated_at": "2026-12-21T23:24:18+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "source": "linkedin_posts",
       "source_type": "linkedin_post",
@@ -575,7 +575,7 @@
         "Azure DevOps"
       ],
       "missing_skills": [],
-      "match_explanation": "Skills: Azure, Azure DevOps; title close to 'Platform Engineer'; experience requirement not stated; unknown outside India",
+      "match_explanation": "Skills: Azure, Azure DevOps; title close to 'Platform Engineer'; experience requirement not stated; onsite outside India",
       "match_gaps": "full skill list not visible in the indexed post text: open the post to check",
       "evidence_excerpt": "Please share your resumes:suresh@dataspectron.com 📞 Contact: +1 469 327 1767 ・ candidates currently based in the USA can share their updated resumes via DM. ...",
       "evidence_url": "https://www.linkedin.com/posts/suresh-yallavula-543191256_immediate-hiring-devops-platform-engineer-activity-7530730421186265088-OOuZ",
