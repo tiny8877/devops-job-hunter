@@ -13,6 +13,10 @@ on:
         description: "Space-separated sources to run (blank = all)"
         type: string
         default: ""
+      all_queries:
+        description: "Run ALL LinkedIn queries now (one-off sweep; uses more search API quota)"
+        type: boolean
+        default: false
       notify:
         description: "Send ntfy notifications"
         type: boolean
@@ -99,6 +103,7 @@ jobs:
           EVENT_NAME: ${{ github.event_name }}
           IN_FORCE: ${{ inputs.force }}
           IN_NOTIFY: ${{ inputs.notify }}
+          IN_ALL: ${{ inputs.all_queries }}
           IN_SOURCES: ${{ inputs.sources }}
         run: |
           set -o pipefail
@@ -106,6 +111,7 @@ jobs:
           if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
             [ "$IN_FORCE" = "true" ] && ARGS+=(--force)
             [ "$IN_NOTIFY" = "false" ] && ARGS+=(--no-notify)
+            [ "$IN_ALL" = "true" ] && ARGS+=(--all-queries)
             if [ -n "$IN_SOURCES" ]; then
               # only allow source names made of letters, digits and underscores
               read -r -a SRC <<< "$(echo "$IN_SOURCES" | tr -cd 'a-z0-9_ ')"

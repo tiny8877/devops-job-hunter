@@ -63,6 +63,9 @@ def validate(site_dir: Path, data_dir: Path | None, cv_path: str | None) -> list
             errors.append(f"{jid}: original_url is not https")
         if re.search(r"easy\s*apply", j.get("evidence_excerpt") or "", re.I):
             errors.append(f"{jid}: evidence mentions Easy Apply")
+    for j in data.get("review_jobs", []):
+        if j.get("classification") not in ("EMAIL_APPLICATION_CONFIRMED", "NEEDS_MANUAL_VERIFICATION"):
+            errors.append(f"{j.get('id')}: review list contains {j.get('classification')}")
     blobs = [raw]
     if data_dir and (data_dir / "jobs_db.json").exists():
         blobs.append((data_dir / "jobs_db.json").read_text(encoding="utf-8"))

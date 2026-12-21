@@ -105,6 +105,8 @@
     "include_classifications": [
       "EMAIL_APPLICATION_CONFIRMED"
     ],
-    "description_excerpt_chars": 600
+    "description_excerpt_chars": 600,
+    "review_min_score": 40,
+    "max_review_jobs": 200
   }
 }

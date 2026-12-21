@@ -31,7 +31,7 @@ def default_sources() -> dict:
             "queries_per_run": 3,
             "results_per_query": 20,
             "freshness_days": 31,
-            "min_interval_minutes": 25,
+            "min_interval_minutes": 180,
             "max_post_age_days": 30,
         },
         "hn_whoishiring": {

@@ -104,3 +104,8 @@ h1{font-size:19px;margin:0}
   .scan-meta{text-align:left}
 }
 @media (prefers-reduced-motion:reduce){.toast{transition:none}}
+.tabs{display:flex;gap:6px;margin-bottom:10px;flex-wrap:wrap}
+.tab{border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:99px;padding:7px 14px;font:inherit;font-weight:600;cursor:pointer}
+.tab[aria-selected=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+.review-note{background:var(--warn-soft);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:13px;margin:0 0 10px}
+.review-reason{background:var(--warn-soft);color:var(--warn);border-radius:8px;padding:6px 10px;font-size:13px;margin:8px 0 0}

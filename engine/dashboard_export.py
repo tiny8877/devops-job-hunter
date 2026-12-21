@@ -9,6 +9,7 @@ from collections import Counter
 from datetime import timedelta
 
 from common.utils import iso, parse_iso, truncate, utcnow
+from engine.cv_matcher import ROLE_FAMILY
 from storage.models import Classification, Job
 
 PUBLIC_FIELDS = ("id", "title", "company", "location", "work_mode", "experience_text", "exp_min", "exp_max",
@@ -61,6 +62,20 @@ def build_dashboard_data(jobs: list[Job], state: dict, settings: dict) -> dict:
         dt = parse_iso(j.discovered_at)
         return dt.date() if dt else None
 
+    # Near-misses: clearly separate, never notified. Role-relevant only.
+    review = []
+    for j in jobs:
+        if j in listed or not ROLE_FAMILY.search(j.title or ""):
+            continue
+        score = j.match.get("score", 0)
+        if j.classification == Classification.EMAIL_APPLICATION_CONFIRMED.value and score >= cfg.get("review_min_score", 40):
+            review.append((j, "Email application confirmed, but match score below threshold: " +
+                           "; ".join(j.match.get("filter_reasons", []) + j.match.get("caps_applied", []))))
+        elif j.classification == Classification.NEEDS_MANUAL_VERIFICATION.value and score >= cfg.get("review_min_score", 40):
+            review.append((j, "Email application mentioned but the address could not be verified automatically: " +
+                           "; ".join(j.classification_reasons)))
+    review.sort(key=lambda x: x[0].match.get("score", 0), reverse=True)
+
     scores = [j.match.get("score", 0) for j in listed]
     by_source_all = Counter(source_label(j.source) for j in jobs)
     by_source_listed = Counter(source_label(j.source) for j in listed)
@@ -86,6 +101,7 @@ def build_dashboard_data(jobs: list[Job], state: dict, settings: dict) -> dict:
             "total_discovered": len(jobs),
             "confirmed_email_jobs": by_class.get(Classification.EMAIL_APPLICATION_CONFIRMED.value, 0),
             "listed_jobs": len(listed),
+            "review_jobs": len(review),
             "new_today": sum(1 for j in listed if disc_date(j) == today),
             "new_7_days": sum(1 for j in listed if (d := disc_date(j)) and d >= today - timedelta(days=7)),
             "strong_matches": sum(1 for s in scores if s >= strong),
@@ -94,4 +110,6 @@ def build_dashboard_data(jobs: list[Job], state: dict, settings: dict) -> dict:
             "by_source": sources,
         },
         "jobs": [to_public(j, cfg.get("description_excerpt_chars", 600)) for j in listed],
+        "review_jobs": [{**to_public(j, cfg.get("description_excerpt_chars", 600)), "review_reason": truncate(r, 300)}
+                        for j, r in review[: cfg.get("max_review_jobs", 200)]],
     }

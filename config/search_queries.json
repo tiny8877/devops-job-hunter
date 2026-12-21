@@ -189,9 +189,10 @@
       "queries_per_run": 3,
       "results_per_query": 20,
       "freshness_days": 31,
-      "min_interval_minutes": 25,
+      "min_interval_minutes": 180,
       "max_post_age_days": 30,
-      "_freshness_note": "Search-engine date filter (31 = past month). Post age is also checked from the LinkedIn activity id against max_post_age_days."
+      "_freshness_note": "Search-engine date filter (31 = past month). Post age is also checked from the LinkedIn activity id against max_post_age_days.",
+      "_quota_note": "3 queries every 3 h = ~720 search API calls/month, inside typical free tiers. Use the workflow's all_queries option for a one-off full sweep."
     },
     "hn_whoishiring": {
       "enabled": true,

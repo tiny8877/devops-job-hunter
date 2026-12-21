@@ -124,3 +124,30 @@ def test_validate_detects_private_leak_and_bad_listing(tmp_path, sample_cv_text)
 def test_build_dashboard_stats_empty():
     data = build_dashboard_data([], {"sources": {}}, {"dashboard": {}, "matching": {}})
     assert data["stats"]["listed_jobs"] == 0 and data["jobs"] == []
+
+
+def test_review_section_holds_only_role_relevant_near_misses(sample_profile, settings):
+    from engine.cv_matcher import CVMatcher
+    from scraper.job_parser import parse_posting
+
+    m = CVMatcher(sample_profile, settings)
+
+    def mk(text, cls, email=None, url="https://x.test/1"):
+        j = parse_posting(RawPosting(source="hn_whoishiring", source_type="public_board", url=url, text=text))
+        j.classification, j.recruiter_email = cls, email
+        j.evidence = {"excerpt": text} if email else {}
+        j.match = m.score(j)
+        j.match["primary"] = False
+        j.match["filter_reasons"] = ["match score below 60"]
+        return j
+
+    near = mk("Hiring DevOps Engineer, remote US only, AWS, Terraform, Kubernetes. Send CV to a@b.test",
+              C.EMAIL_APPLICATION_CONFIRMED.value, "a@b.test", "https://x.test/1")
+    off = mk("Hiring Java Developer, Spring. Send CV to c@d.test", C.EMAIL_APPLICATION_CONFIRMED.value, "c@d.test",
+             "https://x.test/2")
+    ats = mk("Hiring DevOps Engineer, AWS, Terraform. Apply on greenhouse", C.EXTERNAL_ATS_ONLY.value, None,
+             "https://x.test/3")
+    data = build_dashboard_data([near, off, ats], {"sources": {}}, settings)
+    assert data["jobs"] == []
+    assert [j["id"] for j in data["review_jobs"]] == [near.id]
+    assert "below threshold" in data["review_jobs"][0]["review_reason"]

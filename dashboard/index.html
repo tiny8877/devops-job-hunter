@@ -84,6 +84,11 @@
       </aside>
 
       <section class="results" aria-label="Jobs">
+        <div class="tabs" role="tablist">
+          <button type="button" role="tab" class="tab" id="tabMain" aria-selected="true">Confirmed matches <span id="cntMain"></span></button>
+          <button type="button" role="tab" class="tab" id="tabReview" aria-selected="false">Needs review <span id="cntReview"></span></button>
+        </div>
+        <p class="review-note" id="reviewNote" hidden>These are <strong>not confirmed matches</strong>: either the email application is confirmed but the CV match is below the threshold (often location or seniority), or the post mentions emailing a CV but the address could not be verified automatically. Open the original post and check before applying. No notifications are sent for these.</p>
         <div class="results-head">
           <p id="resultCount">—</p>
           <button type="button" class="btn ghost only-mobile" id="toggleFilters" aria-controls="filters" aria-expanded="false">Filters</button>
@@ -112,6 +117,7 @@
         <div class="score" role="img"><span class="score-num"></span><span class="score-cat"></span></div>
       </header>
       <ul class="meta"></ul>
+      <p class="review-reason" hidden></p>
       <div class="apply">
         <div class="apply-row">
           <span class="label">Recruiter email</span>

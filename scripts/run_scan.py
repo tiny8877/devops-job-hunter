@@ -49,6 +49,7 @@ def main(argv=None) -> int:
     ap.add_argument("--sources", nargs="*", help="only run these sources")
     ap.add_argument("--force", action="store_true", help="ignore min_interval_minutes")
     ap.add_argument("--no-notify", action="store_true")
+    ap.add_argument("--all-queries", action="store_true", help="run every LinkedIn query this time (uses more search API quota)")
     args = ap.parse_args(argv)
 
     setup_logging()
@@ -56,6 +57,9 @@ def main(argv=None) -> int:
         settings = load_settings()
         search_config = load_search_config()
         profile, _private = load_profile(args.cv)
+        if args.all_queries:
+            li = search_config.get("sources", {}).get("linkedin_posts", {})
+            li["queries_per_run"] = len(search_config.get("linkedin_queries", []))
     except Exception as exc:  # noqa: BLE001
         print(json.dumps({"level": "CRITICAL", "msg": f"configuration error: {exc}"}))
         return 2
