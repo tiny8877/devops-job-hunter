@@ -53,8 +53,8 @@ class BraveSearch(SearchProvider):
         fresh = "pd" if freshness_days <= 1 else "pw" if freshness_days <= 7 else "pm" if freshness_days <= 31 else "py"
         data = self.client.get_json(
             self.endpoint,
-            params={"q": query, "count": min(count, 20), "freshness": fresh, "extra_snippets": "true",
-                    "result_filter": "web", "safesearch": "off"},
+            params={"q": query, "count": min(count, 20), "extra_snippets": "true", "result_filter": "web",
+                    "safesearch": "off", **({"freshness": fresh} if freshness_days else {})},
             headers={"X-Subscription-Token": self.key, "Accept": "application/json"},
         )
         out = []
@@ -74,7 +74,8 @@ class SerperSearch(SearchProvider):
     def search(self, query, count=20, freshness_days=7):
         tbs = "qdr:d" if freshness_days <= 1 else "qdr:w" if freshness_days <= 7 else "qdr:m"
         resp = self.client.request("POST", self.endpoint, respect_robots=False,
-                                   json={"q": query, "num": min(count, 100), "tbs": tbs},
+                                   json={"q": query, "num": 10 if count <= 10 else 20,
+                                         **({"tbs": tbs} if freshness_days else {})},
                                    headers={"X-API-KEY": self.key, "Content-Type": "application/json"})
         data = resp.json()
         return [SearchResult(r.get("link", ""), r.get("title", ""), r.get("snippet", ""), r.get("date"))
@@ -88,8 +89,10 @@ class SerpApiSearch(SearchProvider):
 
     def search(self, query, count=20, freshness_days=7):
         tbs = "qdr:d" if freshness_days <= 1 else "qdr:w" if freshness_days <= 7 else "qdr:m"
-        data = self.client.get_json(self.endpoint, params={"engine": "google", "q": query, "num": min(count, 100),
-                                                           "tbs": tbs, "api_key": self.key})
+        params = {"engine": "google", "q": query, "num": min(count, 100), "api_key": self.key}
+        if freshness_days:
+            params["tbs"] = tbs
+        data = self.client.get_json(self.endpoint, params=params)
         return [SearchResult(r.get("link", ""), r.get("title", ""), r.get("snippet", ""), r.get("date"))
                 for r in data.get("organic_results", [])]
 

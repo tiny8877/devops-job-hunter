@@ -189,9 +189,10 @@
       ],
       "queries_per_run": 3,
       "results_per_query": 20,
-      "freshness_days": 30,
+      "freshness_days": 0,
       "min_interval_minutes": 25,
-      "max_post_age_days": 30
+      "max_post_age_days": 30,
+      "_freshness_note": "0 = no search-engine date filter (LinkedIn posts often lack an indexed date); post age is taken from the LinkedIn activity id and max_post_age_days instead."
     },
     "hn_whoishiring": {
       "enabled": true,

@@ -94,7 +94,9 @@ class HttpClient:
             ms=int((time.monotonic() - started) * 1000))
         if resp.status_code in (401, 403, 429, 999):
             raise AccessDenied(f"HTTP {resp.status_code} from {urlsplit(url).netloc}")
-        resp.raise_for_status()
+        if resp.status_code >= 400:
+            body = redact((resp.text or "")[:200].replace("\n", " "))
+            raise requests.HTTPError(f"HTTP {resp.status_code} from {urlsplit(url).netloc}: {body}", response=resp)
         return resp
 
     def get_json(self, url: str, *, respect_robots: bool = False, **kwargs):

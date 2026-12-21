@@ -70,7 +70,7 @@ class LinkedInPostsSource(Source):
             for provider in providers:  # fall back to the next provider when one returns nothing or fails
                 try:
                     results = provider.search(q, count=int(self.config.get("results_per_query", 20)),
-                                              freshness_days=int(self.config.get("freshness_days", 30)))
+                                              freshness_days=int(self.config.get("freshness_days", 0)))
                 except Exception as exc:  # noqa: BLE001
                     errors.append(f"{provider.name}: {type(exc).__name__}: {str(exc)[:120]}")
                     log(logger, logging.WARNING, "search provider failed", provider=provider.name, error=str(exc)[:200])
