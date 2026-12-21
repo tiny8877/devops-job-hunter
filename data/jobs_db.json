@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T17:16:27+00:00",
+  "updated_at": "2026-12-21T18:20:09+00:00",
   "jobs": {
     "2981bb0c7ac8d692": {
       "id": "2981bb0c7ac8d692",
@@ -26,7 +26,7 @@
       "posted_at": "2026-12-16T16:37:54+00:00",
       "discovered_at": "2026-12-21T17:09:59+00:00",
       "updated_at": "2026-12-21T17:09:59+00:00",
-      "last_seen_at": "2026-12-21T17:11:13+00:00",
+      "last_seen_at": "2026-12-21T18:19:56+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -6940,7 +6940,7 @@
       "posted_at": "2026-12-21T15:01:04+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-21T17:11:13+00:00",
+      "last_seen_at": "2026-12-21T18:19:56+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/scalingo/technical-account-manager-cloud-solutions-remote-f-h-berlin-486146)"
@@ -7021,7 +7021,7 @@
       "posted_at": "2026-12-21T15:01:04+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-21T17:11:13+00:00",
+      "last_seen_at": "2026-12-21T18:19:56+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/scalingo/technical-support-engineer-cloud-solution-remote-f-h-berlin-267736)"
@@ -7117,7 +7117,7 @@
       "posted_at": "2026-12-21T14:47:07+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-21T17:11:13+00:00",
+      "last_seen_at": "2026-12-21T18:19:56+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/catapult-sports/senior-devops-engineer-cologne-8269)"
@@ -7215,7 +7215,7 @@
       "posted_at": "2026-12-21T12:31:34+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-21T17:11:13+00:00",
+      "last_seen_at": "2026-12-21T18:19:56+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/eigenblue-gmbh/infrastructure-security-engineer-munich-393568)"
@@ -7304,7 +7304,7 @@
       "posted_at": "2026-12-21T12:20:09+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-21T17:11:13+00:00",
+      "last_seen_at": "2026-12-21T18:19:56+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/lead-architekt-platform-engineer-frankfurt-am-main-151164)"
@@ -7400,7 +7400,7 @@
       "posted_at": "2026-12-21T11:01:08+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-21T17:11:13+00:00",
+      "last_seen_at": "2026-12-21T18:19:57+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/k-tronik-gmbh/senior-cloud-platform-engineer-ottobrunn-212808)"
@@ -7492,7 +7492,7 @@
       "posted_at": "2026-12-20T21:40:14+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-21T17:11:13+00:00",
+      "last_seen_at": "2026-12-21T18:19:56+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/harvey/lead-research-engineer-infrastructure-london-239845)"
@@ -7583,7 +7583,7 @@
       "posted_at": "2026-12-20T21:07:48+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-21T17:11:13+00:00",
+      "last_seen_at": "2026-12-21T18:19:56+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/prima/senior-site-reliability-engineer-london-347630)"
@@ -7679,7 +7679,7 @@
       "posted_at": "2026-12-20T21:07:47+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-21T17:11:13+00:00",
+      "last_seen_at": "2026-12-21T18:19:57+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/frontier/it-infrastructure-engineer-cambridge-hybrid-196602)"
@@ -7769,7 +7769,7 @@
       "posted_at": "2026-12-20T21:07:47+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-21T17:11:13+00:00",
+      "last_seen_at": "2026-12-21T18:19:57+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/theodo/cloud-engineer-london-theodo-uk-137262)"
@@ -7858,7 +7858,7 @@
       "posted_at": "2026-12-21T03:27:09+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-21T17:11:14+00:00",
+      "last_seen_at": "2026-12-21T18:19:57+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/pigment/junior-data-automation-engineer-paris-56956)"
@@ -7945,7 +7945,7 @@
       "posted_at": "2026-12-21T03:27:08+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-21T17:11:14+00:00",
+      "last_seen_at": "2026-12-21T18:19:57+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/margo/devops-practice-cloud-transformation-paris-311627)"
@@ -8027,7 +8027,7 @@
       "posted_at": "2026-12-21T03:27:05+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-21T17:11:14+00:00",
+      "last_seen_at": "2026-12-21T18:19:57+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/diabolocom/senior-infrastructure-solutions-architect-paris-83386)"
@@ -8112,7 +8112,7 @@
       "posted_at": "2026-12-21T09:31:29+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-21T17:11:14+00:00",
+      "last_seen_at": "2026-12-21T18:19:57+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-platform-engineer-basel-173766)"
@@ -8201,7 +8201,7 @@
       "posted_at": "2026-12-21T03:27:09+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-21T17:11:14+00:00",
+      "last_seen_at": "2026-12-21T18:19:57+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/jobgether/adoption-specialist-infrastructure-agentic-switzerland-435469)"
@@ -8286,7 +8286,7 @@
       "posted_at": "2026-12-20T03:07:34+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-21T17:11:14+00:00",
+      "last_seen_at": "2026-12-21T18:19:57+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/sonarsource/senior-site-reliability-engineer-code-security-geneva-459697)"
@@ -8387,7 +8387,7 @@
       "posted_at": "2026-12-19T06:20:10+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-21T17:11:14+00:00",
+      "last_seen_at": "2026-12-21T18:19:57+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/crypto-finance/senior-cloud-devops-engineer-zurich-135938)"
@@ -8481,7 +8481,7 @@
       "posted_at": "2026-12-21T03:31:36+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-21T17:11:14+00:00",
+      "last_seen_at": "2026-12-21T18:19:57+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/unive/business-informatie-analist-backend-platform-assen-457663)"
@@ -8558,7 +8558,7 @@
       "posted_at": "2026-12-21T03:31:36+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-21T17:11:14+00:00",
+      "last_seen_at": "2026-12-21T18:19:57+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/unive/it-specialist-backend-platform-assen-100838)"
@@ -8641,7 +8641,7 @@
       "posted_at": "2026-12-20T22:20:11+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-21T17:11:14+00:00",
+      "last_seen_at": "2026-12-21T18:19:57+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/belmont-lavan-ltd/platform-architect-openshift-6-months-contract-amsterdam-55260)"
@@ -8728,7 +8728,7 @@
       "posted_at": "2026-12-20T00:55:25+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-21T17:11:14+00:00",
+      "last_seen_at": "2026-12-21T18:19:57+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/nebius/site-reliability-engineer-gpu-cluster-qualification-performance-amsterdam-312386)"
@@ -8821,7 +8821,7 @@
       "posted_at": "2026-12-21T10:00:37+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-21T17:11:14+00:00",
+      "last_seen_at": "2026-12-21T18:19:57+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/noris-network-ag/senior-it-systems-engineer-linux-berlin-226179)"
@@ -8913,7 +8913,7 @@
       "posted_at": "2026-12-21T13:47:25+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T17:11:14+00:00",
+      "last_seen_at": "2026-12-21T18:19:57+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/twomynds/werkstudent-it-cloud-automatisierung-cologne-53976)"
@@ -8995,7 +8995,7 @@
       "posted_at": "2026-12-21T07:30:45+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T17:11:14+00:00",
+      "last_seen_at": "2026-12-21T18:19:57+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/acoris-ag/m365-cloud-architect-darmstadt-126830)"
@@ -9085,7 +9085,7 @@
       "posted_at": "2026-12-21T03:27:07+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T17:11:14+00:00",
+      "last_seen_at": "2026-12-21T18:19:57+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/skaylink/devops-engineer-leipzig-sachsen-350520)"
@@ -9174,7 +9174,7 @@
       "posted_at": "2026-12-21T03:27:07+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T17:11:14+00:00",
+      "last_seen_at": "2026-12-21T18:19:57+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/skaylink/azure-cloud-architect-hamburg-48126)"
@@ -9264,7 +9264,7 @@
       "posted_at": "2026-12-20T21:07:44+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T17:11:14+00:00",
+      "last_seen_at": "2026-12-21T18:19:58+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/netlight/backend-developer-java-spring-boot-aws-internal-munich-hybrid-218480)"
@@ -9354,7 +9354,7 @@
       "posted_at": "2026-12-20T15:55:49+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T17:11:14+00:00",
+      "last_seen_at": "2026-12-21T18:19:57+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/elastic/software-engineer-ii-kibana-platform-security-439503)"
@@ -9450,7 +9450,7 @@
       "posted_at": "2026-12-20T09:55:22+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T17:11:14+00:00",
+      "last_seen_at": "2026-12-21T18:19:57+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/telnyx/infrastructure-engineer-data-london-48914)"
@@ -9548,7 +9548,7 @@
       "posted_at": "2026-12-20T21:07:46+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T17:11:14+00:00",
+      "last_seen_at": "2026-12-21T18:19:57+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/theodo/tech-lead-google-cloud-cdi-paris-theodo-data-ia-440230)"
@@ -9642,7 +9642,7 @@
       "posted_at": "2026-12-20T21:07:46+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T17:11:14+00:00",
+      "last_seen_at": "2026-12-21T18:19:57+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/theodo/sre-devops-stage-de-fin-detudes-paris-theodo-cloud-343199)"
@@ -9728,7 +9728,7 @@
       "posted_at": "2026-12-20T21:07:46+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T17:11:14+00:00",
+      "last_seen_at": "2026-12-21T18:19:57+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/theodo/site-reliability-engineer-pole-run-cdi-paris-theodo-cloud-56397)"
@@ -9818,7 +9818,7 @@
       "posted_at": "2026-12-20T21:07:46+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T17:11:14+00:00",
+      "last_seen_at": "2026-12-21T18:19:57+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/theodo/lead-sre-devops-cdi-paris-theodo-cloud-441164)"
@@ -9903,7 +9903,7 @@
       "posted_at": "2026-12-19T03:31:24+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T17:11:14+00:00",
+      "last_seen_at": "2026-12-21T18:19:57+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/microsoft-cloud-infrastructure-architect-zurich-240408)"
@@ -9983,7 +9983,7 @@
       "posted_at": "2026-12-19T03:06:50+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T17:11:14+00:00",
+      "last_seen_at": "2026-12-21T18:19:58+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/wingtra-2/reliability-engineer-zurich-241832)"
@@ -10063,7 +10063,7 @@
       "posted_at": "2026-12-18T21:31:36+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T17:11:14+00:00",
+      "last_seen_at": "2026-12-21T18:19:58+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/aveniq-ag/sap-business-ai-platform-integration-development-consultant-baden-108108)"
@@ -10144,7 +10144,7 @@
       "posted_at": "2026-12-18T16:31:12+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T17:11:14+00:00",
+      "last_seen_at": "2026-12-21T18:19:58+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/senior-ai-engineer-genai-engineer-rag-azure-refnr-48631-zurich-499072)"
@@ -10231,7 +10231,7 @@
       "posted_at": "2026-12-18T14:31:10+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T17:11:14+00:00",
+      "last_seen_at": "2026-12-21T18:19:58+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/senior-ai-engineer-python-rag-azure-llmops-zurich-23188)"
@@ -10312,7 +10312,7 @@
       "posted_at": "2026-12-18T12:31:50+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T17:11:14+00:00",
+      "last_seen_at": "2026-12-21T18:19:58+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/ontarget-communications/senior-mechatronics-systems-engineer-stans-178694)"
@@ -10389,7 +10389,7 @@
       "posted_at": "2026-12-18T12:31:49+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T17:11:14+00:00",
+      "last_seen_at": "2026-12-21T18:19:58+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/iot-embedded-systems-engineer-bern-25128)"
@@ -10473,7 +10473,7 @@
       "posted_at": "2026-12-19T03:40:18+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T17:11:14+00:00",
+      "last_seen_at": "2026-12-21T18:19:58+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/clickhouse/cloud-qa-engineer-amsterdam-421894)"
@@ -10562,7 +10562,7 @@
       "posted_at": "2026-12-19T03:40:18+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T17:11:14+00:00",
+      "last_seen_at": "2026-12-21T18:19:58+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/clickhouse/engineering-manager-clickpipes-platform-amsterdam-100859)"
@@ -10645,7 +10645,7 @@
       "posted_at": "2026-12-19T03:40:17+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T17:11:14+00:00",
+      "last_seen_at": "2026-12-21T18:19:58+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/mollie/platform-partner-manager-amsterdam-23563)"
@@ -10725,7 +10725,7 @@
       "posted_at": "2026-12-20T12:55:18+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T17:11:14+00:00",
+      "last_seen_at": "2026-12-21T18:19:58+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/finom/data-platform-lead-110310)"
@@ -10809,7 +10809,7 @@
       "posted_at": "2026-12-20T06:55:18+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T17:11:14+00:00",
+      "last_seen_at": "2026-12-21T18:19:58+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/ecosio/remote-senior-java-test-automation-engineer-195679)"
@@ -10905,7 +10905,7 @@
       "posted_at": "2026-12-20T03:55:33+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T17:11:14+00:00",
+      "last_seen_at": "2026-12-21T18:19:58+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/auto1group/security-engineer-cloud-security-vulnerability-management-hq-berlin-bergmannstr-214bergmannstr-91581)"
@@ -10997,7 +10997,7 @@
       "posted_at": "2026-12-20T03:55:32+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T17:11:14+00:00",
+      "last_seen_at": "2026-12-21T18:19:58+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/idnow/product-owner-trust-services-eidas2-eudi-wallet-trust-platform-berlin-berlin-munchen-bavaria-175003)"
@@ -11080,7 +11080,7 @@
       "posted_at": "2026-12-20T09:55:18+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T17:11:14+00:00",
+      "last_seen_at": "2026-12-21T18:19:58+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/schonfeld/senior-data-platform-engineer-london-114374)"
@@ -11172,7 +11172,7 @@
       "posted_at": "2026-12-20T09:40:13+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T17:11:14+00:00",
+      "last_seen_at": "2026-12-21T18:19:58+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/menlosecurity/ai-systems-engineer-bracknell-252863)"
@@ -11265,7 +11265,7 @@
       "posted_at": "2026-12-20T21:07:46+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T17:11:14+00:00",
+      "last_seen_at": "2026-12-21T18:19:58+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/theodo/engineering-manager-cdi-paris-theodo-cloud-147858)"
@@ -11361,7 +11361,7 @@
       "posted_at": "2026-12-20T21:07:46+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T17:11:14+00:00",
+      "last_seen_at": "2026-12-21T18:19:58+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/theodo/devops-engineer-cdi-paris-theodo-cloud-397376)"
@@ -11459,7 +11459,7 @@
       "posted_at": "2026-12-18T12:31:49+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T17:11:14+00:00",
+      "last_seen_at": "2026-12-21T18:19:58+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/cloud-and-platform-engineer-zurich-261365)"
@@ -11547,7 +11547,7 @@
       "posted_at": "2026-12-18T12:31:49+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T17:11:14+00:00",
+      "last_seen_at": "2026-12-21T18:19:58+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-infrastructure-engineer-bern-122345)"
@@ -11649,7 +11649,7 @@
       "posted_at": "2026-12-17T18:55:32+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T17:11:14+00:00",
+      "last_seen_at": "2026-12-21T18:19:58+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/verisign/site-reliability-engineer-kubernetes-villars-sur-glane-fribourg-120333)"
@@ -11763,7 +11763,7 @@
       "posted_at": "2026-12-17T17:30:46+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T17:11:15+00:00",
+      "last_seen_at": "2026-12-21T18:19:58+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/itnetx-switzerland-ag/junior-cloud-devops-engineer-azure-opfikon-145006)"
@@ -11855,7 +11855,7 @@
       "posted_at": "2026-12-18T10:20:14+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T17:11:15+00:00",
+      "last_seen_at": "2026-12-21T18:19:58+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/huzzle/remote-business-development-manager-data-centre-cloud-infrastructure-netherlands-6784)"
@@ -11933,7 +11933,7 @@
       "posted_at": "2026-12-18T06:55:22+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T17:11:15+00:00",
+      "last_seen_at": "2026-12-21T18:19:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/hsogroupbv/technical-architect-power-platform-ce-veenendaal-416294)"
@@ -12014,7 +12014,7 @@
       "posted_at": "2026-12-18T06:55:22+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T17:11:15+00:00",
+      "last_seen_at": "2026-12-21T18:19:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/hsogroupbv/team-lead-technical-architect-power-platform-ce-veenendaal-120563)"
@@ -12099,7 +12099,7 @@
       "posted_at": "2026-12-18T06:55:22+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T17:11:15+00:00",
+      "last_seen_at": "2026-12-21T18:19:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/hsogroupbv/senior-dynamics-365-power-platform-developer-veenendaal-185732)"
@@ -12185,7 +12185,7 @@
       "posted_at": "2026-12-18T06:55:22+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T17:11:15+00:00",
+      "last_seen_at": "2026-12-21T18:19:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/hsogroupbv/customer-cloud-solution-architect-managed-services-380558)"
@@ -12268,7 +12268,7 @@
       "posted_at": "2026-12-18T06:55:22+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T17:11:15+00:00",
+      "last_seen_at": "2026-12-21T18:19:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/hsogroupbv/ai-platform-engineer-veenendaal-278114)"
@@ -12356,7 +12356,7 @@
       "posted_at": "2026-12-20T04:00:08+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T17:11:15+00:00",
+      "last_seen_at": "2026-12-21T18:19:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-storage-management-platform-dgx-cloud-nvidia-1139306)"
@@ -12445,7 +12445,7 @@
       "posted_at": "2026-12-20T01:00:12+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T17:11:15+00:00",
+      "last_seen_at": "2026-12-21T18:19:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://remoteOK.com/remote-jobs/remote-engineering-manager-performance-reliability-feedzai-1139297)"
@@ -12535,7 +12535,7 @@
       "posted_at": "2026-12-20T00:00:08+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T17:11:15+00:00",
+      "last_seen_at": "2026-12-21T18:19:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-python-ai-platform-evaluations-gitlab-1139294)"
@@ -12625,7 +12625,7 @@
       "posted_at": "2026-12-19T11:20:07+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-21T17:11:15+00:00",
+      "last_seen_at": "2026-12-21T18:19:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://remoteOK.com/remote-jobs/remote-azure-cloud-engineer-i-rackspace-1139280)"
@@ -12725,7 +12725,7 @@
       "posted_at": "2026-12-18T14:00:12+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T17:11:15+00:00",
+      "last_seen_at": "2026-12-21T18:19:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://remoteOK.com/remote-jobs/remote-full-stack-engineer-iii-infrastructure-team-remote-crowdstrike-1139237)"
@@ -12825,7 +12825,7 @@
       "posted_at": "2026-12-18T03:20:06+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T17:11:15+00:00",
+      "last_seen_at": "2026-12-21T18:19:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-python-ai-platform-ai-model-services-gitlab-1139129)"
@@ -12918,7 +12918,7 @@
       "posted_at": "2026-12-21T10:49:47+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T17:11:15+00:00",
+      "last_seen_at": "2026-12-21T18:19:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://jobicy.com/jobs/170297-qa-automation-engineer-oracle-erp)"
@@ -13016,7 +13016,7 @@
       "posted_at": "2026-12-21T01:07:13+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T17:11:15+00:00",
+      "last_seen_at": "2026-12-21T18:19:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://jobicy.com/jobs/153599-infrastructure-engineer-3)"
@@ -13110,7 +13110,7 @@
       "posted_at": "2026-12-19T11:44:07+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T17:11:15+00:00",
+      "last_seen_at": "2026-12-21T18:19:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://jobicy.com/jobs/169979-senior-platform-engineer-azure-nda-2-3-months-contract)"
@@ -13216,7 +13216,7 @@
       "posted_at": "2026-12-19T02:47:25+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T17:11:15+00:00",
+      "last_seen_at": "2026-12-21T18:19:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://jobicy.com/jobs/155629-senior-sre-managed-gateways)"
@@ -13331,7 +13331,7 @@
       "posted_at": "2026-12-19T02:46:58+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T17:11:15+00:00",
+      "last_seen_at": "2026-12-21T18:19:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://jobicy.com/jobs/153466-senior-devops-engineer-storage-platforms)"
@@ -13433,7 +13433,7 @@
       "posted_at": "2026-12-18T08:03:34+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T17:11:15+00:00",
+      "last_seen_at": "2026-12-21T18:19:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://jobicy.com/jobs/169728-site-reliability-engineer-9)"
@@ -13526,7 +13526,7 @@
       "posted_at": "2026-12-18T02:30:56+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T17:11:15+00:00",
+      "last_seen_at": "2026-12-21T18:19:59+00:00",
       "classification": "NEEDS_MANUAL_VERIFICATION",
       "classification_reasons": [
         "email application mentioned but no address present in the readable text"
@@ -13613,7 +13613,7 @@
       "posted_at": "2026-12-18T02:30:39+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T17:11:15+00:00",
+      "last_seen_at": "2026-12-21T18:19:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://jobicy.com/jobs/162977-principal-software-engineer-infrastructure)"
@@ -13711,7 +13711,7 @@
       "posted_at": "2026-12-17T11:49:02+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T17:11:15+00:00",
+      "last_seen_at": "2026-12-21T18:19:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://jobicy.com/jobs/169628-senior-it-infrastructure-architect)"
@@ -13825,7 +13825,7 @@
       "posted_at": "2026-12-17T11:39:56+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T17:11:15+00:00",
+      "last_seen_at": "2026-12-21T18:19:59+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://jobicy.com/jobs/169601-principal-devops-engineer-3)"
@@ -13939,7 +13939,7 @@
       "posted_at": "2026-12-21T10:33:08+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:02+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://jobicy.com/jobs/170222-site-reliability-engineer-sr-site-reliability-engineer)"
@@ -14048,7 +14048,7 @@
       "posted_at": "2026-12-21T01:11:20+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T17:11:15+00:00",
+      "last_seen_at": "2026-12-21T18:20:00+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://jobicy.com/jobs/163574-staff-site-reliability-engineer-remote-in-brazil)"
@@ -14156,7 +14156,7 @@
       "posted_at": "2026-12-21T01:09:02+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T17:11:15+00:00",
+      "last_seen_at": "2026-12-21T18:20:00+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://jobicy.com/jobs/163409-snr-site-reliability-engineer-remote-in-brazil)"
@@ -14267,7 +14267,7 @@
       "posted_at": "2026-12-21T01:06:55+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T17:11:15+00:00",
+      "last_seen_at": "2026-12-21T18:20:00+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://jobicy.com/jobs/151020-infrastructure-engineer-brazil)"
@@ -14367,7 +14367,7 @@
       "posted_at": "2026-12-20T09:14:42+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T17:11:15+00:00",
+      "last_seen_at": "2026-12-21T18:20:00+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://jobicy.com/jobs/170131-full-stack-engineer-backend-leaning-platform-engineering-2)"
@@ -14460,7 +14460,7 @@
       "posted_at": "2026-12-20T02:48:55+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T17:11:15+00:00",
+      "last_seen_at": "2026-12-21T18:20:00+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://jobicy.com/jobs/163297-site-reliability-engineer-australia-remote)"
@@ -14557,7 +14557,7 @@
       "posted_at": "2026-12-19T12:17:28+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T17:11:15+00:00",
+      "last_seen_at": "2026-12-21T18:20:00+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://jobicy.com/jobs/170000-senior-platform-architect-emea)"
@@ -14654,7 +14654,7 @@
       "posted_at": "2026-12-19T02:52:23+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T17:11:15+00:00",
+      "last_seen_at": "2026-12-21T18:20:00+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://jobicy.com/jobs/165218-senior-cloud-security-engineer-f-m-d-2)"
@@ -14757,7 +14757,7 @@
       "posted_at": "2026-12-19T02:50:36+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T17:11:15+00:00",
+      "last_seen_at": "2026-12-21T18:20:00+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://jobicy.com/jobs/163175-platform-engineer-kubernetes-operators)"
@@ -14866,7 +14866,7 @@
       "posted_at": "2026-12-03T16:50:18+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T17:11:15+00:00",
+      "last_seen_at": "2026-12-21T18:20:00+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/tasq-staffing-solutions/jobs/senior-and-lead-devops-engineers?utm_source=api)"
@@ -14981,7 +14981,7 @@
       "posted_at": "2026-12-03T16:50:12+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T17:11:15+00:00",
+      "last_seen_at": "2026-12-21T18:20:00+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/tasq-staffing-solutions/jobs/lead-devops-engineer-wfh-remote?utm_source=api)"
@@ -15081,7 +15081,7 @@
       "posted_at": "2026-12-12T19:31:14+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T17:11:15+00:00",
+      "last_seen_at": "2026-12-21T18:20:00+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/stackandco/jobs/devops-engineer-first-devops-hire-saas-remote-job?utm_source=api)"
@@ -15174,7 +15174,7 @@
       "posted_at": "2026-11-19T17:03:51+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T17:11:15+00:00",
+      "last_seen_at": "2026-12-21T18:20:00+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/3cloud/jobs/architect-devops?utm_source=api)"
@@ -15279,7 +15279,7 @@
       "posted_at": "2026-12-03T16:50:09+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T17:11:15+00:00",
+      "last_seen_at": "2026-12-21T18:20:00+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/tasq-staffing-solutions/jobs/lead-devops-engineer?utm_source=api)"
@@ -15383,7 +15383,7 @@
       "posted_at": "2026-11-30T17:08:13+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T17:11:15+00:00",
+      "last_seen_at": "2026-12-21T18:20:00+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/rxcloud/jobs/devops-architect?utm_source=api)"
@@ -15482,7 +15482,7 @@
       "posted_at": "2026-12-08T17:04:04+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T17:11:15+00:00",
+      "last_seen_at": "2026-12-21T18:20:00+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/amerisourcebergen/jobs/devops-engineer?utm_source=api)"
@@ -15587,7 +15587,7 @@
       "posted_at": "2026-12-03T16:50:13+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:01+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/tasq-staffing-solutions/jobs/lead-azure-devops-engineer-remote-6125529321?utm_source=api)"
@@ -15690,7 +15690,7 @@
       "posted_at": "2026-12-08T00:49:34+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T17:11:15+00:00",
+      "last_seen_at": "2026-12-21T18:20:00+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/hexaware-technologies-limited/jobs/devops-architect-azure-and-ai?utm_source=api)"
@@ -15785,7 +15785,7 @@
       "posted_at": "2026-12-12T16:51:36+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T17:11:15+00:00",
+      "last_seen_at": "2026-12-21T18:20:00+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/nttdata/jobs/devops-automation-specialist?utm_source=api)"
@@ -15893,7 +15893,7 @@
       "posted_at": "2026-12-17T19:32:57+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T17:11:15+00:00",
+      "last_seen_at": "2026-12-21T18:20:00+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/imagineeer-llc/jobs/devops-engineer?utm_source=api)"
@@ -16005,7 +16005,7 @@
       "posted_at": "2026-11-24T17:16:49+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T17:11:15+00:00",
+      "last_seen_at": "2026-12-21T18:20:00+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/tasq-staffing-solutions/jobs/lead-dev-ops-engineer-remote?utm_source=api)"
@@ -16103,7 +16103,7 @@
       "posted_at": "2026-11-23T16:52:18+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T17:11:15+00:00",
+      "last_seen_at": "2026-12-21T18:20:00+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/flosum/jobs/salesforce-devops-evangelist-uk?utm_source=api)"
@@ -16199,7 +16199,7 @@
       "posted_at": "2026-11-19T17:03:34+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:00+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/vannevar-labs/jobs/devops-engineer-4710381887?utm_source=api)"
@@ -16297,7 +16297,7 @@
       "posted_at": "2026-11-19T16:40:33+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:00+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/99brightminds/jobs/salesforce-devops-engineer?utm_source=api)"
@@ -16399,7 +16399,7 @@
       "posted_at": "2026-12-03T19:30:19+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:00+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/tasq-staffing-solutions/jobs/azure-devops-lead-engineer-remote-wfh?utm_source=api)"
@@ -16515,7 +16515,7 @@
       "posted_at": "2026-12-02T19:30:30+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:01+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/tasq-staffing-solutions/jobs/senior-azure-devops-engineer-wfh?utm_source=api)"
@@ -16623,7 +16623,7 @@
       "posted_at": "2026-12-05T08:10:42+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:00+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/high-tech-genesis/jobs/senior-azure-devops-engineer?utm_source=api)"
@@ -16722,7 +16722,7 @@
       "posted_at": "2026-12-14T14:08:33+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:00+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/sky-solutions-llc/jobs/sr-devops-engineer-multiple-roles-remote?utm_source=api)"
@@ -16834,7 +16834,7 @@
       "posted_at": "2026-12-01T16:53:23+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:00+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/devsu/jobs/ingeniero-devops-sector-financiero-bancario?utm_source=api)"
@@ -16942,7 +16942,7 @@
       "posted_at": "2026-12-05T20:24:34+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:00+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/dl-remote/jobs/senior-devops-consultant-6857768187?utm_source=api)"
@@ -17064,7 +17064,7 @@
       "posted_at": "2026-11-03T16:57:49+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:00+00:00",
       "classification": "EXPIRED_OR_CLOSED",
       "classification_reasons": [
         "posting is 48 days old (limit 45)"
@@ -17213,7 +17213,7 @@
       "posted_at": "2026-12-04T17:08:59+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:01+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/particle41/jobs/lead-devops-engineer?utm_source=api)"
@@ -17341,7 +17341,7 @@
       "posted_at": "2026-12-13T17:00:06+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:01+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/xablu/jobs/software-delivery-specialist-devops-engineer-1600037008?utm_source=api)"
@@ -17454,7 +17454,7 @@
       "posted_at": "2026-11-19T17:04:47+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:01+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/valce-talent-solutions/jobs/devops-sre-engineer-lead-3845519832?utm_source=api)"
@@ -17584,7 +17584,7 @@
       "posted_at": "2026-11-01T11:48:19+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:01+00:00",
       "classification": "EXPIRED_OR_CLOSED",
       "classification_reasons": [
         "posting is 50 days old (limit 45)"
@@ -17708,7 +17708,7 @@
       "posted_at": "2026-11-20T09:30:59+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:01+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/supplier-io/jobs/manager-devops?utm_source=api)"
@@ -17823,7 +17823,7 @@
       "posted_at": "2026-11-19T18:07:53+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:01+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/particle41/jobs/devops-engineer-azure?utm_source=api)"
@@ -17933,7 +17933,7 @@
       "posted_at": "2026-12-18T21:24:00+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:01+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/sparrow-connected/jobs/azure-devops-specialist?utm_source=api)"
@@ -18030,7 +18030,7 @@
       "posted_at": "2026-12-02T11:27:32+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:01+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/intermedia-intelligent-communications/jobs/sr-devops-engineer-aws?utm_source=api)"
@@ -18127,7 +18127,7 @@
       "posted_at": "2026-10-29T17:04:35+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:01+00:00",
       "classification": "EXPIRED_OR_CLOSED",
       "classification_reasons": [
         "posting is 53 days old (limit 45)"
@@ -18232,7 +18232,7 @@
       "posted_at": "2026-12-05T18:50:24+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:01+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/seja-globalweb/jobs/arquiteto-devops?utm_source=api)"
@@ -18341,7 +18341,7 @@
       "posted_at": "2026-11-19T18:08:15+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:01+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/intetics/jobs/senior-devops-1-5-month-project-3673577685?utm_source=api)"
@@ -18428,7 +18428,7 @@
       "posted_at": "2026-11-29T17:06:29+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:01+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/applicantz/jobs/aws-devops-engineer?utm_source=api)"
@@ -18515,7 +18515,7 @@
       "posted_at": "2026-11-19T16:59:37+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:01+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/solution-sft/jobs/analyste-soutien-au-developpement-devops?utm_source=api)"
@@ -18612,7 +18612,7 @@
       "posted_at": "2026-12-19T22:45:05+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:01+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/netspeek/jobs/qa-devops-engineer?utm_source=api)"
@@ -18706,7 +18706,7 @@
       "posted_at": "2026-12-01T05:18:34+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:01+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/accenture/jobs/devops-automation-testing-engineer?utm_source=api)"
@@ -18793,7 +18793,7 @@
       "posted_at": "2026-11-19T17:02:08+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:01+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/abc-legal-services/jobs/devops-engineer?utm_source=api)"
@@ -18883,7 +18883,7 @@
       "posted_at": "2026-11-22T16:59:09+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:01+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/demandmatrix/jobs/senior-devops-1294619678?utm_source=api)"
@@ -18979,7 +18979,7 @@
       "posted_at": "2026-11-26T02:59:51+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:01+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/newfire-global-partners/jobs/manager-devops-and-release-management?utm_source=api)"
@@ -19086,7 +19086,7 @@
       "posted_at": "2026-12-20T06:37:52+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:01+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/atos/jobs/presales-devops-architect-remote-home-gb?utm_source=api)"
@@ -19200,7 +19200,7 @@
       "posted_at": "2026-12-10T00:28:05+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:01+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/dikshatek-vn/jobs/devops-cloud-based-project?utm_source=api)"
@@ -19307,7 +19307,7 @@
       "posted_at": "2026-11-02T16:58:23+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:01+00:00",
       "classification": "EXPIRED_OR_CLOSED",
       "classification_reasons": [
         "posting is 49 days old (limit 45)"
@@ -19422,7 +19422,7 @@
       "posted_at": "2026-11-21T17:59:09+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:01+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/sapsol-technologies-inc/jobs/devops-architect?utm_source=api)"
@@ -19535,7 +19535,7 @@
       "posted_at": "2026-11-19T17:04:05+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:01+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/selector/jobs/devops-sre-7599724946?utm_source=api)"
@@ -19640,7 +19640,7 @@
       "posted_at": "2026-11-19T18:07:03+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:01+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/creative-chaos/jobs/devops-engineer?utm_source=api)"
@@ -19737,7 +19737,7 @@
       "posted_at": "2026-12-01T16:58:47+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:01+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/perspire-tv/jobs/devops-engineer?utm_source=api)"
@@ -19839,7 +19839,7 @@
       "posted_at": "2026-11-25T13:27:29+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:01+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/nvidia/jobs/senior-devops-engineer?utm_source=api)"
@@ -19968,7 +19968,7 @@
       "posted_at": "2026-11-29T15:20:18+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:01+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/talan/jobs/cloud-devops-engineer?utm_source=api)"
@@ -20096,7 +20096,7 @@
       "posted_at": "2026-12-09T16:54:03+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:01+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/playtech/jobs/devops-team-leader-9613957029?utm_source=api)"
@@ -20197,7 +20197,7 @@
       "posted_at": "2026-11-19T18:04:48+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:01+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/clearlyagile/jobs/devops-engineer?utm_source=api)"
@@ -20293,7 +20293,7 @@
       "posted_at": "2026-11-20T16:52:33+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:01+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/gravity9/jobs/senior-devops-engineer-azure?utm_source=api)"
@@ -20388,7 +20388,7 @@
       "posted_at": "2026-11-17T17:25:03+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:01+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/sequoia-connect/jobs/aws-devops?utm_source=api)"
@@ -20481,7 +20481,7 @@
       "posted_at": "2026-11-19T18:08:42+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:01+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/swile/jobs/senior-site-reliability-engineer-sre-9096089273?utm_source=api)"
@@ -20567,7 +20567,7 @@
       "posted_at": "2026-11-20T04:04:28+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:01+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/leland/jobs/site-reliability-engineering-coach?utm_source=api)"
@@ -20649,7 +20649,7 @@
       "posted_at": "2026-11-19T17:09:03+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:02+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/docusign/jobs/lead-site-reliability-engineer?utm_source=api)"
@@ -20741,7 +20741,7 @@
       "posted_at": "2026-11-19T18:08:29+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:02+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/novacard/jobs/site-reliability-engineer-sre?utm_source=api)"
@@ -20846,7 +20846,7 @@
       "posted_at": "2026-11-19T18:10:06+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:02+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/ookla/jobs/site-reliability-engineer?utm_source=api)"
@@ -20941,7 +20941,7 @@
       "posted_at": "2026-11-19T04:27:36+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:05+00:00",
-      "last_seen_at": "2026-12-21T17:11:18+00:00",
+      "last_seen_at": "2026-12-21T18:20:04+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/akamai-technologies/jobs/senior-ii-site-reliability-engineer?utm_source=api)"
@@ -21047,7 +21047,7 @@
       "posted_at": "2026-11-21T18:08:12+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:02+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/avid/jobs/site-reliability-engineer?utm_source=api)"
@@ -21153,7 +21153,7 @@
       "posted_at": "2026-11-29T16:52:04+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:02+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/exoscale/jobs/site-reliability-engineer-observability-and-databases-f-m-d?utm_source=api)"
@@ -21245,7 +21245,7 @@
       "posted_at": "2026-11-24T17:16:48+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:02+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/runware/jobs/senior-site-reliability-engineer?utm_source=api)"
@@ -21332,7 +21332,7 @@
       "posted_at": "2026-11-14T17:44:24+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:02+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/amerisourcebergen/jobs/site-reliability-engineer?utm_source=api)"
@@ -21421,7 +21421,7 @@
       "posted_at": "2026-11-19T18:07:53+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:02+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/zimperium/jobs/site-reliability-engineer-india?utm_source=api)"
@@ -21518,7 +21518,7 @@
       "posted_at": "2026-12-15T22:43:00+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:02+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/aya-healthcare/jobs/director-site-reliability-engineering?utm_source=api)"
@@ -21632,7 +21632,7 @@
       "posted_at": "2026-12-12T16:52:14+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:02+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/parallel-domain/jobs/senior-site-reliability-engineer?utm_source=api)"
@@ -21741,7 +21741,7 @@
       "posted_at": "2026-11-19T18:10:22+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:16+00:00",
+      "last_seen_at": "2026-12-21T18:20:02+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/singlestore/jobs/site-reliability-engineer?utm_source=api)"
@@ -21845,7 +21845,7 @@
       "posted_at": "2026-12-09T16:52:59+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:17+00:00",
+      "last_seen_at": "2026-12-21T18:20:02+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/neuroflow/jobs/senior-site-reliability-engineer?utm_source=api)"
@@ -21964,7 +21964,7 @@
       "posted_at": "2026-12-05T08:10:39+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:17+00:00",
+      "last_seen_at": "2026-12-21T18:20:02+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/lucidya/jobs/site-reliability-engineer?utm_source=api)"
@@ -22064,7 +22064,7 @@
       "posted_at": "2026-12-06T12:28:30+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:17+00:00",
+      "last_seen_at": "2026-12-21T18:20:02+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/quant-network/jobs/site-reliability-engineer?utm_source=api)"
@@ -22148,7 +22148,7 @@
       "posted_at": "2026-12-01T16:51:47+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:17+00:00",
+      "last_seen_at": "2026-12-21T18:20:02+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/suncore-digital/jobs/senior-site-reliability-engineer?utm_source=api)"
@@ -22237,7 +22237,7 @@
       "posted_at": "2026-12-20T06:46:50+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-21T17:11:17+00:00",
+      "last_seen_at": "2026-12-21T18:20:02+00:00",
       "classification": "EXPIRED_OR_CLOSED",
       "classification_reasons": [
         "closed marker: 'position is filled'"
@@ -22335,7 +22335,7 @@
       "posted_at": "2026-11-19T16:41:33+00:00",
       "discovered_at": "2026-12-21T17:10:04+00:00",
       "updated_at": "2026-12-21T17:10:04+00:00",
-      "last_seen_at": "2026-12-21T17:11:17+00:00",
+      "last_seen_at": "2026-12-21T18:20:02+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/niche/jobs/manager-site-reliability-engineering?utm_source=api)"
@@ -22433,7 +22433,7 @@
       "posted_at": "2026-11-19T18:06:29+00:00",
       "discovered_at": "2026-12-21T17:10:04+00:00",
       "updated_at": "2026-12-21T17:10:04+00:00",
-      "last_seen_at": "2026-12-21T17:11:17+00:00",
+      "last_seen_at": "2026-12-21T18:20:03+00:00",
       "classification": "NEEDS_MANUAL_VERIFICATION",
       "classification_reasons": [
         "email application mentioned but no address present in the readable text"
@@ -22534,7 +22534,7 @@
       "posted_at": "2026-11-21T18:09:15+00:00",
       "discovered_at": "2026-12-21T17:10:04+00:00",
       "updated_at": "2026-12-21T17:10:04+00:00",
-      "last_seen_at": "2026-12-21T17:11:17+00:00",
+      "last_seen_at": "2026-12-21T18:20:02+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/strikeusa/jobs/site-reliability-engineer?utm_source=api)"
@@ -22634,7 +22634,7 @@
       "posted_at": "2026-11-19T18:06:19+00:00",
       "discovered_at": "2026-12-21T17:10:04+00:00",
       "updated_at": "2026-12-21T17:10:04+00:00",
-      "last_seen_at": "2026-12-21T17:11:17+00:00",
+      "last_seen_at": "2026-12-21T18:20:02+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/coalfire/jobs/senior-site-reliability-engineer-fedramp?utm_source=api)"
@@ -22738,7 +22738,7 @@
       "posted_at": "2026-12-02T16:52:14+00:00",
       "discovered_at": "2026-12-21T17:10:04+00:00",
       "updated_at": "2026-12-21T17:10:04+00:00",
-      "last_seen_at": "2026-12-21T17:11:17+00:00",
+      "last_seen_at": "2026-12-21T18:20:03+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/upsun-formerly-platform-sh/jobs/senior-site-reliability-engineer?utm_source=api)"
@@ -22853,7 +22853,7 @@
       "posted_at": "2026-11-18T17:04:29+00:00",
       "discovered_at": "2026-12-21T17:10:04+00:00",
       "updated_at": "2026-12-21T17:10:04+00:00",
-      "last_seen_at": "2026-12-21T17:11:17+00:00",
+      "last_seen_at": "2026-12-21T18:20:03+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/tandem-diabetes-care/jobs/principal-site-reliability-engineer?utm_source=api)"
@@ -22963,7 +22963,7 @@
       "posted_at": "2026-12-07T16:49:56+00:00",
       "discovered_at": "2026-12-21T17:10:04+00:00",
       "updated_at": "2026-12-21T17:10:04+00:00",
-      "last_seen_at": "2026-12-21T17:11:17+00:00",
+      "last_seen_at": "2026-12-21T18:20:03+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/draftkings-inc/jobs/senior-lead-site-reliability-engineer-database?utm_source=api)"
@@ -23061,7 +23061,7 @@
       "posted_at": "2026-11-19T17:02:14+00:00",
       "discovered_at": "2026-12-21T17:10:04+00:00",
       "updated_at": "2026-12-21T17:10:04+00:00",
-      "last_seen_at": "2026-12-21T17:11:17+00:00",
+      "last_seen_at": "2026-12-21T18:20:03+00:00",
       "classification": "EXPIRED_OR_CLOSED",
       "classification_reasons": [
         "closed marker: 'job is filled'"
@@ -23153,7 +23153,7 @@
       "posted_at": "2026-12-09T11:59:38+00:00",
       "discovered_at": "2026-12-21T17:10:04+00:00",
       "updated_at": "2026-12-21T17:10:04+00:00",
-      "last_seen_at": "2026-12-21T17:11:17+00:00",
+      "last_seen_at": "2026-12-21T18:20:03+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/okta/jobs/staff-site-reliability-engineer-4582599609?utm_source=api)"
@@ -23242,7 +23242,7 @@
       "posted_at": "2026-11-19T16:59:37+00:00",
       "discovered_at": "2026-12-21T17:10:04+00:00",
       "updated_at": "2026-12-21T17:10:04+00:00",
-      "last_seen_at": "2026-12-21T17:11:17+00:00",
+      "last_seen_at": "2026-12-21T18:20:03+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/nebius/jobs/site-reliability-engineer-in-network-infrastructure?utm_source=api)"
@@ -23358,7 +23358,7 @@
       "posted_at": "2026-11-19T17:02:08+00:00",
       "discovered_at": "2026-12-21T17:10:04+00:00",
       "updated_at": "2026-12-21T17:10:04+00:00",
-      "last_seen_at": "2026-12-21T17:11:17+00:00",
+      "last_seen_at": "2026-12-21T18:20:03+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/consensus-cloud-solutions-inc/jobs/site-reliability-engineer?utm_source=api)"
@@ -23478,7 +23478,7 @@
       "posted_at": "2026-12-01T17:01:37+00:00",
       "discovered_at": "2026-12-21T17:10:04+00:00",
       "updated_at": "2026-12-21T17:10:04+00:00",
-      "last_seen_at": "2026-12-21T17:11:17+00:00",
+      "last_seen_at": "2026-12-21T18:20:03+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/axon/jobs/graduate-site-reliability-engineer?utm_source=api)"
@@ -23584,7 +23584,7 @@
       "posted_at": "2026-12-06T17:18:23+00:00",
       "discovered_at": "2026-12-21T17:10:04+00:00",
       "updated_at": "2026-12-21T17:10:04+00:00",
-      "last_seen_at": "2026-12-21T17:11:17+00:00",
+      "last_seen_at": "2026-12-21T18:20:03+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/akamai-technologies/jobs/site-reliability-engineer-guardicore-ai-platform-remote?utm_source=api)"
@@ -23688,7 +23688,7 @@
       "posted_at": "2026-11-19T10:12:48+00:00",
       "discovered_at": "2026-12-21T17:10:04+00:00",
       "updated_at": "2026-12-21T17:10:05+00:00",
-      "last_seen_at": "2026-12-21T17:11:18+00:00",
+      "last_seen_at": "2026-12-21T18:20:04+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/akamai-technologies/jobs/senior-site-reliability-engineer-8922369445?utm_source=api)"
@@ -23791,7 +23791,7 @@
       "posted_at": "2026-11-19T17:02:14+00:00",
       "discovered_at": "2026-12-21T17:10:04+00:00",
       "updated_at": "2026-12-21T17:10:04+00:00",
-      "last_seen_at": "2026-12-21T17:11:17+00:00",
+      "last_seen_at": "2026-12-21T18:20:03+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/makersite/jobs/senior-site-reliability-engineer-sre-m-f-x?utm_source=api)"
@@ -23892,7 +23892,7 @@
       "posted_at": "2026-12-01T16:51:38+00:00",
       "discovered_at": "2026-12-21T17:10:04+00:00",
       "updated_at": "2026-12-21T17:10:04+00:00",
-      "last_seen_at": "2026-12-21T17:11:17+00:00",
+      "last_seen_at": "2026-12-21T18:20:03+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/bitwarden/jobs/senior-site-reliability-engineer-fedramp?utm_source=api)"
@@ -23989,7 +23989,7 @@
       "posted_at": "2026-12-16T08:51:43+00:00",
       "discovered_at": "2026-12-21T17:10:04+00:00",
       "updated_at": "2026-12-21T17:10:04+00:00",
-      "last_seen_at": "2026-12-21T17:11:17+00:00",
+      "last_seen_at": "2026-12-21T18:20:03+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/humana/jobs/lead-site-reliability-engineer-3508211209?utm_source=api)"
@@ -24087,7 +24087,7 @@
       "posted_at": "2026-11-26T16:51:36+00:00",
       "discovered_at": "2026-12-21T17:10:04+00:00",
       "updated_at": "2026-12-21T17:10:04+00:00",
-      "last_seen_at": "2026-12-21T17:11:17+00:00",
+      "last_seen_at": "2026-12-21T18:20:03+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/quzara-llc/jobs/site-reliability-engineer-google-cloud-platf?utm_source=api)"
@@ -24188,7 +24188,7 @@
       "posted_at": "2026-12-21T05:54:10+00:00",
       "discovered_at": "2026-12-21T17:10:04+00:00",
       "updated_at": "2026-12-21T17:10:04+00:00",
-      "last_seen_at": "2026-12-21T17:11:17+00:00",
+      "last_seen_at": "2026-12-21T18:20:03+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/fortive/jobs/site-reliability-engineering-manager-5700567967?utm_source=api)"
@@ -24277,7 +24277,7 @@
       "posted_at": "2026-11-19T16:49:04+00:00",
       "discovered_at": "2026-12-21T17:10:04+00:00",
       "updated_at": "2026-12-21T17:10:04+00:00",
-      "last_seen_at": "2026-12-21T17:11:17+00:00",
+      "last_seen_at": "2026-12-21T18:20:03+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/oracle-corporation/jobs/principal-site-reliability-engineer-oracle-health-us-remote-3115985857?utm_source=api)"
@@ -24365,7 +24365,7 @@
       "posted_at": "2026-12-05T17:26:21+00:00",
       "discovered_at": "2026-12-21T17:10:04+00:00",
       "updated_at": "2026-12-21T17:10:04+00:00",
-      "last_seen_at": "2026-12-21T17:11:17+00:00",
+      "last_seen_at": "2026-12-21T18:20:04+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/affirm/jobs/senior-site-reliability-engineer-sre-platform-reliability?utm_source=api)"
@@ -24465,7 +24465,7 @@
       "posted_at": "2026-11-26T04:40:39+00:00",
       "discovered_at": "2026-12-21T17:10:04+00:00",
       "updated_at": "2026-12-21T17:10:04+00:00",
-      "last_seen_at": "2026-12-21T17:11:17+00:00",
+      "last_seen_at": "2026-12-21T18:20:03+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/wikimedia-foundation/jobs/staff-site-reliability-engineer?utm_source=api)"
@@ -24572,7 +24572,7 @@
       "posted_at": "2026-11-19T17:03:08+00:00",
       "discovered_at": "2026-12-21T17:10:04+00:00",
       "updated_at": "2026-12-21T17:10:04+00:00",
-      "last_seen_at": "2026-12-21T17:11:17+00:00",
+      "last_seen_at": "2026-12-21T18:20:03+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/metasys/jobs/site-reliability-engineer-internship?utm_source=api)"
@@ -24667,7 +24667,7 @@
       "posted_at": "2026-12-21T05:38:44+00:00",
       "discovered_at": "2026-12-21T17:10:04+00:00",
       "updated_at": "2026-12-21T17:10:04+00:00",
-      "last_seen_at": "2026-12-21T17:11:17+00:00",
+      "last_seen_at": "2026-12-21T18:20:03+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/akamai-technologies/jobs/manager-site-reliability-engineering-2315302697?utm_source=api)"
@@ -24754,7 +24754,7 @@
       "posted_at": "2026-12-01T16:51:42+00:00",
       "discovered_at": "2026-12-21T17:10:04+00:00",
       "updated_at": "2026-12-21T17:10:04+00:00",
-      "last_seen_at": "2026-12-21T17:11:17+00:00",
+      "last_seen_at": "2026-12-21T18:20:04+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/upstart/jobs/senior-engineering-manager-site-reliability?utm_source=api)"
@@ -24842,7 +24842,7 @@
       "posted_at": "2026-12-20T19:33:23+00:00",
       "discovered_at": "2026-12-21T17:10:04+00:00",
       "updated_at": "2026-12-21T17:10:04+00:00",
-      "last_seen_at": "2026-12-21T17:11:17+00:00",
+      "last_seen_at": "2026-12-21T18:20:04+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/be-shaping-the-future/jobs/site-reliability-engineer?utm_source=api)"
@@ -24930,7 +24930,7 @@
       "posted_at": "2026-11-19T17:18:21+00:00",
       "discovered_at": "2026-12-21T17:10:04+00:00",
       "updated_at": "2026-12-21T17:10:04+00:00",
-      "last_seen_at": "2026-12-21T17:11:17+00:00",
+      "last_seen_at": "2026-12-21T18:20:04+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/nebius/jobs/senior-staff-site-reliability-engineer-server-infrastructure?utm_source=api)"
@@ -25029,7 +25029,7 @@
       "posted_at": "2026-12-21T05:41:58+00:00",
       "discovered_at": "2026-12-21T17:10:04+00:00",
       "updated_at": "2026-12-21T17:10:04+00:00",
-      "last_seen_at": "2026-12-21T17:11:17+00:00",
+      "last_seen_at": "2026-12-21T18:20:04+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/akamai-technologies/jobs/site-reliability-engineer-ii-9405494069?utm_source=api)"
@@ -25138,7 +25138,7 @@
       "posted_at": "2026-11-19T18:13:33+00:00",
       "discovered_at": "2026-12-21T17:10:04+00:00",
       "updated_at": "2026-12-21T17:10:04+00:00",
-      "last_seen_at": "2026-12-21T17:11:17+00:00",
+      "last_seen_at": "2026-12-21T18:20:04+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/sentinelone/jobs/staff-site-reliability-engineer-government?utm_source=api)"
@@ -25329,7 +25329,7 @@
       "posted_at": "2026-11-19T16:53:10+00:00",
       "discovered_at": "2026-12-21T17:10:04+00:00",
       "updated_at": "2026-12-21T17:10:04+00:00",
-      "last_seen_at": "2026-12-21T17:11:18+00:00",
+      "last_seen_at": "2026-12-21T18:20:04+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/hhaexchange/jobs/director-site-reliability-engineering?utm_source=api)"
@@ -25435,7 +25435,7 @@
       "posted_at": "2026-11-22T04:36:31+00:00",
       "discovered_at": "2026-12-21T17:10:04+00:00",
       "updated_at": "2026-12-21T17:10:04+00:00",
-      "last_seen_at": "2026-12-21T17:11:18+00:00",
+      "last_seen_at": "2026-12-21T18:20:04+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/abbvie/jobs/site-reliability-engineer?utm_source=api)"
@@ -25557,7 +25557,7 @@
       "posted_at": "2026-11-19T17:07:53+00:00",
       "discovered_at": "2026-12-21T17:10:05+00:00",
       "updated_at": "2026-12-21T17:10:05+00:00",
-      "last_seen_at": "2026-12-21T17:11:18+00:00",
+      "last_seen_at": "2026-12-21T18:20:04+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/parser/jobs/senior-site-reliability-engineer-sre-spain?utm_source=api)"
@@ -25672,7 +25672,7 @@
       "posted_at": "2026-12-17T20:38:51+00:00",
       "discovered_at": "2026-12-21T17:10:05+00:00",
       "updated_at": "2026-12-21T17:10:05+00:00",
-      "last_seen_at": "2026-12-21T17:11:18+00:00",
+      "last_seen_at": "2026-12-21T18:20:04+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/premier-inc/jobs/senior-site-reliability-engineer?utm_source=api)"
@@ -25773,7 +25773,7 @@
       "posted_at": "2026-11-19T16:39:36+00:00",
       "discovered_at": "2026-12-21T17:10:05+00:00",
       "updated_at": "2026-12-21T17:10:05+00:00",
-      "last_seen_at": "2026-12-21T17:11:18+00:00",
+      "last_seen_at": "2026-12-21T18:20:04+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/kainos/jobs/lead-platform-engineer-aws?utm_source=api)"
@@ -25865,7 +25865,7 @@
       "posted_at": "2026-11-19T16:55:29+00:00",
       "discovered_at": "2026-12-21T17:10:05+00:00",
       "updated_at": "2026-12-21T17:10:05+00:00",
-      "last_seen_at": "2026-12-21T17:11:18+00:00",
+      "last_seen_at": "2026-12-21T18:20:04+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/blackhawk-network/jobs/platform-engineer-i?utm_source=api)"
@@ -25963,7 +25963,7 @@
       "posted_at": "2026-11-19T17:03:34+00:00",
       "discovered_at": "2026-12-21T17:10:05+00:00",
       "updated_at": "2026-12-21T17:10:05+00:00",
-      "last_seen_at": "2026-12-21T17:11:18+00:00",
+      "last_seen_at": "2026-12-21T18:20:04+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/prizepicks/jobs/data-platform-engineer?utm_source=api)"
@@ -26058,7 +26058,7 @@
       "posted_at": "2026-11-19T18:13:53+00:00",
       "discovered_at": "2026-12-21T17:10:05+00:00",
       "updated_at": "2026-12-21T17:10:05+00:00",
-      "last_seen_at": "2026-12-21T17:11:18+00:00",
+      "last_seen_at": "2026-12-21T18:20:04+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/grantek/jobs/leader-ai-platform-engineer?utm_source=api)"
@@ -26151,7 +26151,7 @@
       "posted_at": "2026-10-25T06:41:40+00:00",
       "discovered_at": "2026-12-21T17:10:05+00:00",
       "updated_at": "2026-12-21T17:10:05+00:00",
-      "last_seen_at": "2026-12-21T17:11:18+00:00",
+      "last_seen_at": "2026-12-21T18:20:04+00:00",
       "classification": "EXPIRED_OR_CLOSED",
       "classification_reasons": [
         "posting is 57 days old (limit 45)"
@@ -26239,7 +26239,7 @@
       "posted_at": "2026-10-22T23:52:38+00:00",
       "discovered_at": "2026-12-21T17:10:05+00:00",
       "updated_at": "2026-12-21T17:10:05+00:00",
-      "last_seen_at": "2026-12-21T17:11:18+00:00",
+      "last_seen_at": "2026-12-21T18:20:04+00:00",
       "classification": "EXPIRED_OR_CLOSED",
       "classification_reasons": [
         "posting is 59 days old (limit 45)"
@@ -26329,7 +26329,7 @@
       "posted_at": "2026-12-02T07:27:32+00:00",
       "discovered_at": "2026-12-21T17:10:05+00:00",
       "updated_at": "2026-12-21T17:10:05+00:00",
-      "last_seen_at": "2026-12-21T17:11:18+00:00",
+      "last_seen_at": "2026-12-21T18:20:04+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/nvidia/jobs/senior-platform-engineer-ai-platform-security?utm_source=api)"
@@ -26421,7 +26421,7 @@
       "posted_at": "2026-11-12T23:21:27+00:00",
       "discovered_at": "2026-12-21T17:10:05+00:00",
       "updated_at": "2026-12-21T17:10:05+00:00",
-      "last_seen_at": "2026-12-21T17:11:18+00:00",
+      "last_seen_at": "2026-12-21T18:20:04+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/micro1/jobs/software-engineer-staff-platform-engineering?utm_source=api)"
@@ -26504,7 +26504,7 @@
       "posted_at": "2026-12-13T17:02:34+00:00",
       "discovered_at": "2026-12-21T17:10:05+00:00",
       "updated_at": "2026-12-21T17:10:05+00:00",
-      "last_seen_at": "2026-12-21T17:11:18+00:00",
+      "last_seen_at": "2026-12-21T18:20:04+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/vurke-inc/jobs/data-platform-engineer-5331839831?utm_source=api)"
@@ -26583,7 +26583,7 @@
       "posted_at": "2026-11-19T16:48:47+00:00",
       "discovered_at": "2026-12-21T17:10:05+00:00",
       "updated_at": "2026-12-21T17:10:05+00:00",
-      "last_seen_at": "2026-12-21T17:11:18+00:00",
+      "last_seen_at": "2026-12-21T18:20:05+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/mercury/jobs/staff-software-engineer-services-platform?utm_source=api)"
@@ -26675,7 +26675,7 @@
       "posted_at": "2026-12-20T16:35:40+00:00",
       "discovered_at": "2026-12-21T17:10:05+00:00",
       "updated_at": "2026-12-21T17:10:05+00:00",
-      "last_seen_at": "2026-12-21T17:11:18+00:00",
+      "last_seen_at": "2026-12-21T18:20:05+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/wego-pte-ltd/jobs/data-ai-platform-engineer?utm_source=api)"
@@ -26767,7 +26767,7 @@
       "posted_at": "2026-11-19T18:03:38+00:00",
       "discovered_at": "2026-12-21T17:10:05+00:00",
       "updated_at": "2026-12-21T17:10:05+00:00",
-      "last_seen_at": "2026-12-21T17:11:18+00:00",
+      "last_seen_at": "2026-12-21T18:20:05+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/gitlab-com/jobs/senior-backend-engineer-platform-enablement?utm_source=api)"
@@ -26851,7 +26851,7 @@
       "posted_at": "2026-12-02T16:56:18+00:00",
       "discovered_at": "2026-12-21T17:10:05+00:00",
       "updated_at": "2026-12-21T17:10:05+00:00",
-      "last_seen_at": "2026-12-21T17:11:18+00:00",
+      "last_seen_at": "2026-12-21T18:20:05+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/zocdoc/jobs/senior-staff-engineer-data-platform?utm_source=api)"
@@ -26935,7 +26935,7 @@
       "posted_at": "2026-12-19T04:16:40+00:00",
       "discovered_at": "2026-12-21T17:10:05+00:00",
       "updated_at": "2026-12-21T17:10:05+00:00",
-      "last_seen_at": "2026-12-21T17:11:18+00:00",
+      "last_seen_at": "2026-12-21T18:20:05+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/joinroot/jobs/lead-platform-engineer?utm_source=api)"
@@ -27020,7 +27020,7 @@
       "posted_at": "2026-10-25T13:52:42+00:00",
       "discovered_at": "2026-12-21T17:10:05+00:00",
       "updated_at": "2026-12-21T17:10:05+00:00",
-      "last_seen_at": "2026-12-21T17:11:18+00:00",
+      "last_seen_at": "2026-12-21T18:20:05+00:00",
       "classification": "EXPIRED_OR_CLOSED",
       "classification_reasons": [
         "posting is 57 days old (limit 45)"
@@ -27125,7 +27125,7 @@
       "posted_at": "2026-12-01T16:16:07+00:00",
       "discovered_at": "2026-12-21T17:10:05+00:00",
       "updated_at": "2026-12-21T17:10:05+00:00",
-      "last_seen_at": "2026-12-21T17:11:18+00:00",
+      "last_seen_at": "2026-12-21T18:20:05+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/aker-systems/jobs/lead-data-platform-engineer-sc-cleared?utm_source=api)"
@@ -27228,7 +27228,7 @@
       "posted_at": "2026-12-18T21:20:27+00:00",
       "discovered_at": "2026-12-21T17:10:05+00:00",
       "updated_at": "2026-12-21T17:10:05+00:00",
-      "last_seen_at": "2026-12-21T17:11:18+00:00",
+      "last_seen_at": "2026-12-21T18:20:05+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/praxis-precision-medicines/jobs/senior-snowflake-platform-engineer?utm_source=api)"
@@ -27322,7 +27322,7 @@
       "posted_at": "2026-12-06T17:06:07+00:00",
       "discovered_at": "2026-12-21T17:10:05+00:00",
       "updated_at": "2026-12-21T17:10:05+00:00",
-      "last_seen_at": "2026-12-21T17:11:18+00:00",
+      "last_seen_at": "2026-12-21T18:20:05+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/saas-group/jobs/senior-platform-engineer-504438484?utm_source=api)"
@@ -27429,7 +27429,7 @@
       "posted_at": "2026-12-11T06:18:32+00:00",
       "discovered_at": "2026-12-21T17:10:05+00:00",
       "updated_at": "2026-12-21T17:10:05+00:00",
-      "last_seen_at": "2026-12-21T17:11:18+00:00",
+      "last_seen_at": "2026-12-21T18:20:05+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/ensono/jobs/platform-engineer-ai-ops?utm_source=api)"
@@ -27523,7 +27523,7 @@
       "posted_at": "2026-12-13T00:28:52+00:00",
       "discovered_at": "2026-12-21T17:10:05+00:00",
       "updated_at": "2026-12-21T17:10:05+00:00",
-      "last_seen_at": "2026-12-21T17:11:18+00:00",
+      "last_seen_at": "2026-12-21T18:20:05+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/indeed-jobs/jobs/staff-software-engineer-ai-platform?utm_source=api)"
@@ -27641,7 +27641,7 @@
       "posted_at": "2026-10-29T08:45:47+00:00",
       "discovered_at": "2026-12-21T17:10:05+00:00",
       "updated_at": "2026-12-21T17:10:05+00:00",
-      "last_seen_at": "2026-12-21T17:11:18+00:00",
+      "last_seen_at": "2026-12-21T18:20:05+00:00",
       "classification": "EXPIRED_OR_CLOSED",
       "classification_reasons": [
         "posting is 53 days old (limit 45)"
@@ -27761,7 +27761,7 @@
       "posted_at": "2026-11-19T17:03:41+00:00",
       "discovered_at": "2026-12-21T17:10:05+00:00",
       "updated_at": "2026-12-21T17:10:05+00:00",
-      "last_seen_at": "2026-12-21T17:11:18+00:00",
+      "last_seen_at": "2026-12-21T18:20:05+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/ithaka/jobs/platform-security-engineer?utm_source=api)"
@@ -27865,7 +27865,7 @@
       "posted_at": "2026-11-19T17:00:25+00:00",
       "discovered_at": "2026-12-21T17:10:05+00:00",
       "updated_at": "2026-12-21T17:10:05+00:00",
-      "last_seen_at": "2026-12-21T17:11:18+00:00",
+      "last_seen_at": "2026-12-21T18:20:05+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/peraton/jobs/senior-devsecops-platform-engineer?utm_source=api)"
@@ -27982,7 +27982,7 @@
       "posted_at": "2026-11-19T17:04:05+00:00",
       "discovered_at": "2026-12-21T17:10:05+00:00",
       "updated_at": "2026-12-21T17:10:05+00:00",
-      "last_seen_at": "2026-12-21T17:11:18+00:00",
+      "last_seen_at": "2026-12-21T18:20:05+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/xsolla/jobs/platform-engineer?utm_source=api)"
@@ -28080,7 +28080,7 @@
       "posted_at": "2026-12-11T16:44:13+00:00",
       "discovered_at": "2026-12-21T17:10:05+00:00",
       "updated_at": "2026-12-21T17:10:05+00:00",
-      "last_seen_at": "2026-12-21T17:11:18+00:00",
+      "last_seen_at": "2026-12-21T18:20:05+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/intellus-build/jobs/principal-engineer-platform-architecture?utm_source=api)"
@@ -28158,7 +28158,7 @@
       "posted_at": "2026-11-19T17:02:23+00:00",
       "discovered_at": "2026-12-21T17:10:05+00:00",
       "updated_at": "2026-12-21T17:10:05+00:00",
-      "last_seen_at": "2026-12-21T17:11:18+00:00",
+      "last_seen_at": "2026-12-21T18:20:05+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/oracle-corporation/jobs/remote-principal-platform-software-engineer-oracle-health?utm_source=api)"
@@ -28251,7 +28251,7 @@
       "posted_at": "2026-11-19T17:02:57+00:00",
       "discovered_at": "2026-12-21T17:10:05+00:00",
       "updated_at": "2026-12-21T17:10:05+00:00",
-      "last_seen_at": "2026-12-21T17:11:18+00:00",
+      "last_seen_at": "2026-12-21T18:20:05+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/people10-technologies-inc/jobs/platform-engineer?utm_source=api)"
@@ -28347,7 +28347,7 @@
       "posted_at": "2026-12-18T21:48:51+00:00",
       "discovered_at": "2026-12-21T17:10:05+00:00",
       "updated_at": "2026-12-21T17:10:05+00:00",
-      "last_seen_at": "2026-12-21T17:11:18+00:00",
+      "last_seen_at": "2026-12-21T18:20:05+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/productiv-team/jobs/ai-platform-engineer-full-stack?utm_source=api)"
@@ -28440,7 +28440,7 @@
       "posted_at": "2026-12-04T00:42:12+00:00",
       "discovered_at": "2026-12-21T17:10:05+00:00",
       "updated_at": "2026-12-21T17:10:05+00:00",
-      "last_seen_at": "2026-12-21T17:11:18+00:00",
+      "last_seen_at": "2026-12-21T18:20:05+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/partly/jobs/platform-security-engineer-nz?utm_source=api)"
@@ -28532,7 +28532,7 @@
       "posted_at": "2026-12-18T17:09:41+00:00",
       "discovered_at": "2026-12-21T17:10:05+00:00",
       "updated_at": "2026-12-21T17:10:05+00:00",
-      "last_seen_at": "2026-12-21T17:11:18+00:00",
+      "last_seen_at": "2026-12-21T18:20:05+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/civicplus/jobs/principal-platform-engineer-5049695680?utm_source=api)"
@@ -28630,7 +28630,7 @@
       "posted_at": "2026-11-27T21:50:03+00:00",
       "discovered_at": "2026-12-21T17:10:05+00:00",
       "updated_at": "2026-12-21T17:10:05+00:00",
-      "last_seen_at": "2026-12-21T17:11:18+00:00",
+      "last_seen_at": "2026-12-21T18:20:05+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/evoila-gmbh/jobs/senior-kubernetes-platform-engineer-consultant-m-f-d-8781422901?utm_source=api)"
@@ -28733,7 +28733,7 @@
       "posted_at": "2026-12-13T11:21:50+00:00",
       "discovered_at": "2026-12-21T17:10:05+00:00",
       "updated_at": "2026-12-21T17:10:05+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:06+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/mutt-data/jobs/17-senior-mlops-platform-engineer-databricks?utm_source=api)"
@@ -28844,7 +28844,7 @@
       "posted_at": "2026-12-13T16:27:58+00:00",
       "discovered_at": "2026-12-21T17:10:05+00:00",
       "updated_at": "2026-12-21T17:10:05+00:00",
-      "last_seen_at": "2026-12-21T17:11:18+00:00",
+      "last_seen_at": "2026-12-21T18:20:05+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/evolent/jobs/sr-platform-engineer-devops?utm_source=api)"
@@ -28957,7 +28957,7 @@
       "posted_at": "2026-12-07T16:50:29+00:00",
       "discovered_at": "2026-12-21T17:10:05+00:00",
       "updated_at": "2026-12-21T17:10:05+00:00",
-      "last_seen_at": "2026-12-21T17:11:18+00:00",
+      "last_seen_at": "2026-12-21T18:20:05+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/inflow-federal/jobs/sr-platform-engineer-gitlab-practice?utm_source=api)"
@@ -29059,7 +29059,7 @@
       "posted_at": "2026-11-19T18:10:38+00:00",
       "discovered_at": "2026-12-21T17:10:05+00:00",
       "updated_at": "2026-12-21T17:10:05+00:00",
-      "last_seen_at": "2026-12-21T17:11:18+00:00",
+      "last_seen_at": "2026-12-21T18:20:06+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/physitrack/jobs/senior-devops-engineer-platform?utm_source=api)"
@@ -29152,7 +29152,7 @@
       "posted_at": "2026-12-12T15:12:55+00:00",
       "discovered_at": "2026-12-21T17:10:05+00:00",
       "updated_at": "2026-12-21T17:10:05+00:00",
-      "last_seen_at": "2026-12-21T17:11:18+00:00",
+      "last_seen_at": "2026-12-21T18:20:06+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/nebius/jobs/senior-software-engineer-ai-tooling-platform?utm_source=api)"
@@ -29229,7 +29229,7 @@
       "posted_at": "2026-12-02T23:07:10+00:00",
       "discovered_at": "2026-12-21T17:10:05+00:00",
       "updated_at": "2026-12-21T17:10:05+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:06+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/covenant-biosciences/jobs/deployment-and-platform-engineering-lead-scientific-software?utm_source=api)"
@@ -29308,7 +29308,7 @@
       "posted_at": "2026-10-23T03:35:11+00:00",
       "discovered_at": "2026-12-21T17:10:05+00:00",
       "updated_at": "2026-12-21T17:10:05+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:06+00:00",
       "classification": "EXPIRED_OR_CLOSED",
       "classification_reasons": [
         "posting is 59 days old (limit 45)"
@@ -29403,7 +29403,7 @@
       "posted_at": "2026-11-30T17:12:17+00:00",
       "discovered_at": "2026-12-21T17:10:05+00:00",
       "updated_at": "2026-12-21T17:10:05+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:06+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/curotec/jobs/ai-platform-engineer?utm_source=api)"
@@ -29494,7 +29494,7 @@
       "posted_at": "2026-12-04T17:01:43+00:00",
       "discovered_at": "2026-12-21T17:10:06+00:00",
       "updated_at": "2026-12-21T17:10:06+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:06+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/stripe/jobs/software-engineer-platform-infrastructure-6851219787?utm_source=api)"
@@ -29582,7 +29582,7 @@
       "posted_at": "2026-11-19T17:03:51+00:00",
       "discovered_at": "2026-12-21T17:10:06+00:00",
       "updated_at": "2026-12-21T17:10:06+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:06+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/form3/jobs/senior-platform-security-engineer-ai-resilience-security-enhancements-contr?utm_source=api)"
@@ -29680,7 +29680,7 @@
       "posted_at": "2026-11-29T16:39:49+00:00",
       "discovered_at": "2026-12-21T17:10:06+00:00",
       "updated_at": "2026-12-21T17:10:06+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:06+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/irium-portugal/jobs/platform-engineer?utm_source=api)"
@@ -29781,7 +29781,7 @@
       "posted_at": "2026-12-11T16:41:57+00:00",
       "discovered_at": "2026-12-21T17:10:06+00:00",
       "updated_at": "2026-12-21T17:10:06+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:06+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/techstarsgroup/jobs/senior-platform-engineer?utm_source=api)"
@@ -29881,7 +29881,7 @@
       "posted_at": "2026-12-17T19:32:39+00:00",
       "discovered_at": "2026-12-21T17:10:06+00:00",
       "updated_at": "2026-12-21T17:10:06+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:06+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/mirantis/jobs/ai-infrastructure-platform-operations-engineer-remote-in-the-us?utm_source=api)"
@@ -29977,7 +29977,7 @@
       "posted_at": "2026-12-12T13:27:36+00:00",
       "discovered_at": "2026-12-21T17:10:06+00:00",
       "updated_at": "2026-12-21T17:10:06+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:06+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/vonage/jobs/engineer-manager-platform?utm_source=api)"
@@ -30080,7 +30080,7 @@
       "posted_at": "2026-11-19T18:15:26+00:00",
       "discovered_at": "2026-12-21T17:10:06+00:00",
       "updated_at": "2026-12-21T17:10:06+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:06+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/ahead/jobs/senior-technical-consultant-ai-platform-engineer?utm_source=api)"
@@ -30184,7 +30184,7 @@
       "posted_at": "2026-12-01T16:57:25+00:00",
       "discovered_at": "2026-12-21T17:10:06+00:00",
       "updated_at": "2026-12-21T17:10:06+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:06+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/panorama-education/jobs/senior-engineering-manager-platform?utm_source=api)"
@@ -30280,7 +30280,7 @@
       "posted_at": "2026-11-19T17:01:24+00:00",
       "discovered_at": "2026-12-21T17:10:06+00:00",
       "updated_at": "2026-12-21T17:10:06+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:06+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/stryker/jobs/lead-engineer-cloud-and-platform-engineering?utm_source=api)"
@@ -30378,7 +30378,7 @@
       "posted_at": "2026-12-12T08:56:25+00:00",
       "discovered_at": "2026-12-21T17:10:06+00:00",
       "updated_at": "2026-12-21T17:10:06+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:06+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/concept-solutions-llc/jobs/devsecops-engineer-cloud-platform-engineering?utm_source=api)"
@@ -30469,7 +30469,7 @@
       "posted_at": "2026-11-29T17:06:30+00:00",
       "discovered_at": "2026-12-21T17:10:06+00:00",
       "updated_at": "2026-12-21T17:10:06+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:06+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/lottiefiles/jobs/senior-platform-engineer-9767879058?utm_source=api)"
@@ -30561,7 +30561,7 @@
       "posted_at": "2026-12-16T19:32:56+00:00",
       "discovered_at": "2026-12-21T17:10:06+00:00",
       "updated_at": "2026-12-21T17:10:06+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:06+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/highlevel/jobs/staff-engineer-ai-platform?utm_source=api)"
@@ -30655,7 +30655,7 @@
       "posted_at": "2026-12-14T19:31:13+00:00",
       "discovered_at": "2026-12-21T17:10:06+00:00",
       "updated_at": "2026-12-21T17:10:06+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:06+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/global-channel-management-inc/jobs/cloud-platform-engineer?utm_source=api)"
@@ -30754,7 +30754,7 @@
       "posted_at": "2026-12-02T13:03:27+00:00",
       "discovered_at": "2026-12-21T17:10:06+00:00",
       "updated_at": "2026-12-21T17:10:06+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:06+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/infotree-global-solutions/jobs/data-platform-engineer?utm_source=api)"
@@ -30846,7 +30846,7 @@
       "posted_at": "2026-10-26T20:48:32+00:00",
       "discovered_at": "2026-12-21T17:10:06+00:00",
       "updated_at": "2026-12-21T17:10:06+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:06+00:00",
       "classification": "EXPIRED_OR_CLOSED",
       "classification_reasons": [
         "posting is 55 days old (limit 45)"
@@ -30931,7 +30931,7 @@
       "posted_at": "2026-12-17T19:32:50+00:00",
       "discovered_at": "2026-12-21T17:10:06+00:00",
       "updated_at": "2026-12-21T17:10:06+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:06+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/my-recruiter-inc/jobs/platform-engineer-remote-initially?utm_source=api)"
@@ -31022,7 +31022,7 @@
       "posted_at": "2026-12-15T20:57:35+00:00",
       "discovered_at": "2026-12-21T17:10:06+00:00",
       "updated_at": "2026-12-21T17:10:06+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:06+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/lemon-io/jobs/infrastructure-security-engineer?utm_source=api)"
@@ -31128,7 +31128,7 @@
       "posted_at": "2026-12-09T16:53:42+00:00",
       "discovered_at": "2026-12-21T17:10:06+00:00",
       "updated_at": "2026-12-21T17:10:06+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:06+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/rapinno-tech/jobs/gcp-cloud-engineer?utm_source=api)"
@@ -31228,7 +31228,7 @@
       "posted_at": "2026-10-25T10:47:01+00:00",
       "discovered_at": "2026-12-21T17:10:06+00:00",
       "updated_at": "2026-12-21T17:10:06+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:06+00:00",
       "classification": "EXPIRED_OR_CLOSED",
       "classification_reasons": [
         "posting is 57 days old (limit 45)"
@@ -31308,7 +31308,7 @@
       "posted_at": "2026-11-19T17:08:50+00:00",
       "discovered_at": "2026-12-21T17:10:06+00:00",
       "updated_at": "2026-12-21T17:10:06+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:06+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/appgate-cybersecurity-inc/jobs/cloud-systems-engineer?utm_source=api)"
@@ -31398,7 +31398,7 @@
       "posted_at": "2026-12-16T19:32:12+00:00",
       "discovered_at": "2026-12-21T17:10:06+00:00",
       "updated_at": "2026-12-21T17:10:06+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:06+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/cloud-counselage-pvt-ltd/jobs/sr-cloud-computing-engineer?utm_source=api)"
@@ -31490,7 +31490,7 @@
       "posted_at": "2026-12-18T21:20:28+00:00",
       "discovered_at": "2026-12-21T17:10:06+00:00",
       "updated_at": "2026-12-21T17:10:06+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:06+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/canonical/jobs/engineering-manager-public-cloud-python-golang?utm_source=api)"
@@ -31585,7 +31585,7 @@
       "posted_at": "2026-11-19T16:53:26+00:00",
       "discovered_at": "2026-12-21T17:10:06+00:00",
       "updated_at": "2026-12-21T17:10:06+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:06+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/caci-international-inc/jobs/senior-cloud-engineer-2443448184?utm_source=api)"
@@ -31680,7 +31680,7 @@
       "posted_at": "2026-12-16T19:32:38+00:00",
       "discovered_at": "2026-12-21T17:10:06+00:00",
       "updated_at": "2026-12-21T17:10:06+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:07+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/cloud-counselage-pvt-ltd/jobs/jr-cloud-computing-engineer?utm_source=api)"
@@ -31771,7 +31771,7 @@
       "posted_at": "2026-11-19T18:06:14+00:00",
       "discovered_at": "2026-12-21T17:10:06+00:00",
       "updated_at": "2026-12-21T17:10:06+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:07+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/canonical/jobs/cloud-field-engineer?utm_source=api)"
@@ -31872,7 +31872,7 @@
       "posted_at": "2026-12-06T08:31:40+00:00",
       "discovered_at": "2026-12-21T17:10:06+00:00",
       "updated_at": "2026-12-21T17:10:06+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:07+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/quantum-sky/jobs/google-cloud-security-engineer?utm_source=api)"
@@ -31972,7 +31972,7 @@
       "posted_at": "2026-11-30T17:12:43+00:00",
       "discovered_at": "2026-12-21T17:10:06+00:00",
       "updated_at": "2026-12-21T17:10:06+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:07+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/finn-com/jobs/engineering-manager-cloud-security-m-f-x?utm_source=api)"
@@ -32074,7 +32074,7 @@
       "posted_at": "2026-12-04T05:19:15+00:00",
       "discovered_at": "2026-12-21T17:10:06+00:00",
       "updated_at": "2026-12-21T17:10:06+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:07+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/dacodes/jobs/cloud-engineer-gcp-terraform-mexico-only?utm_source=api)"
@@ -32176,7 +32176,7 @@
       "posted_at": "2026-12-10T04:30:49+00:00",
       "discovered_at": "2026-12-21T17:10:06+00:00",
       "updated_at": "2026-12-21T17:10:06+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:07+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/sapiens/jobs/senior-presales-engineer-cloud?utm_source=api)"
@@ -32258,7 +32258,7 @@
       "posted_at": "2026-12-11T09:11:21+00:00",
       "discovered_at": "2026-12-21T17:10:06+00:00",
       "updated_at": "2026-12-21T17:10:06+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:07+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/nbcuniversal/jobs/finops-engineer-public-cloud?utm_source=api)"
@@ -32345,7 +32345,7 @@
       "posted_at": "2026-11-22T16:59:16+00:00",
       "discovered_at": "2026-12-21T17:10:06+00:00",
       "updated_at": "2026-12-21T17:10:06+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:07+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/shaping-cloud/jobs/cloud-engineer-9804653845?utm_source=api)"
@@ -32446,7 +32446,7 @@
       "posted_at": "2026-11-19T17:01:45+00:00",
       "discovered_at": "2026-12-21T17:10:06+00:00",
       "updated_at": "2026-12-21T17:10:06+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:07+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/computer-world-services-corp/jobs/cloud-system-engineering-lead-senior?utm_source=api)"
@@ -32560,7 +32560,7 @@
       "posted_at": "2026-12-09T16:57:48+00:00",
       "discovered_at": "2026-12-21T17:10:06+00:00",
       "updated_at": "2026-12-21T17:10:06+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:07+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/caci-international-inc/jobs/cloud-devsecops-engineer-soceur?utm_source=api)"
@@ -32660,7 +32660,7 @@
       "posted_at": "2026-11-29T17:06:16+00:00",
       "discovered_at": "2026-12-21T17:10:06+00:00",
       "updated_at": "2026-12-21T17:10:06+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:07+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/freelancer-google-cloud-dataflow-data-platform-engineer?utm_source=api)"
@@ -32755,7 +32755,7 @@
       "posted_at": "2026-11-19T16:38:41+00:00",
       "discovered_at": "2026-12-21T17:10:06+00:00",
       "updated_at": "2026-12-21T17:10:06+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:07+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/zact/jobs/cloud-devops-sre-engineer?utm_source=api)"
@@ -32845,7 +32845,7 @@
       "posted_at": "2026-12-04T19:26:14+00:00",
       "discovered_at": "2026-12-21T17:10:06+00:00",
       "updated_at": "2026-12-21T17:10:06+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:07+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/irium-portugal/jobs/cloud-engineer-eu-remote?utm_source=api)"
@@ -32925,7 +32925,7 @@
       "posted_at": "2026-10-23T08:31:09+00:00",
       "discovered_at": "2026-12-21T17:10:06+00:00",
       "updated_at": "2026-12-21T17:10:06+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:07+00:00",
       "classification": "EXPIRED_OR_CLOSED",
       "classification_reasons": [
         "posting is 59 days old (limit 45)"
@@ -33008,7 +33008,7 @@
       "posted_at": "2026-12-16T13:40:45+00:00",
       "discovered_at": "2026-12-21T17:10:06+00:00",
       "updated_at": "2026-12-21T17:10:06+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:07+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/pcg/jobs/cloud-engineer-w-m-d?utm_source=api)"
@@ -33101,7 +33101,7 @@
       "posted_at": "2026-11-19T16:53:10+00:00",
       "discovered_at": "2026-12-21T17:10:06+00:00",
       "updated_at": "2026-12-21T17:10:06+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:07+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/lighthousehq/jobs/senior-cloud-infrastructure-engineer?utm_source=api)"
@@ -33204,7 +33204,7 @@
       "posted_at": "2026-11-25T23:09:27+00:00",
       "discovered_at": "2026-12-21T17:10:06+00:00",
       "updated_at": "2026-12-21T17:10:06+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:07+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/miratech/jobs/cloud-devops-site-reliability-engineer-aws-gcp?utm_source=api)"
@@ -33300,7 +33300,7 @@
       "posted_at": "2026-11-27T17:38:26+00:00",
       "discovered_at": "2026-12-21T17:10:06+00:00",
       "updated_at": "2026-12-21T17:10:07+00:00",
-      "last_seen_at": "2026-12-21T17:11:20+00:00",
+      "last_seen_at": "2026-12-21T18:20:08+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/pavago/jobs/cloud-network-cybersecurity-engineer?utm_source=api)"
@@ -33407,7 +33407,7 @@
       "posted_at": "2026-12-17T15:47:17+00:00",
       "discovered_at": "2026-12-21T17:10:06+00:00",
       "updated_at": "2026-12-21T17:10:07+00:00",
-      "last_seen_at": "2026-12-21T17:11:20+00:00",
+      "last_seen_at": "2026-12-21T18:20:08+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/software-mind/jobs/mso-cloud-engineer-gcp-and-azure-managed-services?utm_source=api)"
@@ -33512,7 +33512,7 @@
       "posted_at": "2026-12-04T01:35:26+00:00",
       "discovered_at": "2026-12-21T17:10:06+00:00",
       "updated_at": "2026-12-21T17:10:06+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:07+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/irium-portugal/jobs/cloud-ai-engineer-eu-remote?utm_source=api)"
@@ -33598,7 +33598,7 @@
       "posted_at": "2026-11-29T23:05:35+00:00",
       "discovered_at": "2026-12-21T17:10:06+00:00",
       "updated_at": "2026-12-21T17:10:06+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:07+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/aquila-software-group/jobs/azure-cloud-infrastructure-engineer-us?utm_source=api)"
@@ -33683,7 +33683,7 @@
       "posted_at": "2026-12-05T08:07:59+00:00",
       "discovered_at": "2026-12-21T17:10:06+00:00",
       "updated_at": "2026-12-21T17:10:06+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:07+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/shift-paradigm/jobs/strategic-data-analytics-engineer-cloud-data-agentic-infrastructure?utm_source=api)"
@@ -33780,7 +33780,7 @@
       "posted_at": "2026-11-19T17:01:45+00:00",
       "discovered_at": "2026-12-21T17:10:07+00:00",
       "updated_at": "2026-12-21T17:10:07+00:00",
-      "last_seen_at": "2026-12-21T17:11:19+00:00",
+      "last_seen_at": "2026-12-21T18:20:07+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/computer-world-services-corp/jobs/cloud-system-engineer-journeyman?utm_source=api)"
@@ -33886,7 +33886,7 @@
       "posted_at": "2026-12-11T19:31:00+00:00",
       "discovered_at": "2026-12-21T17:10:07+00:00",
       "updated_at": "2026-12-21T17:10:07+00:00",
-      "last_seen_at": "2026-12-21T17:11:20+00:00",
+      "last_seen_at": "2026-12-21T18:20:07+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/motum/jobs/cloud-infrastructure-engineer?utm_source=api)"
@@ -33976,7 +33976,7 @@
       "posted_at": "2026-12-12T17:28:05+00:00",
       "discovered_at": "2026-12-21T17:10:07+00:00",
       "updated_at": "2026-12-21T17:10:07+00:00",
-      "last_seen_at": "2026-12-21T17:11:20+00:00",
+      "last_seen_at": "2026-12-21T18:20:07+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/keyrus-tn/jobs/data-engineer-google-cloud-platform-gcp?utm_source=api)"
@@ -34062,7 +34062,7 @@
       "posted_at": "2026-12-06T17:41:53+00:00",
       "discovered_at": "2026-12-21T17:10:07+00:00",
       "updated_at": "2026-12-21T17:10:07+00:00",
-      "last_seen_at": "2026-12-21T17:11:20+00:00",
+      "last_seen_at": "2026-12-21T18:20:07+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/sitehost/jobs/software-engineer-cloud-ai?utm_source=api)"
@@ -34144,7 +34144,7 @@
       "posted_at": "2026-12-06T17:15:57+00:00",
       "discovered_at": "2026-12-21T17:10:07+00:00",
       "updated_at": "2026-12-21T17:10:07+00:00",
-      "last_seen_at": "2026-12-21T17:11:20+00:00",
+      "last_seen_at": "2026-12-21T18:20:08+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/shaped/jobs/senior-software-engineer-cloud?utm_source=api)"
@@ -34232,7 +34232,7 @@
       "posted_at": "2026-11-26T18:46:23+00:00",
       "discovered_at": "2026-12-21T17:10:07+00:00",
       "updated_at": "2026-12-21T17:10:07+00:00",
-      "last_seen_at": "2026-12-21T17:11:20+00:00",
+      "last_seen_at": "2026-12-21T18:20:08+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/juice-exchange-llc/jobs/senior-cloud-security-engineer?utm_source=api)"
@@ -34330,7 +34330,7 @@
       "posted_at": "2026-11-26T05:40:50+00:00",
       "discovered_at": "2026-12-21T17:10:07+00:00",
       "updated_at": "2026-12-21T17:10:07+00:00",
-      "last_seen_at": "2026-12-21T17:11:20+00:00",
+      "last_seen_at": "2026-12-21T18:20:08+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/smartclip-europe-gmbh/jobs/devops-engineer-w-m-d-cloud-platform-engineering?utm_source=api)"
@@ -34429,7 +34429,7 @@
       "posted_at": "2026-12-10T00:35:20+00:00",
       "discovered_at": "2026-12-21T17:10:07+00:00",
       "updated_at": "2026-12-21T17:10:07+00:00",
-      "last_seen_at": "2026-12-21T17:11:20+00:00",
+      "last_seen_at": "2026-12-21T18:20:08+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/dl-remote/jobs/cloud-platform-engineer-7026339969?utm_source=api)"
@@ -34522,7 +34522,7 @@
       "posted_at": "2026-11-29T13:46:23+00:00",
       "discovered_at": "2026-12-21T17:10:07+00:00",
       "updated_at": "2026-12-21T17:10:07+00:00",
-      "last_seen_at": "2026-12-21T17:11:20+00:00",
+      "last_seen_at": "2026-12-21T18:20:08+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/adesso-belgium/jobs/freelance-senior-cloud-devops-engineer?utm_source=api)"
@@ -34616,7 +34616,7 @@
       "posted_at": "2026-12-06T12:40:23+00:00",
       "discovered_at": "2026-12-21T17:10:07+00:00",
       "updated_at": "2026-12-21T17:10:07+00:00",
-      "last_seen_at": "2026-12-21T17:11:20+00:00",
+      "last_seen_at": "2026-12-21T18:20:08+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/american-association-of-insurance-services/jobs/director-cloud-engineering-devsecops?utm_source=api)"
@@ -34715,7 +34715,7 @@
       "posted_at": "2026-12-09T16:53:43+00:00",
       "discovered_at": "2026-12-21T17:10:07+00:00",
       "updated_at": "2026-12-21T17:10:07+00:00",
-      "last_seen_at": "2026-12-21T17:11:20+00:00",
+      "last_seen_at": "2026-12-21T18:20:08+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/rapinno-tech/jobs/cloud-infrastructure-engineer?utm_source=api)"
@@ -34835,7 +34835,7 @@
       "posted_at": "2026-12-15T20:22:46+00:00",
       "discovered_at": "2026-12-21T17:10:07+00:00",
       "updated_at": "2026-12-21T17:10:07+00:00",
-      "last_seen_at": "2026-12-21T17:11:20+00:00",
+      "last_seen_at": "2026-12-21T18:20:08+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/empyrean-benefit-solutions/jobs/staff-hybrid-cloud-engineer-6654144119?utm_source=api)"
@@ -34951,7 +34951,7 @@
       "posted_at": "2026-11-19T13:05:14+00:00",
       "discovered_at": "2026-12-21T17:10:07+00:00",
       "updated_at": "2026-12-21T17:10:07+00:00",
-      "last_seen_at": "2026-12-21T17:11:20+00:00",
+      "last_seen_at": "2026-12-21T18:20:08+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/optimal-growth-technologies/jobs/senior-cloud-infrastructure-engineer?utm_source=api)"
@@ -35045,7 +35045,7 @@
       "posted_at": "2026-11-19T17:04:16+00:00",
       "discovered_at": "2026-12-21T17:10:07+00:00",
       "updated_at": "2026-12-21T17:10:07+00:00",
-      "last_seen_at": "2026-12-21T17:11:20+00:00",
+      "last_seen_at": "2026-12-21T18:20:08+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/dataxstream/jobs/senior-data-engineer-sap-hana-cloud-graph-3292906364?utm_source=api)"
@@ -35136,7 +35136,7 @@
       "posted_at": "2026-12-01T16:54:41+00:00",
       "discovered_at": "2026-12-21T17:10:07+00:00",
       "updated_at": "2026-12-21T17:10:07+00:00",
-      "last_seen_at": "2026-12-21T17:11:20+00:00",
+      "last_seen_at": "2026-12-21T18:20:08+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/egen-ai/jobs/lead-cloud-engineer-google-cloud?utm_source=api)"
@@ -35247,7 +35247,7 @@
       "posted_at": "2026-12-12T05:53:33+00:00",
       "discovered_at": "2026-12-21T17:10:07+00:00",
       "updated_at": "2026-12-21T17:10:07+00:00",
-      "last_seen_at": "2026-12-21T17:11:20+00:00",
+      "last_seen_at": "2026-12-21T18:20:08+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/pearson/jobs/cloud-engineer-iii-7517158207?utm_source=api)"
@@ -35352,7 +35352,7 @@
       "posted_at": "2026-11-21T18:08:14+00:00",
       "discovered_at": "2026-12-21T17:10:07+00:00",
       "updated_at": "2026-12-21T17:10:07+00:00",
-      "last_seen_at": "2026-12-21T17:11:20+00:00",
+      "last_seen_at": "2026-12-21T18:20:08+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/ahead/jobs/senior-technical-consultant-cloud-platform-engineering?utm_source=api)"
@@ -35458,7 +35458,7 @@
       "posted_at": "2026-12-02T05:21:21+00:00",
       "discovered_at": "2026-12-21T17:10:07+00:00",
       "updated_at": "2026-12-21T17:10:07+00:00",
-      "last_seen_at": "2026-12-21T17:11:20+00:00",
+      "last_seen_at": "2026-12-21T18:20:08+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/opsbrasil-servicos-cloud-ltda/jobs/aws-cloud-engineer-107?utm_source=api)"
@@ -35576,7 +35576,7 @@
       "posted_at": "2026-12-13T12:06:35+00:00",
       "discovered_at": "2026-12-21T17:10:07+00:00",
       "updated_at": "2026-12-21T17:10:07+00:00",
-      "last_seen_at": "2026-12-21T17:11:20+00:00",
+      "last_seen_at": "2026-12-21T18:20:08+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/canonical/jobs/senior-site-reliability-engineer-public-cloud?utm_source=api)"
@@ -35679,7 +35679,7 @@
       "posted_at": "2026-11-29T16:38:43+00:00",
       "discovered_at": "2026-12-21T17:10:07+00:00",
       "updated_at": "2026-12-21T17:10:07+00:00",
-      "last_seen_at": "2026-12-21T17:11:20+00:00",
+      "last_seen_at": "2026-12-21T18:20:08+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/tier-one-technologies/jobs/grc-cloud-engineer?utm_source=api)"
@@ -35779,7 +35779,7 @@
       "posted_at": "2026-12-17T04:55:50+00:00",
       "discovered_at": "2026-12-21T17:10:07+00:00",
       "updated_at": "2026-12-21T17:10:07+00:00",
-      "last_seen_at": "2026-12-21T17:11:20+00:00",
+      "last_seen_at": "2026-12-21T18:20:08+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/nextech-systems/jobs/staff-cloud-platform-engineer-remote-us?utm_source=api)"
@@ -35886,7 +35886,7 @@
       "posted_at": "2026-12-03T00:52:36+00:00",
       "discovered_at": "2026-12-21T17:10:07+00:00",
       "updated_at": "2026-12-21T17:10:07+00:00",
-      "last_seen_at": "2026-12-21T17:11:20+00:00",
+      "last_seen_at": "2026-12-21T18:20:08+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/solutions-for-information-design/jobs/cloud-security-and-infrastructure-engineer?utm_source=api)"
@@ -35985,7 +35985,7 @@
       "posted_at": "2026-11-19T18:09:40+00:00",
       "discovered_at": "2026-12-21T17:10:07+00:00",
       "updated_at": "2026-12-21T17:10:07+00:00",
-      "last_seen_at": "2026-12-21T17:11:20+00:00",
+      "last_seen_at": "2026-12-21T18:20:08+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/bosch-group/jobs/ai-and-cloud-development-engineer-remote?utm_source=api)"
@@ -36071,7 +36071,7 @@
       "posted_at": "2026-12-09T22:14:38+00:00",
       "discovered_at": "2026-12-21T17:10:07+00:00",
       "updated_at": "2026-12-21T17:10:07+00:00",
-      "last_seen_at": "2026-12-21T17:11:20+00:00",
+      "last_seen_at": "2026-12-21T18:20:08+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/appgate-cybersecurity-inc/jobs/cloud-devops-engineer?utm_source=api)"
@@ -36170,7 +36170,7 @@
       "posted_at": "2026-12-02T15:06:21+00:00",
       "discovered_at": "2026-12-21T17:10:07+00:00",
       "updated_at": "2026-12-21T17:10:07+00:00",
-      "last_seen_at": "2026-12-21T17:11:20+00:00",
+      "last_seen_at": "2026-12-21T18:20:08+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/harris/jobs/senior-application-services-engineer-cloud-saas-transformation-f-m-d?utm_source=api)"
@@ -36733,6 +36733,272 @@
       ],
       "notification": {},
       "evidence_type": "search_snippet"
+    },
+    "2a34177c069a88eb": {
+      "id": "2a34177c069a88eb",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "Manager",
+      "company": "Ltd",
+      "location": "Not specified",
+      "work_mode": "unknown",
+      "experience_text": "5–10 years",
+      "exp_min": 5.0,
+      "exp_max": 10.0,
+      "skills": [],
+      "certifications": [],
+      "description": "Hiring Now Dawood Engineering (Pvt.) Ltd. is hiring a Manager QC (Sheet Metal) with 5–10 years of relevant automotive sheet metal quality experience. Interested candidates may share their updated CV at hr@dawood-engg.com, mentioning \"Manager QC\" in\nLogin to LinkedIn to keep in touch with people you know, share ideas, and build your career.",
+      "original_url": "https://www.linkedin.com/posts/alina-syed-chrp-0a0485183_hiring-managerqc-qualitycontrol-activity-7536386678719057920-1Nbn",
+      "linkedin_url": "https://www.linkedin.com/posts/alina-syed-chrp-0a0485183_hiring-managerqc-qualitycontrol-activity-7536386678719057920-1Nbn",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7536386678719057920",
+      "posted_at": "2026-12-09T16:29:48+00:00",
+      "discovered_at": "2026-12-21T18:19:56+00:00",
+      "updated_at": "2026-12-21T18:19:56+00:00",
+      "last_seen_at": "2026-12-21T18:19:56+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "classification_reasons": [
+        "explicit instruction 'share their updated CV' next to hr@dawood-engg.com",
+        "verified from search-engine indexed text of the public post"
+      ],
+      "recruiter_email": "hr@dawood-engg.com",
+      "all_emails": [
+        "hr@dawood-engg.com"
+      ],
+      "application_instructions": "Interested candidates may share their updated CV at hr@dawood-engg.com, mentioning \"Manager QC\" in",
+      "evidence": {
+        "excerpt": "Interested candidates may share their updated CV at hr@dawood-engg.com, mentioning \"Manager QC\" in",
+        "source_url": "https://www.linkedin.com/posts/alina-syed-chrp-0a0485183_hiring-managerqc-qualitycontrol-activity-7536386678719057920-1Nbn",
+        "evidence_type": "search_snippet",
+        "matched_phrase": "share their updated CV",
+        "email": "hr@dawood-engg.com",
+        "obfuscated": false
+      },
+      "match": {
+        "score": 28,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "needs 5+ yrs (candidate 3.4); location not stated",
+        "gaps": "needs 5+ yrs (candidate 3.4); manager level is above candidate's mid level",
+        "breakdown": {
+          "title": 0.375,
+          "skills": 0.0,
+          "cloud": 0.5,
+          "experience": 0.52,
+          "seniority": 0.0,
+          "location": 0.5,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "Platform Engineer",
+        "filter_reasons": [
+          "match score 28 < 60"
+        ]
+      },
+      "fingerprints": {
+        "url": "e8e387fa9a0a76b0390e5d87fd583826d3bedd32",
+        "posting_id": "2a34177c069a88eb09ce10cec7e28310fe128e7b",
+        "company_title_email": "28f173791184df41e01d432576c4ca00981baedb",
+        "description": "58d10becd919668540548b40b0d0b7facf34dcda"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/alina-syed-chrp-0a0485183_hiring-managerqc-qualitycontrol-activity-7536386678719057920-1Nbn"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet"
+    },
+    "b633d5e3f063d019": {
+      "id": "b633d5e3f063d019",
+      "source": "arbeitnow",
+      "source_type": "public_board",
+      "title": "Systems Engineer (m/w/d)",
+      "company": "px dynamics GmbH",
+      "location": "Berlin",
+      "work_mode": "onsite",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [
+        "Observability",
+        "Grafana",
+        "Prometheus",
+        "Loki",
+        "Python",
+        "Linux"
+      ],
+      "certifications": [],
+      "description": "Systems Engineer (m/w/d)\nAbout px dynamics\n\npx dynamics is a small quantitative trading firm in Berlin and Cologne. We are four people. We trade European short-term power markets systematically, on our own account, and we sell trading signals to a few trading desks. We build and run everything ourselves: the data, the models, the execution and the servers. We are looking for one more person in Berlin to build and run these systems with us.\n\nThe Problem\n\nOur trading depends on systems that are fast, that we can afford and that we control completely. Digital sovereignty matters to us, which is why we do not build on a cloud provider. We rent bare-metal servers and do ourselves what a cloud provider would otherwise do for us: provisioning, networking, databases, storage, backups, monitoring and deployment, with software we wrote and open source tools we adapted. Every machine is described in code with NixOS, in one repository, and nearly everything we run on them is open source. Together this is the platform that all our trading runs on, and we think it is a fantastic machine.\n\nA few years ago, building and running something like this would have taken several teams. We have done it with one person so far, with very good tooling and AI coding assistants. We would like you to be the second.\n\nThe job\n\nYou would own this platform together with the colleague who built it. The people who use it sit at the next desk, so you build for your colleagues and with them, and you usually hear instantly whether something you made has helped. We choose technology on its merits, and you would have a real say in those choices. If you already run NixOS or work on open source in your own time and would like that to be your day job, you will probably feel at home here.\n\nWhat you would work on\n\nSoftware for the team and for our customers. Recent examples are our own project tracker, a live trading screen or our customer portal. For this kind of work you need to understand the domain and the business properly before you can build the right thing.\n\nThe data platform: collecting e.g. market and weather data, the databases and warehouses it lives in, and the tooling around it, such as monitoring, alerting and backups.\n\nThe infrastructure that everything runs on, including our trading systems: our own servers, deployment, and the services we host ourselves.\n\nThe work is varied, and in a single week you might bring a new data source into the platform, move a service to a new machine, and sit down with a colleague to work out what a tool for the trading desk has to do. You would also keep the whole system secure, up to date and running well, and live systems need looking after, so monitoring on weekends and holidays rotates through the team. Most pieces of work take a few days to a few weeks, and several usually run in parallel. People who like this range tend to enjoy working here, and people who would rather spend half a year on one piece of software probably would not.\n\nOur stack includes NixOS on our own servers, PostgreSQL with TimescaleDB, Prefect for the data pipelines, and Grafana, Prometheus and Loki for monitoring. Most of our code is Python, and we use Go, TypeScript and Rust where they are the better fit.\n\nHow we work\n\nThe team has backgrounds in machine learning, particle physics, information systems and economics, and together over two decades of experience in energy markets. Everyone works across research, trading systems, data and infrastructure. We think people do their best work when it is truly theirs.\n\nWe plan before we build, and we take requirements seriously. For anything larger than a small fix, we first write down what the system has to do, who it is for and what it must never do, and we go through that with the people who will use it before any code is written. Writing the code has become the quicker part, so most of our care goes into getting the requirements right.\n\nWe write most of our code with AI coding assistants, and this role only works that way, because one person could not cover this range otherwise. The repository, the documentation and the data are organised so that both people and models can work with them. You do not need years of experience with these tools, but you do need to want to work like this. What matters most to us is that you can judge how much care a change needs, because a change to a dashboard and a migration on the production database are different things.\n\nWho you are\n\nYou have built or run software that other people or other systems depended on, and you stayed with it afterwards. It can have been in a job, a working student position or an open source project with real users. Where it happened matters less to us than that people relied on it.\n\nPython is your main language, or one you are very comfortable in.\n\nYou know what a clean architecture looks like, and you keep a system tidy as it grows, whether you or an assistant wrote the code.\n\nYou are curious and you learn quickly. Nobody arrives knowing everything this job touches. Networking, provisioning machines and the energy market can all be learned here, with plenty of working examples and colleagues who help, and you are comfortable taking ownership of that learning.\n\nYou have drive and you work at pace. When something needs doing you get on with it and you finish it.\n\nIf you are unsure whether you meet all of this, apply anyway. We would rather see your application than not.\n\nNice to have\n\nYou are at home on Linux and have run servers yourself.\n\nPostgres beyond writing queries.\n\nNix, or another declarative way of managing machines.\n\nRust or Go.\n\nInterest in or experience with energy markets.\n\nWhat we offer\n\nAn office in Berlin, where we work together on site\n\n30 days vacation\n\nVSOP (virtual shares)\n\nCore hours roughly 9 to 5, and flexibility when life happens\n\nA small team where you own what you build and run\n\nPracticalities\n\nEnglish is our working language; German is helpful but not required. We welcome applications regardless of gender, background or where you studied, and we particularly welcome applications from women.\n\nFind Jobs in Germany on Arbeitnow",
+      "original_url": "https://www.arbeitnow.com/jobs/companies/px-dynamics-gmbh/systems-engineer-berlin-93251",
+      "linkedin_url": null,
+      "career_url": null,
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/px-dynamics-gmbh/systems-engineer-berlin-93251",
+      "posting_id": "arbeitnow:systems-engineer-berlin-93251",
+      "posted_at": "2026-12-21T16:01:25+00:00",
+      "discovered_at": "2026-12-21T18:19:56+00:00",
+      "updated_at": "2026-12-21T18:19:56+00:00",
+      "last_seen_at": "2026-12-21T18:19:56+00:00",
+      "classification": "EXTERNAL_ATS_ONLY",
+      "classification_reasons": [
+        "application through external system (https://www.arbeitnow.com/jobs/companies/px-dynamics-gmbh/systems-engineer-berlin-93251)"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 57,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [
+          "Observability",
+          "Grafana",
+          "Loki",
+          "Python",
+          "Linux"
+        ],
+        "missing_skills": [
+          "Prometheus"
+        ],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: Grafana, Loki, Python; experience requirement not stated; onsite outside India; relevant experience: data platform",
+        "gaps": "Missing: Prometheus",
+        "breakdown": {
+          "title": 0.54,
+          "skills": 0.695,
+          "cloud": 0.5,
+          "experience": 0.5,
+          "seniority": 0.8,
+          "location": 0.35,
+          "projects": 0.333,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "DevSecOps Engineer",
+        "filter_reasons": [
+          "classification EXTERNAL_ATS_ONLY",
+          "no verified recruiter email",
+          "no saved evidence sentence",
+          "match score 57 < 60"
+        ]
+      },
+      "fingerprints": {
+        "url": "c7541af2468e0d2f1921027acc3b826039c14681",
+        "posting_id": "b633d5e3f063d0196100bb1298b749978538bca6",
+        "company_title": "eca891f1d32d69a85e7740cdfa6d17d3eb884149",
+        "description": "8b171251a28e79d1afdcf4208415a0838be86d55"
+      },
+      "sources_seen": [
+        "arbeitnow"
+      ],
+      "urls_seen": [
+        "https://www.arbeitnow.com/jobs/companies/px-dynamics-gmbh/systems-engineer-berlin-93251"
+      ],
+      "notification": {},
+      "evidence_type": "api_description"
+    },
+    "ca73bb64dfd176c6": {
+      "id": "ca73bb64dfd176c6",
+      "source": "himalayas",
+      "source_type": "public_board",
+      "title": "Site Reliability Engineer (SRE)",
+      "company": "AetherCore",
+      "location": "Malaysia",
+      "work_mode": "remote",
+      "experience_text": "Minimum 3 years",
+      "exp_min": 3.0,
+      "exp_max": null,
+      "skills": [
+        "SRE",
+        "Observability",
+        "Python",
+        "Java",
+        "Linux",
+        "Docker",
+        "Kubernetes",
+        "Prometheus",
+        "Grafana"
+      ],
+      "certifications": [],
+      "description": "Site Reliability Engineer (SRE)\nOverview\n\nWe are seeking an experienced Site Reliability Engineer (SRE) to join a dynamic technology team supporting large-scale infrastructure and AML systems. This role combines software engineering, systems engineering, automation, and operational excellence to ensure high availability, scalability, and reliability across critical platforms.\n\nThe ideal candidate is passionate about infrastructure automation, system performance, cloud-native technologies, and operational reliability in fast-paced environments.\n\nKey Responsibilities\n\nDesign, build, and maintain highly available, scalable, and fault-tolerant systems\n\nCollaborate closely with software engineering teams to improve system reliability and performance\n\nDevelop and maintain automation tools and operational procedures to improve efficiency and reduce manual intervention\n\nMonitor infrastructure and application performance to proactively identify and resolve issues\n\nImplement and maintain monitoring, alerting, and observability solutions including SLIs, SLOs, and SLAs\n\nParticipate in 24/7 on-call rotations, incident management, root-cause analysis, and blameless post-mortems\n\nEnsure infrastructure security, compliance, and operational best practices\n\nSupport large-scale web traffic and machine learning data processing environments\n\nRequirements\n\nTechnical Skills\n\nProficiency in at least one programming language such as Python, Go, Java, or C++\n\nStrong scripting and automation skills\n\nGood understanding of Linux operating systems and network architecture\n\nExperience with Docker and Kubernetes\n\nHands-on experience with monitoring tools such as Prometheus and Grafana\n\nKnowledge of relational databases and database modeling\n\nPreferred Skills\n\nExposure to machine learning frameworks such as TensorFlow, PyTorch, MXNet, or PaddlePaddle\n\nStrong analytical and problem-solving abilities\n\nExcellent communication and collaboration skills\n\nAbility to work effectively in a fast-paced and cross-functional environment\n\nQualifications\n\nBachelor's or Master's Degree in Computer Science, Information Technology, Computer Engineering, or related field\n\nMinimum 3 years of experience in Site Reliability Engineering, Systems Engineering, or Software Engineering\n\nWhy Join Us\n\nOpportunity to work on large-scale distributed systems and modern infrastructure technologies\n\nExposure to cloud-native environments and advanced automation practices\n\nCollaborative and technology-driven working environment\n\nCareer growth and continuous learning opportunities\n\nCompetitive salary and benefits package\n\nOriginally posted on Himalayas",
+      "original_url": "https://himalayas.app/companies/aethercore/jobs/site-reliability-engineer-sre",
+      "linkedin_url": null,
+      "career_url": null,
+      "apply_url": "https://himalayas.app/companies/aethercore/jobs/site-reliability-engineer-sre?utm_source=api",
+      "posting_id": "himalayas:https://himalayas.app/companies/aethercore/jobs/site-reliability-engineer-sre",
+      "posted_at": "2026-11-29T05:46:21+00:00",
+      "discovered_at": "2026-12-21T18:20:04+00:00",
+      "updated_at": "2026-12-21T18:20:04+00:00",
+      "last_seen_at": "2026-12-21T18:20:04+00:00",
+      "classification": "EXTERNAL_ATS_ONLY",
+      "classification_reasons": [
+        "application through external system (https://himalayas.app/companies/aethercore/jobs/site-reliability-engineer-sre?utm_source=api)"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 78,
+        "category": "Good Match",
+        "primary": false,
+        "matched_skills": [
+          "Observability",
+          "Python",
+          "Linux",
+          "Docker",
+          "Kubernetes",
+          "Grafana"
+        ],
+        "missing_skills": [
+          "Java",
+          "Prometheus"
+        ],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: Python, Kubernetes, Grafana; title close to 'Site Reliability Engineer'; 3.4 yrs fits 3+ yrs; remote; relevant experience: incident, root-cause",
+        "gaps": "Missing: Java, Prometheus",
+        "breakdown": {
+          "title": 1.0,
+          "skills": 0.625,
+          "cloud": 0.5,
+          "experience": 1.0,
+          "seniority": 0.8,
+          "location": 1.0,
+          "projects": 0.667,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "Site Reliability Engineer",
+        "filter_reasons": [
+          "classification EXTERNAL_ATS_ONLY",
+          "no verified recruiter email",
+          "no saved evidence sentence"
+        ]
+      },
+      "fingerprints": {
+        "url": "e0fe82f6d06dae42dd3eca143548525a90e5bd48",
+        "posting_id": "ca73bb64dfd176c66295751a7abf9cafdaff9e77",
+        "company_title": "edaf495968b5e6f3707b2a3c40a72009ea3853ca",
+        "description": "614883e900ef1c6080c199045d084fff9d47a317"
+      },
+      "sources_seen": [
+        "himalayas"
+      ],
+      "urls_seen": [
+        "https://himalayas.app/companies/aethercore/jobs/site-reliability-engineer-sre"
+      ],
+      "notification": {},
+      "evidence_type": "api_description"
     }
   }
 }
