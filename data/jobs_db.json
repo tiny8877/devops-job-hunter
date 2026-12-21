@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T17:13:27+00:00",
+  "updated_at": "2026-12-21T17:15:04+00:00",
   "jobs": {
     "2981bb0c7ac8d692": {
       "id": "2981bb0c7ac8d692",
@@ -36239,6 +36239,500 @@
       ],
       "notification": {},
       "evidence_type": "api_description"
+    },
+    "355b4ab19a109fba": {
+      "id": "355b4ab19a109fba",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "Cloud Engineer",
+      "company": "Unknown company",
+      "location": "Canada, USA",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [
+        "AWS",
+        "Azure",
+        "GCP",
+        "Infrastructure as Code",
+        "CI/CD"
+      ],
+      "certifications": [
+        "AWS Solutions Architect"
+      ],
+      "description": "Sequoia on LinkedIn: #hiring #hiringnow #cloudengineering #cloudengineer #cloudengineers…\nSend resumes to jobs@sequoiainc.com #hiring #hiringnow #cloudengineering #cloudengineer #cloudengineers #awsengineer #clearedjobs… … We are hiring Cloud Engineers! Send resumes to jobs@sequoiainc.com #hiring #hiringnow #cloudengineering #cloudengineer #cloudengineers #awsengineer #clearedjobs #clearedprofessionals #clearedcareers #clearedjobs #clearedcareer #marylandjobs #mdjobs #clouddeveloper #clouddevelopment ... Founder & President @ Nigel Corneal BDM Service Network Inc. | Helping Job Seekers & Employers to Get Hired & Hire in Canada and USA 2mo … Kindly comment interested and send your resume only based on relevance with job id for referrals, JD job links are attached for example. Apologies in case I miss out, or delay. #aws #azure #gcp #devops ... Hiring cloud engineers is just like any other tech hiring process. … Example: “Led migration of legacy systems to AWS, resulting in a 30% reduction in operational costs and improved scalability.” Quantify your impact using metrics (e.g., percentage reductions in downtime, increased deployment frequency). 3. Skills and Endorsements A comprehensive skills section is crucial: Include key cloud engineering skills such as cloud architecture, DevOps, automation, and proficiency with cloud service providers (AWS, Azure, Google Cloud). … Example: “Skills: AWS Certified Solutions Architect, Infrastructure as Code (IaC), CI/CD Pipelines” Seek endorsements from colleagues and peers to validate your expertise. 4. Recommendations and Accomplishments Request recommendations from colleagues or managers who can vouch for your skills and work ethic. Showcase any relevant certifications (e.g., AWS Certified Solutions Architect, Google Cloud Professional Cloud Engineer).",
+      "original_url": "https://www.linkedin.com/posts/sequoia-holdings-inc_hiring-hiringnow-cloudengineering-activity-7141543290121682944-Jt8b",
+      "linkedin_url": "https://www.linkedin.com/posts/sequoia-holdings-inc_hiring-hiringnow-cloudengineering-activity-7141543290121682944-Jt8b",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7141543290121682944",
+      "posted_at": "2023-12-15T21:43:23+00:00",
+      "discovered_at": "2026-12-21T17:15:04+00:00",
+      "updated_at": "2026-12-21T17:15:04+00:00",
+      "last_seen_at": "2026-12-21T17:15:04+00:00",
+      "classification": "EXPIRED_OR_CLOSED",
+      "classification_reasons": [
+        "posting is 1101 days old (limit 45)"
+      ],
+      "recruiter_email": null,
+      "all_emails": [
+        "jobs@sequoiainc.com"
+      ],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 67,
+        "category": "Moderate Match",
+        "primary": false,
+        "matched_skills": [
+          "AWS",
+          "Azure",
+          "GCP",
+          "Infrastructure as Code",
+          "CI/CD"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [
+          "AWS Solutions Architect"
+        ],
+        "explanation": "Skills: AWS, Azure, GCP; title close to 'Cloud Engineer'; experience requirement not stated; unknown outside India",
+        "gaps": "Certs asked: AWS Solutions Architect",
+        "breakdown": {
+          "title": 1.0,
+          "skills": 0.65,
+          "cloud": 1.0,
+          "experience": 0.5,
+          "seniority": 0.8,
+          "location": 0.35,
+          "projects": 0.0,
+          "certifications": 0.3
+        },
+        "caps_applied": [],
+        "closest_target_role": "Cloud Engineer",
+        "filter_reasons": [
+          "classification EXPIRED_OR_CLOSED",
+          "no verified recruiter email",
+          "no saved evidence sentence"
+        ]
+      },
+      "fingerprints": {
+        "url": "a4bf729df440b65b559bb8bca86465762ec4af5a",
+        "posting_id": "355b4ab19a109fba8787ae28b721a83c6b54597e",
+        "description": "c8a650b58034c9a384eacb38c217ec7b9c543eb0"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/sequoia-holdings-inc_hiring-hiringnow-cloudengineering-activity-7141543290121682944-Jt8b"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet"
+    },
+    "dd3c4d74f2fe77dd": {
+      "id": "dd3c4d74f2fe77dd",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "SRE",
+      "company": "UST India",
+      "location": "India, Bangalore, Trivandrum",
+      "work_mode": "unknown",
+      "experience_text": "8+ years",
+      "exp_min": 8.0,
+      "exp_max": null,
+      "skills": [
+        "SRE",
+        "Java",
+        "Microservices"
+      ],
+      "certifications": [],
+      "description": "Anu Shalet Philip on LinkedIn: UST India is Hiring ⭕ SRE-Vmware (8+ years) ⭕ SNOW Development, ITSM…\nInterested and eligible candidates send your resume to Anushalet. Phillip@ust.com 3 Like Comment To view or add a comment, sign in … (MongoDB / MySQL) • Prior experience in leading / mentoring a small sized team Notice Period: Immediate Experience: 6+ years Eligible candidates send your resume to Anushalet.Phillip@ust.com #hiringalert #pythondevelopers ... UST India is hiring in below positions. … • Help maintain code quality, organization, and automatization. Interested and eligible candidates send your resume to Anushalet.Phillip@ust.com ... Bournvita has reshaped its packaging and given their jars brand new avatars. But why? #BrutforBrands explains... #Bournvita #ForcedPacks #India … Skills Required: • ASP.NET, .NET Core developer with Angular ASP .Net Full stack (ASP .NET MVC, ASP.NET Web API, .NET Framework, C#. SQL Server, Angular JS, JavaScript) • Strong analytical and problem-solving skills are a must • Should be a self-learner and have quick learning abilities • Strong written and verbal communication skills are a must • Exposure to Agile methodologies and tools • Codes, tests, debugs and documents software according to Client systems standards, policies, and procedures. Notice Period: Immediate Joiners are welcome. Location: Bangalore Experience: 2 to 4 years Eligible and interested candidates send your resume to Anushalet.Phillip@ust.com #dotnetdeveloper #jobalert … UST is hiring Java Developers/ Lead Skills Required: Must have good experience with Java, Springboot and Microservices. Notice Period: Immediate Joiners are welcome. Location: Trivandrum/Kochi Experience: 3 to 10 years Eligible and interested candidates send your resume to Anushalet.Phillip@ust.com",
+      "original_url": "https://www.linkedin.com/posts/anushalet_ust-india-is-hiring-sre-vmware-8-years-activity-6968520141282189313-1W8M",
+      "linkedin_url": "https://www.linkedin.com/posts/anushalet_ust-india-is-hiring-sre-vmware-8-years-activity-6968520141282189313-1W8M",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:6968520141282189313",
+      "posted_at": "2022-08-25T10:51:10+00:00",
+      "discovered_at": "2026-12-21T17:15:04+00:00",
+      "updated_at": "2026-12-21T17:15:04+00:00",
+      "last_seen_at": "2026-12-21T17:15:04+00:00",
+      "classification": "EXPIRED_OR_CLOSED",
+      "classification_reasons": [
+        "posting is 1579 days old (limit 45)"
+      ],
+      "recruiter_email": null,
+      "all_emails": [
+        "phillip@ust.com",
+        "anushalet.phillip@ust.com"
+      ],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 44,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [],
+        "missing_skills": [
+          "Java"
+        ],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "title close to 'Site Reliability Engineer'; needs 8+ yrs (candidate 3.4); in India; relevant experience: microservices",
+        "gaps": "Missing: Java; needs 8+ yrs (candidate 3.4)",
+        "breakdown": {
+          "title": 1.0,
+          "skills": 0.0,
+          "cloud": 0.5,
+          "experience": 0.0,
+          "seniority": 0.8,
+          "location": 0.85,
+          "projects": 0.333,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "Site Reliability Engineer",
+        "filter_reasons": [
+          "classification EXPIRED_OR_CLOSED",
+          "no verified recruiter email",
+          "no saved evidence sentence",
+          "match score 44 < 60"
+        ]
+      },
+      "fingerprints": {
+        "url": "f2815aa5a74d76e7b8d0ad965fedff7aded84359",
+        "posting_id": "dd3c4d74f2fe77dd0d488d9f24a77bb25424c557",
+        "company_title": "d1e35f96995bdc7d72f75f804fa003ac2cd33b7d",
+        "description": "16c6a6337c5134a8122a8422ae40b246e12e3df5"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/anushalet_ust-india-is-hiring-sre-vmware-8-years-activity-6968520141282189313-1W8M"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet"
+    },
+    "35fe83854ef5a970": {
+      "id": "35fe83854ef5a970",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "Platform Engineer",
+      "company": "Lead Designer, Senior Character Artist, Animation TD, UI Engineers and more. for AAA and Indie Studios 🎮 🎮 ❤️ 3w · #NewyearNewjob! Are you an #UIEngineer with C++ experience in the #gaming industry? We are #hiring for AAA and independent studios. Looking forward to hearing from you! Get in touch or Please send your resume to: ana@hereswaldorecruiting.com If this isn't you but you know someone who might be interested, send them my way too! :) #UIEngineer #remotejobs #UnrealEngine #UE4 #UE #usajobs #canadajobs #gamingindustry #programmer #developer #engineer #gamejobs #gamesjobs #gamingjobs #gameindustry #gamedev #gamedevelopment #C++ #gamingcommunity #game #gamestudio #gameprogramming #programmingjobs … #Hiring Lead Character Artists, Gameplay Programmers, Engine Programmers, UI Programmers, Audio Engineers & more🎮for AAA Studios & VC Backed Startups 1d · Happy New Year~ are you a Character Artist looking for some new creative inspiration? Do you love to lead a team, or feel you are ready to do so? I'm hiring a Lead Character Artist! Fully remote. Please like and share this post to increase visibility. Referrals welcome! If your referral gets hired, my company will thank you with 2 tickets to Hawaii or Mexico.",
+      "location": "Remote",
+      "work_mode": "remote",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [],
+      "certifications": [],
+      "description": "Stephanie Sylliac posted on LinkedIn\nGet in touch or Please send your resume to: ana@hereswaldorecruiting.com If this isn't you but you know someone who might be interested… … We're looking for a Platform Engineer who will join a #remote studio with industry vets that puts their team first. You'll be responsible for building out online services and maintain deployment systems for a competitive multiplayer FPS in UE4. Would love to share more about the role/company and see if this opportunity might align with your passion, interest, and goals. Please feel free to send me a message through LinkedIn or paulina@hereswaldorecruiting.com. … #hiring We're looking for a Graphics Engineer to join a development studio we partner with! If you want to work on the development of an arena based competitive in Unity, this role is for you! Please send your resume to: stephanie@hereswaldorecruiting.com #graphicsengineer #graphicsengineering #graphic #unityengine #unity3d #unity #unrealengine #ue #job #jobsearch #jobhiring #jobs2022 #jobs2023 #jobforyou #hire #gamedeveloper #gamesjobs #games #gamedev #gamedevjobs #gameindustry #consolegaming #usajobs #usahiring #canadajobs #canada #canadajobsearch #work #videogames #videogame #hiringalerts #hiringnow #development #engineer #workfromhome #engineers #developer #programming #programmer … #Hiring for the Video Game Industry 🎮 | Lead Designer, Senior Character Artist, Animation TD, UI Engineers and more. for AAA and Indie Studios 🎮 🎮 ❤️ 3w · #NewyearNewjob! Are you an #UIEngineer with C++ experience in the #gaming industry? We are #hiring for AAA and independent studios. Looking forward to hearing from you! Get in touch or Please send your resume to: ana@hereswaldorecruiting.com If this isn't you but you know someone who might be interested, send them my way too! :) #UIEngineer #remotejobs #UnrealEngine #UE4 #UE #usajobs #canadajobs #gamingindustry #programmer #developer #engineer #gamejobs #gamesjobs #gamingjobs #gameindustry #gamedev #gamedevelopment #C++ #gamingcommunity #game #gamestudio #gameprogramming #programmingjobs … #Hiring Lead Character Artists, Gameplay Programmers, Engine Programmers, UI Programmers, Audio Engineers & more🎮for AAA Studios & VC Backed Startups 1d · Happy New Year~ are you a Character Artist looking for some new creative inspiration? Do you love to lead a team, or feel you are ready to do so? I'm hiring a Lead Character Artist! Fully remote. Please like and share this post to increase visibility. Referrals welcome! If your referral gets hired, my company will thank you with 2 tickets to Hawaii or Mexico.",
+      "original_url": "https://www.linkedin.com/posts/stephanie-sylliac_hiring-remote-platformengineer-activity-6995798899563065345-q5Ku",
+      "linkedin_url": "https://www.linkedin.com/posts/stephanie-sylliac_hiring-remote-platformengineer-activity-6995798899563065345-q5Ku",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:6995798899563065345",
+      "posted_at": "2022-11-08T17:27:13+00:00",
+      "discovered_at": "2026-12-21T17:15:04+00:00",
+      "updated_at": "2026-12-21T17:15:04+00:00",
+      "last_seen_at": "2026-12-21T17:15:04+00:00",
+      "classification": "EXPIRED_OR_CLOSED",
+      "classification_reasons": [
+        "posting is 1503 days old (limit 45)"
+      ],
+      "recruiter_email": null,
+      "all_emails": [
+        "ana@hereswaldorecruiting.com",
+        "paulina@hereswaldorecruiting.com",
+        "stephanie@hereswaldorecruiting.com"
+      ],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 50,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "title close to 'Platform Engineer'; experience requirement not stated; remote",
+        "gaps": "",
+        "breakdown": {
+          "title": 1.0,
+          "skills": 0.0,
+          "cloud": 0.5,
+          "experience": 0.5,
+          "seniority": 0.8,
+          "location": 1.0,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "Platform Engineer",
+        "filter_reasons": [
+          "classification EXPIRED_OR_CLOSED",
+          "no verified recruiter email",
+          "no saved evidence sentence",
+          "match score 50 < 60"
+        ]
+      },
+      "fingerprints": {
+        "url": "ac2db74b5d731b47d28f56ac0350865812df7c71",
+        "posting_id": "35fe83854ef5a9703fba1f056c2dd0f4c1275af9",
+        "company_title": "4448b58a5af94ae0499b5272ef767c1de030c138",
+        "description": "4fd17e6b978a852d6e1ca87cd6db936a7f02ca94"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/stephanie-sylliac_hiring-remote-platformengineer-activity-6995798899563065345-q5Ku"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet"
+    },
+    "d2f658dc7296bd6e": {
+      "id": "d2f658dc7296bd6e",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "AWS/Azure/GCP DevOps Engineer",
+      "company": "Unknown company",
+      "location": "Remote",
+      "work_mode": "remote",
+      "experience_text": "8+ Years",
+      "exp_min": 8.0,
+      "exp_max": null,
+      "skills": [
+        "AWS",
+        "Azure",
+        "GCP",
+        "Python",
+        "Go"
+      ],
+      "certifications": [],
+      "description": "Remote Jobz on LinkedIn: #hiring #bideveloper #bideveloper #c2crequirements #w2requirements #remote\nPlease send your resume to rn527604@gmail.com 1 Like Comment To view or add a comment, sign in … Position: AWS/Azure/GCP DevOps Engineer (Remote) Experience: 8+ Years Responsibilities: Collaborate on Zoom calls for seamless communication and coordination. Provide #Remote Screen Support to assist candidates in their daily tasks. Utilize extensive expertise in Cloud and DevOps to drive project success. Please send your resume to rn527604@gmail.com … #Hiring For #BIDeveloper Location – REMOTE Contarct - Long Term Skills Advanced, Dynamic SQL SSRS Power BI, report development DAX AAS model… … Position Title: Principal API Engineer Location: Remote Salary: No Salary Info Essential Requirements (by Career Pakistan): Function: -- Experience in API, Expertise in any of the 3 languages: Python, Node. js and Golang Years of Experience: Minimum experience of 8 years as a API Engineer & back-end development experience Total work experience: 10 + years Job Title: Senior API Engineer. -- Qualification: Bachelor's degree (can be IT or computer science) Note: -- Please mention your reporting line (i.e. whom do you report to) while sending the CV. -- Share your CV on asma16.cp@gmail.com ... #remoteopportunity Currently looking for a skilled AWS/Azure/GCP DevOps Engineer with a minimum of 8 years of experience for daily 2-3 hours support. … (Candidates must have a stable internet connection and a laptop) Perks: Work from home: Enjoy the flexibility of working remotely. Direct Involvement with Grannyflats X: Gain hands-on experience with industry leaders. Salary: 30,000 PKR How to Apply: To apply for this position, submit a one-page resume tailored to an entry-level construction management position and a cover letter of at least 500 words to the email address care1@grannyflatsx.com.au. Use \"Application for Intern Civil Engineer\" as the subject of your email.",
+      "original_url": "https://www.linkedin.com/posts/remote-jobz_hiring-bideveloper-bideveloper-activity-7150333711740219392-piiV",
+      "linkedin_url": "https://www.linkedin.com/posts/remote-jobz_hiring-bideveloper-bideveloper-activity-7150333711740219392-piiV",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7150333711740219392",
+      "posted_at": "2024-01-09T03:53:23+00:00",
+      "discovered_at": "2026-12-21T17:15:04+00:00",
+      "updated_at": "2026-12-21T17:15:04+00:00",
+      "last_seen_at": "2026-12-21T17:15:04+00:00",
+      "classification": "EXPIRED_OR_CLOSED",
+      "classification_reasons": [
+        "posting is 1077 days old (limit 45)"
+      ],
+      "recruiter_email": null,
+      "all_emails": [
+        "rn527604@gmail.com",
+        "asma16.cp@gmail.com",
+        "care1@grannyflatsx.com.au"
+      ],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 61,
+        "category": "Moderate Match",
+        "primary": false,
+        "matched_skills": [
+          "AWS",
+          "Azure",
+          "GCP",
+          "Python"
+        ],
+        "missing_skills": [
+          "Go"
+        ],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: AWS, Azure, GCP, Python; title close to 'DevOps Engineer'; needs 8+ yrs (candidate 3.4); remote",
+        "gaps": "Missing: Go; needs 8+ yrs (candidate 3.4)",
+        "breakdown": {
+          "title": 0.95,
+          "skills": 0.383,
+          "cloud": 1.0,
+          "experience": 0.0,
+          "seniority": 0.8,
+          "location": 1.0,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "DevOps Engineer",
+        "filter_reasons": [
+          "classification EXPIRED_OR_CLOSED",
+          "no verified recruiter email",
+          "no saved evidence sentence"
+        ]
+      },
+      "fingerprints": {
+        "url": "c6c10ccfd0676939b6190940a14effafa64dc20b",
+        "posting_id": "d2f658dc7296bd6ebef521b81980102fa72ff7f7",
+        "description": "884625b243f2a87d4f87ccd56abf31f7f3c29bc3"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/remote-jobz_hiring-bideveloper-bideveloper-activity-7150333711740219392-piiV"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet"
+    },
+    "8f248828d576fe79": {
+      "id": "8f248828d576fe79",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "Unknown role",
+      "company": "Unknown company",
+      "location": "Not specified",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [],
+      "certifications": [],
+      "description": "A recruiter asks you to send your résumé to a Gmail address.\nLogin to LinkedIn to keep in touch with people you know, share ideas, and build your career.",
+      "original_url": "https://www.linkedin.com/posts/alyssagessleman_a-recruiter-asks-you-to-send-your-r%C3%A9sum%C3%A9-activity-7360399954952998912-xNo3",
+      "linkedin_url": "https://www.linkedin.com/posts/alyssagessleman_a-recruiter-asks-you-to-send-your-r%C3%A9sum%C3%A9-activity-7360399954952998912-xNo3",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7360399954952998912",
+      "posted_at": "2025-08-10T20:01:38+00:00",
+      "discovered_at": "2026-12-21T17:15:04+00:00",
+      "updated_at": "2026-12-21T17:15:04+00:00",
+      "last_seen_at": "2026-12-21T17:15:04+00:00",
+      "classification": "EXPIRED_OR_CLOSED",
+      "classification_reasons": [
+        "posting is 497 days old (limit 45)"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 31,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "experience requirement not stated; location not stated",
+        "gaps": "",
+        "breakdown": {
+          "title": 0.29,
+          "skills": 0.0,
+          "cloud": 0.5,
+          "experience": 0.5,
+          "seniority": 0.8,
+          "location": 0.5,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "Kubernetes Engineer",
+        "filter_reasons": [
+          "classification EXPIRED_OR_CLOSED",
+          "no verified recruiter email",
+          "no saved evidence sentence",
+          "match score 31 < 60"
+        ]
+      },
+      "fingerprints": {
+        "url": "54601a91be01428a0d1b758cb0adf1e8eb853357",
+        "posting_id": "8f248828d576fe79f8b18c8876971bc84421d6bc",
+        "description": "1c60ddb61c4803f6bdafdf0fa58cf103d2edeafb"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/alyssagessleman_a-recruiter-asks-you-to-send-your-r%C3%A9sum%C3%A9-activity-7360399954952998912-xNo3"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet"
+    },
+    "a239a92ab13efa79": {
+      "id": "a239a92ab13efa79",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "Unknown role",
+      "company": "Unknown company",
+      "location": "Remote",
+      "work_mode": "remote",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [],
+      "certifications": [],
+      "description": "How to apply for remote jobs: remotejobbd.com | Remote Job BD posted on the topic | LinkedIn\nThat’s why we have curated a ... engineering, and more. Our user-friendly interface and advanced search options empower you to streamline… … That’s why we have curated a comprehensive platform where you can explore a wide range of job listings across various industries, including IT, finance, marketing, engineering, and more. Our user-friendly interface and advanced search options empower you to streamline your job search and discover the perfect match. For employers, Remote Job BD provides a valuable platform to attract and hire top talent. Our extensive resume database and targeted job posting options ensure that your vacancies reach a qualified and relevant pool of candidates. … *** Mastering the Art of Applying for Remote Jobs *** In our rapidly evolving work landscape, remote jobs have become more accessible than ever. However… … Here's how to apply properly in just a few simple steps: 1. **Tailor Your Resume and Cover Letter:** Customize your application materials for the specific remote job you're targeting. Highlight relevant skills and experiences. 2. **Research the Company:** Understand the company's culture, values, and mission. Mention how you align with their goals in your cover letter. 3. **Create a Winning Online Presence:** Ensure your LinkedIn profile and other professional platforms are up-to-date and portray you as a qualified candidate. … Upon completion of the paid internship, interns will be offered a one-year job experience with Remote Job BD. How to Apply: Send your resume to hr@remotejobbd.com, or apply through this link- https://lnkd.in/gqvuSktU You can also reach out via WhatsApp at +8801714722651.",
+      "original_url": "https://www.linkedin.com/posts/remotejobbd_mastering-the-art-of-applying-for-remote-activity-7120040199086096385-Yh6S",
+      "linkedin_url": "https://www.linkedin.com/posts/remotejobbd_mastering-the-art-of-applying-for-remote-activity-7120040199086096385-Yh6S",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7120040199086096385",
+      "posted_at": "2023-10-17T13:37:47+00:00",
+      "discovered_at": "2026-12-21T17:15:04+00:00",
+      "updated_at": "2026-12-21T17:15:04+00:00",
+      "last_seen_at": "2026-12-21T17:15:04+00:00",
+      "classification": "EXPIRED_OR_CLOSED",
+      "classification_reasons": [
+        "posting is 1161 days old (limit 45)"
+      ],
+      "recruiter_email": null,
+      "all_emails": [
+        "hr@remotejobbd.com"
+      ],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 36,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "experience requirement not stated; remote",
+        "gaps": "",
+        "breakdown": {
+          "title": 0.29,
+          "skills": 0.0,
+          "cloud": 0.5,
+          "experience": 0.5,
+          "seniority": 0.8,
+          "location": 1.0,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "Kubernetes Engineer",
+        "filter_reasons": [
+          "classification EXPIRED_OR_CLOSED",
+          "no verified recruiter email",
+          "no saved evidence sentence",
+          "match score 36 < 60"
+        ]
+      },
+      "fingerprints": {
+        "url": "d322fdef838afea8167564c382cb94fc8e5a9d16",
+        "posting_id": "a239a92ab13efa79516c7d7340c47ff4fe1f6570",
+        "description": "ee0ed5f18b1a51fdd99074125f7e3b935eda2cf9"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/remotejobbd_mastering-the-art-of-applying-for-remote-activity-7120040199086096385-Yh6S"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet"
     }
   }
 }

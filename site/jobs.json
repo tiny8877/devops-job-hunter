@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T17:13:27+00:00",
-  "last_successful_scan": "2026-12-21T17:10:38+00:00",
-  "last_run": "2026-12-21T17:13:22+00:00",
+  "generated_at": "2026-12-21T17:15:04+00:00",
+  "last_successful_scan": "2026-12-21T17:15:00+00:00",
+  "last_run": "2026-12-21T17:15:00+00:00",
   "stats": {
-    "total_discovered": 384,
+    "total_discovered": 390,
     "confirmed_email_jobs": 14,
     "listed_jobs": 0,
     "new_today": 0,
@@ -16,7 +16,7 @@
       "EXTERNAL_ATS_ONLY": 304,
       "EMAIL_CONTACT_FOUND_NOT_APPLICATION_CONFIRMED": 14,
       "EMAIL_APPLICATION_CONFIRMED": 14,
-      "EXPIRED_OR_CLOSED": 15,
+      "EXPIRED_OR_CLOSED": 21,
       "LINKEDIN_DIRECT_APPLICATION": 1,
       "NEEDS_MANUAL_VERIFICATION": 2
     },
@@ -79,12 +79,12 @@
       {
         "name": "LinkedIn posts",
         "key": "linkedin_posts",
-        "last_run": "2026-12-21T17:13:22+00:00",
-        "last_success": "2026-12-21T17:10:38+00:00",
-        "last_status": "unavailable",
-        "last_error": "search providers failed: serper: HTTPError: HTTP 400 from google.serper.dev: {\"message\":\"Query pattern not allowed for free accounts.\",\"statusCode\":400}; serper: HTTPError: HTTP 400 from google.serper.dev: {\"message\":\"Query pattern not allowed for free accounts.\",\"statusCode\":400}; serper: HTTPError",
-        "last_note": "",
-        "discovered": 0,
+        "last_run": "2026-12-21T17:15:00+00:00",
+        "last_success": "2026-12-21T17:15:00+00:00",
+        "last_status": "ok",
+        "last_error": null,
+        "last_note": "6 post(s) used search-indexed text because the original page is not fetchable under LinkedIn's robots.txt",
+        "discovered": 6,
         "listed": 0
       },
       {
