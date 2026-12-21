@@ -182,8 +182,8 @@
       "enabled": true,
       "description": "Public LinkedIn posts discovered through a search API (site:linkedin.com/posts). LinkedIn itself is never crawled.",
       "provider_order": [
-        "brave",
         "serper",
+        "brave",
         "serpapi"
       ],
       "queries_per_run": 3,

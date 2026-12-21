@@ -73,7 +73,11 @@ class SerperSearch(SearchProvider):
 
     def search(self, query, count=20, freshness_days=7):
         # Serper free accounts reject the site: operator; use a plain keyword instead (URLs are filtered in code)
+        # (also no quotes / OR groups: the free plan rejects operator-style queries)
         query = re.sub(r"\bsite:(?:www\.)?linkedin\.com\S*", "linkedin", query)
+        query = re.sub(r"\s+OR\s+", " ", query)
+        query = re.sub(r"[\"()]", "", query)
+        query = re.sub(r"\s+", " ", query).strip()
         tbs = "qdr:d" if freshness_days <= 1 else "qdr:w" if freshness_days <= 7 else "qdr:m"
         resp = self.client.request("POST", self.endpoint, respect_robots=False,
                                    json={"q": query, "num": 10 if count <= 10 else 20,
