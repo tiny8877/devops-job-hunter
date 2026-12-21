@@ -18,7 +18,7 @@ from common.http_client import AccessDenied
 from common.logging_setup import log
 from common.utils import canonical_url, html_to_text, parse_iso, iso
 from scraper.base import Source, SourceError
-from scraper.search_providers import get_provider
+from scraper.search_providers import get_providers
 from storage.models import EvidenceType, RawPosting
 
 logger = logging.getLogger(__name__)
@@ -59,18 +59,25 @@ class LinkedInPostsSource(Source):
         return html_to_text(m.group(1)) if m else None
 
     def fetch(self) -> list[RawPosting]:
-        provider = get_provider(self.config.get("provider_order", ["brave", "serper", "serpapi"]), self.client, self.env)
-        if provider is None:
+        providers = get_providers(self.config.get("provider_order", ["serper", "brave", "serpapi"]), self.client, self.env)
+        if not providers:
             raise SourceError("no search API key configured (set BRAVE_API_KEY, SERPER_API_KEY or SERPAPI_API_KEY)")
         out: dict[str, RawPosting] = {}
         robots_blocked = 0
+        errors = []
         for q in self._queries_for_run():
-            try:
-                results = provider.search(q, count=int(self.config.get("results_per_query", 20)),
-                                          freshness_days=int(self.config.get("freshness_days", 7)))
-            except AccessDenied as exc:
-                raise SourceError(f"{provider.name} refused the request: {exc}") from exc
-            log(logger, logging.INFO, "linkedin search", provider=provider.name, query=q, results=len(results))
+            results, provider = [], None
+            for provider in providers:  # fall back to the next provider when one returns nothing or fails
+                try:
+                    results = provider.search(q, count=int(self.config.get("results_per_query", 20)),
+                                              freshness_days=int(self.config.get("freshness_days", 30)))
+                except Exception as exc:  # noqa: BLE001
+                    errors.append(f"{provider.name}: {type(exc).__name__}: {str(exc)[:120]}")
+                    log(logger, logging.WARNING, "search provider failed", provider=provider.name, error=str(exc)[:200])
+                    continue
+                log(logger, logging.INFO, "linkedin search", provider=provider.name, query=q, results=len(results))
+                if results:
+                    break
             for r in results:
                 if JOB_URL_RE.search(r.url) and not self.config.get("include_job_pages", False):
                     continue
@@ -95,6 +102,8 @@ class LinkedInPostsSource(Source):
                 )
                 if len(out) >= self.max_items:
                     break
+        if errors and not out and len(errors) >= len(providers):
+            raise SourceError("search providers failed: " + "; ".join(errors[:3]))
         self.state["last_note"] = (f"{robots_blocked} post(s) used search-indexed text because the original page "
                                    f"is not fetchable under LinkedIn's robots.txt") if robots_blocked else ""
         return list(out.values())

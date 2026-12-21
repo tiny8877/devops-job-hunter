@@ -11,6 +11,7 @@ posts. Provide at least one API key as a GitHub secret:
 from __future__ import annotations
 
 import os
+import re
 from dataclasses import dataclass
 
 from common.http_client import HttpClient
@@ -47,6 +48,8 @@ class BraveSearch(SearchProvider):
     endpoint = "https://api.search.brave.com/res/v1/web/search"
 
     def search(self, query, count=20, freshness_days=7):
+        # Brave handles long OR lists poorly: keep only the first quoted phrase of an OR group
+        query = re.sub(r"\(([^()]*?)\s+OR\s+[^()]*\)", lambda m: m.group(1), query)
         fresh = "pd" if freshness_days <= 1 else "pw" if freshness_days <= 7 else "pm" if freshness_days <= 31 else "py"
         data = self.client.get_json(
             self.endpoint,
@@ -94,11 +97,17 @@ class SerpApiSearch(SearchProvider):
 PROVIDERS = {"brave": BraveSearch, "serper": SerperSearch, "serpapi": SerpApiSearch}
 
 
-def get_provider(order: list[str], client: HttpClient, env=None) -> SearchProvider | None:
+def get_providers(order: list[str], client: HttpClient, env=None) -> list[SearchProvider]:
+    out = []
     for name in order:
         cls = PROVIDERS.get(name)
         if cls:
             p = cls(client, env)
             if p.available:
-                return p
-    return None
+                out.append(p)
+    return out
+
+
+def get_provider(order: list[str], client: HttpClient, env=None) -> SearchProvider | None:
+    providers = get_providers(order, client, env)
+    return providers[0] if providers else None

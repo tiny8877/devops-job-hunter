@@ -6,10 +6,12 @@ from itertools import product
 from common.utils import iso, utcnow
 
 DEFAULT_PHRASE_GROUPS = [
-    ['"send your cv"', '"send your resume"', '"send cv to"', '"send resume to"'],
-    ['"share your resume"', '"share your cv"', '"share your profile"', '"send profile to"'],
-    ['"email your resume"', '"email your cv"', '"apply via email"', '"cv at"', '"resume at"'],
-    ['"hiring"', '"we\'re hiring"', '"we are hiring"', '"immediate joiners"'],
+    ['"send your cv"', '"send your resume"'],
+    ['"share your resume"', '"share your cv"'],
+    ['"email your resume"', '"email your cv"'],
+    ['"send cv to"', '"send resume to"'],
+    ['"share your profile"', '"send profile to"'],
+    ['"apply via email"', '"cv at"'],
 ]
 
 INDIA_HUBS = ["India", "Bengaluru", "Bangalore", "Pune", "Hyderabad", "Chennai", "Gurugram", "Gurgaon",
@@ -25,10 +27,10 @@ def default_sources() -> dict:
         "linkedin_posts": {
             "enabled": True,
             "description": "Public LinkedIn posts discovered through a search API (site:linkedin.com/posts). LinkedIn itself is never crawled.",
-            "provider_order": ["brave", "serper", "serpapi"],
+            "provider_order": ["serper", "brave", "serpapi"],
             "queries_per_run": 3,
             "results_per_query": 20,
-            "freshness_days": 7,
+            "freshness_days": 30,
             "min_interval_minutes": 25,
             "max_post_age_days": 30,
         },
