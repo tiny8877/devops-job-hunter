@@ -1,0 +1,342 @@
+{
+  "_comment": "Generated from the candidate CV by scripts/build_profile.py. Keys listed in _preserved_on_regenerate keep your manual edits.",
+  "_preserved_on_regenerate": [
+    "sources",
+    "search_phrases",
+    "phrase_groups",
+    "excluded_job_types",
+    "min_match_score",
+    "search_frequency",
+    "locations",
+    "remote_preferences",
+    "linkedin",
+    "extra_job_titles",
+    "blocked_companies"
+  ],
+  "generated_at": "2026-12-21T16:52:24+00:00",
+  "target_job_titles": [
+    "DevOps Engineer",
+    "DevOps Infrastructure Engineer",
+    "Cloud Infrastructure Engineer",
+    "Cloud Engineer",
+    "Cloud DevOps Engineer",
+    "Azure DevOps Engineer",
+    "Azure Cloud Engineer",
+    "Azure Infrastructure Engineer",
+    "AWS DevOps Engineer",
+    "AWS Cloud Engineer",
+    "GCP DevOps Engineer",
+    "Kubernetes Engineer",
+    "Platform Engineer",
+    "DevSecOps Engineer",
+    "Site Reliability Engineer",
+    "SRE",
+    "Infrastructure Engineer",
+    "Infrastructure Automation Engineer",
+    "Build and Release Engineer",
+    "Senior DevOps Engineer",
+    "Senior DevOps Infrastructure Engineer",
+    "Senior Cloud Infrastructure Engineer",
+    "Senior Cloud Engineer",
+    "Senior Cloud DevOps Engineer",
+    "Senior Azure DevOps Engineer",
+    "Azure Cloud Architect"
+  ],
+  "linkedin_search_titles": [
+    "DevOps Engineer",
+    "DevOps Infrastructure Engineer",
+    "Cloud Infrastructure Engineer",
+    "Cloud Engineer",
+    "Cloud DevOps Engineer",
+    "Azure DevOps Engineer",
+    "Azure Cloud Engineer",
+    "Azure Infrastructure Engineer",
+    "AWS DevOps Engineer",
+    "AWS Cloud Engineer",
+    "GCP DevOps Engineer",
+    "Kubernetes Engineer"
+  ],
+  "skill_keywords": [
+    "Azure",
+    "AWS",
+    "GCP",
+    "Kubernetes",
+    "AKS",
+    "Docker",
+    "Helm",
+    "ECS",
+    "Traefik",
+    "KEDA",
+    "Docker Compose",
+    "Terraform",
+    "Bicep",
+    "ARM Templates",
+    "CloudFormation",
+    "Infrastructure as Code",
+    "Azure DevOps",
+    "GitHub Actions",
+    "Jenkins",
+    "AWS CodePipeline",
+    "GitOps",
+    "Git",
+    "CI/CD",
+    "JFrog Artifactory",
+    "Key Vault",
+    "Entra ID",
+    "IAM",
+    "Veracode",
+    "SAST/DAST",
+    "Black Duck",
+    "Trivy",
+    "SonarQube",
+    "OWASP",
+    "Zero Trust",
+    "TLS/SSL",
+    "DevSecOps",
+    "Azure Monitor",
+    "CloudWatch",
+    "Observability",
+    "Grafana",
+    "Loki",
+    "YAML",
+    "Python",
+    "Bash",
+    "PowerShell",
+    "Linux",
+    "Windows Server",
+    "Load Balancing",
+    "Cloud Networking",
+    "Private Endpoints",
+    "DNS",
+    "APIM",
+    "Azure Firewall",
+    "VPN"
+  ],
+  "experience_range": {
+    "min_years": 2,
+    "max_years": 6,
+    "candidate_years": 3.4
+  },
+  "locations": [
+    "India",
+    "Bengaluru",
+    "Bangalore",
+    "Pune",
+    "Hyderabad",
+    "Chennai",
+    "Gurugram",
+    "Gurgaon",
+    "Noida",
+    "Delhi NCR",
+    "Mumbai",
+    "Ahmedabad",
+    "Jaipur",
+    "Kolkata",
+    "Indore",
+    "Chandigarh"
+  ],
+  "remote_preferences": {
+    "remote": true,
+    "hybrid": true,
+    "onsite": true,
+    "relocation": true,
+    "home_country": "India"
+  },
+  "search_phrases": [
+    "Send your CV to",
+    "Share your resume at",
+    "Email your resume",
+    "Hiring DevOps Engineer",
+    "Send profile to",
+    "CV at",
+    "Apply via email",
+    "We're hiring DevOps"
+  ],
+  "phrase_groups": [
+    [
+      "\"send your cv\"",
+      "\"send your resume\"",
+      "\"send cv to\"",
+      "\"send resume to\""
+    ],
+    [
+      "\"share your resume\"",
+      "\"share your cv\"",
+      "\"share your profile\"",
+      "\"send profile to\""
+    ],
+    [
+      "\"email your resume\"",
+      "\"email your cv\"",
+      "\"apply via email\"",
+      "\"cv at\"",
+      "\"resume at\""
+    ],
+    [
+      "\"hiring\"",
+      "\"we're hiring\"",
+      "\"we are hiring\"",
+      "\"immediate joiners\""
+    ]
+  ],
+  "sources": {
+    "linkedin_posts": {
+      "enabled": true,
+      "description": "Public LinkedIn posts discovered through a search API (site:linkedin.com/posts). LinkedIn itself is never crawled.",
+      "provider_order": [
+        "brave",
+        "serper",
+        "serpapi"
+      ],
+      "queries_per_run": 3,
+      "results_per_query": 20,
+      "freshness_days": 7,
+      "min_interval_minutes": 25,
+      "max_post_age_days": 30
+    },
+    "hn_whoishiring": {
+      "enabled": true,
+      "description": "Hacker News monthly 'Who is hiring?' thread via the official Algolia HN API.",
+      "min_interval_minutes": 180,
+      "lookback_days": 35
+    },
+    "remotive": {
+      "enabled": true,
+      "description": "Remotive public API (remote jobs). Their docs ask for a low request rate.",
+      "min_interval_minutes": 360,
+      "category": "devops",
+      "search_terms": [
+        "devops",
+        "cloud",
+        "kubernetes",
+        "sre"
+      ]
+    },
+    "arbeitnow": {
+      "enabled": true,
+      "description": "Arbeitnow public job-board API.",
+      "min_interval_minutes": 240,
+      "pages": 3
+    },
+    "remoteok": {
+      "enabled": true,
+      "description": "Remote OK public API (attribution required: links point back to remoteok.com).",
+      "min_interval_minutes": 360
+    },
+    "jobicy": {
+      "enabled": true,
+      "description": "Jobicy public remote-jobs API.",
+      "min_interval_minutes": 360,
+      "tags": [
+        "devops",
+        "cloud",
+        "kubernetes"
+      ]
+    },
+    "himalayas": {
+      "enabled": true,
+      "description": "Himalayas public jobs API.",
+      "min_interval_minutes": 360,
+      "search_terms": [
+        "devops",
+        "site reliability",
+        "platform engineer",
+        "cloud engineer"
+      ],
+      "pages": 3
+    },
+    "career_pages": {
+      "enabled": true,
+      "description": "Company career pages. type: greenhouse | lever | ashby | html. html pages are read via schema.org JobPosting JSON-LD and robots.txt is honoured.",
+      "min_interval_minutes": 360,
+      "max_links_per_page": 15,
+      "companies": [],
+      "_example_companies": [
+        {
+          "company": "Example Co",
+          "type": "greenhouse",
+          "board": "exampleco"
+        },
+        {
+          "company": "Example Co",
+          "type": "lever",
+          "board": "exampleco"
+        },
+        {
+          "company": "Example Co",
+          "type": "ashby",
+          "board": "exampleco"
+        },
+        {
+          "company": "Example Co",
+          "type": "html",
+          "url": "https://careers.example.com/jobs"
+        }
+      ]
+    }
+  },
+  "excluded_job_types": [
+    "internship",
+    "unpaid",
+    "freelance-only bidding",
+    "linkedin easy apply",
+    "linkedin-only application",
+    "ats-only application"
+  ],
+  "blocked_companies": [],
+  "min_match_score": 60,
+  "search_frequency": {
+    "cron": "*/30 * * * *",
+    "note": "GitHub may delay scheduled runs; each source also has min_interval_minutes."
+  },
+  "linkedin_queries": [
+    "site:linkedin.com/posts \"DevOps Engineer\" (\"send your cv\" OR \"send your resume\" OR \"send cv to\" OR \"send resume to\")",
+    "site:linkedin.com/posts \"DevOps Engineer\" (\"share your resume\" OR \"share your cv\" OR \"share your profile\" OR \"send profile to\") \"India\"",
+    "site:linkedin.com/posts \"DevOps Engineer\" (\"email your resume\" OR \"email your cv\" OR \"apply via email\" OR \"cv at\" OR \"resume at\") \"remote\"",
+    "site:linkedin.com/posts \"DevOps Engineer\" (\"hiring\" OR \"we're hiring\" OR \"we are hiring\" OR \"immediate joiners\") \"Bengaluru\"",
+    "site:linkedin.com/posts \"DevOps Infrastructure Engineer\" (\"send your cv\" OR \"send your resume\" OR \"send cv to\" OR \"send resume to\") \"Bangalore\"",
+    "site:linkedin.com/posts \"DevOps Infrastructure Engineer\" (\"share your resume\" OR \"share your cv\" OR \"share your profile\" OR \"send profile to\")",
+    "site:linkedin.com/posts \"DevOps Infrastructure Engineer\" (\"email your resume\" OR \"email your cv\" OR \"apply via email\" OR \"cv at\" OR \"resume at\") \"India\"",
+    "site:linkedin.com/posts \"DevOps Infrastructure Engineer\" (\"hiring\" OR \"we're hiring\" OR \"we are hiring\" OR \"immediate joiners\") \"remote\"",
+    "site:linkedin.com/posts \"Cloud Infrastructure Engineer\" (\"send your cv\" OR \"send your resume\" OR \"send cv to\" OR \"send resume to\") \"Bengaluru\"",
+    "site:linkedin.com/posts \"Cloud Infrastructure Engineer\" (\"share your resume\" OR \"share your cv\" OR \"share your profile\" OR \"send profile to\") \"Bangalore\"",
+    "site:linkedin.com/posts \"Cloud Infrastructure Engineer\" (\"email your resume\" OR \"email your cv\" OR \"apply via email\" OR \"cv at\" OR \"resume at\")",
+    "site:linkedin.com/posts \"Cloud Infrastructure Engineer\" (\"hiring\" OR \"we're hiring\" OR \"we are hiring\" OR \"immediate joiners\") \"India\"",
+    "site:linkedin.com/posts \"Cloud Engineer\" (\"send your cv\" OR \"send your resume\" OR \"send cv to\" OR \"send resume to\") \"remote\"",
+    "site:linkedin.com/posts \"Cloud Engineer\" (\"share your resume\" OR \"share your cv\" OR \"share your profile\" OR \"send profile to\") \"Bengaluru\"",
+    "site:linkedin.com/posts \"Cloud Engineer\" (\"email your resume\" OR \"email your cv\" OR \"apply via email\" OR \"cv at\" OR \"resume at\") \"Bangalore\"",
+    "site:linkedin.com/posts \"Cloud Engineer\" (\"hiring\" OR \"we're hiring\" OR \"we are hiring\" OR \"immediate joiners\")",
+    "site:linkedin.com/posts \"Cloud DevOps Engineer\" (\"send your cv\" OR \"send your resume\" OR \"send cv to\" OR \"send resume to\") \"India\"",
+    "site:linkedin.com/posts \"Cloud DevOps Engineer\" (\"share your resume\" OR \"share your cv\" OR \"share your profile\" OR \"send profile to\") \"remote\"",
+    "site:linkedin.com/posts \"Cloud DevOps Engineer\" (\"email your resume\" OR \"email your cv\" OR \"apply via email\" OR \"cv at\" OR \"resume at\") \"Bengaluru\"",
+    "site:linkedin.com/posts \"Cloud DevOps Engineer\" (\"hiring\" OR \"we're hiring\" OR \"we are hiring\" OR \"immediate joiners\") \"Bangalore\"",
+    "site:linkedin.com/posts \"Azure DevOps Engineer\" (\"send your cv\" OR \"send your resume\" OR \"send cv to\" OR \"send resume to\")",
+    "site:linkedin.com/posts \"Azure DevOps Engineer\" (\"share your resume\" OR \"share your cv\" OR \"share your profile\" OR \"send profile to\") \"India\"",
+    "site:linkedin.com/posts \"Azure DevOps Engineer\" (\"email your resume\" OR \"email your cv\" OR \"apply via email\" OR \"cv at\" OR \"resume at\") \"remote\"",
+    "site:linkedin.com/posts \"Azure DevOps Engineer\" (\"hiring\" OR \"we're hiring\" OR \"we are hiring\" OR \"immediate joiners\") \"Bengaluru\"",
+    "site:linkedin.com/posts \"Azure Cloud Engineer\" (\"send your cv\" OR \"send your resume\" OR \"send cv to\" OR \"send resume to\") \"Bangalore\"",
+    "site:linkedin.com/posts \"Azure Cloud Engineer\" (\"share your resume\" OR \"share your cv\" OR \"share your profile\" OR \"send profile to\")",
+    "site:linkedin.com/posts \"Azure Cloud Engineer\" (\"email your resume\" OR \"email your cv\" OR \"apply via email\" OR \"cv at\" OR \"resume at\") \"India\"",
+    "site:linkedin.com/posts \"Azure Cloud Engineer\" (\"hiring\" OR \"we're hiring\" OR \"we are hiring\" OR \"immediate joiners\") \"remote\"",
+    "site:linkedin.com/posts \"Azure Infrastructure Engineer\" (\"send your cv\" OR \"send your resume\" OR \"send cv to\" OR \"send resume to\") \"Bengaluru\"",
+    "site:linkedin.com/posts \"Azure Infrastructure Engineer\" (\"share your resume\" OR \"share your cv\" OR \"share your profile\" OR \"send profile to\") \"Bangalore\"",
+    "site:linkedin.com/posts \"Azure Infrastructure Engineer\" (\"email your resume\" OR \"email your cv\" OR \"apply via email\" OR \"cv at\" OR \"resume at\")",
+    "site:linkedin.com/posts \"Azure Infrastructure Engineer\" (\"hiring\" OR \"we're hiring\" OR \"we are hiring\" OR \"immediate joiners\") \"India\"",
+    "site:linkedin.com/posts \"AWS DevOps Engineer\" (\"send your cv\" OR \"send your resume\" OR \"send cv to\" OR \"send resume to\") \"remote\"",
+    "site:linkedin.com/posts \"AWS DevOps Engineer\" (\"share your resume\" OR \"share your cv\" OR \"share your profile\" OR \"send profile to\") \"Bengaluru\"",
+    "site:linkedin.com/posts \"AWS DevOps Engineer\" (\"email your resume\" OR \"email your cv\" OR \"apply via email\" OR \"cv at\" OR \"resume at\") \"Bangalore\"",
+    "site:linkedin.com/posts \"AWS DevOps Engineer\" (\"hiring\" OR \"we're hiring\" OR \"we are hiring\" OR \"immediate joiners\")",
+    "site:linkedin.com/posts \"AWS Cloud Engineer\" (\"send your cv\" OR \"send your resume\" OR \"send cv to\" OR \"send resume to\") \"India\"",
+    "site:linkedin.com/posts \"AWS Cloud Engineer\" (\"share your resume\" OR \"share your cv\" OR \"share your profile\" OR \"send profile to\") \"remote\"",
+    "site:linkedin.com/posts \"AWS Cloud Engineer\" (\"email your resume\" OR \"email your cv\" OR \"apply via email\" OR \"cv at\" OR \"resume at\") \"Bengaluru\"",
+    "site:linkedin.com/posts \"AWS Cloud Engineer\" (\"hiring\" OR \"we're hiring\" OR \"we are hiring\" OR \"immediate joiners\") \"Bangalore\"",
+    "site:linkedin.com/posts \"GCP DevOps Engineer\" (\"send your cv\" OR \"send your resume\" OR \"send cv to\" OR \"send resume to\")",
+    "site:linkedin.com/posts \"GCP DevOps Engineer\" (\"share your resume\" OR \"share your cv\" OR \"share your profile\" OR \"send profile to\") \"India\"",
+    "site:linkedin.com/posts \"GCP DevOps Engineer\" (\"email your resume\" OR \"email your cv\" OR \"apply via email\" OR \"cv at\" OR \"resume at\") \"remote\"",
+    "site:linkedin.com/posts \"GCP DevOps Engineer\" (\"hiring\" OR \"we're hiring\" OR \"we are hiring\" OR \"immediate joiners\") \"Bengaluru\"",
+    "site:linkedin.com/posts \"Kubernetes Engineer\" (\"send your cv\" OR \"send your resume\" OR \"send cv to\" OR \"send resume to\") \"Bangalore\"",
+    "site:linkedin.com/posts \"Kubernetes Engineer\" (\"share your resume\" OR \"share your cv\" OR \"share your profile\" OR \"send profile to\")",
+    "site:linkedin.com/posts \"Kubernetes Engineer\" (\"email your resume\" OR \"email your cv\" OR \"apply via email\" OR \"cv at\" OR \"resume at\") \"India\"",
+    "site:linkedin.com/posts \"Kubernetes Engineer\" (\"hiring\" OR \"we're hiring\" OR \"we are hiring\" OR \"immediate joiners\") \"remote\""
+  ]
+}

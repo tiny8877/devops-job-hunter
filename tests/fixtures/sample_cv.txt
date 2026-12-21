@@ -1,0 +1,31 @@
+PRIYA SHARMA
+Cloud & DevOps Engineer | AWS | Azure | Kubernetes | Terraform
+Pune, India (Remote / Relocation) | +91-9000000001 | priya.sharma@mail.test | linkedin.com/in/priya-sharma-test
+
+PROFESSIONAL SUMMARY
+Cloud & DevOps Engineer with 4+ years of experience automating AWS and Azure infrastructure with Terraform,
+running Kubernetes (EKS, AKS) and building CI/CD with GitHub Actions and Jenkins.
+
+TECHNICAL SKILLS
+Cloud Platforms: Amazon Web Services (AWS), Microsoft Azure
+CI/CD & DevOps: GitHub Actions, Jenkins, Azure DevOps, ArgoCD, Git
+Infrastructure as Code: Terraform, Ansible
+Containers & Orchestration: Kubernetes, EKS, AKS, Docker, Helm
+Scripting & Automation: Python, Bash
+Observability: Prometheus, Grafana, CloudWatch
+Operating Systems: Linux (Ubuntu, RHEL)
+
+PROFESSIONAL EXPERIENCE
+DevOps Engineer    Mar 2023 – Present
+Blue Orbit Software    Pune, India
+• Run EKS clusters with Helm and ArgoCD GitOps; 99.95% uptime.
+• Built Terraform modules for VPC, IAM and RDS; cut provisioning from days to minutes.
+• Introduced Trivy and SonarQube gates in GitHub Actions.
+Associate Cloud Engineer    Jan 2021 – Feb 2023
+Nimbus Labs    Mumbai, India
+• Automated Azure VM and AKS deployments with Azure DevOps pipelines and Bash.
+• Set up Prometheus and Grafana monitoring with alerting runbooks.
+
+CERTIFICATIONS
+• Certified Kubernetes Administrator (CKA) – CNCF
+• AWS Certified Solutions Architect – Associate

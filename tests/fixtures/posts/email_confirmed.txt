@@ -1,0 +1,7 @@
+We're hiring! 🚀 Azure DevOps Engineer | Nimbus Cloud Systems
+📍 Location: Remote (India)
+Experience: 3-5 years
+Must have: Azure, AKS, Terraform, Azure DevOps YAML pipelines, Helm, Key Vault, Private Endpoints.
+Good to have: AZ-400, Prometheus.
+Interested candidates can share their updated CV at talent@nimbuscloud.test with the subject "Azure DevOps Engineer".
+#hiring #devops #azure

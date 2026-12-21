@@ -1,0 +1,148 @@
+"""Generate config/search_queries.json from the (public) candidate profile."""
+from __future__ import annotations
+
+from itertools import product
+
+from common.utils import iso, utcnow
+
+DEFAULT_PHRASE_GROUPS = [
+    ['"send your cv"', '"send your resume"', '"send cv to"', '"send resume to"'],
+    ['"share your resume"', '"share your cv"', '"share your profile"', '"send profile to"'],
+    ['"email your resume"', '"email your cv"', '"apply via email"', '"cv at"', '"resume at"'],
+    ['"hiring"', '"we\'re hiring"', '"we are hiring"', '"immediate joiners"'],
+]
+
+INDIA_HUBS = ["India", "Bengaluru", "Bangalore", "Pune", "Hyderabad", "Chennai", "Gurugram", "Gurgaon",
+              "Noida", "Delhi NCR", "Mumbai", "Ahmedabad", "Jaipur", "Kolkata", "Indore", "Chandigarh"]
+
+PRESERVED_KEYS = ("sources", "search_phrases", "phrase_groups", "excluded_job_types", "min_match_score",
+                  "search_frequency", "locations", "remote_preferences", "linkedin", "extra_job_titles",
+                  "blocked_companies")
+
+
+def default_sources() -> dict:
+    return {
+        "linkedin_posts": {
+            "enabled": True,
+            "description": "Public LinkedIn posts discovered through a search API (site:linkedin.com/posts). LinkedIn itself is never crawled.",
+            "provider_order": ["brave", "serper", "serpapi"],
+            "queries_per_run": 3,
+            "results_per_query": 20,
+            "freshness_days": 7,
+            "min_interval_minutes": 25,
+            "max_post_age_days": 30,
+        },
+        "hn_whoishiring": {
+            "enabled": True,
+            "description": "Hacker News monthly 'Who is hiring?' thread via the official Algolia HN API.",
+            "min_interval_minutes": 180,
+            "lookback_days": 35,
+        },
+        "remotive": {
+            "enabled": True,
+            "description": "Remotive public API (remote jobs). Their terms ask for at most ~4 requests a day and a link back to Remotive.",
+            "min_interval_minutes": 360,
+            "category": "devops",
+            "search_terms": ["devops", "cloud", "kubernetes", "sre"],
+        },
+        "arbeitnow": {
+            "enabled": True,
+            "description": "Arbeitnow public job-board API.",
+            "min_interval_minutes": 240,
+            "pages": 3,
+        },
+        "remoteok": {
+            "enabled": True,
+            "description": "Remote OK public API (attribution required: links point back to remoteok.com).",
+            "min_interval_minutes": 360,
+        },
+        "jobicy": {
+            "enabled": True,
+            "description": "Jobicy public remote-jobs API.",
+            "min_interval_minutes": 360,
+            "tags": ["devops", "cloud", "kubernetes"],
+        },
+        "himalayas": {
+            "enabled": True,
+            "description": "Himalayas public jobs search API.",
+            "min_interval_minutes": 360,
+            "search_terms": ["devops", "site reliability", "platform engineer", "cloud engineer"],
+            "pages": 2,
+        },
+        "career_pages": {
+            "enabled": True,
+            "description": "Company career pages. type: greenhouse | lever | ashby | html. html pages are read via schema.org JobPosting JSON-LD and robots.txt is honoured.",
+            "min_interval_minutes": 360,
+            "max_links_per_page": 15,
+            "companies": [],
+            "_example_companies": [
+                {"company": "Example Co", "type": "greenhouse", "board": "exampleco"},
+                {"company": "Example Co", "type": "lever", "board": "exampleco"},
+                {"company": "Example Co", "type": "ashby", "board": "exampleco"},
+                {"company": "Example Co", "type": "html", "url": "https://careers.example.com/jobs"},
+            ],
+        },
+    }
+
+
+def build_linkedin_queries(titles: list[str], phrase_groups: list[list[str]], locations: list[str]) -> list[str]:
+    queries = []
+    loc_cycle = ["", "India", "remote"] + [l for l in locations if l not in ("India",)][:2]
+    for i, (title, phrases) in enumerate(product(titles, phrase_groups)):
+        loc = loc_cycle[i % len(loc_cycle)]
+        q = f'site:linkedin.com/posts "{title}" ({" OR ".join(phrases)})'
+        if loc:
+            q += f' "{loc}"'
+        queries.append(q)
+    return queries
+
+
+def generate_search_config(profile: dict, existing: dict | None = None) -> dict:
+    existing = existing or {}
+    roles = profile.get("target_roles", {})
+    titles = roles.get("primary", []) + roles.get("stretch", []) + existing.get("extra_job_titles", [])
+    skills = profile.get("skills", {}).get("by_category", {})
+    core = []
+    for cat in ("cloud", "containers", "iac", "ci_cd", "security", "observability", "scripting", "os", "networking"):
+        core.extend(skills.get(cat, []))
+    exp = profile.get("target_experience_range", {"min": 0, "max": 10})
+    remote_ok = profile.get("candidate", {}).get("remote_ok", True)
+    relocation_ok = profile.get("candidate", {}).get("relocation_ok", False)
+    country = profile.get("candidate", {}).get("location", {}).get("country") or "India"
+
+    cfg = {
+        "_comment": "Generated from the candidate CV by scripts/build_profile.py. Keys listed in _preserved_on_regenerate keep your manual edits.",
+        "_preserved_on_regenerate": list(PRESERVED_KEYS),
+        "generated_at": iso(utcnow()),
+        "target_job_titles": titles,
+        "linkedin_search_titles": [t for t in roles.get("primary", []) if t != "SRE"][:12],
+        "skill_keywords": core,
+        "experience_range": {"min_years": exp["min"], "max_years": exp["max"],
+                             "candidate_years": profile.get("experience", {}).get("total_years")},
+        "locations": INDIA_HUBS if country == "India" else [country],
+        "remote_preferences": {"remote": remote_ok, "hybrid": True, "onsite": True,
+                               "relocation": relocation_ok, "home_country": country},
+        "search_phrases": [
+            "Send your CV to", "Share your resume at", "Email your resume", "Hiring DevOps Engineer",
+            "Send profile to", "CV at", "Apply via email", "We're hiring DevOps",
+        ],
+        "phrase_groups": DEFAULT_PHRASE_GROUPS,
+        "sources": default_sources(),
+        "excluded_job_types": ["internship", "unpaid", "freelance-only bidding", "linkedin easy apply",
+                               "linkedin-only application", "ats-only application"],
+        "blocked_companies": [],
+        "min_match_score": 60,
+        "search_frequency": {"cron": "*/30 * * * *",
+                             "note": "GitHub may delay scheduled runs; each source also has min_interval_minutes."},
+    }
+    for key in PRESERVED_KEYS:
+        if key in existing:
+            if key == "sources":
+                merged = cfg["sources"]
+                for name, sc in existing["sources"].items():
+                    merged[name] = {**merged.get(name, {}), **sc}
+                cfg["sources"] = merged
+            else:
+                cfg[key] = existing[key]
+    cfg["linkedin_queries"] = build_linkedin_queries(cfg["linkedin_search_titles"], cfg["phrase_groups"], cfg["locations"])
+    return cfg

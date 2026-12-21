@@ -1,0 +1,616 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-21T16:52:24+00:00",
+  "source": "cv",
+  "candidate": {
+    "headline": "DevOps & Cloud Infrastructure Engineer | Azure | AWS | Kubernetes | Terraform | DevSecOps",
+    "current_designation": "Cloud & DevOps Infrastructure Engineer",
+    "previous_titles": [
+      "Junior DevOps & Cloud Engineer"
+    ],
+    "location": {
+      "country": "India"
+    },
+    "location_preferences": [
+      "Remote",
+      "Relocation"
+    ],
+    "remote_ok": true,
+    "relocation_ok": true
+  },
+  "experience": {
+    "total_months": 41,
+    "total_years": 3.4,
+    "seniority_level": "mid",
+    "positions": [
+      {
+        "title": "Cloud & DevOps Infrastructure Engineer",
+        "start": "2024-08-01",
+        "end": null,
+        "current": true
+      },
+      {
+        "title": "Junior DevOps & Cloud Engineer",
+        "start": "2023-08-01",
+        "end": "2024-07-01",
+        "current": false
+      }
+    ]
+  },
+  "skills": {
+    "all": [
+      "Azure",
+      "AWS",
+      "GCP",
+      "Azure DevOps",
+      "YAML",
+      "GitHub Actions",
+      "Jenkins",
+      "AWS CodePipeline",
+      "GitOps",
+      "Git",
+      "Terraform",
+      "Bicep",
+      "ARM Templates",
+      "CloudFormation",
+      "Kubernetes",
+      "AKS",
+      "Docker",
+      "Helm",
+      "ECS",
+      "Traefik",
+      "Load Balancing",
+      "KEDA",
+      "Docker Compose",
+      "Python",
+      "Bash",
+      "PowerShell",
+      "ACR",
+      "Key Vault",
+      "Cloud Networking",
+      "Private Endpoints",
+      "DNS",
+      "APIM",
+      "Azure Firewall",
+      "Entra ID",
+      "Azure Monitor",
+      "Databricks",
+      "Azure SQL",
+      "ECR",
+      "IAM",
+      "RDS",
+      "CloudWatch",
+      "Pub/Sub",
+      "Dataflow",
+      "BigQuery",
+      "Cloud Functions",
+      "Observability",
+      "Veracode",
+      "SAST/DAST",
+      "Infrastructure as Code",
+      "Black Duck",
+      "Trivy",
+      "SonarQube",
+      "OWASP",
+      "Zero Trust",
+      "TLS/SSL",
+      "Grafana",
+      "Loki",
+      "Linux",
+      "Windows Server",
+      "CI/CD",
+      "DevSecOps",
+      "Microservices",
+      "Disaster Recovery",
+      "Serverless",
+      "JFrog Artifactory",
+      "VPN",
+      "Azure Functions",
+      "Blue/Green Deployments"
+    ],
+    "by_category": {
+      "cloud": [
+        "Azure",
+        "AWS",
+        "GCP"
+      ],
+      "ci_cd": [
+        "Azure DevOps",
+        "GitHub Actions",
+        "Jenkins",
+        "AWS CodePipeline",
+        "GitOps",
+        "Git",
+        "CI/CD",
+        "JFrog Artifactory"
+      ],
+      "scripting": [
+        "YAML",
+        "Python",
+        "Bash",
+        "PowerShell"
+      ],
+      "iac": [
+        "Terraform",
+        "Bicep",
+        "ARM Templates",
+        "CloudFormation",
+        "Infrastructure as Code"
+      ],
+      "containers": [
+        "Kubernetes",
+        "AKS",
+        "Docker",
+        "Helm",
+        "ECS",
+        "Traefik",
+        "KEDA",
+        "Docker Compose"
+      ],
+      "networking": [
+        "Load Balancing",
+        "Cloud Networking",
+        "Private Endpoints",
+        "DNS",
+        "APIM",
+        "Azure Firewall",
+        "VPN"
+      ],
+      "azure_service": [
+        "ACR",
+        "Databricks",
+        "Azure SQL",
+        "Azure Functions"
+      ],
+      "security": [
+        "Key Vault",
+        "Entra ID",
+        "IAM",
+        "Veracode",
+        "SAST/DAST",
+        "Black Duck",
+        "Trivy",
+        "SonarQube",
+        "OWASP",
+        "Zero Trust",
+        "TLS/SSL",
+        "DevSecOps"
+      ],
+      "observability": [
+        "Azure Monitor",
+        "CloudWatch",
+        "Observability",
+        "Grafana",
+        "Loki"
+      ],
+      "aws_service": [
+        "ECR",
+        "RDS"
+      ],
+      "gcp_service": [
+        "Pub/Sub",
+        "Dataflow",
+        "BigQuery",
+        "Cloud Functions"
+      ],
+      "os": [
+        "Linux",
+        "Windows Server"
+      ],
+      "other": [
+        "Microservices",
+        "Disaster Recovery",
+        "Serverless",
+        "Blue/Green Deployments"
+      ]
+    }
+  },
+  "cloud_platforms": [
+    "Azure",
+    "AWS",
+    "GCP"
+  ],
+  "ci_cd": [
+    "Azure DevOps",
+    "GitHub Actions",
+    "Jenkins",
+    "AWS CodePipeline",
+    "GitOps",
+    "Git",
+    "CI/CD",
+    "JFrog Artifactory"
+  ],
+  "infrastructure_as_code": [
+    "Terraform",
+    "Bicep",
+    "ARM Templates",
+    "CloudFormation",
+    "Infrastructure as Code"
+  ],
+  "containers": [
+    "Kubernetes",
+    "AKS",
+    "Docker",
+    "Helm",
+    "ECS",
+    "Traefik",
+    "KEDA",
+    "Docker Compose"
+  ],
+  "scripting": [
+    "YAML",
+    "Python",
+    "Bash",
+    "PowerShell"
+  ],
+  "security": [
+    "Key Vault",
+    "Entra ID",
+    "IAM",
+    "Veracode",
+    "SAST/DAST",
+    "Black Duck",
+    "Trivy",
+    "SonarQube",
+    "OWASP",
+    "Zero Trust",
+    "TLS/SSL",
+    "DevSecOps"
+  ],
+  "observability": [
+    "Azure Monitor",
+    "CloudWatch",
+    "Observability",
+    "Grafana",
+    "Loki"
+  ],
+  "networking": [
+    "Load Balancing",
+    "Cloud Networking",
+    "Private Endpoints",
+    "DNS",
+    "APIM",
+    "Azure Firewall",
+    "VPN"
+  ],
+  "operating_systems": [
+    "Linux",
+    "Windows Server"
+  ],
+  "certifications": [
+    "AZ-400",
+    "AZ-305",
+    "AZ-104",
+    "RHCSA"
+  ],
+  "certification_lines": [
+    "Microsoft Certified: DevOps Engineer Expert (AZ-400) – Microsoft",
+    "Microsoft Certified: Azure Solutions Architect Expert (AZ-305) – Microsoft",
+    "Microsoft Certified: Azure Administrator Associate (AZ-104) – Microsoft",
+    "Red Hat Certified System Administrator (RHCSA) – Red Hat"
+  ],
+  "projects": [
+    {
+      "name": "Healthcare AI Platforms – AKS, Azure DevOps & DevSecOps",
+      "start": "2026-05-01",
+      "end": "2026-12-21",
+      "skills": [
+        "AKS",
+        "Azure",
+        "Azure DevOps",
+        "DevSecOps",
+        "Microservices",
+        "Databricks",
+        "YAML",
+        "Terraform",
+        "Infrastructure as Code",
+        "Traefik",
+        "Load Balancing",
+        "Key Vault",
+        "Private Endpoints",
+        "DNS",
+        "CI/CD",
+        "Veracode",
+        "SAST/DAST",
+        "Black Duck",
+        "Cloud Networking",
+        "TLS/SSL",
+        "Entra ID",
+        "Disaster Recovery",
+        "APIM",
+        "GitOps"
+      ]
+    },
+    {
+      "name": "Azure Kubernetes Service (AKS) – Production Cluster Deployment",
+      "start": "2025-08-01",
+      "end": "2026-04-01",
+      "skills": [
+        "AKS",
+        "Azure",
+        "Kubernetes",
+        "Microservices",
+        "Docker",
+        "TLS/SSL",
+        "Load Balancing",
+        "GitOps",
+        "Observability",
+        "Azure Monitor"
+      ]
+    },
+    {
+      "name": "Azure Databricks – Private Hub-Spoke Architecture",
+      "start": "2025-05-01",
+      "end": "2025-07-01",
+      "skills": [
+        "Azure",
+        "Databricks",
+        "Cloud Networking",
+        "Azure Firewall",
+        "Zero Trust",
+        "Private Endpoints",
+        "Key Vault",
+        "Azure SQL",
+        "Terraform"
+      ]
+    },
+    {
+      "name": "GCP Serverless Data Platform – Pub/Sub, Dataflow & BigQuery",
+      "start": "2025-02-01",
+      "end": "2025-04-01",
+      "skills": [
+        "GCP",
+        "Serverless",
+        "Pub/Sub",
+        "Dataflow",
+        "BigQuery",
+        "Cloud Functions",
+        "Terraform",
+        "Azure",
+        "Azure DevOps",
+        "Observability"
+      ]
+    },
+    {
+      "name": "On-Premise CI/CD Pipeline Modernization",
+      "start": "2024-11-01",
+      "end": "2025-01-01",
+      "skills": [
+        "CI/CD",
+        "GitOps",
+        "Jenkins",
+        "Docker",
+        "Docker Compose",
+        "JFrog Artifactory",
+        "Microservices",
+        "Observability",
+        "Loki",
+        "Grafana"
+      ]
+    },
+    {
+      "name": "Hybrid Azure–AWS Secure Cross-Cloud Networking",
+      "start": "2024-09-01",
+      "end": "2024-10-01",
+      "skills": [
+        "Azure",
+        "AWS",
+        "Cloud Networking",
+        "VPN",
+        "Azure Functions",
+        "Private Endpoints",
+        "RDS"
+      ]
+    },
+    {
+      "name": "AWS ECS Fargate – Containerized CI/CD Automation",
+      "start": "2023-10-01",
+      "end": "2024-03-01",
+      "skills": [
+        "AWS",
+        "ECS",
+        "CI/CD",
+        "AWS CodePipeline",
+        "Docker",
+        "ECR",
+        "Blue/Green Deployments",
+        "IAM",
+        "CloudWatch"
+      ]
+    },
+    {
+      "name": "AWS VPC, Networking & Container Infrastructure",
+      "start": "2023-08-01",
+      "end": "2024-07-01",
+      "skills": [
+        "AWS",
+        "Cloud Networking",
+        "DNS",
+        "CloudFormation",
+        "Bash",
+        "SonarQube",
+        "OWASP",
+        "CloudWatch"
+      ]
+    }
+  ],
+  "project_keywords": [
+    "99.9%",
+    "ai platform",
+    "approval gates",
+    "auto scaling",
+    "blue/green",
+    "clinical",
+    "cross-cloud",
+    "data platform",
+    "gitops",
+    "healthcare",
+    "hub-spoke",
+    "incident",
+    "microservices",
+    "private aks",
+    "root-cause",
+    "runbook",
+    "self-hosted agents",
+    "serverless",
+    "zero trust",
+    "zero-downtime"
+  ],
+  "target_roles": {
+    "primary": [
+      "DevOps Engineer",
+      "DevOps Infrastructure Engineer",
+      "Cloud Infrastructure Engineer",
+      "Cloud Engineer",
+      "Cloud DevOps Engineer",
+      "Azure DevOps Engineer",
+      "Azure Cloud Engineer",
+      "Azure Infrastructure Engineer",
+      "AWS DevOps Engineer",
+      "AWS Cloud Engineer",
+      "GCP DevOps Engineer",
+      "Kubernetes Engineer",
+      "Platform Engineer",
+      "DevSecOps Engineer",
+      "Site Reliability Engineer",
+      "SRE",
+      "Infrastructure Engineer",
+      "Infrastructure Automation Engineer",
+      "Build and Release Engineer"
+    ],
+    "stretch": [
+      "Senior DevOps Engineer",
+      "Senior DevOps Infrastructure Engineer",
+      "Senior Cloud Infrastructure Engineer",
+      "Senior Cloud Engineer",
+      "Senior Cloud DevOps Engineer",
+      "Senior Azure DevOps Engineer",
+      "Azure Cloud Architect"
+    ]
+  },
+  "target_experience_range": {
+    "min": 2,
+    "max": 6
+  },
+  "validated_focus_areas": {
+    "DevOps Engineering": {
+      "confirmed_in_cv": true,
+      "evidence": [
+        "CI/CD",
+        "Azure DevOps",
+        "GitHub Actions",
+        "Jenkins",
+        "GitOps"
+      ],
+      "not_found_in_cv": []
+    },
+    "Cloud Infrastructure": {
+      "confirmed_in_cv": true,
+      "evidence": [
+        "Azure",
+        "AWS",
+        "GCP",
+        "Terraform",
+        "Cloud Networking"
+      ],
+      "not_found_in_cv": []
+    },
+    "Azure / AWS / GCP": {
+      "confirmed_in_cv": true,
+      "evidence": [
+        "Azure",
+        "AWS",
+        "GCP"
+      ],
+      "not_found_in_cv": []
+    },
+    "Kubernetes / AKS / ECS": {
+      "confirmed_in_cv": true,
+      "evidence": [
+        "Kubernetes",
+        "AKS",
+        "ECS"
+      ],
+      "not_found_in_cv": []
+    },
+    "Docker": {
+      "confirmed_in_cv": true,
+      "evidence": [
+        "Docker"
+      ],
+      "not_found_in_cv": []
+    },
+    "Terraform / Infrastructure as Code": {
+      "confirmed_in_cv": true,
+      "evidence": [
+        "Terraform",
+        "Bicep",
+        "ARM Templates",
+        "CloudFormation"
+      ],
+      "not_found_in_cv": []
+    },
+    "Azure DevOps / GitHub Actions / Jenkins": {
+      "confirmed_in_cv": true,
+      "evidence": [
+        "Azure DevOps",
+        "GitHub Actions",
+        "Jenkins"
+      ],
+      "not_found_in_cv": []
+    },
+    "DevSecOps": {
+      "confirmed_in_cv": true,
+      "evidence": [
+        "DevSecOps",
+        "Veracode",
+        "SonarQube",
+        "Trivy",
+        "Black Duck",
+        "SAST/DAST"
+      ],
+      "not_found_in_cv": []
+    },
+    "Linux Administration": {
+      "confirmed_in_cv": true,
+      "evidence": [
+        "Linux",
+        "RHCSA"
+      ],
+      "not_found_in_cv": []
+    },
+    "Python / Bash / PowerShell": {
+      "confirmed_in_cv": true,
+      "evidence": [
+        "Python",
+        "Bash",
+        "PowerShell"
+      ],
+      "not_found_in_cv": []
+    },
+    "Cloud Networking": {
+      "confirmed_in_cv": true,
+      "evidence": [
+        "Cloud Networking",
+        "VPN",
+        "Private Endpoints",
+        "Load Balancing",
+        "Azure Firewall",
+        "DNS"
+      ],
+      "not_found_in_cv": []
+    },
+    "Monitoring and Observability": {
+      "confirmed_in_cv": true,
+      "evidence": [
+        "Azure Monitor",
+        "CloudWatch",
+        "Grafana",
+        "Loki",
+        "Observability"
+      ],
+      "not_found_in_cv": []
+    }
+  },
+  "privacy": "Sanitised: no name, contact details, employers or city. Full profile stays private."
+}

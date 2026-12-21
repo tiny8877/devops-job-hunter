@@ -1,0 +1,112 @@
+"""ntfy push notifications (https://ntfy.sh or a self-hosted server).
+
+Env vars: NTFY_TOPIC (required to send), NTFY_SERVER (default https://ntfy.sh), NTFY_TOKEN (optional).
+Messages are published with ntfy's JSON API so UTF-8 titles/bodies are safe.
+The candidate's CV is never attached or sent anywhere.
+"""
+from __future__ import annotations
+
+import logging
+import os
+
+import requests
+
+from common.logging_setup import log
+from storage.models import Job
+
+logger = logging.getLogger(__name__)
+
+
+def _exp(job: Job) -> str:
+    if job.exp_min is not None and job.exp_max is not None:
+        return f"{job.exp_min:g}–{job.exp_max:g} Years"
+    if job.exp_min is not None:
+        return f"{job.exp_min:g}+ Years"
+    return job.experience_text or "Not specified"
+
+
+def _location(job: Job) -> str:
+    loc = job.location or "Not specified"
+    if job.work_mode == "remote" and "remote" not in loc.lower():
+        return f"Remote ({loc})" if loc != "Not specified" else "Remote"
+    if job.work_mode == "hybrid" and "hybrid" not in loc.lower():
+        return f"{loc} (Hybrid)"
+    return loc
+
+
+def build_message(job: Job) -> dict:
+    """Return the ntfy JSON payload (without topic) for a job, in the agreed text format."""
+    match = job.match or {}
+    why = ", ".join(match.get("matched_skills", [])[:8]) or match.get("explanation", "")
+    original = job.linkedin_url or job.original_url
+    lines = [
+        "NEW DEVOPS JOB FOUND",
+        f"Job Title: {job.title}",
+        f"Company: {job.company}",
+        f"Location: {_location(job)}",
+        f"Experience: {_exp(job)}",
+        f"Match Score: {match.get('score', 0)}/100",
+        "Application Method: Email CV",
+        f"Recruiter Email: {job.recruiter_email}",
+        "Why it matches:",
+        f"{why}.",
+        "CV Submission Instructions:",
+        f"{job.application_instructions or ''}",
+        "Original Job Post:",
+        f"{original}",
+    ]
+    if job.career_url and job.career_url != original:
+        lines += ["Company Careers Page:", job.career_url]
+    actions = [{"action": "view", "label": "Open job post", "url": original, "clear": False}]
+    if job.recruiter_email:
+        actions.append({"action": "view", "label": "Email recruiter", "url": f"mailto:{job.recruiter_email}"})
+    return {
+        "title": f"{match.get('category', 'Match')} {match.get('score', 0)}/100: {job.title} @ {job.company}"[:250],
+        "message": "\n".join(lines)[:3900],
+        "tags": ["briefcase", "email"],
+        "priority": 5 if match.get("score", 0) >= 90 else 4,
+        "click": original,
+        "actions": actions,
+    }
+
+
+class NtfyNotifier:
+    def __init__(self, settings: dict | None = None, session: requests.Session | None = None, env=None):
+        env = env if env is not None else os.environ
+        cfg = (settings or {}).get("notifications", {})
+        self.enabled = cfg.get("enabled", True)
+        self.server = (env.get("NTFY_SERVER") or "https://ntfy.sh").rstrip("/")
+        self.topic = env.get("NTFY_TOPIC") or ""
+        self.token = env.get("NTFY_TOKEN") or ""
+        self.timeout = (settings or {}).get("http", {}).get("timeout_seconds", 20)
+        self.priority_default = cfg.get("priority_default", 4)
+        self.priority_excellent = cfg.get("priority_excellent", 5)
+        self.session = session or requests.Session()
+
+    @property
+    def configured(self) -> bool:
+        return bool(self.enabled and self.topic)
+
+    def send(self, job: Job) -> tuple[bool, str | None]:
+        if not self.configured:
+            return False, "ntfy not configured (NTFY_TOPIC missing or notifications disabled)"
+        payload = build_message(job)
+        payload["topic"] = self.topic
+        payload["priority"] = self.priority_excellent if payload["priority"] == 5 else self.priority_default
+        headers = {"Content-Type": "application/json"}
+        if self.token:
+            headers["Authorization"] = f"Bearer {self.token}"
+        last_err = None
+        for attempt in range(1, 4):
+            try:
+                resp = self.session.post(self.server + "/", json=payload, headers=headers, timeout=self.timeout)
+                if resp.status_code < 300:
+                    log(logger, logging.INFO, "ntfy sent", job_id=job.id, attempt=attempt)
+                    return True, None
+                last_err = f"HTTP {resp.status_code}"
+                if resp.status_code in (400, 401, 403, 413):
+                    break  # not retryable
+            except requests.RequestException as exc:
+                last_err = type(exc).__name__
+        log(logger, logging.ERROR, "ntfy failed", job_id=job.id, error=last_err)
+        return False, last_err

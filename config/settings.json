@@ -1,0 +1,110 @@
+{
+  "http": {
+    "timeout_seconds": 20,
+    "retries": 3,
+    "backoff_factor": 1.5,
+    "per_host_delay_seconds": 1.5,
+    "user_agent": "DevOpsJobHunterBot/1.0 (personal job-search bot; respects robots.txt)"
+  },
+  "run": {
+    "max_runtime_minutes": 20,
+    "max_postings_per_source": 300
+  },
+  "verification": {
+    "accept_search_snippet_evidence": true,
+    "snippet_evidence_requires_same_sentence": true,
+    "placeholder_email_domains": [
+      "example.com",
+      "example.org",
+      "example.net",
+      "domain.com",
+      "company.com",
+      "email.com",
+      "yourcompany.com",
+      "companyname.com",
+      "yourdomain.com",
+      "mail.com"
+    ],
+    "ignored_local_parts": [
+      "noreply",
+      "no-reply",
+      "donotreply",
+      "do-not-reply",
+      "privacy",
+      "abuse",
+      "postmaster",
+      "webmaster",
+      "support",
+      "press",
+      "media",
+      "legal",
+      "security",
+      "sales",
+      "billing",
+      "info-unsubscribe"
+    ],
+    "max_post_age_days": 45,
+    "evidence_max_chars": 320
+  },
+  "matching": {
+    "weights": {
+      "title": 20,
+      "skills": 30,
+      "cloud": 12,
+      "experience": 12,
+      "seniority": 6,
+      "location": 10,
+      "projects": 5,
+      "certifications": 5
+    },
+    "categories": [
+      {
+        "min": 90,
+        "label": "Excellent Match"
+      },
+      {
+        "min": 80,
+        "label": "Strong Match"
+      },
+      {
+        "min": 70,
+        "label": "Good Match"
+      },
+      {
+        "min": 60,
+        "label": "Moderate Match"
+      },
+      {
+        "min": 0,
+        "label": "Reject"
+      }
+    ],
+    "min_score_primary": 60,
+    "strong_match_threshold": 80,
+    "caps": {
+      "max_score_without_skill_evidence": 59,
+      "max_score_with_weak_title": 69,
+      "min_matched_core_skills": 2,
+      "max_score_off_role_title": 55,
+      "max_score_location_incompatible": 59
+    },
+    "unknown_component_credit": 0.5
+  },
+  "dedup": {
+    "description_similarity_threshold": 0.88
+  },
+  "notifications": {
+    "enabled": true,
+    "max_per_run": 15,
+    "max_attempts": 3,
+    "priority_excellent": 5,
+    "priority_default": 4
+  },
+  "dashboard": {
+    "max_jobs": 2000,
+    "include_classifications": [
+      "EMAIL_APPLICATION_CONFIRMED"
+    ],
+    "description_excerpt_chars": 600
+  }
+}

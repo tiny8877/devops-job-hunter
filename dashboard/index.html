@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DevOps Job Hunter · Email-apply jobs</title>
+  <meta name="description" content="DevOps and cloud jobs where you can apply by emailing your CV. Updated automatically by GitHub Actions.">
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <div class="brand">
+        <span class="logo" aria-hidden="true">✉</span>
+        <div>
+          <h1>DevOps Job Hunter</h1>
+          <p class="sub">Only jobs that explicitly accept a CV by email. No Easy Apply, no LinkedIn-only, no ATS-only.</p>
+        </div>
+      </div>
+      <div class="scan-meta" id="scanMeta" aria-live="polite">Loading…</div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="stats" id="stats" aria-label="Overview"></section>
+
+    <details class="sources" id="sourcesPanel">
+      <summary>Sources and scan health</summary>
+      <div id="sourceStats" class="source-grid"></div>
+    </details>
+
+    <div class="layout">
+      <aside class="filters" id="filters" aria-label="Filters">
+        <div class="filters-head">
+          <h2>Filters</h2>
+          <button type="button" class="link-btn" id="resetFilters">Reset</button>
+        </div>
+        <label class="field">Search
+          <input type="search" id="q" placeholder="Title, company, skill, email…" autocomplete="off">
+        </label>
+        <label class="field">Job title <input type="text" id="fTitle" placeholder="e.g. Azure DevOps"></label>
+        <label class="field">Company <input type="text" id="fCompany" placeholder="e.g. Acme"></label>
+        <label class="field">Location <input type="text" id="fLocation" placeholder="e.g. Pune, Remote"></label>
+        <label class="field">Work mode
+          <select id="fMode">
+            <option value="">Any</option><option value="remote">Remote</option>
+            <option value="hybrid">Hybrid</option><option value="onsite">Onsite</option><option value="unknown">Not stated</option>
+          </select>
+        </label>
+        <label class="field">Experience fits
+          <select id="fExp">
+            <option value="">Any</option><option value="0-2">0–2 yrs</option><option value="2-5">2–5 yrs</option>
+            <option value="5-8">5–8 yrs</option><option value="8-99">8+ yrs</option>
+          </select>
+        </label>
+        <label class="field">Min match score <output id="fScoreOut">60</output>
+          <input type="range" id="fScore" min="60" max="100" step="1" value="60">
+        </label>
+        <label class="field">Source <select id="fSource"><option value="">All sources</option></select></label>
+        <label class="field">Posted within
+          <select id="fPosted">
+            <option value="">Any time</option><option value="1">24 hours</option><option value="3">3 days</option>
+            <option value="7">7 days</option><option value="14">14 days</option><option value="30">30 days</option>
+          </select>
+        </label>
+        <div class="field">Skills
+          <div class="chips" id="fSkills" role="group" aria-label="Skill filter"></div>
+        </div>
+        <fieldset class="field toggles">
+          <legend>Show</legend>
+          <label><input type="radio" name="view" value="active" checked> Active</label>
+          <label><input type="radio" name="view" value="saved"> Saved</label>
+          <label><input type="radio" name="view" value="applied"> Applied</label>
+          <label><input type="radio" name="view" value="hidden"> Hidden</label>
+        </fieldset>
+        <label class="field">Sort
+          <select id="fSort">
+            <option value="score">Best match</option><option value="posted">Newest posted</option>
+            <option value="discovered">Newest discovered</option>
+          </select>
+        </label>
+        <p class="hint">Saved, applied and hidden marks are stored only in this browser.</p>
+      </aside>
+
+      <section class="results" aria-label="Jobs">
+        <div class="results-head">
+          <p id="resultCount">—</p>
+          <button type="button" class="btn ghost only-mobile" id="toggleFilters" aria-controls="filters" aria-expanded="false">Filters</button>
+        </div>
+        <div id="jobList" class="job-list"></div>
+        <nav class="pager" id="pager" aria-label="Pagination"></nav>
+        <div id="empty" class="empty" hidden></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="wrap footer">
+    <p>Data comes from public sources: LinkedIn posts (via search-engine indexed text), Hacker News, Remotive, Arbeitnow,
+      <a href="https://remoteok.com" rel="noopener">Remote OK</a>, Jobicy, Himalayas and company career pages.
+      Always check the original post before applying. This site never sends applications.</p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <template id="cardTpl">
+    <article class="card">
+      <header class="card-head">
+        <div class="card-title">
+          <h3 class="title"></h3>
+          <p class="company"></p>
+        </div>
+        <div class="score" role="img"><span class="score-num"></span><span class="score-cat"></span></div>
+      </header>
+      <ul class="meta"></ul>
+      <div class="apply">
+        <div class="apply-row">
+          <span class="label">Recruiter email</span>
+          <a class="email" href="#"></a>
+          <button type="button" class="btn small" data-act="copy-email">Copy email</button>
+        </div>
+        <blockquote class="instructions"></blockquote>
+        <button type="button" class="btn small ghost" data-act="copy-instr">Copy instructions</button>
+      </div>
+      <div class="skills">
+        <div><span class="label">Matched</span><span class="chips matched"></span></div>
+        <div class="missing-wrap"><span class="label">Missing</span><span class="chips missing"></span></div>
+      </div>
+      <p class="why"></p>
+      <footer class="card-foot">
+        <div class="links"></div>
+        <div class="actions">
+          <button type="button" class="btn small ghost" data-act="save">Save</button>
+          <button type="button" class="btn small ghost" data-act="applied">Mark applied</button>
+          <button type="button" class="btn small ghost" data-act="hide">Hide</button>
+        </div>
+      </footer>
+    </article>
+  </template>
+  <script src="app.js" defer></script>
+</body>
+</html>

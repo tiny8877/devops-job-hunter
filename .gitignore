@@ -1,0 +1,28 @@
+# --- Private candidate data: NEVER commit ---
+private/
+*.pdf
+*.docx
+cv.*
+resume.*
+candidate_profile.full.json
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Runtime state (lives on the `data` branch, not main)
+data/
+state/
+_site/
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+.coverage
+htmlcov/

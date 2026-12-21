@@ -1,0 +1,182 @@
+name: job-hunter
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"   # GitHub may start this late; sources track their own last-run times
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Ignore per-source min_interval_minutes"
+        type: boolean
+        default: false
+      sources:
+        description: "Space-separated sources to run (blank = all)"
+        type: string
+        default: ""
+      notify:
+        description: "Send ntfy notifications"
+        type: boolean
+        default: true
+  push:
+    branches: [main]
+    paths: ["dashboard/**", ".github/workflows/job-hunter.yml"]
+
+# Default: read-only. Each job asks only for what it needs.
+permissions:
+  contents: read
+
+concurrency:
+  group: job-hunter        # never two scans at once (they would race on the data branch)
+  cancel-in-progress: false
+
+env:
+  DATA_BRANCH: data
+  PYTHONUNBUFFERED: "1"
+
+jobs:
+  scan:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: write       # push scan results to the `data` branch only
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - name: Check out code (main)
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - name: Check out data branch into ./state
+        run: |
+          set -euo pipefail
+          git config user.name  "job-hunter-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin "$DATA_BRANCH" >/dev/null 2>&1; then
+            git fetch --depth=1 origin "$DATA_BRANCH:$DATA_BRANCH"
+            git worktree add state "$DATA_BRANCH"
+          else
+            echo "::notice::Creating orphan '$DATA_BRANCH' branch for scan data"
+            git worktree add --orphan -b "$DATA_BRANCH" state 2>/dev/null || {
+              git worktree add --detach state
+              git -C state checkout --orphan "$DATA_BRANCH"
+              git -C state rm -rfq . || true
+            }
+          fi
+          mkdir -p state/data state/site
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Restore CV from secret (optional, never written to the repo)
+        env:
+          CANDIDATE_CV_B64: ${{ secrets.CANDIDATE_CV_B64 }}
+        run: |
+          if [ -n "${CANDIDATE_CV_B64:-}" ]; then
+            umask 077
+            echo "$CANDIDATE_CV_B64" | base64 -d > "$RUNNER_TEMP/candidate_cv.pdf"
+            echo "CANDIDATE_CV_PATH=$RUNNER_TEMP/candidate_cv.pdf" >> "$GITHUB_ENV"
+            echo "CV loaded from secret"
+          else
+            echo "No CANDIDATE_CV_B64 secret: using config/candidate_profile.json"
+          fi
+
+      - name: Run scan (discover, verify, match, dedupe, notify, export)
+        env:
+          NTFY_SERVER: ${{ secrets.NTFY_SERVER }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}
+          BRAVE_API_KEY: ${{ secrets.BRAVE_API_KEY }}
+          SERPER_API_KEY: ${{ secrets.SERPER_API_KEY }}
+          SERPAPI_API_KEY: ${{ secrets.SERPAPI_API_KEY }}
+          EVENT_NAME: ${{ github.event_name }}
+          IN_FORCE: ${{ inputs.force }}
+          IN_NOTIFY: ${{ inputs.notify }}
+          IN_SOURCES: ${{ inputs.sources }}
+        run: |
+          set -o pipefail
+          ARGS=(--data-dir state/data --site-data-dir state/site)
+          if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
+            [ "$IN_FORCE" = "true" ] && ARGS+=(--force)
+            [ "$IN_NOTIFY" = "false" ] && ARGS+=(--no-notify)
+            if [ -n "$IN_SOURCES" ]; then
+              # only allow source names made of letters, digits and underscores
+              read -r -a SRC <<< "$(echo "$IN_SOURCES" | tr -cd 'a-z0-9_ ')"
+              ARGS+=(--sources "${SRC[@]}")
+            fi
+          fi
+          python -m scripts.run_scan "${ARGS[@]}" | tee scan.log
+
+      - name: Validate data (schema, filters, privacy leak check)
+        run: python -m scripts.validate_data --site-data-dir state/site --data-dir state/data
+
+      - name: Remove CV from runner
+        if: always()
+        run: rm -f "$RUNNER_TEMP/candidate_cv.pdf"
+
+      - name: Commit results to data branch
+        id: commit
+        run: |
+          set -euo pipefail
+          cd state
+          git add -A data site
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No data changes"
+            exit 0
+          fi
+          git commit -q -m "scan: $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do
+            if git push origin "$DATA_BRANCH"; then break; fi
+            echo "push failed, retrying ($i)"; sleep $((i * 5))
+            git pull --rebase origin "$DATA_BRANCH" || true
+          done
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Upload scan log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: scan-log-${{ github.run_id }}
+          path: scan.log
+          retention-days: 7
+          if-no-files-found: ignore
+
+  deploy:
+    needs: scan
+    # Deploy when data changed, on manual runs, and on dashboard code pushes (scan is skipped then)
+    if: always() && (needs.scan.outputs.changed == 'true' || github.event_name != 'schedule') && needs.scan.result != 'failure'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Assemble site (dashboard + latest jobs.json from data branch)
+        run: |
+          set -euo pipefail
+          mkdir -p _site
+          cp -r dashboard/. _site/
+          if git ls-remote --exit-code --heads origin "$DATA_BRANCH" >/dev/null 2>&1; then
+            git fetch --depth=1 origin "$DATA_BRANCH"
+            git show "origin/$DATA_BRANCH:site/jobs.json" > _site/data/jobs.json || echo "no jobs.json yet"
+          fi
+          touch _site/.nojekyll
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4

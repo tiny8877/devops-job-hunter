@@ -1,0 +1,31 @@
+{
+  "remotive": {"jobs": [
+    {"id": 101, "url": "https://remotive.com/remote-jobs/devops/senior-devops-engineer-101", "title": "Senior DevOps Engineer",
+     "company_name": "Fluxworks", "tags": ["aws", "kubernetes", "terraform"], "publication_date": "2026-12-18T10:00:00",
+     "candidate_required_location": "Worldwide",
+     "description": "<p>We need AWS, Kubernetes and Terraform skills. 4+ years.</p><p>To apply, email your CV to <a href=\"mailto:hiring@fluxworks.test\">hiring@fluxworks.test</a>.</p>"},
+    {"id": 102, "url": "https://remotive.com/remote-jobs/sales/account-exec-102", "title": "Account Executive",
+     "company_name": "Sellify", "tags": [], "publication_date": "2026-12-18T10:00:00", "candidate_required_location": "USA",
+     "description": "<p>Sales role</p>"}
+  ]},
+  "hn_stories": {"hits": [{"objectID": "46000000", "title": "Ask HN: Who is hiring? (December 2026)", "created_at_i": 1764633600}]},
+  "hn_comments": {"hits": [
+    {"objectID": "46000123", "parent_id": 46000000, "created_at_i": 1764700000,
+     "comment_text": "Gridline | Platform Engineer (Kubernetes, Terraform, AWS) | REMOTE (India OK) | Full-time<p>3+ years running Kubernetes in production. Send your resume to jobs@gridline.test</p>"},
+    {"objectID": "46000124", "parent_id": 46000123, "created_at_i": 1764700100, "comment_text": "Is this open to EU?"},
+    {"objectID": "46000125", "parent_id": 46000000, "created_at_i": 1764700200, "comment_text": "PixelPop | iOS Developer | NYC | Swift"}
+  ]},
+  "greenhouse": {"jobs": [
+    {"id": 555, "title": "Cloud Infrastructure Engineer", "absolute_url": "https://boards.greenhouse.io/acme/jobs/555",
+     "location": {"name": "Bengaluru, India"}, "updated_at": "2026-12-15T08:00:00Z",
+     "content": "&lt;p&gt;Azure, Terraform, AKS. 3-5 years.&lt;/p&gt;&lt;p&gt;Apply on our careers page.&lt;/p&gt;"}
+  ]},
+  "brave": {"web": {"results": [
+    {"url": "https://www.linkedin.com/posts/jane-recruiter_hiring-azuredevops-activity-7405000000000000000-AbCd?utm_source=share",
+     "title": "Jane Recruiter on LinkedIn: #hiring #azuredevops", "page_age": "2026-12-19T09:00:00",
+     "description": "<strong>Hiring</strong> Azure DevOps Engineer at CloudNova, 3-5 years, Pune/Remote. AKS, Terraform, Azure DevOps.",
+     "extra_snippets": ["Interested candidates can send your CV to jobs@cloudnova.test"]},
+    {"url": "https://www.linkedin.com/jobs/view/1234567890", "title": "DevOps Engineer - Easy Apply", "description": "Easy Apply"},
+    {"url": "https://example-blog.test/devops", "title": "Not LinkedIn", "description": "send cv to x@y.test"}
+  ]}}
+}
