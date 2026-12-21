@@ -1,13 +1,13 @@
 {
   "sources": {
     "linkedin_posts": {
-      "last_run": "2026-12-21T18:21:44+00:00",
+      "last_run": "2026-12-21T18:23:59+00:00",
       "query_cursor": 21,
-      "last_note": "7 post(s) used search-indexed text because the original page is not fetchable under LinkedIn's robots.txt",
-      "last_success": "2026-12-21T18:21:44+00:00",
+      "last_note": "84 post(s) used search-indexed text because the original page is not fetchable under LinkedIn's robots.txt",
+      "last_success": "2026-12-21T18:23:59+00:00",
       "last_status": "ok",
       "last_error": null,
-      "last_count": 7
+      "last_count": 84
     },
     "hn_whoishiring": {
       "last_run": "2026-12-21T18:19:25+00:00",
@@ -396,8 +396,39 @@
         "configured": true,
         "deferred": 0
       }
+    },
+    {
+      "started_at": "2026-12-21T18:23:59+00:00",
+      "finished_at": "2026-12-21T18:28:48+00:00",
+      "postings": 84,
+      "sources": {
+        "linkedin_posts": {
+          "status": "ok",
+          "postings": 84,
+          "seconds": 286.3
+        }
+      },
+      "jobs": {
+        "new": 78,
+        "updated": 0,
+        "unchanged": 6,
+        "classifications": {
+          "EMAIL_APPLICATION_CONFIRMED": 24,
+          "NO_EMAIL_FOUND": 55,
+          "LINKEDIN_DIRECT_APPLICATION": 3,
+          "NEEDS_MANUAL_VERIFICATION": 2
+        }
+      },
+      "primary_jobs": 22,
+      "notifications": {
+        "sent": 15,
+        "failed": 0,
+        "skipped": 0,
+        "configured": true,
+        "deferred": 7
+      }
     }
   ],
-  "last_run": "2026-12-21T18:21:44+00:00",
-  "last_successful_scan": "2026-12-21T18:21:44+00:00"
+  "last_run": "2026-12-21T18:23:59+00:00",
+  "last_successful_scan": "2026-12-21T18:23:59+00:00"
 }
