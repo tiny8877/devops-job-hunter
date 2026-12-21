@@ -87,7 +87,9 @@
       "min_matched_core_skills": 2,
       "max_score_off_role_title": 55,
       "max_score_location_incompatible": 59,
-      "max_score_snippet_limited": 79
+      "max_score_snippet_limited": 79,
+      "max_experience_gap_years": 3,
+      "max_score_experience_gap": 59
     },
     "unknown_component_credit": 0.5
   },

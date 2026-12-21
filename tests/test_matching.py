@@ -111,3 +111,12 @@ def test_snippet_only_posts_are_not_punished_for_invisible_skills(matcher):
     off = job_from("Hiring Manager QC (Sheet Metal). Send CV to hr@x.test")
     off.evidence_type = "search_snippet"
     assert matcher.score(off)["score"] < 60
+
+
+def test_large_experience_gap_is_rejected(sample_profile, settings):
+    from engine.cv_matcher import CVMatcher
+    junior = {**sample_profile, "experience": {**sample_profile["experience"], "total_years": 3.4, "seniority_level": "mid"}}
+    m = CVMatcher(junior, settings)
+    r = m.score(job_from("Hiring Azure DevOps Engineer, 15+ years, remote India. AKS, Terraform, Azure DevOps, Helm, "
+                         "GitHub Actions, Prometheus. Share resume at a@b.test"))
+    assert r["score"] <= 59 and any("yrs" in c for c in r["caps_applied"])

@@ -247,6 +247,11 @@ class CVMatcher:
             if raw > cap:
                 caps_applied.append(f"capped at {cap}: job title is outside the DevOps/cloud/platform role family")
                 raw = cap
+        if job.exp_min is not None and job.exp_min - self.years >= self.caps.get("max_experience_gap_years", 3):
+            cap = self.caps.get("max_score_experience_gap", 59)
+            if raw > cap:
+                caps_applied.append(f"capped at {cap}: needs {job.exp_min:g}+ yrs, candidate has {self.years:g}")
+                raw = cap
         if l_score <= 0.15:
             cap = self.caps.get("max_score_location_incompatible", 59)
             if raw > cap:
