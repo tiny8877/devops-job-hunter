@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-21T17:10:08+00:00",
+  "last_successful_scan": "2026-12-21T17:09:24+00:00",
+  "last_run": "2026-12-21T17:09:24+00:00",
+  "stats": {
+    "total_discovered": 384,
+    "confirmed_email_jobs": 14,
+    "listed_jobs": 0,
+    "new_today": 0,
+    "new_7_days": 0,
+    "strong_matches": 0,
+    "average_match_score": 0,
+    "by_classification": {
+      "NO_EMAIL_FOUND": 34,
+      "EXTERNAL_ATS_ONLY": 304,
+      "EMAIL_CONTACT_FOUND_NOT_APPLICATION_CONFIRMED": 14,
+      "EMAIL_APPLICATION_CONFIRMED": 14,
+      "EXPIRED_OR_CLOSED": 15,
+      "LINKEDIN_DIRECT_APPLICATION": 1,
+      "NEEDS_MANUAL_VERIFICATION": 2
+    },
+    "by_source": [
+      {
+        "name": "Arbeitnow",
+        "key": "arbeitnow",
+        "last_run": "2026-12-21T17:09:35+00:00",
+        "last_success": "2026-12-21T17:09:35+00:00",
+        "last_status": "ok",
+        "last_error": null,
+        "last_note": null,
+        "discovered": 61,
+        "listed": 0
+      },
+      {
+        "name": "Career pages",
+        "key": "career_pages",
+        "last_run": "2026-12-21T17:09:59+00:00",
+        "last_success": "2026-12-21T17:09:59+00:00",
+        "last_status": "ok",
+        "last_error": null,
+        "last_note": null,
+        "discovered": 0,
+        "listed": 0
+      },
+      {
+        "name": "Himalayas",
+        "key": "himalayas",
+        "last_run": "2026-12-21T17:09:43+00:00",
+        "last_success": "2026-12-21T17:09:43+00:00",
+        "last_status": "ok",
+        "last_error": null,
+        "last_note": null,
+        "discovered": 215,
+        "listed": 0
+      },
+      {
+        "name": "Hacker News",
+        "key": "hn_whoishiring",
+        "last_run": "2026-12-21T17:09:27+00:00",
+        "last_success": "2026-12-21T17:09:27+00:00",
+        "last_status": "ok",
+        "last_error": null,
+        "last_note": null,
+        "discovered": 83,
+        "listed": 0
+      },
+      {
+        "name": "Jobicy",
+        "key": "jobicy",
+        "last_run": "2026-12-21T17:09:40+00:00",
+        "last_success": "2026-12-21T17:09:40+00:00",
+        "last_status": "ok",
+        "last_error": null,
+        "last_note": null,
+        "discovered": 19,
+        "listed": 0
+      },
+      {
+        "name": "LinkedIn posts",
+        "key": "linkedin_posts",
+        "last_run": "2026-12-21T17:09:24+00:00",
+        "last_success": "2026-12-21T17:09:24+00:00",
+        "last_status": "ok",
+        "last_error": null,
+        "last_note": "",
+        "discovered": 0,
+        "listed": 0
+      },
+      {
+        "name": "Remote OK",
+        "key": "remoteok",
+        "last_run": "2026-12-21T17:09:39+00:00",
+        "last_success": "2026-12-21T17:09:39+00:00",
+        "last_status": "ok",
+        "last_error": null,
+        "last_note": null,
+        "discovered": 6,
+        "listed": 0
+      },
+      {
+        "name": "Remotive",
+        "key": "remotive",
+        "last_run": "2026-12-21T17:09:29+00:00",
+        "last_success": "2026-12-21T17:09:29+00:00",
+        "last_status": "ok",
+        "last_error": null,
+        "last_note": null,
+        "discovered": 0,
+        "listed": 0
+      }
+    ]
+  },
+  "jobs": []
+}
