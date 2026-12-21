@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T18:20:09+00:00",
-  "last_successful_scan": "2026-12-21T18:16:26+00:00",
-  "last_run": "2026-12-21T18:16:26+00:00",
+  "generated_at": "2026-12-21T18:21:53+00:00",
+  "last_successful_scan": "2026-12-21T18:21:44+00:00",
+  "last_run": "2026-12-21T18:21:44+00:00",
   "stats": {
-    "total_discovered": 393,
-    "confirmed_email_jobs": 15,
+    "total_discovered": 400,
+    "confirmed_email_jobs": 17,
     "listed_jobs": 0,
-    "review_jobs": 5,
+    "review_jobs": 8,
     "new_today": 0,
     "new_7_days": 0,
     "strong_matches": 0,
     "average_match_score": 0,
     "by_classification": {
-      "NO_EMAIL_FOUND": 34,
+      "NO_EMAIL_FOUND": 38,
       "EXTERNAL_ATS_ONLY": 306,
       "EMAIL_CONTACT_FOUND_NOT_APPLICATION_CONFIRMED": 14,
-      "EMAIL_APPLICATION_CONFIRMED": 15,
+      "EMAIL_APPLICATION_CONFIRMED": 17,
       "EXPIRED_OR_CLOSED": 21,
       "LINKEDIN_DIRECT_APPLICATION": 1,
-      "NEEDS_MANUAL_VERIFICATION": 2
+      "NEEDS_MANUAL_VERIFICATION": 3
     },
     "by_source": [
       {
@@ -80,12 +80,12 @@
       {
         "name": "LinkedIn posts",
         "key": "linkedin_posts",
-        "last_run": "2026-12-21T18:16:26+00:00",
-        "last_success": "2026-12-21T18:16:26+00:00",
+        "last_run": "2026-12-21T18:21:44+00:00",
+        "last_success": "2026-12-21T18:21:44+00:00",
         "last_status": "ok",
         "last_error": null,
-        "last_note": "1 post(s) used search-indexed text because the original page is not fetchable under LinkedIn's robots.txt",
-        "discovered": 7,
+        "last_note": "7 post(s) used search-indexed text because the original page is not fetchable under LinkedIn's robots.txt",
+        "discovered": 14,
         "listed": 0
       },
       {
@@ -293,6 +293,48 @@
       "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: location not open to the candidate (remote but restricted (REMOTE (US))"
     },
     {
+      "id": "efbaa358908425b0",
+      "title": "AWS DevOps Engineer",
+      "company": "1rivet.com (from email domain)",
+      "location": "India",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "recruiter_email": "hr@1rivet.com",
+      "application_instructions": "Send your resume to hr@1rivet.com.",
+      "original_url": "https://www.linkedin.com/posts/rukshar-rangara-ba6b80189_hiring-devops-devsecops-activity-7530957048109346817-9pB2",
+      "linkedin_url": "https://www.linkedin.com/posts/rukshar-rangara-ba6b80189_hiring-devops-devsecops-activity-7530957048109346817-9pB2",
+      "career_url": null,
+      "posted_at": "2026-11-24T11:34:38+00:00",
+      "discovered_at": "2026-12-21T18:21:52+00:00",
+      "updated_at": "2026-12-21T18:21:52+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "source_label": "LinkedIn posts",
+      "sources_seen": [
+        "LinkedIn posts"
+      ],
+      "skills": [
+        "AWS"
+      ],
+      "match_score": 55,
+      "match_category": "Reject",
+      "matched_skills": [
+        "AWS"
+      ],
+      "missing_skills": [],
+      "match_explanation": "Skills: AWS; title close to 'AWS DevOps Engineer'; experience requirement not stated; in India",
+      "match_gaps": "",
+      "evidence_excerpt": "Send your resume to hr@1rivet.com.",
+      "evidence_url": "https://www.linkedin.com/posts/rukshar-rangara-ba6b80189_hiring-devops-devsecops-activity-7530957048109346817-9pB2",
+      "description_excerpt": "DevOps Engineer Jobs at 1Rivet India LLP\nSend your resume to hr@1rivet.com. Please mention the role and level you're ... We're looking for an AWS DevOps Engineer to join our team!",
+      "verification_status": "Email application confirmed",
+      "review_reason": "Email application confirmed, but match score below threshold: match score 55 < 60"
+    },
+    {
       "id": "9dcf86cfda83121a",
       "title": "Research, ML, infra, systems, GTM, ops",
       "company": "Perpetual Automata",
@@ -333,6 +375,86 @@
       "description_excerpt": "Perpetual Automata | Research, ML, infra, systems, GTM, ops | San Francisco | ONSITE | Full-time | up to $300k + equity | https://perpetualautomata.com/careers\nWe’re a research lab studying how AI agents behave in the most complex scenarios. Things like novel, highly sophisticated agent configurations, coordination across large swarms, and agent clusters that try to avoid discovery.\nWe build environments to run these complex scenarios and analyze them in extreme depth. Our tech enables researchers in alignment, safety, and security to better understand how malicious/misaligned agents might im…",
       "verification_status": "Email application confirmed",
       "review_reason": "Email application confirmed, but match score below threshold: match score 53 < 60"
+    },
+    {
+      "id": "912502f74054d517",
+      "title": "AWS DevOps Engineer",
+      "company": "Unknown company",
+      "location": "Not specified",
+      "work_mode": "onsite",
+      "experience_text": "10+ Years",
+      "exp_min": 10.0,
+      "exp_max": null,
+      "recruiter_email": null,
+      "application_instructions": null,
+      "original_url": "https://www.linkedin.com/posts/reyansys_hiringnow-activity-7530680757422407680-U42_",
+      "linkedin_url": "https://www.linkedin.com/posts/reyansys_hiringnow-activity-7530680757422407680-U42_",
+      "career_url": null,
+      "posted_at": "2026-11-23T17:16:45+00:00",
+      "discovered_at": "2026-12-21T18:21:52+00:00",
+      "updated_at": "2026-12-21T18:21:52+00:00",
+      "classification": "NEEDS_MANUAL_VERIFICATION",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "source_label": "LinkedIn posts",
+      "sources_seen": [
+        "LinkedIn posts"
+      ],
+      "skills": [
+        "AWS"
+      ],
+      "match_score": 45,
+      "match_category": "Reject",
+      "matched_skills": [
+        "AWS"
+      ],
+      "missing_skills": [],
+      "match_explanation": "Skills: AWS; title close to 'AWS DevOps Engineer'; needs 10+ yrs (candidate 3.4); location not stated",
+      "match_gaps": "needs 10+ yrs (candidate 3.4)",
+      "evidence_excerpt": null,
+      "evidence_url": null,
+      "description_excerpt": "AWS DevOps Engineer Hiring in Atlanta GA\nPosition: AWS DevOps engineer Location: Atlanta, GA onsite Experience: 10+ Years Visa: W2 Only. Please share your updated resume or connect with. Email: vamsi@ ...",
+      "verification_status": "NEEDS_MANUAL_VERIFICATION",
+      "review_reason": "Email application mentioned but the address could not be verified automatically: email application mentioned but no address present in the readable text"
+    },
+    {
+      "id": "8339a7841bee6ece",
+      "title": "Cloud AI Infrastructure & MLOps Engineer",
+      "company": "innovasolutions.com (from email domain)",
+      "location": "India",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "recruiter_email": "mathiyazhagan.chinnadurai@innovasolutions.com",
+      "application_instructions": "Send your resume to Mathiyazhagan.Chinnadurai@innovasolutions.com or DM me here on LinkedIn.",
+      "original_url": "https://www.linkedin.com/posts/soniyaa-tripaathi-a1876a1a0_hiring-cloudai-mlops-activity-7538541304075472897-Gli4",
+      "linkedin_url": "https://www.linkedin.com/posts/soniyaa-tripaathi-a1876a1a0_hiring-cloudai-mlops-activity-7538541304075472897-Gli4",
+      "career_url": null,
+      "posted_at": "2026-12-15T09:51:46+00:00",
+      "discovered_at": "2026-12-21T18:21:52+00:00",
+      "updated_at": "2026-12-21T18:21:52+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "source_label": "LinkedIn posts",
+      "sources_seen": [
+        "LinkedIn posts"
+      ],
+      "skills": [],
+      "match_score": 44,
+      "match_category": "Reject",
+      "matched_skills": [],
+      "missing_skills": [],
+      "match_explanation": "title close to 'Cloud Infrastructure Engineer'; experience requirement not stated; in India",
+      "match_gaps": "",
+      "evidence_excerpt": "Send your resume to Mathiyazhagan.Chinnadurai@innovasolutions.com or DM me here on LinkedIn.",
+      "evidence_url": "https://www.linkedin.com/posts/soniyaa-tripaathi-a1876a1a0_hiring-cloudai-mlops-activity-7538541304075472897-Gli4",
+      "description_excerpt": "Cloud AI Infrastructure & MLOps Engineer Wanted\nWe are looking for an experienced Cloud. Send your resume to Mathiyazhagan.Chinnadurai@innovasolutions.com or DM me here on LinkedIn. Location: PAN India 💼 ...",
+      "verification_status": "Email application confirmed",
+      "review_reason": "Email application confirmed, but match score below threshold: match score 44 < 60"
     },
     {
       "id": "319eb88c18247881",

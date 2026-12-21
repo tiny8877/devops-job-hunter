@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T18:20:09+00:00",
+  "updated_at": "2026-12-21T18:21:53+00:00",
   "jobs": {
     "2981bb0c7ac8d692": {
       "id": "2981bb0c7ac8d692",
@@ -36999,6 +36999,567 @@
       ],
       "notification": {},
       "evidence_type": "api_description"
+    },
+    "38099f2bc231aa8e": {
+      "id": "38099f2bc231aa8e",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "Senior DevOps Engineer",
+      "company": "Unknown company",
+      "location": "Not specified",
+      "work_mode": "unknown",
+      "experience_text": "8+ years",
+      "exp_min": 8.0,
+      "exp_max": null,
+      "skills": [],
+      "certifications": [],
+      "description": "Senior DevOps Engineer NYC Job Opening\nI am currently looking for a Senior DevOps Engineer for a full-time position based in New York City. Key Requirements: • 8+ years of experience in ...",
+      "original_url": "https://www.linkedin.com/posts/ronica-massey-3bab6894_devops-seniorengineer-cloudcomputing-activity-7531392185800499201-ZFb0",
+      "linkedin_url": "https://www.linkedin.com/posts/ronica-massey-3bab6894_devops-seniorengineer-cloudcomputing-activity-7531392185800499201-ZFb0",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7531392185800499201",
+      "posted_at": "2026-11-25T16:23:43+00:00",
+      "discovered_at": "2026-12-21T18:21:52+00:00",
+      "updated_at": "2026-12-21T18:21:52+00:00",
+      "last_seen_at": "2026-12-21T18:21:52+00:00",
+      "classification": "NO_EMAIL_FOUND",
+      "classification_reasons": [
+        "no email address in the posting"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 38,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "title close to 'DevOps Engineer'; needs 8+ yrs (candidate 3.4); location not stated",
+        "gaps": "needs 8+ yrs (candidate 3.4); senior level is above candidate's mid level",
+        "breakdown": {
+          "title": 1.0,
+          "skills": 0.0,
+          "cloud": 0.5,
+          "experience": 0.0,
+          "seniority": 0.65,
+          "location": 0.5,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "DevOps Engineer",
+        "filter_reasons": [
+          "classification NO_EMAIL_FOUND",
+          "no verified recruiter email",
+          "no saved evidence sentence",
+          "match score 38 < 60"
+        ]
+      },
+      "fingerprints": {
+        "url": "5f96c71770cd2b344afc4e1470e32ea11c4db1ca",
+        "posting_id": "38099f2bc231aa8e1daedc25e6191f6ee346855d",
+        "description": "58e3a26e089569957b9a5e095cd0c97a62ae5d85"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/ronica-massey-3bab6894_devops-seniorengineer-cloudcomputing-activity-7531392185800499201-ZFb0"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet"
+    },
+    "912502f74054d517": {
+      "id": "912502f74054d517",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "AWS DevOps Engineer",
+      "company": "Unknown company",
+      "location": "Not specified",
+      "work_mode": "onsite",
+      "experience_text": "10+ Years",
+      "exp_min": 10.0,
+      "exp_max": null,
+      "skills": [
+        "AWS"
+      ],
+      "certifications": [],
+      "description": "AWS DevOps Engineer Hiring in Atlanta GA\nPosition: AWS DevOps engineer Location: Atlanta, GA onsite Experience: 10+ Years Visa: W2 Only. Please share your updated resume or connect with. Email: vamsi@ ...",
+      "original_url": "https://www.linkedin.com/posts/reyansys_hiringnow-activity-7530680757422407680-U42_",
+      "linkedin_url": "https://www.linkedin.com/posts/reyansys_hiringnow-activity-7530680757422407680-U42_",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7530680757422407680",
+      "posted_at": "2026-11-23T17:16:45+00:00",
+      "discovered_at": "2026-12-21T18:21:52+00:00",
+      "updated_at": "2026-12-21T18:21:52+00:00",
+      "last_seen_at": "2026-12-21T18:21:52+00:00",
+      "classification": "NEEDS_MANUAL_VERIFICATION",
+      "classification_reasons": [
+        "email application mentioned but no address present in the readable text"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 45,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [
+          "AWS"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: AWS; title close to 'AWS DevOps Engineer'; needs 10+ yrs (candidate 3.4); location not stated",
+        "gaps": "needs 10+ yrs (candidate 3.4)",
+        "breakdown": {
+          "title": 1.0,
+          "skills": 0.0,
+          "cloud": 1.0,
+          "experience": 0.0,
+          "seniority": 0.8,
+          "location": 0.5,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "AWS DevOps Engineer",
+        "filter_reasons": [
+          "classification NEEDS_MANUAL_VERIFICATION",
+          "no verified recruiter email",
+          "no saved evidence sentence",
+          "match score 45 < 60"
+        ]
+      },
+      "fingerprints": {
+        "url": "8b75d4183b109c8d7936a0043d1a90a8dfd4d9e2",
+        "posting_id": "912502f74054d51760a93db9031caf6e632728d1",
+        "description": "aac6a8d8f55134e8a79723645ee0471481987fe2"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/reyansys_hiringnow-activity-7530680757422407680-U42_"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet"
+    },
+    "efbaa358908425b0": {
+      "id": "efbaa358908425b0",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "AWS DevOps Engineer",
+      "company": "1rivet.com (from email domain)",
+      "location": "India",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [
+        "AWS"
+      ],
+      "certifications": [],
+      "description": "DevOps Engineer Jobs at 1Rivet India LLP\nSend your resume to hr@1rivet.com. Please mention the role and level you're ... We're looking for an AWS DevOps Engineer to join our team!",
+      "original_url": "https://www.linkedin.com/posts/rukshar-rangara-ba6b80189_hiring-devops-devsecops-activity-7530957048109346817-9pB2",
+      "linkedin_url": "https://www.linkedin.com/posts/rukshar-rangara-ba6b80189_hiring-devops-devsecops-activity-7530957048109346817-9pB2",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7530957048109346817",
+      "posted_at": "2026-11-24T11:34:38+00:00",
+      "discovered_at": "2026-12-21T18:21:52+00:00",
+      "updated_at": "2026-12-21T18:21:52+00:00",
+      "last_seen_at": "2026-12-21T18:21:52+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "classification_reasons": [
+        "explicit instruction 'Send your resume' next to hr@1rivet.com",
+        "verified from search-engine indexed text of the public post"
+      ],
+      "recruiter_email": "hr@1rivet.com",
+      "all_emails": [
+        "hr@1rivet.com"
+      ],
+      "application_instructions": "Send your resume to hr@1rivet.com.",
+      "evidence": {
+        "excerpt": "Send your resume to hr@1rivet.com.",
+        "source_url": "https://www.linkedin.com/posts/rukshar-rangara-ba6b80189_hiring-devops-devsecops-activity-7530957048109346817-9pB2",
+        "evidence_type": "search_snippet",
+        "matched_phrase": "Send your resume",
+        "email": "hr@1rivet.com",
+        "obfuscated": false
+      },
+      "match": {
+        "score": 55,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [
+          "AWS"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: AWS; title close to 'AWS DevOps Engineer'; experience requirement not stated; in India",
+        "gaps": "",
+        "breakdown": {
+          "title": 1.0,
+          "skills": 0.0,
+          "cloud": 1.0,
+          "experience": 0.5,
+          "seniority": 0.8,
+          "location": 0.85,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "AWS DevOps Engineer",
+        "filter_reasons": [
+          "match score 55 < 60"
+        ]
+      },
+      "fingerprints": {
+        "url": "70652535c130e731af9d8216345edfc1de28fcbb",
+        "posting_id": "efbaa358908425b0b565887cbcc56e61470f6f96",
+        "company_title_email": "01529540c639633ffeefffff1622e1bebab942c3",
+        "company_title": "58431a3c78d1aef4de843b3210042234b2070993",
+        "description": "c992439216c35305b8fec6a135fc58acf7b49bd1"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/rukshar-rangara-ba6b80189_hiring-devops-devsecops-activity-7530957048109346817-9pB2"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet"
+    },
+    "a9e972e8d8be824b": {
+      "id": "a9e972e8d8be824b",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "DevOps",
+      "company": "Unknown company",
+      "location": "India",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [
+        "IAM"
+      ],
+      "certifications": [],
+      "description": "IT Infrastructure and Cloud Jobs in Pan India | Reva HR ...\nWe are hiring experienced IT professionals for multiple technology opportunities across Cloud, DevOps, Cybersecurity, Infrastructure Operations, EUC & IAM/PAM. ...",
+      "original_url": "https://www.linkedin.com/posts/reva-hr-solutions_hiring-itjobs-cloudjobs-activity-7533444826936086529-cook",
+      "linkedin_url": "https://www.linkedin.com/posts/reva-hr-solutions_hiring-itjobs-cloudjobs-activity-7533444826936086529-cook",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7533444826936086529",
+      "posted_at": "2026-12-01T08:20:11+00:00",
+      "discovered_at": "2026-12-21T18:21:52+00:00",
+      "updated_at": "2026-12-21T18:21:52+00:00",
+      "last_seen_at": "2026-12-21T18:21:52+00:00",
+      "classification": "NO_EMAIL_FOUND",
+      "classification_reasons": [
+        "no email address in the posting"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 59,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [
+          "IAM"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: IAM; title close to 'DevOps Engineer'; experience requirement not stated; in India",
+        "gaps": "",
+        "breakdown": {
+          "title": 0.95,
+          "skills": 0.708,
+          "cloud": 0.5,
+          "experience": 0.5,
+          "seniority": 0.8,
+          "location": 0.85,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [
+          "capped at 59: fewer than 2 matching core skills"
+        ],
+        "closest_target_role": "DevOps Engineer",
+        "filter_reasons": [
+          "classification NO_EMAIL_FOUND",
+          "no verified recruiter email",
+          "no saved evidence sentence",
+          "match score 59 < 60"
+        ]
+      },
+      "fingerprints": {
+        "url": "8ca45fcc0e0c37cb589105d9c5a0e9d625241fa8",
+        "posting_id": "a9e972e8d8be824b11d5d90b448a19c59bd34e12",
+        "description": "6f4dcc652c9485b1e2d2a9cdc4245846952a2efc"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/reva-hr-solutions_hiring-itjobs-cloudjobs-activity-7533444826936086529-cook"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet"
+    },
+    "8339a7841bee6ece": {
+      "id": "8339a7841bee6ece",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "Cloud AI Infrastructure & MLOps Engineer",
+      "company": "innovasolutions.com (from email domain)",
+      "location": "India",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [],
+      "certifications": [],
+      "description": "Cloud AI Infrastructure & MLOps Engineer Wanted\nWe are looking for an experienced Cloud. Send your resume to Mathiyazhagan.Chinnadurai@innovasolutions.com or DM me here on LinkedIn. Location: PAN India 💼 ...",
+      "original_url": "https://www.linkedin.com/posts/soniyaa-tripaathi-a1876a1a0_hiring-cloudai-mlops-activity-7538541304075472897-Gli4",
+      "linkedin_url": "https://www.linkedin.com/posts/soniyaa-tripaathi-a1876a1a0_hiring-cloudai-mlops-activity-7538541304075472897-Gli4",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7538541304075472897",
+      "posted_at": "2026-12-15T09:51:46+00:00",
+      "discovered_at": "2026-12-21T18:21:52+00:00",
+      "updated_at": "2026-12-21T18:21:52+00:00",
+      "last_seen_at": "2026-12-21T18:21:52+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "classification_reasons": [
+        "explicit instruction 'Send your resume' next to mathiyazhagan.chinnadurai@innovasolutions.com",
+        "verified from search-engine indexed text of the public post"
+      ],
+      "recruiter_email": "mathiyazhagan.chinnadurai@innovasolutions.com",
+      "all_emails": [
+        "mathiyazhagan.chinnadurai@innovasolutions.com"
+      ],
+      "application_instructions": "Send your resume to Mathiyazhagan.Chinnadurai@innovasolutions.com or DM me here on LinkedIn.",
+      "evidence": {
+        "excerpt": "Send your resume to Mathiyazhagan.Chinnadurai@innovasolutions.com or DM me here on LinkedIn.",
+        "source_url": "https://www.linkedin.com/posts/soniyaa-tripaathi-a1876a1a0_hiring-cloudai-mlops-activity-7538541304075472897-Gli4",
+        "evidence_type": "search_snippet",
+        "matched_phrase": "Send your resume",
+        "email": "mathiyazhagan.chinnadurai@innovasolutions.com",
+        "obfuscated": false
+      },
+      "match": {
+        "score": 44,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "title close to 'Cloud Infrastructure Engineer'; experience requirement not stated; in India",
+        "gaps": "",
+        "breakdown": {
+          "title": 0.779,
+          "skills": 0.0,
+          "cloud": 0.5,
+          "experience": 0.5,
+          "seniority": 0.8,
+          "location": 0.85,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "Cloud Infrastructure Engineer",
+        "filter_reasons": [
+          "match score 44 < 60"
+        ]
+      },
+      "fingerprints": {
+        "url": "db528ff94a1f795123517bd20874d740959fa958",
+        "posting_id": "8339a7841bee6ece3ca6f6fff2ed8cf72329bbe1",
+        "company_title_email": "d0dc7a798b221ad4de0ec1fdb5e0242ed3b62f9e",
+        "company_title": "29092f252b7e3444bb650a998652cd4b2b672228",
+        "description": "3c67df7cc834bf255dee477d61b9cd3fa501e190"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/soniyaa-tripaathi-a1876a1a0_hiring-cloudai-mlops-activity-7538541304075472897-Gli4"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet"
+    },
+    "d7ac2d4ed9f5a04e": {
+      "id": "d7ac2d4ed9f5a04e",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "DevOps Engineer",
+      "company": "Unknown company",
+      "location": "Remote",
+      "work_mode": "hybrid",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [],
+      "certifications": [],
+      "description": "DevOps Engineer Jobs Available - Remote/Hybrid/Onsite ...\nWE'RE HIRING – DEVOPS ENGINEERS We're actively looking for talented DevOps Engineers to join our growing team, and we'd love to connect with people who ...",
+      "original_url": "https://www.linkedin.com/posts/praveena-b-b087b51b7_hiring-devopsengineer-devopsjobs-activity-7533924511184764928-jGSp",
+      "linkedin_url": "https://www.linkedin.com/posts/praveena-b-b087b51b7_hiring-devopsengineer-devopsjobs-activity-7533924511184764928-jGSp",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7533924511184764928",
+      "posted_at": "2026-12-02T16:06:17+00:00",
+      "discovered_at": "2026-12-21T18:21:52+00:00",
+      "updated_at": "2026-12-21T18:21:52+00:00",
+      "last_seen_at": "2026-12-21T18:21:52+00:00",
+      "classification": "NO_EMAIL_FOUND",
+      "classification_reasons": [
+        "no email address in the posting"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 44,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "title close to 'DevOps Engineer'; experience requirement not stated; hybrid outside India",
+        "gaps": "",
+        "breakdown": {
+          "title": 1.0,
+          "skills": 0.0,
+          "cloud": 0.5,
+          "experience": 0.5,
+          "seniority": 0.8,
+          "location": 0.35,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "DevOps Engineer",
+        "filter_reasons": [
+          "classification NO_EMAIL_FOUND",
+          "no verified recruiter email",
+          "no saved evidence sentence",
+          "match score 44 < 60"
+        ]
+      },
+      "fingerprints": {
+        "url": "b6bd7096267dbc14b3e1e32f722caaf89857d704",
+        "posting_id": "d7ac2d4ed9f5a04e8bbead6235e46aaada5c81bb",
+        "description": "04b0b7e10736ce8adbca20779661127371b12543"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/praveena-b-b087b51b7_hiring-devopsengineer-devopsjobs-activity-7533924511184764928-jGSp"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet"
+    },
+    "16d10f92a7ebcc08": {
+      "id": "16d10f92a7ebcc08",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "Azure DevOps Engineer",
+      "company": "100% Remote",
+      "location": "Remote",
+      "work_mode": "remote",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [
+        "Azure",
+        "Azure DevOps",
+        "AKS",
+        "GitLab CI"
+      ],
+      "certifications": [],
+      "description": "Azure DevOps Engineer Wanted | 100% Remote\nDevOps Engineer | 100% Remote | Azure/AKS & GitLab CI Individual W-2 Candidates Only | No C2C or 3rd Party Support I'm looking to connect with DevOps ...",
+      "original_url": "https://www.linkedin.com/posts/jimerhard_devops-engineer-100-remote-azureaks-activity-7531129878608416768-LmJD",
+      "linkedin_url": "https://www.linkedin.com/posts/jimerhard_devops-engineer-100-remote-azureaks-activity-7531129878608416768-LmJD",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7531129878608416768",
+      "posted_at": "2026-11-24T23:01:24+00:00",
+      "discovered_at": "2026-12-21T18:21:52+00:00",
+      "updated_at": "2026-12-21T18:21:52+00:00",
+      "last_seen_at": "2026-12-21T18:21:52+00:00",
+      "classification": "NO_EMAIL_FOUND",
+      "classification_reasons": [
+        "no email address in the posting"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 73,
+        "category": "Good Match",
+        "primary": false,
+        "matched_skills": [
+          "Azure",
+          "Azure DevOps",
+          "AKS"
+        ],
+        "missing_skills": [
+          "GitLab CI"
+        ],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: Azure, Azure DevOps, AKS; title close to 'Azure DevOps Engineer'; experience requirement not stated; remote",
+        "gaps": "Missing: GitLab CI",
+        "breakdown": {
+          "title": 1.0,
+          "skills": 0.55,
+          "cloud": 1.0,
+          "experience": 0.5,
+          "seniority": 0.8,
+          "location": 1.0,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "Azure DevOps Engineer",
+        "filter_reasons": [
+          "classification NO_EMAIL_FOUND",
+          "no verified recruiter email",
+          "no saved evidence sentence"
+        ]
+      },
+      "fingerprints": {
+        "url": "e2e0967f1eb963412a4bccb5fe9578d1f60796a3",
+        "posting_id": "16d10f92a7ebcc080c0522e14e3b85883a7d162e",
+        "company_title": "bb9a0dd02d55527fbeecef1e80c449c6d535c645",
+        "description": "07fe5a3f4d6524c69a3c1b366a1acad4f73f3b40"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/jimerhard_devops-engineer-100-remote-azureaks-activity-7531129878608416768-LmJD"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet"
     }
   }
 }
