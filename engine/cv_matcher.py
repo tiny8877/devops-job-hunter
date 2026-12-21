@@ -214,6 +214,11 @@ class CVMatcher:
         w = self.weights
         t_score, t_best = title_similarity(job.title, self.targets)
         s_score, matched, missing = self._skills(job)
+        # Search snippets show only ~2 lines of a post, so missing skills there mean "unknown", not "absent".
+        snippet_limited = (job.evidence_type == "search_snippet"
+                           and len([s for s in job.skills if s not in CLOUD]) < 3)
+        if snippet_limited:
+            s_score = max(s_score, self.unknown)
         c_score, c_m, c_miss = self._cloud(job)
         e_score, e_note = experience_fit(self.years, job.exp_min, job.exp_max, self.unknown)
         sn_score, sn_note = self._seniority(job)
@@ -227,7 +232,12 @@ class CVMatcher:
 
         caps_applied = []
         specific = [s for s in matched if s not in GENERIC_SKILLS]
-        if len(specific) + len(c_m) < self.caps.get("min_matched_core_skills", 2):
+        if snippet_limited and t_score >= 0.7:
+            cap = self.caps.get("max_score_snippet_limited", 79)
+            if raw > cap:
+                caps_applied.append(f"capped at {cap}: only a short search snippet was readable")
+                raw = cap
+        elif len(specific) + len(c_m) < self.caps.get("min_matched_core_skills", 2):
             cap = self.caps.get("max_score_without_skill_evidence", 59)
             if raw > cap:
                 caps_applied.append(f"capped at {cap}: fewer than {self.caps.get('min_matched_core_skills', 2)} matching core skills")
@@ -271,6 +281,8 @@ class CVMatcher:
             gap_notes.append(e_note)
         if sn_score < 0.7:
             gap_notes.append(sn_note)
+        if snippet_limited:
+            gap_notes.append("full skill list not visible in the indexed post text: open the post to check")
 
         return {
             "score": score,

@@ -96,3 +96,18 @@ def test_weights_are_configurable(sample_profile, settings):
          "experience": 0, "seniority": 0, "location": 0, "projects": 0, "certifications": 0}}}
     r = CVMatcher(sample_profile, s).score(job_from("Platform Engineer: Kubernetes, Terraform, Helm, Ansible, Prometheus, Grafana, ArgoCD"))
     assert r["breakdown"]["skills"] * 100 == pytest.approx(r["score"], abs=1)
+
+
+def test_snippet_only_posts_are_not_punished_for_invisible_skills(matcher):
+    text = ("DevOps Engineer Jobs at 1Rivet India LLP Send your resume to hr@x.test. "
+            "We're looking for an AWS DevOps Engineer to join our team!")
+    full = job_from(text)
+    snip = job_from(text)
+    snip.evidence_type = "search_snippet"
+    a, b = matcher.score(full), matcher.score(snip)
+    assert a["score"] <= 59                 # full page with no skills => no evidence => rejected
+    assert 60 <= b["score"] <= 79           # snippet => skills unknown, capped below "Strong"
+    assert "not visible" in b["gaps"]
+    off = job_from("Hiring Manager QC (Sheet Metal). Send CV to hr@x.test")
+    off.evidence_type = "search_snippet"
+    assert matcher.score(off)["score"] < 60

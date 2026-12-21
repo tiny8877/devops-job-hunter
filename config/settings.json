@@ -86,7 +86,8 @@
       "max_score_with_weak_title": 69,
       "min_matched_core_skills": 2,
       "max_score_off_role_title": 55,
-      "max_score_location_incompatible": 59
+      "max_score_location_incompatible": 59,
+      "max_score_snippet_limited": 79
     },
     "unknown_component_credit": 0.5
   },
