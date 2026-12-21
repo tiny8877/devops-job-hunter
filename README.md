@@ -161,6 +161,10 @@ Original Job Post:
 https://example.com/job-post
 ```
 
+Each alert carries a PNG "post card" (job details + the post text). It is rendered from the text, not a screenshot:
+LinkedIn can't be screenshotted without logging in, and its robots.txt forbids automated fetching.
+Turn it off with `notifications.attach_card_image: false`.
+
 Tapping it opens the original post; an "Email recruiter" button opens your mail app (nothing is sent automatically).
 At most 15 notifications per run (`settings.json → notifications.max_per_run`); the rest go out next run.
 

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "generated_at": null,
+  "last_successful_scan": null,
+  "last_run": null,
+  "stats": {
+    "total_discovered": 0,
+    "confirmed_email_jobs": 0,
+    "listed_jobs": 0,
+    "new_today": 0,
+    "new_7_days": 0,
+    "strong_matches": 0,
+    "average_match_score": 0,
+    "by_classification": {},
+    "by_source": []
+  },
+  "jobs": []
+}

@@ -6,6 +6,7 @@ The candidate's CV is never attached or sent anywhere.
 """
 from __future__ import annotations
 
+import base64
 import logging
 import os
 
@@ -70,6 +71,17 @@ def build_message(job: Job) -> dict:
     }
 
 
+def _hdr(value: str) -> str:
+    """RFC 2047-encode non-ASCII (or multi-line) header values; ntfy decodes them."""
+    if value.isascii() and "\n" not in value:
+        return value
+    return "=?UTF-8?B?" + base64.b64encode(value.encode("utf-8")).decode("ascii") + "?="
+
+
+def _actions_header(actions: list[dict]) -> str:
+    return "; ".join(f"view, {a['label']}, {a['url']}" for a in actions)
+
+
 class NtfyNotifier:
     def __init__(self, settings: dict | None = None, session: requests.Session | None = None, env=None):
         env = env if env is not None else os.environ
@@ -81,6 +93,7 @@ class NtfyNotifier:
         self.timeout = (settings or {}).get("http", {}).get("timeout_seconds", 20)
         self.priority_default = cfg.get("priority_default", 4)
         self.priority_excellent = cfg.get("priority_excellent", 5)
+        self.attach_image = cfg.get("attach_card_image", True)
         self.session = session or requests.Session()
 
     @property
@@ -91,8 +104,13 @@ class NtfyNotifier:
         if not self.configured:
             return False, "ntfy not configured (NTFY_TOPIC missing or notifications disabled)"
         payload = build_message(job)
-        payload["topic"] = self.topic
         payload["priority"] = self.priority_excellent if payload["priority"] == 5 else self.priority_default
+        if self.attach_image:
+            ok, err = self._send_with_image(job, payload)
+            if ok:
+                return True, None
+            log(logger, logging.WARNING, "ntfy image attachment failed, sending text only", job_id=job.id, error=err)
+        payload["topic"] = self.topic
         headers = {"Content-Type": "application/json"}
         if self.token:
             headers["Authorization"] = f"Bearer {self.token}"
@@ -110,3 +128,30 @@ class NtfyNotifier:
                 last_err = type(exc).__name__
         log(logger, logging.ERROR, "ntfy failed", job_id=job.id, error=last_err)
         return False, last_err
+
+    def _send_with_image(self, job: Job, payload: dict) -> tuple[bool, str | None]:
+        try:
+            from notifications.card_image import render_job_card
+
+            png = render_job_card(job)
+        except Exception as exc:  # noqa: BLE001 - image is optional
+            return False, f"render failed: {type(exc).__name__}"
+        headers = {
+            "Filename": f"job-{job.id}.png",
+            "Title": _hdr(payload["title"]),
+            "Message": _hdr(payload["message"]),
+            "Tags": ",".join(payload["tags"]),
+            "Priority": str(payload["priority"]),
+            "Click": payload["click"],
+            "Actions": _hdr(_actions_header(payload["actions"])),
+        }
+        if self.token:
+            headers["Authorization"] = f"Bearer {self.token}"
+        try:
+            resp = self.session.put(f"{self.server}/{self.topic}", data=png, headers=headers, timeout=self.timeout)
+        except requests.RequestException as exc:
+            return False, type(exc).__name__
+        if resp.status_code < 300:
+            log(logger, logging.INFO, "ntfy sent", job_id=job.id, image=True)
+            return True, None
+        return False, f"HTTP {resp.status_code}"

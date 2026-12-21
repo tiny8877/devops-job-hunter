@@ -31,6 +31,14 @@ class FakeSession:
     def __init__(self, status=200, exc=None):
         self.status, self.exc, self.calls = status, exc, []
 
+    def put(self, url, data=None, headers=None, timeout=None):
+        self.calls.append((url, data, headers))
+        if self.exc:
+            raise self.exc
+        r = requests.Response()
+        r.status_code = self.status
+        return r
+
     def post(self, url, json=None, headers=None, timeout=None):
         self.calls.append((url, json, headers))
         if self.exc:
@@ -40,7 +48,26 @@ class FakeSession:
         return r
 
 
+def text_only(settings):
+    return {**settings, "notifications": {**settings["notifications"], "attach_card_image": False}}
+
+
+def test_send_with_card_image(post, settings):
+    import base64
+    s = FakeSession()
+    n = NtfyNotifier(settings, session=s, env={"NTFY_TOPIC": "my-topic", "NTFY_TOKEN": "tk"})
+    ok, _ = n.send(confirmed_job(post))
+    url, body, headers = s.calls[0]
+    assert ok and url == "https://ntfy.sh/my-topic"
+    assert body[:8] == b"\x89PNG\r\n\x1a\n" and len(body) > 10_000
+    assert headers["Filename"].endswith(".png") and headers["Authorization"] == "Bearer tk"
+    msg = base64.b64decode(headers["Message"][10:-2]).decode()
+    assert msg.startswith("NEW DEVOPS JOB FOUND") and "Recruiter Email: talent@nimbuscloud.test" in msg
+    assert headers["Message"].isascii() and headers["Title"].isascii()
+
+
 def test_send_uses_topic_server_and_token(post, settings):
+    settings = text_only(settings)
     s = FakeSession()
     n = NtfyNotifier(settings, session=s, env={"NTFY_TOPIC": "my-topic", "NTFY_SERVER": "https://ntfy.example.test/",
                                                 "NTFY_TOKEN": "tk_secret"})
@@ -54,7 +81,7 @@ def test_send_uses_topic_server_and_token(post, settings):
 
 def test_send_failure_is_reported_not_raised(post, settings):
     s = FakeSession(exc=requests.ConnectionError("boom"))
-    ok, err = NtfyNotifier(settings, session=s, env={"NTFY_TOPIC": "t"}).send(confirmed_job(post))
+    ok, err = NtfyNotifier(text_only(settings), session=s, env={"NTFY_TOPIC": "t"}).send(confirmed_job(post))
     assert not ok and err == "ConnectionError" and len(s.calls) == 3
 
 

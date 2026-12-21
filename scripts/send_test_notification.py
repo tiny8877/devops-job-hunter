@@ -15,6 +15,8 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--name", default="there")
     ap.add_argument("--dashboard", default="")
+    ap.add_argument("--resend-top-job", metavar="JOBS_DB",
+                    help="also re-send the best current match (with its image card) from this jobs_db.json")
     args = ap.parse_args(argv)
     topic = os.environ.get("NTFY_TOPIC")
     if not topic:
@@ -36,7 +38,27 @@ def main(argv=None) -> int:
         headers["Authorization"] = f"Bearer {os.environ['NTFY_TOKEN']}"
     r = requests.post(server + "/", json=payload, headers=headers, timeout=20)
     print(f"ntfy response: HTTP {r.status_code}")
-    return 0 if r.status_code < 300 else 1
+    if r.status_code >= 300:
+        return 1
+    if args.resend_top_job:
+        import json
+        from pathlib import Path
+
+        sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+        from notifications.ntfy import NtfyNotifier
+        from storage.models import Job
+
+        jobs = [Job.from_dict(d) for d in json.loads(Path(args.resend_top_job).read_text())["jobs"].values()]
+        jobs = [j for j in jobs if j.is_primary]
+        if not jobs:
+            print("no current matches to re-send")
+            return 0
+        top = max(jobs, key=lambda j: j.match.get("score", 0))
+        settings = json.loads((Path(__file__).resolve().parent.parent / "config" / "settings.json").read_text())
+        ok, err = NtfyNotifier(settings).send(top)
+        print(f"re-sent top job {top.id} with image card: {'ok' if ok else err}")
+        return 0 if ok else 1
+    return 0
 
 
 if __name__ == "__main__":

@@ -173,7 +173,7 @@ jobs:
       - name: Assemble site (dashboard + latest jobs.json from data branch)
         run: |
           set -euo pipefail
-          mkdir -p _site
+          mkdir -p _site/data
           cp -r dashboard/. _site/
           if git ls-remote --exit-code --heads origin "$DATA_BRANCH" >/dev/null 2>&1; then
             git fetch --depth=1 origin "$DATA_BRANCH"

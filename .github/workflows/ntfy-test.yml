@@ -7,6 +7,10 @@ on:
         description: "Name to greet"
         type: string
         default: "Arjun"
+      resend_top_job:
+        description: "Also re-send the best current job alert (with image card)"
+        type: boolean
+        default: true
 
 permissions:
   contents: read
@@ -17,17 +21,23 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v7
-        with:
-          persist-credentials: false
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
-      - run: pip install requests
+      - run: pip install -r requirements.txt
+      - name: Get current job data
+        run: |
+          git fetch --depth=1 origin data || true
+          mkdir -p state && git show origin/data:data/jobs_db.json > state/jobs_db.json 2>/dev/null || echo '{"jobs":{}}' > state/jobs_db.json
       - name: Send test notification
         env:
           NTFY_SERVER: ${{ secrets.NTFY_SERVER }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}
           GREET_NAME: ${{ inputs.name }}
+          RESEND: ${{ inputs.resend_top_job }}
           DASHBOARD: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
-        run: python -m scripts.send_test_notification --name "$GREET_NAME" --dashboard "$DASHBOARD"
+        run: |
+          EXTRA=()
+          [ "$RESEND" = "true" ] && EXTRA=(--resend-top-job state/jobs_db.json)
+          python -m scripts.send_test_notification --name "$GREET_NAME" --dashboard "$DASHBOARD" "${EXTRA[@]}"

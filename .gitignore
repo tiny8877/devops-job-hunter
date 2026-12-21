@@ -12,7 +12,7 @@ candidate_profile.full.json
 !.env.example
 
 # Runtime state (lives on the `data` branch, not main)
-data/
+/data/
 state/
 _site/
 logs/

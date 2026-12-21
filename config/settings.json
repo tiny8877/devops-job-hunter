@@ -101,7 +101,8 @@
     "max_per_run": 15,
     "max_attempts": 3,
     "priority_excellent": 5,
-    "priority_default": 4
+    "priority_default": 4,
+    "attach_card_image": true
   },
   "dashboard": {
     "max_jobs": 2000,
