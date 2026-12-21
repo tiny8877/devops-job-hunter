@@ -164,6 +164,8 @@ https://example.com/job-post
 Tapping it opens the original post; an "Email recruiter" button opens your mail app (nothing is sent automatically).
 At most 15 notifications per run (`settings.json → notifications.max_per_run`); the rest go out next run.
 
+**Test it:** Actions → **ntfy-test** → Run workflow sends a greeting to your topic.
+
 ## 8. GitHub Pages deployment
 
 *Settings → Pages → Build and deployment → Source: **GitHub Actions***.

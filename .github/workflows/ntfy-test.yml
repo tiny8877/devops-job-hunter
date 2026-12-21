@@ -1,0 +1,33 @@
+name: ntfy-test
+
+on:
+  workflow_dispatch:
+    inputs:
+      name:
+        description: "Name to greet"
+        type: string
+        default: "Arjun"
+
+permissions:
+  contents: read
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Send test notification
+        env:
+          NTFY_SERVER: ${{ secrets.NTFY_SERVER }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}
+          GREET_NAME: ${{ inputs.name }}
+          DASHBOARD: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+        run: python -m scripts.send_test_notification --name "$GREET_NAME" --dashboard "$DASHBOARD"
