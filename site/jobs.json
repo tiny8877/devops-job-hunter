@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T17:15:04+00:00",
-  "last_successful_scan": "2026-12-21T17:15:00+00:00",
-  "last_run": "2026-12-21T17:15:00+00:00",
+  "generated_at": "2026-12-21T17:16:27+00:00",
+  "last_successful_scan": "2026-12-21T17:16:23+00:00",
+  "last_run": "2026-12-21T17:16:23+00:00",
   "stats": {
     "total_discovered": 390,
     "confirmed_email_jobs": 14,
@@ -79,11 +79,11 @@
       {
         "name": "LinkedIn posts",
         "key": "linkedin_posts",
-        "last_run": "2026-12-21T17:15:00+00:00",
-        "last_success": "2026-12-21T17:15:00+00:00",
+        "last_run": "2026-12-21T17:16:23+00:00",
+        "last_success": "2026-12-21T17:16:23+00:00",
         "last_status": "ok",
         "last_error": null,
-        "last_note": "6 post(s) used search-indexed text because the original page is not fetchable under LinkedIn's robots.txt",
+        "last_note": "",
         "discovered": 6,
         "listed": 0
       },
