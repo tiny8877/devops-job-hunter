@@ -64,7 +64,7 @@ def test_search_config_generated_from_profile(sample_profile):
     assert {"Cloud Engineer", "DevOps Engineer"} <= set(cfg["target_job_titles"][:3])
     assert cfg["experience_range"]["candidate_years"] == 6.0
     assert "Terraform" in cfg["skill_keywords"]
-    assert all(q.startswith("site:linkedin.com/posts") for q in cfg["linkedin_queries"])
+    assert all(q.startswith("site:linkedin.com ") for q in cfg["linkedin_queries"])
     assert cfg["min_match_score"] == 60
     # manual edits to preserved keys survive regeneration
     again = generate_search_config(public_profile(sample_profile), {"min_match_score": 75,

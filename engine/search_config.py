@@ -17,7 +17,7 @@ DEFAULT_PHRASE_GROUPS = [
 INDIA_HUBS = ["India", "Bengaluru", "Bangalore", "Pune", "Hyderabad", "Chennai", "Gurugram", "Gurgaon",
               "Noida", "Delhi NCR", "Mumbai", "Ahmedabad", "Jaipur", "Kolkata", "Indore", "Chandigarh"]
 
-PRESERVED_KEYS = ("sources", "search_phrases", "phrase_groups", "excluded_job_types", "min_match_score",
+PRESERVED_KEYS = ("sources", "linkedin_search_titles", "search_phrases", "phrase_groups", "excluded_job_types", "min_match_score",
                   "search_frequency", "locations", "remote_preferences", "linkedin", "extra_job_titles",
                   "blocked_companies")
 
@@ -27,7 +27,7 @@ def default_sources() -> dict:
         "linkedin_posts": {
             "enabled": True,
             "description": "Public LinkedIn posts discovered through a search API (site:linkedin.com/posts). LinkedIn itself is never crawled.",
-            "provider_order": ["serper", "brave", "serpapi"],
+            "provider_order": ["brave", "serper", "serpapi"],
             "queries_per_run": 3,
             "results_per_query": 20,
             "freshness_days": 0,
@@ -88,13 +88,20 @@ def default_sources() -> dict:
 
 
 def build_linkedin_queries(titles: list[str], phrase_groups: list[list[str]], locations: list[str]) -> list[str]:
+    """Broad queries: domain filter + unquoted role + ONE quoted application phrase.
+
+    Search engines support `site:` with a domain only (not a path), so we query
+    site:linkedin.com and keep /posts/ URLs in code. Narrow, fully-quoted queries
+    returned nothing in practice.
+    """
+    phrases = [p for group in phrase_groups for p in group]
+    loc_cycle = ["", "India", "remote"]
     queries = []
-    loc_cycle = ["", "India", "remote"] + [l for l in locations if l not in ("India",)][:2]
-    for i, (title, phrases) in enumerate(product(titles, phrase_groups)):
+    for i, (phrase, title) in enumerate(product(phrases, titles)):
         loc = loc_cycle[i % len(loc_cycle)]
-        q = f'site:linkedin.com/posts "{title}" ({" OR ".join(phrases)})'
+        q = f"site:linkedin.com hiring {title} {phrase}"
         if loc:
-            q += f' "{loc}"'
+            q += f" {loc}"
         queries.append(q)
     return queries
 
@@ -117,7 +124,7 @@ def generate_search_config(profile: dict, existing: dict | None = None) -> dict:
         "_preserved_on_regenerate": list(PRESERVED_KEYS),
         "generated_at": iso(utcnow()),
         "target_job_titles": titles,
-        "linkedin_search_titles": [t for t in roles.get("primary", []) if t != "SRE"][:12],
+        "linkedin_search_titles": [t for t in roles.get("primary", []) if t != "SRE"][:10],
         "skill_keywords": core,
         "experience_range": {"min_years": exp["min"], "max_years": exp["max"],
                              "candidate_years": profile.get("experience", {}).get("total_years")},
