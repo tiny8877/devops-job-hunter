@@ -17,7 +17,7 @@ DEFAULT_PHRASE_GROUPS = [
 INDIA_HUBS = ["India", "Bengaluru", "Bangalore", "Pune", "Hyderabad", "Chennai", "Gurugram", "Gurgaon",
               "Noida", "Delhi NCR", "Mumbai", "Ahmedabad", "Jaipur", "Kolkata", "Indore", "Chandigarh"]
 
-PRESERVED_KEYS = ("sources", "linkedin_search_titles", "search_phrases", "phrase_groups", "excluded_job_types", "min_match_score",
+PRESERVED_KEYS = ("sources", "freelance_search_terms", "linkedin_search_titles", "search_phrases", "phrase_groups", "excluded_job_types", "min_match_score",
                   "search_frequency", "locations", "remote_preferences", "linkedin", "extra_job_titles",
                   "blocked_companies")
 
@@ -32,6 +32,16 @@ def default_sources() -> dict:
             "results_per_query": 20,
             "freshness_days": 31,
             "min_interval_minutes": 180,
+            "max_post_age_days": 30,
+        },
+        "linkedin_freelance": {
+            "enabled": True,
+            "description": "Public LinkedIn posts about freelance / part-time / project work, via the same search API. Contact by email, LinkedIn DM or WhatsApp as stated in the post.",
+            "provider_order": ["brave", "serper", "serpapi"],
+            "queries_per_run": 2,
+            "results_per_query": 20,
+            "freshness_days": 31,
+            "min_interval_minutes": 360,
             "max_post_age_days": 30,
         },
         "hn_whoishiring": {
@@ -106,6 +116,19 @@ def build_linkedin_queries(titles: list[str], phrase_groups: list[list[str]], lo
     return queries
 
 
+DEFAULT_FREELANCE_TERMS = [
+    "freelance DevOps engineer", "DevOps freelancer needed", "part time DevOps engineer",
+    "freelance Kubernetes project", "freelance Terraform project", "Azure DevOps freelance",
+    "AWS DevOps freelance project", "freelance CI/CD pipeline project", "DevOps consultant short term project",
+    "part time cloud engineer remote", "freelance SRE", "need DevOps support project",
+]
+
+
+def build_freelance_queries(terms: list[str]) -> list[str]:
+    """One plain query per term; providers adapt `site:` (Serper free plan turns it into a keyword)."""
+    return [f"site:linkedin.com {t}" for t in terms]
+
+
 def generate_search_config(profile: dict, existing: dict | None = None) -> dict:
     existing = existing or {}
     roles = profile.get("target_roles", {})
@@ -136,6 +159,7 @@ def generate_search_config(profile: dict, existing: dict | None = None) -> dict:
             "Send profile to", "CV at", "Apply via email", "We're hiring DevOps",
         ],
         "phrase_groups": DEFAULT_PHRASE_GROUPS,
+        "freelance_search_terms": DEFAULT_FREELANCE_TERMS,
         "sources": default_sources(),
         "excluded_job_types": ["internship", "unpaid", "freelance-only bidding", "linkedin easy apply",
                                "linkedin-only application", "ats-only application"],
@@ -153,5 +177,6 @@ def generate_search_config(profile: dict, existing: dict | None = None) -> dict:
                 cfg["sources"] = merged
             else:
                 cfg[key] = existing[key]
+    cfg["linkedin_freelance_queries"] = build_freelance_queries(cfg.get("freelance_search_terms", DEFAULT_FREELANCE_TERMS))
     cfg["linkedin_queries"] = build_linkedin_queries(cfg["linkedin_search_titles"], cfg["phrase_groups"], cfg["locations"])
     return cfg

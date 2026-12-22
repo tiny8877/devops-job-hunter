@@ -14,12 +14,13 @@ from common.utils import iso, parse_iso, utcnow
 from engine.cv_matcher import CVMatcher
 from engine.dashboard_export import build_dashboard_data
 from engine.email_verifier import EmailVerifier
+from engine.freelance import contact_methods, is_freelance
 from engine.job_filter import primary_decision
 from notifications.ntfy import NtfyNotifier
 from scraper.base import SourceError
 from scraper.career_pages import CareerPagesSource
 from scraper.job_parser import parse_posting
-from scraper.linkedin import LinkedInPostsSource
+from scraper.linkedin import LinkedInFreelanceSource, LinkedInPostsSource
 from scraper.public_sources import PUBLIC_SOURCES
 from storage.database import JobDatabase
 from storage.models import Classification, RawPosting
@@ -29,7 +30,7 @@ logger = logging.getLogger(__name__)
 FREEMAIL = {"gmail.com", "yahoo.com", "yahoo.in", "outlook.com", "hotmail.com", "live.com", "rediffmail.com",
             "icloud.com", "protonmail.com", "proton.me", "zoho.com", "aol.com", "gmx.com", "yandex.com", "mail.com"}
 
-SOURCE_CLASSES = {"linkedin_posts": LinkedInPostsSource, "career_pages": CareerPagesSource, **PUBLIC_SOURCES}
+SOURCE_CLASSES = {"linkedin_posts": LinkedInPostsSource, "linkedin_freelance": LinkedInFreelanceSource, "career_pages": CareerPagesSource, **PUBLIC_SOURCES}
 
 
 def load_profile(cv_path: str | None) -> tuple[dict, list[str]]:
@@ -98,7 +99,7 @@ class ScanPipeline:
             if time.monotonic() > self.deadline:
                 report[name] = {"status": "skipped_time_budget"}
                 continue
-            kwargs = {"env": self.env} if cls is LinkedInPostsSource else {}
+            kwargs = {"env": self.env} if issubclass(cls, LinkedInPostsSource) else {}
             src = cls(cfg, self.client, st, self.search_config, self.settings, **kwargs)
             started = time.monotonic()
             st["last_run"] = iso(utcnow())
@@ -142,6 +143,7 @@ class ScanPipeline:
                 domain = res.recruiter_email.split("@")[1]
                 if domain not in FREEMAIL:
                     job.company = f"{domain} (from email domain)"
+            self.tag_engagement(job, raw.source)
             status, stored = self.db.upsert(job)
             counts[status] += 1
             counts["classifications"][res.classification] = counts["classifications"].get(res.classification, 0) + 1
@@ -165,11 +167,22 @@ class ScanPipeline:
             job.evidence = res.evidence
             job.updated_at = iso(utcnow())
 
+    @staticmethod
+    def tag_engagement(job, source: str | None = None) -> None:
+        if (source or job.source) == "linkedin_freelance" or is_freelance(job.title, job.description):
+            job.engagement = "freelance"
+        else:
+            job.engagement = "job"
+        # for freelance, any address printed in the post is a valid contact (still never guessed)
+        email = job.recruiter_email or next((e for e in job.all_emails if e.lower() in (job.description or "").lower()), None)
+        job.contact = contact_methods(job.description, email) if job.engagement == "freelance" else {}
+
     def rescore_all(self) -> int:
         primary = 0
         for jid in list(self.db.jobs):
             job = self.db.get(jid)
             self.reverify(job)
+            self.tag_engagement(job, job.source if job.engagement != "freelance" else "linkedin_freelance")
             job.match = self.matcher.score(job)
             ok, reasons = primary_decision(job, self.search_config)
             job.match["primary"] = ok
@@ -191,7 +204,7 @@ class ScanPipeline:
             n = d.get("notification") or {}
             if n.get("sent_at") or n.get("attempts", 0) >= cfg.get("max_attempts", 3):
                 continue
-            if d.get("classification") != Classification.EMAIL_APPLICATION_CONFIRMED.value or not d.get("match", {}).get("primary"):
+            if not d.get("match", {}).get("primary"):
                 continue
             disc = parse_iso(d.get("discovered_at"))
             if disc and utcnow() - disc > timedelta(days=max_age):

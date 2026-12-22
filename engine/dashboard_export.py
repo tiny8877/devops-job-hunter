@@ -15,14 +15,23 @@ from storage.models import Classification, Job
 PUBLIC_FIELDS = ("id", "title", "company", "location", "work_mode", "experience_text", "exp_min", "exp_max",
                  "recruiter_email", "application_instructions", "original_url", "linkedin_url", "career_url",
                  "posted_at", "discovered_at", "updated_at", "classification", "source", "source_type",
-                 "evidence_type")
+                 "evidence_type", "engagement")
 
 
 def source_label(source: str) -> str:
     base = source.split(":")[0]
-    return {"linkedin_posts": "LinkedIn posts", "hn_whoishiring": "Hacker News", "remotive": "Remotive",
+    return {"linkedin_posts": "LinkedIn posts", "linkedin_freelance": "LinkedIn freelance posts", "hn_whoishiring": "Hacker News", "remotive": "Remotive",
             "arbeitnow": "Arbeitnow", "remoteok": "Remote OK", "jobicy": "Jobicy", "himalayas": "Himalayas",
             "career_pages": "Career pages"}.get(base, base)
+
+
+def public_contact(job: Job) -> dict | None:
+    """Freelance contact taken from the post itself (email, WhatsApp number, or 'DM the poster')."""
+    if job.engagement != "freelance":
+        return None
+    c = job.contact or {}
+    return {"method": c.get("method"), "email": c.get("email") or job.recruiter_email, "whatsapp": (c.get("whatsapp") or [])[:2],
+            "dm": bool(c.get("dm")), "post_url": job.linkedin_url or job.original_url}
 
 
 def to_public(job: Job, excerpt_chars: int = 600) -> dict:
@@ -41,6 +50,7 @@ def to_public(job: Job, excerpt_chars: int = 600) -> dict:
         "evidence_excerpt": (job.evidence or {}).get("excerpt"),
         "evidence_url": (job.evidence or {}).get("source_url"),
         "description_excerpt": truncate(job.description, excerpt_chars),
+        "contact": public_contact(job),
         "verification_status": "Email application confirmed" if job.classification ==
         Classification.EMAIL_APPLICATION_CONFIRMED.value else job.classification,
     })
@@ -54,7 +64,9 @@ def build_dashboard_data(jobs: list[Job], state: dict, settings: dict) -> dict:
     now = utcnow()
     today = now.date()
 
-    listed = [j for j in jobs if j.classification in include and j.match.get("primary")]
+    listed = [j for j in jobs if j.engagement != "freelance" and j.classification in include and j.match.get("primary")]
+    freelance = [j for j in jobs if j.engagement == "freelance" and j.match.get("primary")]
+    freelance.sort(key=lambda j: (j.match.get("score", 0), j.posted_at or j.discovered_at), reverse=True)
     listed.sort(key=lambda j: (j.match.get("score", 0), j.posted_at or j.discovered_at), reverse=True)
     listed = listed[: cfg.get("max_jobs", 2000)]
 
@@ -65,7 +77,7 @@ def build_dashboard_data(jobs: list[Job], state: dict, settings: dict) -> dict:
     # Near-misses: clearly separate, never notified. Role-relevant only.
     review = []
     for j in jobs:
-        if j in listed or not ROLE_FAMILY.search(j.title or ""):
+        if j in listed or j.engagement == "freelance" or not ROLE_FAMILY.search(j.title or ""):
             continue
         score = j.match.get("score", 0)
         if j.classification == Classification.EMAIL_APPLICATION_CONFIRMED.value and score >= cfg.get("review_min_score", 40):
@@ -102,6 +114,7 @@ def build_dashboard_data(jobs: list[Job], state: dict, settings: dict) -> dict:
             "confirmed_email_jobs": by_class.get(Classification.EMAIL_APPLICATION_CONFIRMED.value, 0),
             "listed_jobs": len(listed),
             "review_jobs": len(review),
+            "freelance_projects": len(freelance),
             "new_today": sum(1 for j in listed if disc_date(j) == today),
             "new_7_days": sum(1 for j in listed if (d := disc_date(j)) and d >= today - timedelta(days=7)),
             "strong_matches": sum(1 for s in scores if s >= strong),
@@ -110,6 +123,8 @@ def build_dashboard_data(jobs: list[Job], state: dict, settings: dict) -> dict:
             "by_source": sources,
         },
         "jobs": [to_public(j, cfg.get("description_excerpt_chars", 600)) for j in listed],
+        "freelance_jobs": [to_public(j, cfg.get("description_excerpt_chars", 600))
+                           for j in freelance[: cfg.get("max_freelance_jobs", 200)]],
         "review_jobs": [{**to_public(j, cfg.get("description_excerpt_chars", 600)), "review_reason": truncate(r, 300)}
                         for j, r in review[: cfg.get("max_review_jobs", 200)]],
     }

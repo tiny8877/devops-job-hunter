@@ -35,8 +35,10 @@ class LinkedInPostsSource(Source):
         super().__init__(*a, **kw)
         self.env = env
 
+    queries_key = "linkedin_queries"
+
     def _queries_for_run(self) -> list[str]:
-        queries = self.search_config.get("linkedin_queries", [])
+        queries = self.search_config.get(self.queries_key, [])
         if not queries:
             return []
         n = int(self.config.get("queries_per_run", 3))
@@ -107,3 +109,9 @@ class LinkedInPostsSource(Source):
         self.state["last_note"] = (f"{robots_blocked} post(s) used search-indexed text because the original page "
                                    f"is not fetchable under LinkedIn's robots.txt") if robots_blocked else ""
         return list(out.values())
+
+
+class LinkedInFreelanceSource(LinkedInPostsSource):
+    """Same discovery path, with freelance / part-time / project queries."""
+    name = "linkedin_freelance"
+    queries_key = "linkedin_freelance_queries"

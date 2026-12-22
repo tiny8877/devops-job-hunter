@@ -193,8 +193,18 @@ It runs after scans that changed data, on manual runs, and when you push dashboa
 | `skill_keywords`, `experience_range`, `locations`, `remote_preferences` | Generated from the CV |
 | `sources.<name>.enabled / min_interval_minutes` | Turn sources on/off and limit how often each is called |
 | `sources.career_pages.companies` | Add companies: `{"company":"Acme","type":"greenhouse","board":"acme"}` or `{"company":"Acme","type":"html","url":"https://acme.com/careers"}` |
+| `freelance_search_terms` | Build `linkedin_freelance_queries` (source `linkedin_freelance`, 2 queries every 6 h) |
 | `min_match_score` | Minimum score for the main results (default 60) |
 | `excluded_job_types`, `blocked_companies` | Extra filters |
+
+### Freelance projects
+
+Posts that say freelance, part-time, project-based, hourly, gig or short-term project are tagged
+`engagement: "freelance"` (a plain "contract" role stays a job). They are kept **out of the main email-jobs
+list** and shown in a separate **Freelance projects** tab, with alerts titled `NEW DEVOPS FREELANCE PROJECT`.
+For freelance only, the contact may be an email printed in the post, a WhatsApp number printed in the post
+(`wa.me` link), or "DM / comment" when the post asks for that. Contacts are copied from the post, never guessed.
+Easy Apply, ATS-only, expired and duplicate posts are still excluded, and the same CV match threshold applies.
 
 `config/settings.json` holds scoring weights (`matching.weights`), score caps, verification rules
 (`accept_search_snippet_evidence`, `max_post_age_days`, placeholder domains), HTTP timeouts/retries and notification limits.

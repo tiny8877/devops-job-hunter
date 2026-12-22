@@ -2,6 +2,8 @@
   "_comment": "Generated from the candidate CV by scripts/build_profile.py. Keys listed in _preserved_on_regenerate keep your manual edits.",
   "_preserved_on_regenerate": [
     "sources",
+    "freelance_search_terms",
+    "linkedin_search_titles",
     "search_phrases",
     "phrase_groups",
     "excluded_job_types",
@@ -11,10 +13,9 @@
     "remote_preferences",
     "linkedin",
     "extra_job_titles",
-    "blocked_companies",
-    "linkedin_search_titles"
+    "blocked_companies"
   ],
-  "generated_at": "2026-12-21T17:14:36+00:00",
+  "generated_at": "2026-12-22T03:42:29+00:00",
   "target_job_titles": [
     "DevOps Engineer",
     "DevOps Infrastructure Engineer",
@@ -177,6 +178,20 @@
       "\"cv at\""
     ]
   ],
+  "freelance_search_terms": [
+    "freelance DevOps engineer",
+    "DevOps freelancer needed",
+    "part time DevOps engineer",
+    "freelance Kubernetes project",
+    "freelance Terraform project",
+    "Azure DevOps freelance",
+    "AWS DevOps freelance project",
+    "freelance CI/CD pipeline project",
+    "DevOps consultant short term project",
+    "part time cloud engineer remote",
+    "freelance SRE",
+    "need DevOps support project"
+  ],
   "sources": {
     "linkedin_posts": {
       "enabled": true,
@@ -193,6 +208,21 @@
       "max_post_age_days": 30,
       "_freshness_note": "Search-engine date filter (31 = past month). Post age is also checked from the LinkedIn activity id against max_post_age_days.",
       "_quota_note": "3 queries every 3 h = ~720 search API calls/month, inside typical free tiers. Use the workflow's all_queries option for a one-off full sweep."
+    },
+    "linkedin_freelance": {
+      "enabled": true,
+      "description": "Public LinkedIn posts about freelance / part-time / project work, via the same search API. Contact by email, LinkedIn DM or WhatsApp as stated in the post.",
+      "provider_order": [
+        "serper",
+        "brave",
+        "serpapi"
+      ],
+      "queries_per_run": 2,
+      "results_per_query": 20,
+      "freshness_days": 31,
+      "min_interval_minutes": 360,
+      "max_post_age_days": 30,
+      "_quota_note": "2 queries every 6 h (~240/month) on top of linkedin_posts; keeps both inside the free tiers."
     },
     "hn_whoishiring": {
       "enabled": true,
@@ -289,6 +319,20 @@
     "cron": "*/30 * * * *",
     "note": "GitHub may delay scheduled runs; each source also has min_interval_minutes."
   },
+  "linkedin_freelance_queries": [
+    "site:linkedin.com freelance DevOps engineer",
+    "site:linkedin.com DevOps freelancer needed",
+    "site:linkedin.com part time DevOps engineer",
+    "site:linkedin.com freelance Kubernetes project",
+    "site:linkedin.com freelance Terraform project",
+    "site:linkedin.com Azure DevOps freelance",
+    "site:linkedin.com AWS DevOps freelance project",
+    "site:linkedin.com freelance CI/CD pipeline project",
+    "site:linkedin.com DevOps consultant short term project",
+    "site:linkedin.com part time cloud engineer remote",
+    "site:linkedin.com freelance SRE",
+    "site:linkedin.com need DevOps support project"
+  ],
   "linkedin_queries": [
     "site:linkedin.com hiring DevOps Engineer \"send your cv\"",
     "site:linkedin.com hiring Azure DevOps \"send your cv\" India",

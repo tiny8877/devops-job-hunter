@@ -4,7 +4,7 @@
   const PAGE_SIZE = 12;
   const STORE_KEY = "djh.marks.v1";
   const $ = (id) => document.getElementById(id);
-  const state = { data: null, jobs: [], review: [], tab: "main", page: 1, skills: new Set(), marks: loadMarks() };
+  const state = { data: null, jobs: [], review: [], free: [], tab: "main", page: 1, skills: new Set(), marks: loadMarks() };
 
   function loadMarks() {
     try { return JSON.parse(localStorage.getItem(STORE_KEY)) || { saved: {}, applied: {}, hidden: {} }; }
@@ -86,11 +86,11 @@
 
   function buildFilterOptions() {
     const srcSel = $("fSource");
-    [...new Set(state.jobs.concat(state.review).map((j) => j.source_label))].sort().forEach((s) => {
+    [...new Set(state.jobs.concat(state.review, state.free).map((j) => j.source_label))].sort().forEach((s) => {
       const o = document.createElement("option"); o.value = s; o.textContent = s; srcSel.append(o);
     });
     const counts = {};
-    state.jobs.concat(state.review).forEach((j) => (j.matched_skills || []).concat(j.skills || []).forEach((s) => { counts[s] = (counts[s] || 0) + 1; }));
+    state.jobs.concat(state.review, state.free).forEach((j) => (j.matched_skills || []).concat(j.skills || []).forEach((s) => { counts[s] = (counts[s] || 0) + 1; }));
     const top = Object.entries(counts).sort((a, b) => b[1] - a[1]).slice(0, 24).map(([s]) => s);
     const box = $("fSkills"); box.replaceChildren();
     top.forEach((s) => {
@@ -115,7 +115,7 @@
     const view = document.querySelector("input[name=view]:checked").value;
     const now = Date.now();
     const m = state.marks;
-    const source = state.tab === "review" ? state.review : state.jobs;
+    const source = state.tab === "review" ? state.review : state.tab === "free" ? state.free : state.jobs;
     let out = source.filter((j) => {
       if (view === "active" && m.hidden[j.id]) return false;
       if (view === "saved" && !m.saved[j.id]) return false;
@@ -190,7 +190,15 @@
       .forEach(([k, v]) => { const li = document.createElement("li"); const b = document.createElement("strong"); b.textContent = k + ": "; li.append(b, v); meta.append(li); });
     if (j.review_reason) { const rr = node.querySelector(".review-reason"); rr.hidden = false; rr.textContent = "Needs review: " + j.review_reason; }
     const em = node.querySelector(".email");
-    if (j.recruiter_email) {
+    if (j.engagement === "freelance" && j.contact) {
+      const row = node.querySelector(".apply-row");
+      const parts = [Object.assign(document.createElement("span"), { className: "label", textContent: "Contact" })];
+      const fe = j.contact.email || j.recruiter_email;
+      if (fe) parts.push(Object.assign(document.createElement("a"), { className: "email", textContent: fe, href: "mailto:" + encodeURIComponent(fe).replace("%40", "@") }));
+      (j.contact.whatsapp || []).forEach((n) => { if (/^\d{10,15}$/.test(n)) parts.push(Object.assign(document.createElement("a"), { className: "email", textContent: "WhatsApp +" + n, href: "https://wa.me/" + n, target: "_blank", rel: "noopener" })); });
+      if (j.contact.dm || parts.length === 1) parts.push(link(j.contact.post_url || j.original_url, "DM / comment on LinkedIn post ↗"));
+      row.replaceChildren(...parts.filter(Boolean));
+    } else if (j.recruiter_email) {
       em.textContent = j.recruiter_email; em.href = "mailto:" + encodeURIComponent(j.recruiter_email).replace("%40", "@");
     } else {
       node.querySelector(".apply-row").replaceChildren(Object.assign(document.createElement("span"), { className: "label", textContent: "Email not verified: open the original post to check" }));
@@ -234,7 +242,7 @@
     const empty = $("empty");
     empty.hidden = list.length > 0;
     if (!list.length) {
-      empty.textContent = state.tab === "review" ? "Nothing waiting for review." : state.jobs.length
+      empty.textContent = state.tab === "free" ? "No freelance projects found yet." : state.tab === "review" ? "Nothing waiting for review." : state.jobs.length
         ? "No jobs match these filters."
         : "No confirmed email-application jobs yet. The scanner runs every 30 minutes; check Sources for status.";
     }
@@ -257,12 +265,15 @@
     $("tabMain").setAttribute("aria-selected", String(t === "main"));
     $("tabReview").setAttribute("aria-selected", String(t === "review"));
     $("reviewNote").hidden = t !== "review";
+    $("tabFree").setAttribute("aria-selected", String(t === "free"));
+    $("freeNote").hidden = t !== "free";
     render();
   }
 
   function wire() {
     $("tabMain").addEventListener("click", () => setTab("main"));
     $("tabReview").addEventListener("click", () => setTab("review"));
+    $("tabFree").addEventListener("click", () => setTab("free"));
     ["q", "fTitle", "fCompany", "fLocation"].forEach((id) => $(id).addEventListener("input", () => { state.page = 1; render(); }));
     ["fMode", "fExp", "fSource", "fPosted", "fSort"].forEach((id) => $(id).addEventListener("change", () => { state.page = 1; render(); }));
     $("fScore").addEventListener("input", (e) => { $("fScoreOut").textContent = e.target.value; state.page = 1; render(); });
@@ -293,6 +304,8 @@
     state.review = state.data.review_jobs || [];
     $("cntMain").textContent = `(${state.jobs.length})`;
     $("cntReview").textContent = `(${state.review.length})`;
+    state.free = state.data.freelance_jobs || [];
+    $("cntFree").textContent = `(${state.free.length})`;
     if (!state.jobs.length && state.review.length) setTab("review");
     if (state.data.stats) renderStats();
     buildFilterOptions();

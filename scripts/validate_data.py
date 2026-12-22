@@ -63,6 +63,24 @@ def validate(site_dir: Path, data_dir: Path | None, cv_path: str | None) -> list
             errors.append(f"{jid}: original_url is not https")
         if re.search(r"easy\s*apply", j.get("evidence_excerpt") or "", re.I):
             errors.append(f"{jid}: evidence mentions Easy Apply")
+    for j in data.get("jobs", []):
+        if j.get("engagement") == "freelance":
+            errors.append(f"{j.get('id')}: freelance project in the email-jobs list")
+    free_ok = {"EMAIL_APPLICATION_CONFIRMED", "LINKEDIN_DIRECT_APPLICATION",
+               "EMAIL_CONTACT_FOUND_NOT_APPLICATION_CONFIRMED", "NO_EMAIL_FOUND"}
+    for j in data.get("freelance_jobs", []):
+        jid = j.get("id")
+        if jid in ids:
+            errors.append(f"duplicate id {jid}")
+        ids.add(jid)
+        if j.get("engagement") != "freelance":
+            errors.append(f"{jid}: non-freelance entry in freelance list")
+        if j.get("classification") not in free_ok:
+            errors.append(f"{jid}: freelance list contains {j.get('classification')}")
+        if not (j.get("contact") or {}).get("method"):
+            errors.append(f"{jid}: freelance project without a contact method")
+        if not (j.get("original_url") or "").startswith("https://"):
+            errors.append(f"{jid}: original_url is not https")
     for j in data.get("review_jobs", []):
         if j.get("classification") not in ("EMAIL_APPLICATION_CONFIRMED", "NEEDS_MANUAL_VERIFICATION"):
             errors.append(f"{j.get('id')}: review list contains {j.get('classification')}")

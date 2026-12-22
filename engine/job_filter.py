@@ -12,15 +12,26 @@ EXCLUDED_TYPE_PATTERNS = {
 }
 
 
+FREELANCE_OK = {Classification.EMAIL_APPLICATION_CONFIRMED.value, Classification.LINKEDIN_DIRECT_APPLICATION.value,
+                Classification.EMAIL_CONTACT_FOUND_NOT_APPLICATION_CONFIRMED.value, Classification.NO_EMAIL_FOUND.value}
+
+
 def primary_decision(job: Job, search_config: dict | None = None) -> tuple[bool, list[str]]:
     cfg = search_config or {}
     reasons = []
-    if job.classification != Classification.EMAIL_APPLICATION_CONFIRMED.value:
-        reasons.append(f"classification {job.classification}")
-    if not job.recruiter_email:
-        reasons.append("no verified recruiter email")
-    if not job.evidence.get("excerpt"):
-        reasons.append("no saved evidence sentence")
+    if job.engagement == "freelance":
+        # freelance: email OR LinkedIn DM OR WhatsApp, but never Easy Apply / ATS-only / expired
+        if job.classification not in FREELANCE_OK:
+            reasons.append(f"classification {job.classification}")
+        if not (job.contact or {}).get("method"):
+            reasons.append("no contact method (email, LinkedIn DM or WhatsApp) in the post")
+    else:
+        if job.classification != Classification.EMAIL_APPLICATION_CONFIRMED.value:
+            reasons.append(f"classification {job.classification}")
+        if not job.recruiter_email:
+            reasons.append("no verified recruiter email")
+        if not job.evidence.get("excerpt"):
+            reasons.append("no saved evidence sentence")
     min_score = cfg.get("min_match_score", 60)
     if job.match.get("score", 0) < min_score:
         reasons.append(f"match score {job.match.get('score', 0)} < {min_score}")

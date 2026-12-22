@@ -79,6 +79,8 @@ class Job:
     urls_seen: list[str] = field(default_factory=list)
     notification: dict[str, Any] = field(default_factory=dict)
     evidence_type: str = EvidenceType.API_DESCRIPTION.value
+    engagement: str = "job"                      # job | freelance
+    contact: dict[str, Any] = field(default_factory=dict)  # freelance contact methods found in the post
 
     def to_dict(self) -> dict:
         return asdict(self)
@@ -90,5 +92,4 @@ class Job:
 
     @property
     def is_primary(self) -> bool:
-        return (self.classification == Classification.EMAIL_APPLICATION_CONFIRMED.value
-                and bool(self.match.get("primary")))
+        return bool(self.match.get("primary"))

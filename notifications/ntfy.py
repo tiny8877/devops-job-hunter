@@ -40,6 +40,8 @@ def build_message(job: Job) -> dict:
     match = job.match or {}
     why = ", ".join(match.get("matched_skills", [])[:8]) or match.get("explanation", "")
     original = job.linkedin_url or job.original_url
+    if job.engagement == "freelance":
+        return _freelance_message(job, match, why, original)
     lines = [
         "NEW DEVOPS JOB FOUND",
         f"Job Title: {job.title}",
@@ -68,6 +70,47 @@ def build_message(job: Job) -> dict:
         "priority": 5 if match.get("score", 0) >= 90 else 4,
         "click": original,
         "actions": actions,
+    }
+
+
+def _freelance_message(job: Job, match: dict, why: str, original: str) -> dict:
+    c = job.contact or {}
+    wa = (c.get("whatsapp") or [])[:2]
+    email = c.get("email") or job.recruiter_email
+    contact_lines = []
+    if email:
+        contact_lines.append(f"Email: {email}")
+    for n in wa:
+        contact_lines.append(f"WhatsApp: +{n}")
+    if c.get("dm") or not contact_lines:
+        contact_lines.append("LinkedIn: DM / comment on the post (as the post asks)")
+    lines = [
+        "NEW DEVOPS FREELANCE PROJECT",
+        f"Project: {job.title}",
+        f"Posted by: {job.company}",
+        f"Location: {_location(job)}",
+        f"Match Score: {match.get('score', 0)}/100",
+        "Contact:",
+        *contact_lines,
+        "Why it matches:",
+        f"{why}.",
+        "What the post says:",
+        (job.evidence or {}).get("excerpt") or (job.description or "")[:400],
+        "Original Post:",
+        f"{original}",
+    ]
+    actions = [{"action": "view", "label": "Open post", "url": original, "clear": False}]
+    if email:
+        actions.append({"action": "view", "label": "Email", "url": f"mailto:{email}"})
+    if wa:
+        actions.append({"action": "view", "label": "WhatsApp", "url": f"https://wa.me/{wa[0]}"})
+    return {
+        "title": f"FREELANCE {match.get('score', 0)}/100: {job.title} @ {job.company}"[:250],
+        "message": "\n".join(lines)[:3900],
+        "tags": ["technologist", "moneybag"],
+        "priority": 4,
+        "click": original,
+        "actions": actions[:3],
     }
 
 

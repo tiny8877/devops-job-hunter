@@ -50,6 +50,16 @@ def _wrap(draw, text, font, width_px):
     return lines
 
 
+def _freelance_contact(job: Job) -> str:
+    c = job.contact or {}
+    email = c.get("email") or job.recruiter_email
+    parts = [email] if email else []
+    parts += [f"WhatsApp +{n}" for n in (c.get("whatsapp") or [])[:1]]
+    if c.get("dm") or not parts:
+        parts.append("LinkedIn DM")
+    return " / ".join(parts)
+
+
 def render_job_card(job: Job, max_post_chars: int = 900) -> bytes:
     m = job.match or {}
     f_small, f_body, f_bold = _font(26), _font(30), _font(30, True)
@@ -63,7 +73,8 @@ def render_job_card(job: Job, max_post_chars: int = 900) -> bytes:
         ("Location", _clean(job.location) + ("" if job.work_mode in (job.location or "").lower() or job.work_mode == "unknown"
                                              else f" ({job.work_mode})")),
         ("Experience", _clean(job.experience_text) or "Not stated"),
-        ("Recruiter email", job.recruiter_email or "-"),
+        (("Contact", _freelance_contact(job)) if job.engagement == "freelance"
+         else ("Recruiter email", job.recruiter_email or "-")),
         ("Skills matched", ", ".join(m.get("matched_skills", [])[:8]) or "-"),
     ]
     fact_lines = []
@@ -83,7 +94,8 @@ def render_job_card(job: Job, max_post_chars: int = 900) -> bytes:
     d.rounded_rectangle((PAD - 20, PAD - 20, W - PAD + 20, h - PAD + 20), 28, fill=COLORS["card"], outline=COLORS["line"], width=2)
 
     x, y = PAD + 20, PAD + 10
-    d.text((x, y), "NEW DEVOPS JOB · EMAIL CV", font=f_small, fill=COLORS["accent"])
+    label = "FREELANCE PROJECT" if job.engagement == "freelance" else "NEW DEVOPS JOB · EMAIL CV"
+    d.text((x, y), label, font=f_small, fill=COLORS["accent"])
     score = str(m.get("score", "-"))
     sw = 190
     d.rounded_rectangle((W - PAD - sw, y - 6, W - PAD, y + 104), 22, fill=COLORS["goodbg"])
