@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T03:44:46+00:00",
-  "last_successful_scan": "2026-12-22T03:44:40+00:00",
-  "last_run": "2026-12-22T03:44:40+00:00",
+  "generated_at": "2026-12-22T03:48:45+00:00",
+  "last_successful_scan": "2026-12-22T03:48:15+00:00",
+  "last_run": "2026-12-22T03:48:15+00:00",
   "stats": {
-    "total_discovered": 501,
+    "total_discovered": 508,
     "confirmed_email_jobs": 44,
     "listed_jobs": 20,
     "review_jobs": 15,
-    "freelance_projects": 0,
+    "freelance_projects": 1,
     "new_today": 2,
     "new_7_days": 20,
     "strong_matches": 0,
     "average_match_score": 68.6,
     "by_classification": {
-      "NO_EMAIL_FOUND": 100,
+      "NO_EMAIL_FOUND": 106,
       "EXTERNAL_ATS_ONLY": 315,
       "EMAIL_CONTACT_FOUND_NOT_APPLICATION_CONFIRMED": 14,
       "EMAIL_APPLICATION_CONFIRMED": 44,
       "EXPIRED_OR_CLOSED": 21,
-      "LINKEDIN_DIRECT_APPLICATION": 4,
+      "LINKEDIN_DIRECT_APPLICATION": 5,
       "NEEDS_MANUAL_VERIFICATION": 3
     },
     "by_source": [
@@ -81,12 +81,12 @@
       {
         "name": "LinkedIn freelance posts",
         "key": "linkedin_freelance",
-        "last_run": "2026-12-22T03:44:40+00:00",
-        "last_success": "2026-12-22T03:44:40+00:00",
+        "last_run": "2026-12-22T03:48:15+00:00",
+        "last_success": "2026-12-22T03:48:15+00:00",
         "last_status": "ok",
         "last_error": null,
-        "last_note": "",
-        "discovered": 0,
+        "last_note": "7 post(s) used search-indexed text because the original page is not fetchable under LinkedIn's robots.txt",
+        "discovered": 7,
         "listed": 0
       },
       {
@@ -996,7 +996,59 @@
       "verification_status": "Email application confirmed"
     }
   ],
-  "freelance_jobs": [],
+  "freelance_jobs": [
+    {
+      "id": "1c89d8bcd74fd0bc",
+      "title": "Experienced Part-Time DevOps Engineer",
+      "company": "Unknown company",
+      "location": "Remote",
+      "work_mode": "remote",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "recruiter_email": null,
+      "application_instructions": null,
+      "original_url": "https://www.linkedin.com/posts/sayani-sen-a13687216_hiring-devopsengineer-parttimejob-activity-7534601742940987392-Eo6R",
+      "linkedin_url": "https://www.linkedin.com/posts/sayani-sen-a13687216_hiring-devopsengineer-parttimejob-activity-7534601742940987392-Eo6R",
+      "career_url": null,
+      "posted_at": "2026-12-04T12:57:21+00:00",
+      "discovered_at": "2026-12-22T03:48:42+00:00",
+      "updated_at": "2026-12-22T03:48:42+00:00",
+      "classification": "LINKEDIN_DIRECT_APPLICATION",
+      "source": "linkedin_freelance",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "engagement": "freelance",
+      "source_label": "LinkedIn freelance posts",
+      "sources_seen": [
+        "LinkedIn freelance posts"
+      ],
+      "skills": [
+        "AWS",
+        "Azure"
+      ],
+      "match_score": 70,
+      "match_category": "Good Match",
+      "matched_skills": [
+        "AWS",
+        "Azure"
+      ],
+      "missing_skills": [],
+      "match_explanation": "Skills: AWS, Azure; title close to 'DevOps Engineer'; experience requirement not stated; remote",
+      "match_gaps": "full skill list not visible in the indexed post text: open the post to check",
+      "evidence_excerpt": null,
+      "evidence_url": null,
+      "description_excerpt": "Part-Time DevOps Engineer AWS Azure Crystal Tech Lab\nWe are looking for an experienced Part-Time DevOps Engineer. Open to Freelance & Remote Opportunities … feel free to connect with me or DM me. I'm available ...",
+      "contact": {
+        "method": "linkedin_dm",
+        "email": null,
+        "whatsapp": [],
+        "dm": true,
+        "post_url": "https://www.linkedin.com/posts/sayani-sen-a13687216_hiring-devopsengineer-parttimejob-activity-7534601742940987392-Eo6R"
+      },
+      "verification_status": "LINKEDIN_DIRECT_APPLICATION"
+    }
+  ],
   "review_jobs": [
     {
       "id": "57a384ee81643eef",

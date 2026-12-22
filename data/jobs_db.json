@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T03:44:46+00:00",
+  "updated_at": "2026-12-22T03:48:45+00:00",
   "jobs": {
     "2981bb0c7ac8d692": {
       "id": "2981bb0c7ac8d692",
@@ -46973,6 +46973,587 @@
       "evidence_type": "api_description",
       "engagement": "job",
       "contact": {}
+    },
+    "2a00bb2212eb75d7": {
+      "id": "2a00bb2212eb75d7",
+      "source": "linkedin_freelance",
+      "source_type": "linkedin_post",
+      "title": "Freelance Data Engineer",
+      "company": "Unknown company",
+      "location": "Not specified",
+      "work_mode": "unknown",
+      "experience_text": "5 to 10 years",
+      "exp_min": 5.0,
+      "exp_max": 10.0,
+      "skills": [],
+      "certifications": [],
+      "description": "Hiring Freelance Data Engineers & DevOps Engineers\nWe're looking for experienced freelancers for upcoming projects: Senior DevOps Engineer – 5 to 10 years of experience … send a DM with your profile and ...",
+      "original_url": "https://www.linkedin.com/posts/jigar-brahmbhatt-0400b3217_hiring-freelance-dataengineer-activity-7533451279101009921-AXWH",
+      "linkedin_url": "https://www.linkedin.com/posts/jigar-brahmbhatt-0400b3217_hiring-freelance-dataengineer-activity-7533451279101009921-AXWH",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7533451279101009921",
+      "posted_at": "2026-12-01T08:45:49+00:00",
+      "discovered_at": "2026-12-22T03:48:42+00:00",
+      "updated_at": "2026-12-22T03:48:42+00:00",
+      "last_seen_at": "2026-12-22T03:48:42+00:00",
+      "classification": "NO_EMAIL_FOUND",
+      "classification_reasons": [
+        "no email address in the posting"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 51,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "needs 5+ yrs (candidate 3.4); location not stated",
+        "gaps": "needs 5+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+        "breakdown": {
+          "title": 0.544,
+          "skills": 0.5,
+          "cloud": 0.5,
+          "experience": 0.52,
+          "seniority": 0.8,
+          "location": 0.5,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "Azure Cloud Engineer",
+        "filter_reasons": [
+          "match score 51 < 60"
+        ]
+      },
+      "fingerprints": {
+        "url": "b93ff3a22b897886b6c25c21697f8009a26f4eeb",
+        "posting_id": "2a00bb2212eb75d752ae243566b9b24b2275b101",
+        "description": "cce2f3d55a30b59ac711015ae715010863def18e"
+      },
+      "sources_seen": [
+        "linkedin_freelance"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/jigar-brahmbhatt-0400b3217_hiring-freelance-dataengineer-activity-7533451279101009921-AXWH"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet",
+      "engagement": "freelance",
+      "contact": {
+        "method": "linkedin_dm",
+        "email": null,
+        "whatsapp": [],
+        "dm": true
+      }
+    },
+    "1c89d8bcd74fd0bc": {
+      "id": "1c89d8bcd74fd0bc",
+      "source": "linkedin_freelance",
+      "source_type": "linkedin_post",
+      "title": "Experienced Part-Time DevOps Engineer",
+      "company": "Unknown company",
+      "location": "Remote",
+      "work_mode": "remote",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [
+        "AWS",
+        "Azure"
+      ],
+      "certifications": [],
+      "description": "Part-Time DevOps Engineer AWS Azure Crystal Tech Lab\nWe are looking for an experienced Part-Time DevOps Engineer. Open to Freelance & Remote Opportunities … feel free to connect with me or DM me. I'm available ...",
+      "original_url": "https://www.linkedin.com/posts/sayani-sen-a13687216_hiring-devopsengineer-parttimejob-activity-7534601742940987392-Eo6R",
+      "linkedin_url": "https://www.linkedin.com/posts/sayani-sen-a13687216_hiring-devopsengineer-parttimejob-activity-7534601742940987392-Eo6R",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7534601742940987392",
+      "posted_at": "2026-12-04T12:57:21+00:00",
+      "discovered_at": "2026-12-22T03:48:42+00:00",
+      "updated_at": "2026-12-22T03:48:42+00:00",
+      "last_seen_at": "2026-12-22T03:48:42+00:00",
+      "classification": "LINKEDIN_DIRECT_APPLICATION",
+      "classification_reasons": [
+        "application only via LinkedIn (apply button / DM / comment)"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 70,
+        "category": "Good Match",
+        "primary": true,
+        "matched_skills": [
+          "AWS",
+          "Azure"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: AWS, Azure; title close to 'DevOps Engineer'; experience requirement not stated; remote",
+        "gaps": "full skill list not visible in the indexed post text: open the post to check",
+        "breakdown": {
+          "title": 0.95,
+          "skills": 0.5,
+          "cloud": 1.0,
+          "experience": 0.5,
+          "seniority": 0.8,
+          "location": 1.0,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "DevOps Engineer",
+        "filter_reasons": []
+      },
+      "fingerprints": {
+        "url": "0869868f36640f8ac57a60c758a8bc8b5193a38b",
+        "posting_id": "1c89d8bcd74fd0bcda619a4b361e3d7be5aa2b2c",
+        "description": "425a488bdfc0fedb1426d635cdc2ea9b7dcb9817"
+      },
+      "sources_seen": [
+        "linkedin_freelance"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/sayani-sen-a13687216_hiring-devopsengineer-parttimejob-activity-7534601742940987392-Eo6R"
+      ],
+      "notification": {
+        "attempts": 1,
+        "sent_at": "2026-12-22T03:48:45+00:00"
+      },
+      "evidence_type": "search_snippet",
+      "engagement": "freelance",
+      "contact": {
+        "method": "linkedin_dm",
+        "email": null,
+        "whatsapp": [],
+        "dm": true
+      }
+    },
+    "caacd9f69c9cd90a": {
+      "id": "caacd9f69c9cd90a",
+      "source": "linkedin_freelance",
+      "source_type": "linkedin_post",
+      "title": "DevOps",
+      "company": "Unknown company",
+      "location": "Not specified",
+      "work_mode": "unknown",
+      "experience_text": "5–10 years",
+      "exp_min": 5.0,
+      "exp_max": 10.0,
+      "skills": [
+        "Azure",
+        "Azure DevOps"
+      ],
+      "certifications": [],
+      "description": "Freelance Microsoft SME for .NET, Azure DevOps & GitHub\nFreelance Microsoft SME– Software Engineering, DevOps. Experience: 5–10 years We're looking for freelance Microsoft SMEs with expertise",
+      "original_url": "https://www.linkedin.com/posts/shaikhnafisa_softwareengineering-dotnet-azuredevops-activity-7536642683071791104-677l",
+      "linkedin_url": "https://www.linkedin.com/posts/shaikhnafisa_softwareengineering-dotnet-azuredevops-activity-7536642683071791104-677l",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7536642683071791104",
+      "posted_at": "2026-12-10T04:07:19+00:00",
+      "discovered_at": "2026-12-22T03:48:42+00:00",
+      "updated_at": "2026-12-22T03:48:42+00:00",
+      "last_seen_at": "2026-12-22T03:48:42+00:00",
+      "classification": "NO_EMAIL_FOUND",
+      "classification_reasons": [
+        "no email address in the posting"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 72,
+        "category": "Good Match",
+        "primary": false,
+        "matched_skills": [
+          "Azure",
+          "Azure DevOps"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: Azure, Azure DevOps; title close to 'DevOps Engineer'; needs 5+ yrs (candidate 3.4); location not stated",
+        "gaps": "needs 5+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+        "breakdown": {
+          "title": 0.95,
+          "skills": 0.708,
+          "cloud": 1.0,
+          "experience": 0.52,
+          "seniority": 0.8,
+          "location": 0.5,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "DevOps Engineer",
+        "filter_reasons": [
+          "no contact method (email, LinkedIn DM or WhatsApp) in the post"
+        ]
+      },
+      "fingerprints": {
+        "url": "ea21d2fe2a2c2b31cd19dbdadfb05efe3e56d97f",
+        "posting_id": "caacd9f69c9cd90ac5a54b6a4dcdab7372996d2a",
+        "description": "e34671d5bc9136e9ad7e17e5e6c6b7156a683c6f"
+      },
+      "sources_seen": [
+        "linkedin_freelance"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/shaikhnafisa_softwareengineering-dotnet-azuredevops-activity-7536642683071791104-677l"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet",
+      "engagement": "freelance",
+      "contact": {
+        "method": null,
+        "email": null,
+        "whatsapp": [],
+        "dm": false
+      }
+    },
+    "eea47f340d6c84e5": {
+      "id": "eea47f340d6c84e5",
+      "source": "linkedin_freelance",
+      "source_type": "linkedin_post",
+      "title": "Unknown role",
+      "company": "Unknown company",
+      "location": "Not specified",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [
+        "Terraform",
+        "Bash"
+      ],
+      "certifications": [],
+      "description": "𝗙𝗿𝗲𝗲𝗹𝗮𝗻𝗰𝗲 𝗔𝘇𝘂𝗿𝗲 𝗖𝗹𝗼𝘂𝗱 𝗘𝗻𝗴𝗶𝗻𝗲𝗲𝗿\n𝗙𝗿𝗲𝗲𝗹𝗮𝗻𝗰𝗲 𝗔𝘇𝘂𝗿𝗲 𝗖𝗹𝗼𝘂𝗱 𝗘𝗻𝗴𝗶𝗻𝗲𝗲𝗿 | 𝗔𝘇𝘂𝗿𝗲, 𝗞𝘂𝗯𝗲𝗿𝗻𝗲𝘁𝗲𝘀 & 𝗧𝗲𝗿𝗿𝗮𝗳𝗼𝗿𝗺 | 𝗨𝘁𝗿𝗲𝗰𝗵𝘁 [€𝟵𝟱-𝟭𝟬𝟬 𝗽𝗲𝗿 𝗵𝗼𝘂𝗿] You will cut down repetitive ops work with Terraform and Bash. ...",
+      "original_url": "https://www.linkedin.com/posts/dion-zwinkels-a03851150_%3F%3F%3F%3F%3F%3F%3F%3F%3F-%3F%3F%3F%3F%3F-%3F%3F%3F%3F%3F-activity-7536892692287594496-HbLv",
+      "linkedin_url": "https://www.linkedin.com/posts/dion-zwinkels-a03851150_%3F%3F%3F%3F%3F%3F%3F%3F%3F-%3F%3F%3F%3F%3F-%3F%3F%3F%3F%3F-activity-7536892692287594496-HbLv",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7536892692287594496",
+      "posted_at": "2026-12-10T20:40:46+00:00",
+      "discovered_at": "2026-12-22T03:48:42+00:00",
+      "updated_at": "2026-12-22T03:48:42+00:00",
+      "last_seen_at": "2026-12-22T03:48:42+00:00",
+      "classification": "NO_EMAIL_FOUND",
+      "classification_reasons": [
+        "no email address in the posting"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 54,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [
+          "Terraform",
+          "Bash"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: Terraform, Bash; experience requirement not stated; location not stated",
+        "gaps": "full skill list not visible in the indexed post text: open the post to check",
+        "breakdown": {
+          "title": 0.29,
+          "skills": 0.767,
+          "cloud": 0.5,
+          "experience": 0.5,
+          "seniority": 0.8,
+          "location": 0.5,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "Kubernetes Engineer",
+        "filter_reasons": [
+          "no contact method (email, LinkedIn DM or WhatsApp) in the post",
+          "match score 54 < 60"
+        ]
+      },
+      "fingerprints": {
+        "url": "fe0e65ccc399e3c2e4abf3f46c33499d9a128511",
+        "posting_id": "eea47f340d6c84e580e6dad922d0ed4e3bb774fd",
+        "description": "6b6c5e25042358d99f5cda425d62a4b173f6b388"
+      },
+      "sources_seen": [
+        "linkedin_freelance"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/dion-zwinkels-a03851150_%3F%3F%3F%3F%3F%3F%3F%3F%3F-%3F%3F%3F%3F%3F-%3F%3F%3F%3F%3F-activity-7536892692287594496-HbLv"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet",
+      "engagement": "freelance",
+      "contact": {
+        "method": null,
+        "email": null,
+        "whatsapp": [],
+        "dm": false
+      }
+    },
+    "c39a9f224451ecfd": {
+      "id": "c39a9f224451ecfd",
+      "source": "linkedin_freelance",
+      "source_type": "linkedin_post",
+      "title": "Unknown role",
+      "company": "Unknown company",
+      "location": "Not specified",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [],
+      "certifications": [],
+      "description": "Sally S.'s Post\nLooking for an experienced engineer to build and automate a secure, self-service data platform on 𝗔𝘇𝘂𝗿𝗲 𝗗𝗮𝘁𝗮𝗯𝗿𝗶𝗰𝗸𝘀, 𝗨𝗻𝗶𝘁𝘆 𝗖𝗮𝘁𝗮𝗹𝗼𝗴, 𝗧𝗲𝗿𝗿𝗮𝗳𝗼𝗿𝗺, 𝗣𝘆𝘁𝗵𝗼𝗻 and 𝗔𝘇𝘂𝗿𝗲 ...",
+      "original_url": "https://www.linkedin.com/posts/sallysanaie_hiring-freelance-platformengineering-activity-7532070465713061888-IM1X",
+      "linkedin_url": "https://www.linkedin.com/posts/sallysanaie_hiring-freelance-platformengineering-activity-7532070465713061888-IM1X",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7532070465713061888",
+      "posted_at": "2026-11-27T13:18:58+00:00",
+      "discovered_at": "2026-12-22T03:48:42+00:00",
+      "updated_at": "2026-12-22T03:48:42+00:00",
+      "last_seen_at": "2026-12-22T03:48:42+00:00",
+      "classification": "NO_EMAIL_FOUND",
+      "classification_reasons": [
+        "no email address in the posting"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 48,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "experience requirement not stated; location not stated; relevant experience: data platform",
+        "gaps": "full skill list not visible in the indexed post text: open the post to check",
+        "breakdown": {
+          "title": 0.29,
+          "skills": 0.5,
+          "cloud": 0.5,
+          "experience": 0.5,
+          "seniority": 0.8,
+          "location": 0.5,
+          "projects": 0.333,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "Kubernetes Engineer",
+        "filter_reasons": [
+          "no contact method (email, LinkedIn DM or WhatsApp) in the post",
+          "match score 48 < 60"
+        ]
+      },
+      "fingerprints": {
+        "url": "7cf8562c434e62c12cab6dd5bbd72f37edd876d4",
+        "posting_id": "c39a9f224451ecfdb1d0b50c8f62448cc658bfbe",
+        "description": "e4aa6e44905db7ce4f0c81a1941367334d95c5e5"
+      },
+      "sources_seen": [
+        "linkedin_freelance"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/sallysanaie_hiring-freelance-platformengineering-activity-7532070465713061888-IM1X"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet",
+      "engagement": "freelance",
+      "contact": {
+        "method": null,
+        "email": null,
+        "whatsapp": [],
+        "dm": false
+      }
+    },
+    "bb2a8111b4886b90": {
+      "id": "bb2a8111b4886b90",
+      "source": "linkedin_freelance",
+      "source_type": "linkedin_post",
+      "title": "Junior DevOps Engineer",
+      "company": "Unknown company",
+      "location": "Not specified",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [
+        "AWS",
+        "Azure",
+        "GCP",
+        "Docker",
+        "Kubernetes",
+        "Jenkins"
+      ],
+      "certifications": [],
+      "description": "Freelanly's Post\nCaught in a LinkedIn hiring post. Client seeks a Junior DevOps Engineer for long-term work. Needs expertise in AWS, Azure, GCP, Docker, Kubernetes, Jenkins, ...",
+      "original_url": "https://www.linkedin.com/posts/professional-community-of-freelance-translators-and-interpreters_devops-engineer-caught-in-a-linkedin-hiring-activity-7537796142890270720-By1O",
+      "linkedin_url": "https://www.linkedin.com/posts/professional-community-of-freelance-translators-and-interpreters_devops-engineer-caught-in-a-linkedin-hiring-activity-7537796142890270720-By1O",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7537796142890270720",
+      "posted_at": "2026-12-13T08:30:45+00:00",
+      "discovered_at": "2026-12-22T03:48:42+00:00",
+      "updated_at": "2026-12-22T03:48:42+00:00",
+      "last_seen_at": "2026-12-22T03:48:42+00:00",
+      "classification": "NO_EMAIL_FOUND",
+      "classification_reasons": [
+        "no email address in the posting"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 76,
+        "category": "Good Match",
+        "primary": false,
+        "matched_skills": [
+          "AWS",
+          "Azure",
+          "GCP",
+          "Docker",
+          "Kubernetes",
+          "Jenkins"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: AWS, Azure, GCP, Kubernetes, Jenkins; title close to 'DevOps Engineer'; experience requirement not stated; location not stated",
+        "gaps": "",
+        "breakdown": {
+          "title": 1.0,
+          "skills": 0.767,
+          "cloud": 1.0,
+          "experience": 0.5,
+          "seniority": 1.0,
+          "location": 0.5,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "DevOps Engineer",
+        "filter_reasons": [
+          "no contact method (email, LinkedIn DM or WhatsApp) in the post"
+        ]
+      },
+      "fingerprints": {
+        "url": "dcdb3c1291c1191506c58d15d445bd19d525b869",
+        "posting_id": "bb2a8111b4886b90b55928bbf7ee94f53b8b3217",
+        "description": "81d8c597dc3470369386965fdfb6011a2c8de0a4"
+      },
+      "sources_seen": [
+        "linkedin_freelance"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/professional-community-of-freelance-translators-and-interpreters_devops-engineer-caught-in-a-linkedin-hiring-activity-7537796142890270720-By1O"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet",
+      "engagement": "freelance",
+      "contact": {
+        "method": null,
+        "email": null,
+        "whatsapp": [],
+        "dm": false
+      }
+    },
+    "b7c91086024c5a05": {
+      "id": "b7c91086024c5a05",
+      "source": "linkedin_freelance",
+      "source_type": "linkedin_post",
+      "title": "S Post DevOps Engineer",
+      "company": "Unknown company",
+      "location": "United States",
+      "work_mode": "remote",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [],
+      "certifications": [],
+      "description": "Freelanly's Post\nDevOps Engineer ⚡ Caught in a LinkedIn hiring post — before it hits the job boards. United States (Remote) USD 132600-179400/year Client needs a ...",
+      "original_url": "https://www.linkedin.com/posts/professional-community-of-freelance-translators-and-interpreters_devops-engineer-caught-in-a-linkedin-hiring-activity-7538868267667398656-xnrP",
+      "linkedin_url": "https://www.linkedin.com/posts/professional-community-of-freelance-translators-and-interpreters_devops-engineer-caught-in-a-linkedin-hiring-activity-7538868267667398656-xnrP",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7538868267667398656",
+      "posted_at": "2026-12-16T07:31:00+00:00",
+      "discovered_at": "2026-12-22T03:48:42+00:00",
+      "updated_at": "2026-12-22T03:48:42+00:00",
+      "last_seen_at": "2026-12-22T03:48:42+00:00",
+      "classification": "NO_EMAIL_FOUND",
+      "classification_reasons": [
+        "no email address in the posting"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 64,
+        "category": "Moderate Match",
+        "primary": false,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "title close to 'DevOps Engineer'; experience requirement not stated; remote",
+        "gaps": "full skill list not visible in the indexed post text: open the post to check",
+        "breakdown": {
+          "title": 0.95,
+          "skills": 0.5,
+          "cloud": 0.5,
+          "experience": 0.5,
+          "seniority": 0.8,
+          "location": 1.0,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "DevOps Engineer",
+        "filter_reasons": [
+          "no contact method (email, LinkedIn DM or WhatsApp) in the post"
+        ]
+      },
+      "fingerprints": {
+        "url": "239cd89f9cd80aba5998bcc7acd4ddb5d88ca612",
+        "posting_id": "b7c91086024c5a05bb780727d26be0d2eb0dd7dc",
+        "description": "af909db3d21cf985f179babfa4abf41fce8ac152"
+      },
+      "sources_seen": [
+        "linkedin_freelance"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/professional-community-of-freelance-translators-and-interpreters_devops-engineer-caught-in-a-linkedin-hiring-activity-7538868267667398656-xnrP"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet",
+      "engagement": "freelance",
+      "contact": {
+        "method": null,
+        "email": null,
+        "whatsapp": [],
+        "dm": false
+      }
     }
   }
 }
