@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T03:36:11+00:00",
-  "last_successful_scan": "2026-12-22T03:36:08+00:00",
-  "last_run": "2026-12-22T03:36:08+00:00",
+  "generated_at": "2026-12-22T03:37:28+00:00",
+  "last_successful_scan": "2026-12-22T03:37:24+00:00",
+  "last_run": "2026-12-22T03:37:24+00:00",
   "stats": {
     "total_discovered": 501,
-    "confirmed_email_jobs": 43,
-    "listed_jobs": 19,
+    "confirmed_email_jobs": 44,
+    "listed_jobs": 20,
     "review_jobs": 15,
     "new_today": 2,
-    "new_7_days": 19,
+    "new_7_days": 20,
     "strong_matches": 0,
-    "average_match_score": 68.7,
+    "average_match_score": 68.6,
     "by_classification": {
-      "NO_EMAIL_FOUND": 101,
+      "NO_EMAIL_FOUND": 100,
       "EXTERNAL_ATS_ONLY": 315,
       "EMAIL_CONTACT_FOUND_NOT_APPLICATION_CONFIRMED": 14,
-      "EMAIL_APPLICATION_CONFIRMED": 43,
+      "EMAIL_APPLICATION_CONFIRMED": 44,
       "EXPIRED_OR_CLOSED": 21,
       "LINKEDIN_DIRECT_APPLICATION": 4,
       "NEEDS_MANUAL_VERIFICATION": 3
@@ -86,13 +86,13 @@
         "last_error": null,
         "last_note": "66 post(s) used search-indexed text because the original page is not fetchable under LinkedIn's robots.txt",
         "discovered": 107,
-        "listed": 19
+        "listed": 20
       },
       {
         "name": "Remote OK",
         "key": "remoteok",
-        "last_run": "2026-12-22T03:36:08+00:00",
-        "last_success": "2026-12-22T03:36:08+00:00",
+        "last_run": "2026-12-22T03:37:24+00:00",
+        "last_success": "2026-12-22T03:37:24+00:00",
         "last_status": "ok",
         "last_error": null,
         "last_note": null,
@@ -619,6 +619,49 @@
       "evidence_excerpt": "Share your resume on parth.kognolikar@quantumcorrp.com … please DM me or share your resume at saloni@anekats.com. #Hiring #Terraform",
       "evidence_url": "https://www.linkedin.com/posts/reachvikassuhag_were-hiring-cloud-engineers-location-activity-7533912785559162880-PdmI",
       "description_excerpt": "Cloud Engineer Jobs in Alpharetta GA and NYC\nInterested candidates? Share your resume on parth.kognolikar@quantumcorrp.com … please DM me or share your resume at saloni@anekats.com. #Hiring #Terraform",
+      "verification_status": "Email application confirmed"
+    },
+    {
+      "id": "5390b691ea59c653",
+      "title": "AWS / Terraform Engineer",
+      "company": "univedgeconsulting.com (from email domain)",
+      "location": "Not specified",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "recruiter_email": "riya@univedgeconsulting.com",
+      "application_instructions": "Interested candidates, please share your updated resume at riya@univedgeconsulting.com #Hiring #AWS #Terraform",
+      "original_url": "https://www.linkedin.com/posts/riya-kori-187546239_hiring-aws-terraform-activity-7536808369920131072-iYNL",
+      "linkedin_url": "https://www.linkedin.com/posts/riya-kori-187546239_hiring-aws-terraform-activity-7536808369920131072-iYNL",
+      "career_url": null,
+      "posted_at": "2026-12-10T15:05:42+00:00",
+      "discovered_at": "2026-12-21T18:28:46+00:00",
+      "updated_at": "2026-12-22T03:36:11+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "source_label": "LinkedIn posts",
+      "sources_seen": [
+        "LinkedIn posts"
+      ],
+      "skills": [
+        "AWS",
+        "Terraform"
+      ],
+      "match_score": 66,
+      "match_category": "Moderate Match",
+      "matched_skills": [
+        "AWS",
+        "Terraform"
+      ],
+      "missing_skills": [],
+      "match_explanation": "Skills: AWS, Terraform; title close to 'Platform Engineer'; experience requirement not stated; location not stated",
+      "match_gaps": "full skill list not visible in the indexed post text: open the post to check",
+      "evidence_excerpt": "Interested candidates, please share your updated resume at riya@univedgeconsulting.com #Hiring #AWS #Terraform",
+      "evidence_url": "https://www.linkedin.com/posts/riya-kori-187546239_hiring-aws-terraform-activity-7536808369920131072-iYNL",
+      "description_excerpt": "AWS Terraform Engineers Wanted - Contract to Hire\nWe're Hiring: AWS / Terraform Engineers. Expert-level hands-on experience in AWS & Terraform (9+/10). Interested candidates, please share your updated resume ...",
       "verification_status": "Email application confirmed"
     },
     {

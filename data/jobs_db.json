@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T03:36:11+00:00",
+  "updated_at": "2026-12-22T03:37:28+00:00",
   "jobs": {
     "2981bb0c7ac8d692": {
       "id": "2981bb0c7ac8d692",
@@ -12360,7 +12360,7 @@
       "posted_at": "2026-12-20T04:00:08+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-22T03:36:09+00:00",
+      "last_seen_at": "2026-12-22T03:37:25+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-storage-management-platform-dgx-cloud-nvidia-1139306)"
@@ -12449,7 +12449,7 @@
       "posted_at": "2026-12-20T01:00:12+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-22T03:36:09+00:00",
+      "last_seen_at": "2026-12-22T03:37:25+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://remoteOK.com/remote-jobs/remote-engineering-manager-performance-reliability-feedzai-1139297)"
@@ -12539,7 +12539,7 @@
       "posted_at": "2026-12-20T00:00:08+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-22T03:36:09+00:00",
+      "last_seen_at": "2026-12-22T03:37:25+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-python-ai-platform-evaluations-gitlab-1139294)"
@@ -12629,7 +12629,7 @@
       "posted_at": "2026-12-19T11:20:07+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-22T03:36:09+00:00",
+      "last_seen_at": "2026-12-22T03:37:25+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://remoteOK.com/remote-jobs/remote-azure-cloud-engineer-i-rackspace-1139280)"
@@ -12729,7 +12729,7 @@
       "posted_at": "2026-12-18T14:00:12+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-22T03:34:04+00:00",
-      "last_seen_at": "2026-12-22T03:36:09+00:00",
+      "last_seen_at": "2026-12-22T03:37:25+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://remoteOK.com/remote-jobs/remote-full-stack-engineer-iii-infrastructure-team-remote-crowdstrike-1139237)"
@@ -12830,7 +12830,7 @@
       "posted_at": "2026-12-18T03:20:06+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-22T03:36:09+00:00",
+      "last_seen_at": "2026-12-22T03:37:25+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-python-ai-platform-ai-model-services-gitlab-1139129)"
