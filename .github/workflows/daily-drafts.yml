@@ -87,6 +87,7 @@ jobs:
       - name: Save which jobs were drafted (ids only)
         run: |
           cd state
+          [ -f data/drafts.json ] || exit 0   # e.g. a test draft records nothing
           git add data/drafts.json
           git diff --cached --quiet && exit 0
           git commit -q -m "drafts: $(date -u +%Y-%m-%dT%H:%MZ)"
