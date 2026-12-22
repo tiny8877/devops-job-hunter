@@ -1,32 +1,32 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T23:24:20+00:00",
-  "last_successful_scan": "2026-12-21T23:24:07+00:00",
-  "last_run": "2026-12-21T23:24:07+00:00",
+  "generated_at": "2026-12-22T03:34:15+00:00",
+  "last_successful_scan": "2026-12-22T03:28:48+00:00",
+  "last_run": "2026-12-22T03:28:48+00:00",
   "stats": {
-    "total_discovered": 484,
-    "confirmed_email_jobs": 41,
-    "listed_jobs": 18,
-    "review_jobs": 15,
-    "new_today": 18,
-    "new_7_days": 18,
+    "total_discovered": 501,
+    "confirmed_email_jobs": 45,
+    "listed_jobs": 20,
+    "review_jobs": 18,
+    "new_today": 2,
+    "new_7_days": 20,
     "strong_matches": 0,
-    "average_match_score": 69.3,
+    "average_match_score": 68.6,
     "by_classification": {
-      "NO_EMAIL_FOUND": 88,
-      "EXTERNAL_ATS_ONLY": 312,
+      "NO_EMAIL_FOUND": 98,
+      "EXTERNAL_ATS_ONLY": 314,
       "EMAIL_CONTACT_FOUND_NOT_APPLICATION_CONFIRMED": 14,
-      "EMAIL_APPLICATION_CONFIRMED": 41,
+      "EMAIL_APPLICATION_CONFIRMED": 45,
       "EXPIRED_OR_CLOSED": 21,
       "LINKEDIN_DIRECT_APPLICATION": 4,
-      "NEEDS_MANUAL_VERIFICATION": 4
+      "NEEDS_MANUAL_VERIFICATION": 5
     },
     "by_source": [
       {
         "name": "Arbeitnow",
         "key": "arbeitnow",
-        "last_run": "2026-12-21T23:24:14+00:00",
-        "last_success": "2026-12-21T23:24:14+00:00",
+        "last_run": "2026-12-22T03:33:38+00:00",
+        "last_success": "2026-12-22T03:33:38+00:00",
         "last_status": "ok",
         "last_error": null,
         "last_note": null,
@@ -36,8 +36,8 @@
       {
         "name": "Career pages",
         "key": "career_pages",
-        "last_run": "2026-12-21T18:19:56+00:00",
-        "last_success": "2026-12-21T18:19:56+00:00",
+        "last_run": "2026-12-22T03:34:01+00:00",
+        "last_success": "2026-12-22T03:34:01+00:00",
         "last_status": "ok",
         "last_error": null,
         "last_note": null,
@@ -47,19 +47,19 @@
       {
         "name": "Himalayas",
         "key": "himalayas",
-        "last_run": "2026-12-21T18:19:39+00:00",
-        "last_success": "2026-12-21T18:19:39+00:00",
+        "last_run": "2026-12-22T03:33:44+00:00",
+        "last_success": "2026-12-22T03:33:44+00:00",
         "last_status": "ok",
         "last_error": null,
         "last_note": null,
-        "discovered": 216,
+        "discovered": 218,
         "listed": 0
       },
       {
         "name": "Hacker News",
         "key": "hn_whoishiring",
-        "last_run": "2026-12-21T23:24:13+00:00",
-        "last_success": "2026-12-21T23:24:13+00:00",
+        "last_run": "2026-12-22T03:33:30+00:00",
+        "last_success": "2026-12-22T03:33:30+00:00",
         "last_status": "ok",
         "last_error": null,
         "last_note": null,
@@ -69,8 +69,8 @@
       {
         "name": "Jobicy",
         "key": "jobicy",
-        "last_run": "2026-12-21T18:19:36+00:00",
-        "last_success": "2026-12-21T18:19:36+00:00",
+        "last_run": "2026-12-22T03:33:41+00:00",
+        "last_success": "2026-12-22T03:33:41+00:00",
         "last_status": "ok",
         "last_error": null,
         "last_note": null,
@@ -80,19 +80,19 @@
       {
         "name": "LinkedIn posts",
         "key": "linkedin_posts",
-        "last_run": "2026-12-21T23:24:07+00:00",
-        "last_success": "2026-12-21T23:24:07+00:00",
+        "last_run": "2026-12-22T03:28:48+00:00",
+        "last_success": "2026-12-22T03:28:48+00:00",
         "last_status": "ok",
         "last_error": null,
-        "last_note": "1 post(s) used search-indexed text because the original page is not fetchable under LinkedIn's robots.txt",
-        "discovered": 92,
-        "listed": 18
+        "last_note": "66 post(s) used search-indexed text because the original page is not fetchable under LinkedIn's robots.txt",
+        "discovered": 107,
+        "listed": 20
       },
       {
         "name": "Remote OK",
         "key": "remoteok",
-        "last_run": "2026-12-21T18:30:39+00:00",
-        "last_success": "2026-12-21T18:30:39+00:00",
+        "last_run": "2026-12-22T03:33:41+00:00",
+        "last_success": "2026-12-22T03:33:41+00:00",
         "last_status": "ok",
         "last_error": null,
         "last_note": null,
@@ -102,8 +102,8 @@
       {
         "name": "Remotive",
         "key": "remotive",
-        "last_run": "2026-12-21T18:19:27+00:00",
-        "last_success": "2026-12-21T18:19:27+00:00",
+        "last_run": "2026-12-22T03:33:32+00:00",
+        "last_success": "2026-12-22T03:33:32+00:00",
         "last_status": "ok",
         "last_error": null,
         "last_note": null,
@@ -197,49 +197,6 @@
       "evidence_excerpt": "You'll need at least a year of experience, more for senior roles. send your application to info@hirexel.com.",
       "evidence_url": "https://www.linkedin.com/posts/hirexel_hiring-devops-azure-activity-7539239507448143874-_yey",
       "description_excerpt": "Azure DevOps Engineer Jobs in India\nYou'll need at least a year of experience, more for senior roles. send your application to info@hirexel.com. Full role details and the apply. Or send your CV ...",
-      "verification_status": "Email application confirmed"
-    },
-    {
-      "id": "e0dd7b5790130cd7",
-      "title": "Senior Azure Cloud OR Azure DevSecOps Engineer",
-      "company": "convextech.com (from email domain)",
-      "location": "Remote",
-      "work_mode": "remote",
-      "experience_text": null,
-      "exp_min": null,
-      "exp_max": null,
-      "recruiter_email": "raj@convextech.com",
-      "application_instructions": "Please share me your resume at raj@convextech.com raj@convextech.com Position: Senior Azure Cloud OR Azure DevSecOps Engineer Location: Remote Duration: 6 ...",
-      "original_url": "https://www.linkedin.com/posts/md-raj-khan-9b1498204_im-hiring-know-anyone-who-might-be-interested-activity-7530656616606625792-IVYY",
-      "linkedin_url": "https://www.linkedin.com/posts/md-raj-khan-9b1498204_im-hiring-know-anyone-who-might-be-interested-activity-7530656616606625792-IVYY",
-      "career_url": null,
-      "posted_at": "2026-11-23T15:40:50+00:00",
-      "discovered_at": "2026-12-21T18:28:46+00:00",
-      "updated_at": "2026-12-21T18:28:46+00:00",
-      "classification": "EMAIL_APPLICATION_CONFIRMED",
-      "source": "linkedin_posts",
-      "source_type": "linkedin_post",
-      "evidence_type": "search_snippet",
-      "source_label": "LinkedIn posts",
-      "sources_seen": [
-        "LinkedIn posts"
-      ],
-      "skills": [
-        "Azure",
-        "DevSecOps"
-      ],
-      "match_score": 76,
-      "match_category": "Good Match",
-      "matched_skills": [
-        "Azure",
-        "DevSecOps"
-      ],
-      "missing_skills": [],
-      "match_explanation": "Skills: Azure, DevSecOps; title close to 'DevSecOps Engineer'; experience requirement not stated; remote",
-      "match_gaps": "senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
-      "evidence_excerpt": "Please share me your resume at raj@convextech.com raj@convextech.com Position: Senior Azure Cloud OR Azure DevSecOps Engineer Location: Remote Duration: 6 ...",
-      "evidence_url": "https://www.linkedin.com/posts/md-raj-khan-9b1498204_im-hiring-know-anyone-who-might-be-interested-activity-7530656616606625792-IVYY",
-      "description_excerpt": "Senior Azure DevSecOps Engineer Wanted - Remote 6 ...\nPlease share me your resume at raj@convextech.com raj@convextech.com Position: Senior Azure Cloud OR Azure DevSecOps Engineer Location: Remote Duration: 6 ...",
       "verification_status": "Email application confirmed"
     },
     {
@@ -499,6 +456,47 @@
       "verification_status": "Email application confirmed"
     },
     {
+      "id": "1f676f47f88395f1",
+      "title": "Infrastructure Engineer",
+      "company": "AWS DevOps Nexzibyte Solutions",
+      "location": "Mumbai, India",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "recruiter_email": "titas.datta@nexaracloudlabs.com",
+      "application_instructions": "Email your updated resume to titas.datta@nexaracloudlabs.com with: Contact ...",
+      "original_url": "https://www.linkedin.com/posts/nexsphere-in_hiring-devopsjobs-cloudcomputing-activity-7539195343889113088-MWnW",
+      "linkedin_url": "https://www.linkedin.com/posts/nexsphere-in_hiring-devopsjobs-cloudcomputing-activity-7539195343889113088-MWnW",
+      "career_url": null,
+      "posted_at": "2026-12-17T05:10:41+00:00",
+      "discovered_at": "2026-12-22T03:34:01+00:00",
+      "updated_at": "2026-12-22T03:34:01+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "source_label": "LinkedIn posts",
+      "sources_seen": [
+        "LinkedIn posts"
+      ],
+      "skills": [
+        "AWS"
+      ],
+      "match_score": 70,
+      "match_category": "Good Match",
+      "matched_skills": [
+        "AWS"
+      ],
+      "missing_skills": [],
+      "match_explanation": "Skills: AWS; title close to 'Infrastructure Engineer'; experience requirement not stated; in India",
+      "match_gaps": "full skill list not visible in the indexed post text: open the post to check",
+      "evidence_excerpt": "Email your updated resume to titas.datta@nexaracloudlabs.com with: Contact ...",
+      "evidence_url": "https://www.linkedin.com/posts/nexsphere-in_hiring-devopsjobs-cloudcomputing-activity-7539195343889113088-MWnW",
+      "description_excerpt": "Infrastructure Engineer - Cloud Gaming & AI - Mumbai, India\nEmail your updated resume to titas.datta@nexaracloudlabs.com with: Contact ... HIRING | Infrastructure Specialist – AWS DevOps Nexzibyte Solutions is looking for ...",
+      "verification_status": "Email application confirmed"
+    },
+    {
       "id": "efbaa358908425b0",
       "title": "AWS DevOps Engineer",
       "company": "1rivet.com (from email domain)",
@@ -621,6 +619,49 @@
       "evidence_excerpt": "Share your resume on parth.kognolikar@quantumcorrp.com … please DM me or share your resume at saloni@anekats.com. #Hiring #Terraform",
       "evidence_url": "https://www.linkedin.com/posts/reachvikassuhag_were-hiring-cloud-engineers-location-activity-7533912785559162880-PdmI",
       "description_excerpt": "Cloud Engineer Jobs in Alpharetta GA and NYC\nInterested candidates? Share your resume on parth.kognolikar@quantumcorrp.com … please DM me or share your resume at saloni@anekats.com. #Hiring #Terraform",
+      "verification_status": "Email application confirmed"
+    },
+    {
+      "id": "5390b691ea59c653",
+      "title": "AWS / Terraform Engineer",
+      "company": "univedgeconsulting.com (from email domain)",
+      "location": "Not specified",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "recruiter_email": "riya@univedgeconsulting.com",
+      "application_instructions": "Interested candidates, please share your updated resume at riya@univedgeconsulting.com #Hiring #AWS #Terraform",
+      "original_url": "https://www.linkedin.com/posts/riya-kori-187546239_hiring-aws-terraform-activity-7536808369920131072-iYNL",
+      "linkedin_url": "https://www.linkedin.com/posts/riya-kori-187546239_hiring-aws-terraform-activity-7536808369920131072-iYNL",
+      "career_url": null,
+      "posted_at": "2026-12-10T15:05:42+00:00",
+      "discovered_at": "2026-12-21T18:28:46+00:00",
+      "updated_at": "2026-12-22T03:34:01+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "source_label": "LinkedIn posts",
+      "sources_seen": [
+        "LinkedIn posts"
+      ],
+      "skills": [
+        "AWS",
+        "Terraform"
+      ],
+      "match_score": 66,
+      "match_category": "Moderate Match",
+      "matched_skills": [
+        "AWS",
+        "Terraform"
+      ],
+      "missing_skills": [],
+      "match_explanation": "Skills: AWS, Terraform; title close to 'Platform Engineer'; experience requirement not stated; location not stated",
+      "match_gaps": "full skill list not visible in the indexed post text: open the post to check",
+      "evidence_excerpt": "Interested candidates, please share your updated resume at riya@univedgeconsulting.com #Hiring #AWS #Terraform",
+      "evidence_url": "https://www.linkedin.com/posts/riya-kori-187546239_hiring-aws-terraform-activity-7536808369920131072-iYNL",
+      "description_excerpt": "AWS Terraform Engineers Wanted - Contract to Hire\nWe're Hiring: AWS / Terraform Engineers. Expert-level hands-on experience in AWS & Terraform (9+/10). Interested candidates, please share your updated resume ...",
       "verification_status": "Email application confirmed"
     },
     {
@@ -748,6 +789,47 @@
       "evidence_excerpt": "AWS / Azure / GCP Workflow Automation & DevOps Interested candidates, please share your updated resume. saibhargavi@infogine.com #Hiring #IBMJobs #DevOps ...",
       "evidence_url": "https://www.linkedin.com/posts/bharathkumar-reddy-n_hiring-devops-devops-activity-7531718737201258496-5OwB",
       "description_excerpt": "Bharath Kumar Reddy N.'s Post\n... AWS / Azure / GCP Workflow Automation & DevOps Interested candidates, please share your updated resume. saibhargavi@infogine.com #Hiring #IBMJobs #DevOps ...",
+      "verification_status": "Email application confirmed"
+    },
+    {
+      "id": "c579e2cfa2c45e79",
+      "title": "SRE",
+      "company": "navthrough.incontact (from email domain)",
+      "location": "India",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "recruiter_email": "contact@navthrough.incontact",
+      "application_instructions": "Interested candidates can share their updated resumes to contact@navthrough.incontact@navthrough.in",
+      "original_url": "https://www.linkedin.com/posts/poorvika-r-0b4318216_hiring-nocsupportengineer-nocjobs-activity-7530883714579460096-ArZs",
+      "linkedin_url": "https://www.linkedin.com/posts/poorvika-r-0b4318216_hiring-nocsupportengineer-nocjobs-activity-7530883714579460096-ArZs",
+      "career_url": null,
+      "posted_at": "2026-11-24T06:43:14+00:00",
+      "discovered_at": "2026-12-22T03:34:01+00:00",
+      "updated_at": "2026-12-22T03:34:01+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "source_label": "LinkedIn posts",
+      "sources_seen": [
+        "LinkedIn posts"
+      ],
+      "skills": [
+        "SRE"
+      ],
+      "match_score": 64,
+      "match_category": "Moderate Match",
+      "matched_skills": [],
+      "missing_skills": [
+        "SRE"
+      ],
+      "match_explanation": "title close to 'Site Reliability Engineer'; experience requirement not stated; in India",
+      "match_gaps": "Missing: SRE; full skill list not visible in the indexed post text: open the post to check",
+      "evidence_excerpt": "Interested candidates can share their updated resumes to contact@navthrough.incontact@navthrough.in",
+      "evidence_url": "https://www.linkedin.com/posts/poorvika-r-0b4318216_hiring-nocsupportengineer-nocjobs-activity-7530883714579460096-ArZs",
+      "description_excerpt": "NOC Support Engineer - FlyCT India Private Ltd\nSRE and DevOps. Interested candidates can share their updated resumes to contact@navthrough.incontact@navthrough.in",
       "verification_status": "Email application confirmed"
     },
     {
@@ -1122,6 +1204,44 @@
       "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60"
     },
     {
+      "id": "d7ac2d4ed9f5a04e",
+      "title": "DevOps Engineer",
+      "company": "Unknown company",
+      "location": "Remote",
+      "work_mode": "hybrid",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "recruiter_email": null,
+      "application_instructions": null,
+      "original_url": "https://www.linkedin.com/posts/praveena-b-b087b51b7_hiring-devopsengineer-devopsjobs-activity-7533924511184764928-jGSp",
+      "linkedin_url": "https://www.linkedin.com/posts/praveena-b-b087b51b7_hiring-devopsengineer-devopsjobs-activity-7533924511184764928-jGSp",
+      "career_url": null,
+      "posted_at": "2026-12-02T16:06:17+00:00",
+      "discovered_at": "2026-12-21T18:21:52+00:00",
+      "updated_at": "2026-12-22T03:34:01+00:00",
+      "classification": "NEEDS_MANUAL_VERIFICATION",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "source_label": "LinkedIn posts",
+      "sources_seen": [
+        "LinkedIn posts"
+      ],
+      "skills": [],
+      "match_score": 59,
+      "match_category": "Reject",
+      "matched_skills": [],
+      "missing_skills": [],
+      "match_explanation": "title close to 'DevOps Engineer'; experience requirement not stated; hybrid outside India",
+      "match_gaps": "full skill list not visible in the indexed post text: open the post to check",
+      "evidence_excerpt": null,
+      "evidence_url": null,
+      "description_excerpt": "DevOps Engineer Jobs Available - Remote/Hybrid/Onsite ...\nWE'RE HIRING – DEVOPS ENGINEERS We're actively looking for talented DevOps Engineers to join our growing team, and we'd love to connect with people who ...",
+      "verification_status": "NEEDS_MANUAL_VERIFICATION",
+      "review_reason": "Email application mentioned but the address could not be verified automatically: ahmed.md@cis-tec.com: instruction split across truncated snippet"
+    },
+    {
       "id": "245ce3e357e6157f",
       "title": "Kubernetes OMS Deployment Engineer",
       "company": "Unknown company",
@@ -1206,6 +1326,48 @@
       "description_excerpt": "Terraform GCP DevOps Engineer Job in New Jersey\nShare your resume at: ritu@yptllc.com HIRING | TERRAFORM GCP DEVOPS ENGINEER Location: New Jersey (Onsite) Experience: 8+ Years Mandatory Skills: Strong ...",
       "verification_status": "Email application confirmed",
       "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 8+ yrs, candidate has 3.4"
+    },
+    {
+      "id": "41c319e765f42985",
+      "title": "AWS DevOps Engineer",
+      "company": "webmobril.com (from email domain)",
+      "location": "Remote",
+      "work_mode": "remote",
+      "experience_text": "10+ Years",
+      "exp_min": 10.0,
+      "exp_max": null,
+      "recruiter_email": "priya.gupta@webmobril.com",
+      "application_instructions": "Interested candidates can share their updated CV at: priya.gupta@webmobril.com Please mention your Total Experience, Current CTC, Expected CTC, Notice ...",
+      "original_url": "https://www.linkedin.com/posts/hudaq05_hiring-awsdevops-devopsengineer-activity-7538557345065439232-9byV",
+      "linkedin_url": "https://www.linkedin.com/posts/hudaq05_hiring-awsdevops-devopsengineer-activity-7538557345065439232-9byV",
+      "career_url": null,
+      "posted_at": "2026-12-15T10:55:30+00:00",
+      "discovered_at": "2026-12-21T18:28:46+00:00",
+      "updated_at": "2026-12-22T03:34:01+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "source_label": "LinkedIn posts",
+      "sources_seen": [
+        "LinkedIn posts"
+      ],
+      "skills": [
+        "AWS"
+      ],
+      "match_score": 59,
+      "match_category": "Reject",
+      "matched_skills": [
+        "AWS"
+      ],
+      "missing_skills": [],
+      "match_explanation": "Skills: AWS; title close to 'AWS DevOps Engineer'; needs 10+ yrs (candidate 3.4); remote",
+      "match_gaps": "needs 10+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "evidence_excerpt": "Interested candidates can share their updated CV at: priya.gupta@webmobril.com Please mention your Total Experience, Current CTC, Expected CTC, Notice ...",
+      "evidence_url": "https://www.linkedin.com/posts/hudaq05_hiring-awsdevops-devopsengineer-activity-7538557345065439232-9byV",
+      "description_excerpt": "AWS DevOps Engineer Job Opening Remote\nWE ARE HIRING | AWS DevOps Engineer Exciting opportunity with a reputed MNC client! Experience: 10+ Years Location: Remote (Work From Home) Job ...",
+      "verification_status": "Email application confirmed",
+      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 10+ yrs, candidate has 3.4"
     },
     {
       "id": "ba6a9580bbe2ab41",
@@ -1330,6 +1492,50 @@
       "description_excerpt": "Terasync Tech Hiring Full Stack Developer DevOps ...\n**How to Apply:** Do NOT send CVs via LinkedIn DM. ✓ Send your updated CV along with answers to the pre-interview questions. Email: https://lnkd.in ...",
       "verification_status": "NEEDS_MANUAL_VERIFICATION",
       "review_reason": "Email application mentioned but the address could not be verified automatically: email application mentioned but no address present in the readable text"
+    },
+    {
+      "id": "e0dd7b5790130cd7",
+      "title": "Senior Azure Cloud OR Azure DevSecOps Engineer",
+      "company": "convextech.com (from email domain)",
+      "location": "Remote",
+      "work_mode": "remote",
+      "experience_text": "10+ Years",
+      "exp_min": 10.0,
+      "exp_max": null,
+      "recruiter_email": "raj@convextech.com",
+      "application_instructions": "Please share me your resume at raj@convextech.com raj@convextech.com Position: Senior Azure Cloud OR Azure DevSecOps Engineer Location: Remote Duration: 6 ...",
+      "original_url": "https://www.linkedin.com/posts/md-raj-khan-9b1498204_im-hiring-know-anyone-who-might-be-interested-activity-7530656616606625792-IVYY",
+      "linkedin_url": "https://www.linkedin.com/posts/md-raj-khan-9b1498204_im-hiring-know-anyone-who-might-be-interested-activity-7530656616606625792-IVYY",
+      "career_url": null,
+      "posted_at": "2026-11-23T15:40:50+00:00",
+      "discovered_at": "2026-12-21T18:28:46+00:00",
+      "updated_at": "2026-12-22T03:34:01+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "source_label": "LinkedIn posts",
+      "sources_seen": [
+        "LinkedIn posts"
+      ],
+      "skills": [
+        "Azure",
+        "DevSecOps"
+      ],
+      "match_score": 59,
+      "match_category": "Reject",
+      "matched_skills": [
+        "Azure",
+        "DevSecOps"
+      ],
+      "missing_skills": [],
+      "match_explanation": "Skills: Azure, DevSecOps; title close to 'DevSecOps Engineer'; needs 10+ yrs (candidate 3.4); remote",
+      "match_gaps": "needs 10+ yrs (candidate 3.4); senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
+      "evidence_excerpt": "Please share me your resume at raj@convextech.com raj@convextech.com Position: Senior Azure Cloud OR Azure DevSecOps Engineer Location: Remote Duration: 6 ...",
+      "evidence_url": "https://www.linkedin.com/posts/md-raj-khan-9b1498204_im-hiring-know-anyone-who-might-be-interested-activity-7530656616606625792-IVYY",
+      "description_excerpt": "Senior Azure DevSecOps Engineer Wanted - Remote 6 ...\nPlease share me your resume at raj@convextech.com raj@convextech.com Position: Senior Azure Cloud OR Azure DevSecOps Engineer Location: Remote Duration: 6 ...",
+      "verification_status": "Email application confirmed",
+      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 10+ yrs, candidate has 3.4"
     },
     {
       "id": "486e7df37e6b36bf",
