@@ -42686,18 +42686,28 @@
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-22T03:36:11+00:00",
       "last_seen_at": "2026-12-22T03:34:01+00:00",
-      "classification": "NO_EMAIL_FOUND",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
-        "no email address in the posting"
+        "explicit instruction 'share your updated resume' next to riya@univedgeconsulting.com",
+        "verified from search-engine indexed text of the public post"
       ],
-      "recruiter_email": null,
-      "all_emails": [],
-      "application_instructions": null,
-      "evidence": {},
+      "recruiter_email": "riya@univedgeconsulting.com",
+      "all_emails": [
+        "riya@univedgeconsulting.com"
+      ],
+      "application_instructions": "Interested candidates, please share your updated resume at riya@univedgeconsulting.com #Hiring #AWS #Terraform",
+      "evidence": {
+        "excerpt": "Interested candidates, please share your updated resume at riya@univedgeconsulting.com #Hiring #AWS #Terraform",
+        "source_url": "https://www.linkedin.com/posts/riya-kori-187546239_hiring-aws-terraform-activity-7536808369920131072-iYNL",
+        "evidence_type": "search_snippet",
+        "matched_phrase": "share your updated resume",
+        "email": "riya@univedgeconsulting.com",
+        "obfuscated": false
+      },
       "match": {
         "score": 66,
         "category": "Moderate Match",
-        "primary": false,
+        "primary": true,
         "matched_skills": [
           "AWS",
           "Terraform"
@@ -42719,11 +42729,7 @@
         },
         "caps_applied": [],
         "closest_target_role": "Platform Engineer",
-        "filter_reasons": [
-          "classification NO_EMAIL_FOUND",
-          "no verified recruiter email",
-          "no saved evidence sentence"
-        ]
+        "filter_reasons": []
       },
       "fingerprints": {
         "url": "d2466f2071b9be4803e3cb5202ff5456fabf39fd",
