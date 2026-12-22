@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T03:37:28+00:00",
+  "updated_at": "2026-12-22T03:44:46+00:00",
   "jobs": {
     "2981bb0c7ac8d692": {
       "id": "2981bb0c7ac8d692",
@@ -79,7 +79,9 @@
         "https://news.ycombinator.com/item?id=50922007"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "09ab181d47d2e7db": {
       "id": "09ab181d47d2e7db",
@@ -158,7 +160,9 @@
         "https://news.ycombinator.com/item?id=50919474"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "276f16caabe2d2d7": {
       "id": "276f16caabe2d2d7",
@@ -242,7 +246,9 @@
         "https://news.ycombinator.com/item?id=50911461"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "c013a2333bb86756": {
       "id": "c013a2333bb86756",
@@ -333,7 +339,9 @@
         "https://news.ycombinator.com/item?id=50906475"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "bbede06a20417308": {
       "id": "bbede06a20417308",
@@ -418,7 +426,9 @@
         "https://news.ycombinator.com/item?id=50904448"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "6d8ae3b9b8c664ce": {
       "id": "6d8ae3b9b8c664ce",
@@ -484,9 +494,6 @@
         ],
         "closest_target_role": "Site Reliability Engineer",
         "filter_reasons": [
-          "classification EMAIL_CONTACT_FOUND_NOT_APPLICATION_CONFIRMED",
-          "no verified recruiter email",
-          "no saved evidence sentence",
           "match score 55 < 60"
         ]
       },
@@ -503,7 +510,14 @@
         "https://news.ycombinator.com/item?id=50893107"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "freelance",
+      "contact": {
+        "method": "email",
+        "email": "gontoregames@gmail.com",
+        "whatsapp": [],
+        "dm": false
+      }
     },
     "8c7cf87fc0c8a0ab": {
       "id": "8c7cf87fc0c8a0ab",
@@ -582,7 +596,9 @@
         "https://news.ycombinator.com/item?id=50889573"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "61661be03d333eca": {
       "id": "61661be03d333eca",
@@ -657,7 +673,9 @@
         "https://news.ycombinator.com/item?id=50848540"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "ed8f87c49f07a3a0": {
       "id": "ed8f87c49f07a3a0",
@@ -731,7 +749,9 @@
         "https://news.ycombinator.com/item?id=50846955"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "cc47c6b9ddfde22a": {
       "id": "cc47c6b9ddfde22a",
@@ -806,7 +826,9 @@
         "https://news.ycombinator.com/item?id=50844602"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "412446b4fa5ff855": {
       "id": "412446b4fa5ff855",
@@ -884,7 +906,9 @@
         "https://news.ycombinator.com/item?id=50842596"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "946c267291e18717": {
       "id": "946c267291e18717",
@@ -974,7 +998,9 @@
         "https://news.ycombinator.com/item?id=50838670"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "a44942fb11666049": {
       "id": "a44942fb11666049",
@@ -1048,7 +1074,9 @@
         "https://news.ycombinator.com/item?id=50837783"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "7cfacf00b68899f3": {
       "id": "7cfacf00b68899f3",
@@ -1125,7 +1153,9 @@
         "https://news.ycombinator.com/item?id=50836431"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "2c0c8db4b3f584c7": {
       "id": "2c0c8db4b3f584c7",
@@ -1220,7 +1250,9 @@
         "https://news.ycombinator.com/item?id=50818380"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "6f021661ffc5e3f6": {
       "id": "6f021661ffc5e3f6",
@@ -1302,7 +1334,9 @@
         "https://news.ycombinator.com/item?id=50813488"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "3c7c8b2e24a66972": {
       "id": "3c7c8b2e24a66972",
@@ -1387,7 +1421,9 @@
         "https://news.ycombinator.com/item?id=50812696"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "a782b205256caa14": {
       "id": "a782b205256caa14",
@@ -1462,7 +1498,9 @@
         "https://news.ycombinator.com/item?id=50808083"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "319eb88c18247881": {
       "id": "319eb88c18247881",
@@ -1548,7 +1586,9 @@
         "https://news.ycombinator.com/item?id=50806211"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "b925f4acb661e170": {
       "id": "b925f4acb661e170",
@@ -1622,7 +1662,9 @@
         "https://news.ycombinator.com/item?id=50801849"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "914a3f6b83512db8": {
       "id": "914a3f6b83512db8",
@@ -1708,7 +1750,9 @@
         "https://news.ycombinator.com/item?id=50799046"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "afc549bd52e95c6a": {
       "id": "afc549bd52e95c6a",
@@ -1783,7 +1827,9 @@
         "https://news.ycombinator.com/item?id=50798628"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "45443b5e2faf8e4f": {
       "id": "45443b5e2faf8e4f",
@@ -1858,7 +1904,9 @@
         "https://news.ycombinator.com/item?id=50798459"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "4dd8769bf0356bec": {
       "id": "4dd8769bf0356bec",
@@ -1933,7 +1981,9 @@
         "https://news.ycombinator.com/item?id=50793973"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "f06d18bf12756d4d": {
       "id": "f06d18bf12756d4d",
@@ -2008,7 +2058,9 @@
         "https://news.ycombinator.com/item?id=50783625"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "57a384ee81643eef": {
       "id": "57a384ee81643eef",
@@ -2115,7 +2167,9 @@
         "https://news.ycombinator.com/item?id=50766939"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "1585f241acd8b239": {
       "id": "1585f241acd8b239",
@@ -2213,7 +2267,9 @@
         "https://news.ycombinator.com/item?id=50760453"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "80bf1785876850a0": {
       "id": "80bf1785876850a0",
@@ -2300,7 +2356,9 @@
         "https://news.ycombinator.com/item?id=50759755"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "121b9b18fb9561d2": {
       "id": "121b9b18fb9561d2",
@@ -2381,7 +2439,9 @@
         "https://news.ycombinator.com/item?id=50759507"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "cbd2458d906f2bf7": {
       "id": "cbd2458d906f2bf7",
@@ -2447,9 +2507,6 @@
         ],
         "closest_target_role": "DevSecOps Engineer",
         "filter_reasons": [
-          "classification EMAIL_CONTACT_FOUND_NOT_APPLICATION_CONFIRMED",
-          "no verified recruiter email",
-          "no saved evidence sentence",
           "match score 59 < 60"
         ]
       },
@@ -2466,7 +2523,14 @@
         "https://news.ycombinator.com/item?id=50758564"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "freelance",
+      "contact": {
+        "method": "email",
+        "email": "marketing@eurekadevsecops.com",
+        "whatsapp": [],
+        "dm": false
+      }
     },
     "c8c8361db0eba456": {
       "id": "c8c8361db0eba456",
@@ -2551,7 +2615,9 @@
         "https://news.ycombinator.com/item?id=50756161"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "42c7ff43112c4b19": {
       "id": "42c7ff43112c4b19",
@@ -2628,7 +2694,9 @@
         "https://news.ycombinator.com/item?id=50753656"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "392ce48f80e65828": {
       "id": "392ce48f80e65828",
@@ -2711,7 +2779,9 @@
         "https://news.ycombinator.com/item?id=50753328"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "8dc8e292871d3f59": {
       "id": "8dc8e292871d3f59",
@@ -2794,7 +2864,9 @@
         "https://news.ycombinator.com/item?id=50752398"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "d993811282f5516c": {
       "id": "d993811282f5516c",
@@ -2880,7 +2952,9 @@
         "https://news.ycombinator.com/item?id=50750609"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "ccc47667cd3cdaeb": {
       "id": "ccc47667cd3cdaeb",
@@ -2966,7 +3040,9 @@
         "https://news.ycombinator.com/item?id=50749969"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "46a2692258e55337": {
       "id": "46a2692258e55337",
@@ -3044,7 +3120,9 @@
         "https://news.ycombinator.com/item?id=50748366"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "cc0bdcd9dd3e3445": {
       "id": "cc0bdcd9dd3e3445",
@@ -3120,7 +3198,9 @@
         "https://news.ycombinator.com/item?id=50748231"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "77069973691334a5": {
       "id": "77069973691334a5",
@@ -3204,7 +3284,9 @@
         "https://news.ycombinator.com/item?id=50745427"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "9479ead8cd1da75b": {
       "id": "9479ead8cd1da75b",
@@ -3281,7 +3363,9 @@
         "https://news.ycombinator.com/item?id=50743008"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "009f74f5c532320b": {
       "id": "009f74f5c532320b",
@@ -3364,7 +3448,9 @@
         "https://news.ycombinator.com/item?id=50742494"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "9ca7ef142a871706": {
       "id": "9ca7ef142a871706",
@@ -3443,7 +3529,9 @@
         "https://news.ycombinator.com/item?id=50740610"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "724829e2191b2766": {
       "id": "724829e2191b2766",
@@ -3520,7 +3608,9 @@
         "https://news.ycombinator.com/item?id=50739298"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "8ba81554335cf389": {
       "id": "8ba81554335cf389",
@@ -3614,7 +3704,9 @@
         "https://news.ycombinator.com/item?id=50737649"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "4f52cbe4b6017b9c": {
       "id": "4f52cbe4b6017b9c",
@@ -3692,7 +3784,9 @@
         "https://news.ycombinator.com/item?id=50735422"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "cea3be45d774a267": {
       "id": "cea3be45d774a267",
@@ -3771,7 +3865,9 @@
         "https://news.ycombinator.com/item?id=50734621"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "9b15ebce54d802d1": {
       "id": "9b15ebce54d802d1",
@@ -3858,7 +3954,9 @@
         "https://news.ycombinator.com/item?id=50733954"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "3ca3ecbcf45844b1": {
       "id": "3ca3ecbcf45844b1",
@@ -3954,7 +4052,9 @@
         "https://news.ycombinator.com/item?id=50732742"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "6c6f88c51e19ea75": {
       "id": "6c6f88c51e19ea75",
@@ -4033,7 +4133,9 @@
         "https://news.ycombinator.com/item?id=50732431"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "39611c981a2558fd": {
       "id": "39611c981a2558fd",
@@ -4126,7 +4228,9 @@
         "https://news.ycombinator.com/item?id=50730705"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "663dda1fcda57893": {
       "id": "663dda1fcda57893",
@@ -4210,7 +4314,9 @@
         "https://news.ycombinator.com/item?id=50729361"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "969db472b1124e59": {
       "id": "969db472b1124e59",
@@ -4308,7 +4414,9 @@
         "https://news.ycombinator.com/item?id=50729251"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "71ba153024d72197": {
       "id": "71ba153024d72197",
@@ -4403,7 +4511,9 @@
         "https://news.ycombinator.com/item?id=50729097"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "fb42b7df215f163a": {
       "id": "fb42b7df215f163a",
@@ -4478,7 +4588,9 @@
         "https://news.ycombinator.com/item?id=50727692"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "10944e93dfeda944": {
       "id": "10944e93dfeda944",
@@ -4570,7 +4682,9 @@
         "https://news.ycombinator.com/item?id=50727185"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "3afc359b3b199a19": {
       "id": "3afc359b3b199a19",
@@ -4654,7 +4768,9 @@
         "https://news.ycombinator.com/item?id=50726835"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "d658bd4377d0af4e": {
       "id": "d658bd4377d0af4e",
@@ -4730,7 +4846,9 @@
         "https://news.ycombinator.com/item?id=50726196"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "600b8600f2b91bc8": {
       "id": "600b8600f2b91bc8",
@@ -4795,8 +4913,7 @@
         "closest_target_role": "Infrastructure Engineer",
         "filter_reasons": [
           "classification EXTERNAL_ATS_ONLY",
-          "no verified recruiter email",
-          "no saved evidence sentence",
+          "no contact method (email, LinkedIn DM or WhatsApp) in the post",
           "match score 55 < 60"
         ]
       },
@@ -4813,7 +4930,14 @@
         "https://news.ycombinator.com/item?id=50724853"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "freelance",
+      "contact": {
+        "method": null,
+        "email": null,
+        "whatsapp": [],
+        "dm": false
+      }
     },
     "dd7ae33c953219c3": {
       "id": "dd7ae33c953219c3",
@@ -4902,7 +5026,9 @@
         "https://news.ycombinator.com/item?id=50723810"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "895822f0d4054704": {
       "id": "895822f0d4054704",
@@ -4981,7 +5107,9 @@
         "https://news.ycombinator.com/item?id=50723126"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "975f3b71e658a83d": {
       "id": "975f3b71e658a83d",
@@ -5073,7 +5201,9 @@
         "https://news.ycombinator.com/item?id=50722965"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "82e6cd6556b4ff61": {
       "id": "82e6cd6556b4ff61",
@@ -5157,7 +5287,9 @@
         "https://news.ycombinator.com/item?id=50722686"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "9eaea4abe8ae86a1": {
       "id": "9eaea4abe8ae86a1",
@@ -5239,7 +5371,9 @@
         "https://news.ycombinator.com/item?id=50722370"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "d55cf648b1ec071c": {
       "id": "d55cf648b1ec071c",
@@ -5326,7 +5460,9 @@
         "https://news.ycombinator.com/item?id=50722054"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "afedac2cf872f360": {
       "id": "afedac2cf872f360",
@@ -5416,7 +5552,9 @@
         "https://news.ycombinator.com/item?id=50721824"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "58dee6301aa67799": {
       "id": "58dee6301aa67799",
@@ -5499,7 +5637,9 @@
         "https://news.ycombinator.com/item?id=50721524"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "1654eb005a6d2235": {
       "id": "1654eb005a6d2235",
@@ -5579,7 +5719,9 @@
         "https://news.ycombinator.com/item?id=50720459"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "a685607e3366fddf": {
       "id": "a685607e3366fddf",
@@ -5660,7 +5802,9 @@
         "https://news.ycombinator.com/item?id=50718897"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "06e5053cc7c9e814": {
       "id": "06e5053cc7c9e814",
@@ -5745,7 +5889,9 @@
         "https://news.ycombinator.com/item?id=50718847"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "d6b8b39a275e19d5": {
       "id": "d6b8b39a275e19d5",
@@ -5824,7 +5970,9 @@
         "https://news.ycombinator.com/item?id=50718487"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "f562b9316cf725e2": {
       "id": "f562b9316cf725e2",
@@ -5899,7 +6047,9 @@
         "https://news.ycombinator.com/item?id=50718432"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "9dcf86cfda83121a": {
       "id": "9dcf86cfda83121a",
@@ -5985,7 +6135,9 @@
         "https://news.ycombinator.com/item?id=50718260"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "144c27221b34bdd7": {
       "id": "144c27221b34bdd7",
@@ -6072,7 +6224,9 @@
         "https://news.ycombinator.com/item?id=50718246"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "f6747b714020395e": {
       "id": "f6747b714020395e",
@@ -6154,7 +6308,9 @@
         "https://news.ycombinator.com/item?id=50718089"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "2672344d1e29bae6": {
       "id": "2672344d1e29bae6",
@@ -6233,7 +6389,9 @@
         "https://news.ycombinator.com/item?id=50717722"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "d9c0afb433f9e113": {
       "id": "d9c0afb433f9e113",
@@ -6313,7 +6471,9 @@
         "https://news.ycombinator.com/item?id=50717496"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "f04904887fa0699a": {
       "id": "f04904887fa0699a",
@@ -6394,7 +6554,9 @@
         "https://news.ycombinator.com/item?id=50717287"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "155f8da137472c6e": {
       "id": "155f8da137472c6e",
@@ -6475,7 +6637,9 @@
         "https://news.ycombinator.com/item?id=50717006"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "99ea31bc37645be2": {
       "id": "99ea31bc37645be2",
@@ -6566,7 +6730,9 @@
         "https://news.ycombinator.com/item?id=50716990"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "5f87edd3e4a29b2a": {
       "id": "5f87edd3e4a29b2a",
@@ -6659,7 +6825,9 @@
         "https://news.ycombinator.com/item?id=50716888"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "2ffb8ad69b0ff2e8": {
       "id": "2ffb8ad69b0ff2e8",
@@ -6741,7 +6909,9 @@
         "https://news.ycombinator.com/item?id=50716855"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "525602232c1e5f49": {
       "id": "525602232c1e5f49",
@@ -6836,7 +7006,9 @@
         "https://news.ycombinator.com/item?id=50716799"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "47dae67fa0f9f790": {
       "id": "47dae67fa0f9f790",
@@ -6914,7 +7086,9 @@
         "https://news.ycombinator.com/item?id=50716634"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "8fda01335cd20cc6": {
       "id": "8fda01335cd20cc6",
@@ -6993,7 +7167,9 @@
         "https://www.arbeitnow.com/jobs/companies/scalingo/technical-account-manager-cloud-solutions-remote-f-h-berlin-486146"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "d6eac8d86e0a95ec": {
       "id": "d6eac8d86e0a95ec",
@@ -7077,7 +7253,9 @@
         "https://www.arbeitnow.com/jobs/companies/scalingo/technical-support-engineer-cloud-solution-remote-f-h-berlin-267736"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "654b86e45d0cc208": {
       "id": "654b86e45d0cc208",
@@ -7182,7 +7360,9 @@
         "https://www.arbeitnow.com/jobs/companies/catapult-sports/senior-devops-engineer-cologne-8269"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "edbc0de5762a3985": {
       "id": "edbc0de5762a3985",
@@ -7274,7 +7454,9 @@
         "https://www.arbeitnow.com/jobs/companies/eigenblue-gmbh/infrastructure-security-engineer-munich-393568"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "8c3606fdf1b7817a": {
       "id": "8c3606fdf1b7817a",
@@ -7363,7 +7545,9 @@
         "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-lead-architekt-platform-engineer-frankfurt-am-main-59805"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "3371f9c2eae52d95": {
       "id": "3371f9c2eae52d95",
@@ -7466,7 +7650,9 @@
         "https://www.arbeitnow.com/jobs/companies/k-tronik-gmbh/senior-cloud-platform-engineer-ottobrunn-212808"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "5d2e5e3c25fe37a9": {
       "id": "5d2e5e3c25fe37a9",
@@ -7547,7 +7733,9 @@
         "https://www.arbeitnow.co.uk/jobs/companies/harvey/lead-research-engineer-infrastructure-london-239845"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "42c9a1b9a3ed1374": {
       "id": "42c9a1b9a3ed1374",
@@ -7646,7 +7834,9 @@
         "https://www.arbeitnow.co.uk/jobs/companies/prima/devops-engineer-london-464191"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "f021fcb4cc84a6de": {
       "id": "f021fcb4cc84a6de",
@@ -7740,7 +7930,9 @@
         "https://www.arbeitnow.co.uk/jobs/companies/frontier/it-infrastructure-engineer-cambridge-hybrid-196602"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "f64f824c703079ff": {
       "id": "f64f824c703079ff",
@@ -7826,7 +8018,9 @@
         "https://www.arbeitnow.co.uk/jobs/companies/theodo/cloud-engineer-london-theodo-uk-137262"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "a49a5b37060b11ec": {
       "id": "a49a5b37060b11ec",
@@ -7918,7 +8112,9 @@
         "https://www.arbeitnow.fr/jobs/companies/pigment/junior-data-automation-engineer-paris-56956"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "005013ef6ee45c44": {
       "id": "005013ef6ee45c44",
@@ -8002,7 +8198,9 @@
         "https://www.arbeitnow.fr/jobs/companies/margo/devops-practice-cloud-transformation-paris-311627"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "5163da51471c1823": {
       "id": "5163da51471c1823",
@@ -8081,7 +8279,9 @@
         "https://www.arbeitnow.fr/jobs/companies/diabolocom/senior-infrastructure-solutions-architect-paris-83386"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "9f85da2cf358d6d1": {
       "id": "9f85da2cf358d6d1",
@@ -8173,7 +8373,9 @@
         "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-platform-engineer-basel-173766"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "d8b2ca1e99fd0862": {
       "id": "d8b2ca1e99fd0862",
@@ -8257,7 +8459,9 @@
         "https://www.arbeitnow.ch/jobs/companies/jobgether/adoption-specialist-infrastructure-agentic-switzerland-435469"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "0155f58cd77d78c4": {
       "id": "0155f58cd77d78c4",
@@ -8343,7 +8547,9 @@
         "https://www.arbeitnow.ch/jobs/companies/sonarsource/senior-site-reliability-engineer-code-security-geneva-459697"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "98eefd3e2836f556": {
       "id": "98eefd3e2836f556",
@@ -8458,7 +8664,9 @@
         "https://www.arbeitnow.ch/jobs/companies/crypto-finance/senior-cloud-devops-engineer-zurich-135938"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "ba1791fb8cd86bbe": {
       "id": "ba1791fb8cd86bbe",
@@ -8533,7 +8741,9 @@
         "https://www.arbeitnow.nl/jobs/companies/unive/business-informatie-analist-backend-platform-assen-457663"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "8e67228b8d2bba6b": {
       "id": "8e67228b8d2bba6b",
@@ -8612,7 +8822,9 @@
         "https://www.arbeitnow.nl/jobs/companies/unive/it-specialist-backend-platform-assen-100838"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "0a42fa21fa24179a": {
       "id": "0a42fa21fa24179a",
@@ -8700,7 +8912,9 @@
         "https://www.arbeitnow.nl/jobs/companies/belmont-lavan-ltd/cloud-platform-architect-6-months-contract-amsterdam-486336"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "3f2bf8072387d75d": {
       "id": "3f2bf8072387d75d",
@@ -8785,7 +8999,9 @@
         "https://www.arbeitnow.nl/jobs/companies/nebius/site-reliability-engineer-gpu-cluster-qualification-performance-amsterdam-312386"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "a786dde983071bc6": {
       "id": "a786dde983071bc6",
@@ -8887,7 +9103,9 @@
         "https://www.arbeitnow.com/jobs/companies/noris-network-ag/senior-it-systems-engineer-linux-berlin-226179"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "4f380caddedb966d": {
       "id": "4f380caddedb966d",
@@ -8970,7 +9188,9 @@
         "https://www.arbeitnow.com/jobs/companies/twomynds/werkstudent-it-cloud-automatisierung-cologne-53976"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "6f102fefe8841963": {
       "id": "6f102fefe8841963",
@@ -9049,7 +9269,9 @@
         "https://www.arbeitnow.com/jobs/companies/acoris-ag/m365-cloud-architect-darmstadt-126830"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "f4305e3c1b2a61a3": {
       "id": "f4305e3c1b2a61a3",
@@ -9147,7 +9369,9 @@
         "https://www.arbeitnow.com/jobs/companies/skaylink/devops-engineer-leipzig-sachsen-350520"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "d4e7e82b59073902": {
       "id": "d4e7e82b59073902",
@@ -9229,7 +9453,9 @@
         "https://www.arbeitnow.com/jobs/companies/skaylink/azure-cloud-architect-hamburg-48126"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "77f2c01c99bb4161": {
       "id": "77f2c01c99bb4161",
@@ -9327,7 +9553,9 @@
         "https://www.arbeitnow.com/jobs/companies/netlight/backend-developer-java-spring-boot-aws-internal-munich-hybrid-218480"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "ba07892000fb9867": {
       "id": "ba07892000fb9867",
@@ -9411,7 +9639,9 @@
         "https://www.arbeitnow.co.uk/jobs/companies/elastic/software-engineer-ii-kibana-platform-security-439503"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "58fc16f985f8fc6a": {
       "id": "58fc16f985f8fc6a",
@@ -9516,7 +9746,9 @@
         "https://www.arbeitnow.co.uk/jobs/companies/telnyx/infrastructure-engineer-data-london-48914"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "0529a1a7d49f96bd": {
       "id": "0529a1a7d49f96bd",
@@ -9610,7 +9842,9 @@
         "https://www.arbeitnow.fr/jobs/companies/theodo/tech-lead-google-cloud-cdi-paris-theodo-data-ia-440230"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "cd8e5cdf38b77e80": {
       "id": "cd8e5cdf38b77e80",
@@ -9701,7 +9935,9 @@
         "https://www.arbeitnow.fr/jobs/companies/theodo/sre-devops-stage-de-fin-detudes-paris-theodo-cloud-343199"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "36cc3362c40921bc": {
       "id": "36cc3362c40921bc",
@@ -9785,7 +10021,9 @@
         "https://www.arbeitnow.fr/jobs/companies/theodo/site-reliability-engineer-pole-run-cdi-paris-theodo-cloud-56397"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "fa594693c8b4e92d": {
       "id": "fa594693c8b4e92d",
@@ -9878,7 +10116,9 @@
         "https://www.arbeitnow.fr/jobs/companies/theodo/lead-sre-devops-cdi-paris-theodo-cloud-441164"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "9d8b0f9c80f5b86e": {
       "id": "9d8b0f9c80f5b86e",
@@ -9957,7 +10197,9 @@
         "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/microsoft-cloud-infrastructure-architect-zurich-240408"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "bbbe2f67c3127b9f": {
       "id": "bbbe2f67c3127b9f",
@@ -10040,7 +10282,9 @@
         "https://www.arbeitnow.ch/jobs/companies/wingtra-2/reliability-engineer-zurich-241832"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "13bca11a3f943615": {
       "id": "13bca11a3f943615",
@@ -10115,7 +10359,9 @@
         "https://www.arbeitnow.ch/jobs/companies/aveniq-ag/sap-business-ai-platform-integration-development-consultant-baden-108108"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "161bdd838567f303": {
       "id": "161bdd838567f303",
@@ -10201,7 +10447,9 @@
         "https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/senior-ai-engineer-genai-engineer-rag-azure-refnr-48631-zurich-499072"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "15e77a093fd9acb6": {
       "id": "15e77a093fd9acb6",
@@ -10289,7 +10537,9 @@
         "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/senior-ai-engineer-python-rag-azure-llmops-zurich-23188"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "2043764d5e15728e": {
       "id": "2043764d5e15728e",
@@ -10364,7 +10614,9 @@
         "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/senior-mechatronics-systems-engineer-stans-178694"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "527e46889b883889": {
       "id": "527e46889b883889",
@@ -10443,7 +10695,9 @@
         "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/iot-embedded-systems-engineer-bern-25128"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "e3d86efc15509c44": {
       "id": "e3d86efc15509c44",
@@ -10531,7 +10785,9 @@
         "https://www.arbeitnow.nl/jobs/companies/clickhouse/cloud-qa-engineer-amsterdam-421894"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "6bcaf55806e7d5f1": {
       "id": "6bcaf55806e7d5f1",
@@ -10622,7 +10878,9 @@
         "https://www.arbeitnow.nl/jobs/companies/clickhouse/engineering-manager-clickpipes-platform-amsterdam-100859"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "40ea61a0bb8576d3": {
       "id": "40ea61a0bb8576d3",
@@ -10697,7 +10955,9 @@
         "https://www.arbeitnow.nl/jobs/companies/mollie/platform-partner-manager-amsterdam-23563"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "fe1dd19ff1b1942f": {
       "id": "fe1dd19ff1b1942f",
@@ -10781,7 +11041,9 @@
         "https://www.arbeitnow.com/jobs/companies/finom/data-platform-lead-110310"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "bfc3eaa1e3652393": {
       "id": "bfc3eaa1e3652393",
@@ -10868,7 +11130,9 @@
         "https://www.arbeitnow.co.uk/jobs/companies/ecosio/remote-senior-java-test-automation-engineer-385146"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "9bb84cccbe6417f7": {
       "id": "9bb84cccbe6417f7",
@@ -10971,7 +11235,9 @@
         "https://www.arbeitnow.com/jobs/companies/auto1group/security-engineer-cloud-security-vulnerability-management-hq-berlin-bergmannstr-214bergmannstr-91581"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "0cf588feedbb70ef": {
       "id": "0cf588feedbb70ef",
@@ -11051,7 +11317,9 @@
         "https://www.arbeitnow.com/jobs/companies/idnow/product-owner-trust-services-eidas2-eudi-wallet-trust-platform-berlin-berlin-munchen-bavaria-175003"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "7817b8decc082c52": {
       "id": "7817b8decc082c52",
@@ -11139,7 +11407,9 @@
         "https://www.arbeitnow.co.uk/jobs/companies/schonfeld/senior-data-platform-engineer-london-114374"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "b986484d3f920c70": {
       "id": "b986484d3f920c70",
@@ -11232,7 +11502,9 @@
         "https://www.arbeitnow.co.uk/jobs/companies/menlosecurity/ai-systems-engineer-bracknell-252863"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "699c0fd659cfb023": {
       "id": "699c0fd659cfb023",
@@ -11328,7 +11600,9 @@
         "https://www.arbeitnow.fr/jobs/companies/theodo/engineering-manager-cdi-paris-theodo-cloud-147858"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "22b6d90b64d15fc8": {
       "id": "22b6d90b64d15fc8",
@@ -11423,7 +11697,9 @@
         "https://www.arbeitnow.fr/jobs/companies/theodo/cloud-engineer-cdi-paris-theodo-cloud-395112"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "31f62f80209b2b7f": {
       "id": "31f62f80209b2b7f",
@@ -11522,7 +11798,9 @@
         "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/cloud-and-platform-engineer-zurich-261365"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "6626ea1ffa5c6bc9": {
       "id": "6626ea1ffa5c6bc9",
@@ -11603,7 +11881,9 @@
         "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-infrastructure-engineer-bern-122345"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "de547478f4e66918": {
       "id": "de547478f4e66918",
@@ -11726,7 +12006,9 @@
         "https://www.arbeitnow.ch/jobs/companies/verisign/site-reliability-engineer-kubernetes-villars-sur-glane-fribourg-120333"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "7f3668ff2bacc230": {
       "id": "7f3668ff2bacc230",
@@ -11835,7 +12117,9 @@
         "https://www.arbeitnow.ch/jobs/companies/itnetx-switzerland-ag/junior-cloud-devops-engineer-azure-opfikon-145006"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "75c70ff9c287aab7": {
       "id": "75c70ff9c287aab7",
@@ -11910,7 +12194,9 @@
         "https://www.arbeitnow.nl/jobs/companies/huzzle/remote-business-development-manager-data-centre-cloud-infrastructure-netherlands-6784"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "09e76a281f23932c": {
       "id": "09e76a281f23932c",
@@ -11990,7 +12276,9 @@
         "https://www.arbeitnow.nl/jobs/companies/hsogroupbv/technical-architect-power-platform-ce-veenendaal-416294"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "00ff02568557448a": {
       "id": "00ff02568557448a",
@@ -12073,7 +12361,9 @@
         "https://www.arbeitnow.nl/jobs/companies/hsogroupbv/team-lead-technical-architect-power-platform-ce-veenendaal-120563"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "915026b8f1279790": {
       "id": "915026b8f1279790",
@@ -12159,7 +12449,9 @@
         "https://www.arbeitnow.nl/jobs/companies/hsogroupbv/senior-dynamics-365-power-platform-developer-veenendaal-185732"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "f83b3f97189eded1": {
       "id": "f83b3f97189eded1",
@@ -12245,7 +12537,9 @@
         "https://www.arbeitnow.nl/jobs/companies/hsogroupbv/customer-cloud-solution-architect-managed-services-380558"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "04aed3391dd2e3d4": {
       "id": "04aed3391dd2e3d4",
@@ -12328,7 +12622,9 @@
         "https://www.arbeitnow.nl/jobs/companies/hsogroupbv/ai-platform-engineer-veenendaal-278114"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "fac06a8d3fe89757": {
       "id": "fac06a8d3fe89757",
@@ -12419,7 +12715,9 @@
         "https://remoteok.com/remote-jobs/remote-senior-full-stack-software-engineer-storage-management-platform-dgx-cloud-nvidia-1139306"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "1ea3dad108614b2a": {
       "id": "1ea3dad108614b2a",
@@ -12508,7 +12806,9 @@
         "https://jobicy.com/jobs/169712-engineering-manager-performance-reliability"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "b311a979b9df05e5": {
       "id": "b311a979b9df05e5",
@@ -12596,7 +12896,9 @@
         "https://remoteok.com/remote-jobs/remote-staff-backend-engineer-python-ai-platform-evaluations-gitlab-1139294"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "cd3d8a972acd57eb": {
       "id": "cd3d8a972acd57eb",
@@ -12688,7 +12990,9 @@
         "https://remoteok.com/remote-jobs/remote-azure-cloud-engineer-i-rackspace-1139280"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "90db279075fce639": {
       "id": "90db279075fce639",
@@ -12800,7 +13104,9 @@
         "https://remoteok.com/remote-jobs/remote-full-stack-engineer-ii-infrastructure-team-remote-crowdstrike-1139350"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "28d62279e664d6c8": {
       "id": "28d62279e664d6c8",
@@ -12888,7 +13194,9 @@
         "https://remoteok.com/remote-jobs/remote-senior-backend-engineer-python-ai-platform-ai-model-services-gitlab-1139129"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "b759cfef66388fb8": {
       "id": "b759cfef66388fb8",
@@ -12985,7 +13293,9 @@
         "https://jobicy.com/jobs/170297-qa-automation-engineer-oracle-erp"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "2f2d6f395125579e": {
       "id": "2f2d6f395125579e",
@@ -13082,7 +13392,9 @@
         "https://jobicy.com/jobs/153599-infrastructure-engineer-3"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "7e80482474c59d1c": {
       "id": "7e80482474c59d1c",
@@ -13177,7 +13489,9 @@
         "https://jobicy.com/jobs/169979-senior-platform-engineer-azure-nda-2-3-months-contract"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "cee2e9fbc05ce1ae": {
       "id": "cee2e9fbc05ce1ae",
@@ -13291,7 +13605,9 @@
         "https://jobicy.com/jobs/155629-senior-sre-managed-gateways"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "814c03ccdab7761b": {
       "id": "814c03ccdab7761b",
@@ -13407,7 +13723,9 @@
         "https://jobicy.com/jobs/153466-senior-devops-engineer-storage-platforms"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "d0e785e4cb767d43": {
       "id": "d0e785e4cb767d43",
@@ -13497,7 +13815,9 @@
         "https://jobicy.com/jobs/169728-site-reliability-engineer-9"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "7c76a1778df4a644": {
       "id": "7c76a1778df4a644",
@@ -13592,7 +13912,9 @@
         "https://jobicy.com/jobs/162995-principal-consultant-devops"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "84c7e7e0fc32e4aa": {
       "id": "84c7e7e0fc32e4aa",
@@ -13678,7 +14000,9 @@
         "https://jobicy.com/jobs/162977-principal-software-engineer-infrastructure"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "daf7a81734ae6ca0": {
       "id": "daf7a81734ae6ca0",
@@ -13790,7 +14114,9 @@
         "https://jobicy.com/jobs/169628-senior-it-infrastructure-architect"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "493b97665c7d50cf": {
       "id": "493b97665c7d50cf",
@@ -13912,7 +14238,9 @@
         "https://jobicy.com/jobs/169601-principal-devops-engineer-3"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "299e06b2db80d717": {
       "id": "299e06b2db80d717",
@@ -14021,7 +14349,9 @@
         "https://himalayas.app/companies/prove-com/jobs/site-reliability-engineer-7045800240"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "6a6afdbc96e4f4b5": {
       "id": "6a6afdbc96e4f4b5",
@@ -14132,7 +14462,9 @@
         "https://jobicy.com/jobs/163574-staff-site-reliability-engineer-remote-in-brazil"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "06cceaafde6db0c2": {
       "id": "06cceaafde6db0c2",
@@ -14240,7 +14572,9 @@
         "https://jobicy.com/jobs/163409-snr-site-reliability-engineer-remote-in-brazil"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "c98b4c89f0d1aaf2": {
       "id": "c98b4c89f0d1aaf2",
@@ -14358,7 +14692,9 @@
         "https://jobicy.com/jobs/151020-infrastructure-engineer-brazil"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "4fd9ee6f5f621895": {
       "id": "4fd9ee6f5f621895",
@@ -14442,7 +14778,9 @@
         "https://jobicy.com/jobs/170131-full-stack-engineer-backend-leaning-platform-engineering-2"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "c87ed79f992d0ab5": {
       "id": "c87ed79f992d0ab5",
@@ -14547,7 +14885,9 @@
         "https://jobicy.com/jobs/163297-site-reliability-engineer-australia-remote"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "e15b9ab8d2f5a2ce": {
       "id": "e15b9ab8d2f5a2ce",
@@ -14635,7 +14975,9 @@
         "https://jobicy.com/jobs/170000-senior-platform-architect-emea"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "5e092af73acf84ef": {
       "id": "5e092af73acf84ef",
@@ -14739,7 +15081,9 @@
         "https://jobicy.com/jobs/165218-senior-cloud-security-engineer-f-m-d-2"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "4f6b11790bb7b8f2": {
       "id": "4f6b11790bb7b8f2",
@@ -14842,7 +15186,9 @@
         "https://jobicy.com/jobs/163175-platform-engineer-kubernetes-operators"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "6ce93d600e777e51": {
       "id": "6ce93d600e777e51",
@@ -14957,7 +15303,9 @@
         "https://himalayas.app/companies/tasq-staffing-solutions/jobs/senior-and-lead-devops-engineers"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "8e3fc3dd31154f98": {
       "id": "8e3fc3dd31154f98",
@@ -15072,7 +15420,9 @@
         "https://himalayas.app/companies/tasq-staffing-solutions/jobs/lead-devops-engineer-wfh-remote"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "12250fd42a03fc23": {
       "id": "12250fd42a03fc23",
@@ -15156,7 +15506,9 @@
         "https://himalayas.app/companies/stackandco/jobs/devops-engineer-first-devops-hire-saas-remote-job"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "949d9e97fd9808b9": {
       "id": "949d9e97fd9808b9",
@@ -15259,7 +15611,9 @@
         "https://himalayas.app/companies/3cloud/jobs/architect-devops"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "940594ffce010913": {
       "id": "940594ffce010913",
@@ -15366,7 +15720,9 @@
         "https://himalayas.app/companies/tasq-staffing-solutions/jobs/lead-devops-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "607fae1a72e0409b": {
       "id": "607fae1a72e0409b",
@@ -15467,7 +15823,9 @@
         "https://himalayas.app/companies/rxcloud/jobs/devops-architect"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "367aea05aaf73987": {
       "id": "367aea05aaf73987",
@@ -15563,7 +15921,9 @@
         "https://himalayas.app/companies/amerisourcebergen/jobs/devops-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "24483adc30192106": {
       "id": "24483adc30192106",
@@ -15681,7 +16041,9 @@
         "https://himalayas.app/companies/tasq-staffing-solutions/jobs/senior-azure-devops-engineer-remote"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "6565602da2c0e6e6": {
       "id": "6565602da2c0e6e6",
@@ -15766,7 +16128,9 @@
         "https://himalayas.app/companies/hexaware-technologies-limited/jobs/devops-architect-azure-and-ai"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "06faade5c4e14007": {
       "id": "06faade5c4e14007",
@@ -15873,7 +16237,9 @@
         "https://himalayas.app/companies/nttdata/jobs/devops-automation-specialist"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "d0e73c2d47425f39": {
       "id": "d0e73c2d47425f39",
@@ -15981,7 +16347,9 @@
         "https://himalayas.app/companies/imagineeer-llc/jobs/devops-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "96332bad518793e6": {
       "id": "96332bad518793e6",
@@ -16099,7 +16467,9 @@
         "https://himalayas.app/companies/tasq-staffing-solutions/jobs/lead-dev-ops-engineer-remote"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "9d87a53bf26601f2": {
       "id": "9d87a53bf26601f2",
@@ -16182,7 +16552,9 @@
         "https://himalayas.app/companies/flosum/jobs/salesforce-devops-evangelist-uk"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "924a66d531fa5517": {
       "id": "924a66d531fa5517",
@@ -16288,7 +16660,9 @@
         "https://himalayas.app/companies/vannevar-labs/jobs/devops-engineer-4710381887"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "20f552208f0b7ef2": {
       "id": "20f552208f0b7ef2",
@@ -16378,7 +16752,9 @@
         "https://himalayas.app/companies/99brightminds/jobs/salesforce-devops-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "b11328d2060dddeb": {
       "id": "b11328d2060dddeb",
@@ -16476,8 +16852,7 @@
         "closest_target_role": "Azure DevOps Engineer",
         "filter_reasons": [
           "classification EXTERNAL_ATS_ONLY",
-          "no verified recruiter email",
-          "no saved evidence sentence"
+          "no contact method (email, LinkedIn DM or WhatsApp) in the post"
         ]
       },
       "fingerprints": {
@@ -16494,7 +16869,14 @@
         "https://himalayas.app/companies/tasq-staffing-solutions/jobs/senior-azure-devops-engineer-remote-midshift"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "freelance",
+      "contact": {
+        "method": null,
+        "email": null,
+        "whatsapp": [],
+        "dm": false
+      }
     },
     "d01dbb6e87dfb342": {
       "id": "d01dbb6e87dfb342",
@@ -16610,7 +16992,9 @@
         "https://himalayas.app/companies/tasq-staffing-solutions/jobs/lead-azure-devops-engineer-wfh-7072758098"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "89b8f07f8b172445": {
       "id": "89b8f07f8b172445",
@@ -16710,7 +17094,9 @@
         "https://himalayas.app/companies/high-tech-genesis/jobs/senior-azure-devops-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "f723e8f3269bb799": {
       "id": "f723e8f3269bb799",
@@ -16814,7 +17200,9 @@
         "https://himalayas.app/companies/sky-solutions-llc/jobs/sr-devops-engineer-multiple-roles-remote"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "14babfb48955dc74": {
       "id": "14babfb48955dc74",
@@ -16935,7 +17323,9 @@
         "https://himalayas.app/companies/devsu/jobs/ingeniero-devops-sector-financiero-bancario"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "62c17c777831be41": {
       "id": "62c17c777831be41",
@@ -17028,7 +17418,9 @@
         "https://himalayas.app/companies/dl-remote/jobs/senior-devops-consultant-6857768187"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "cbd1fd58824b60bd": {
       "id": "cbd1fd58824b60bd",
@@ -17181,7 +17573,9 @@
         "https://himalayas.app/companies/nextgen-invent-corporation/jobs/senior-devops-engineer-devops-lead-azure-cloud-infrastructure"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "e5f081d3dc6f5fcf": {
       "id": "e5f081d3dc6f5fcf",
@@ -17333,7 +17727,9 @@
         "https://himalayas.app/companies/particle41/jobs/devops-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "ef41cea5937e741a": {
       "id": "ef41cea5937e741a",
@@ -17440,7 +17836,9 @@
         "https://himalayas.app/companies/xablu/jobs/software-delivery-specialist-devops-engineer-1600037008"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "f750d75acba7ebf5": {
       "id": "f750d75acba7ebf5",
@@ -17558,7 +17956,9 @@
         "https://himalayas.app/companies/valce-talent-solutions/jobs/devops-sre-engineer-lead-3845519832"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "14312bd4ea56c053": {
       "id": "14312bd4ea56c053",
@@ -17703,7 +18103,9 @@
         "https://himalayas.app/companies/nextgen-invent-corporation/jobs/sr-devops-engineer-devops-lead-aws-cloud-infrastructure"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "117456f0d937a559": {
       "id": "117456f0d937a559",
@@ -17812,7 +18214,9 @@
         "https://himalayas.app/companies/supplier-io/jobs/manager-devops"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "22229c18366b9fea": {
       "id": "22229c18366b9fea",
@@ -17939,7 +18343,9 @@
         "https://himalayas.app/companies/particle41/jobs/devops-engineer-azure-5170251768"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "b142957063772949": {
       "id": "b142957063772949",
@@ -18029,7 +18435,9 @@
         "https://himalayas.app/companies/sparrow-connected/jobs/azure-devops-specialist"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "f77a2baa047d87ab": {
       "id": "f77a2baa047d87ab",
@@ -18137,7 +18545,9 @@
         "https://himalayas.app/companies/intermedia-intelligent-communications/jobs/sr-devops-engineer-aws"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "47bbc7188b27f800": {
       "id": "47bbc7188b27f800",
@@ -18225,7 +18635,9 @@
         "https://himalayas.app/companies/orbus-software/jobs/development-manager-architecture-devops"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "3a8106d4b91fd270": {
       "id": "3a8106d4b91fd270",
@@ -18348,7 +18760,9 @@
         "https://himalayas.app/companies/seja-globalweb/jobs/arquiteto-devops"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "038eb1c003edb75a": {
       "id": "038eb1c003edb75a",
@@ -18442,7 +18856,9 @@
         "https://himalayas.app/companies/intetics/jobs/senior-devops-1-5-month-project-3673577685"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "bf9b2ccc2b6c7a11": {
       "id": "bf9b2ccc2b6c7a11",
@@ -18522,7 +18938,9 @@
         "https://himalayas.app/companies/applicantz/jobs/aws-devops-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "37f3f17812acd649": {
       "id": "37f3f17812acd649",
@@ -18617,7 +19035,9 @@
         "https://himalayas.app/companies/solution-sft/jobs/analyste-soutien-au-developpement-devops"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "bc3339583e3e5213": {
       "id": "bc3339583e3e5213",
@@ -18716,7 +19136,9 @@
         "https://himalayas.app/companies/netspeek/jobs/qa-devops-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "c06b695eeb7b8198": {
       "id": "c06b695eeb7b8198",
@@ -18805,7 +19227,9 @@
         "https://himalayas.app/companies/accenture/jobs/devops-automation-testing-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "ccb649d104147e49": {
       "id": "ccb649d104147e49",
@@ -18889,7 +19313,9 @@
         "https://himalayas.app/companies/abc-legal-services/jobs/devops-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "bfa95521c8603261": {
       "id": "bfa95521c8603261",
@@ -18986,7 +19412,9 @@
         "https://himalayas.app/companies/demandmatrix/jobs/senior-devops-1294619678"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "97fdcd2d404441c8": {
       "id": "97fdcd2d404441c8",
@@ -19084,7 +19512,9 @@
         "https://himalayas.app/companies/newfire-global-partners/jobs/manager-devops-and-release-management"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "0e00b7ea1f758e81": {
       "id": "0e00b7ea1f758e81",
@@ -19204,7 +19634,9 @@
         "https://himalayas.app/companies/atos/jobs/presales-devops-architect-remote-home-gb"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "f0fb7a119e39199f": {
       "id": "f0fb7a119e39199f",
@@ -19309,7 +19741,9 @@
         "https://himalayas.app/companies/dikshatek-vn/jobs/devops-cloud-based-project"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "8fbf65fefcc34cb7": {
       "id": "8fbf65fefcc34cb7",
@@ -19419,7 +19853,9 @@
         "https://himalayas.app/companies/mindplus-pvt-ltd/jobs/senior-devops-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "d6f7ef01f0576b65": {
       "id": "d6f7ef01f0576b65",
@@ -19541,7 +19977,9 @@
         "https://himalayas.app/companies/sapsol-technologies-inc/jobs/devops-architect"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "4b70339a3848ab6d": {
       "id": "4b70339a3848ab6d",
@@ -19649,7 +20087,9 @@
         "https://himalayas.app/companies/selector/jobs/devops-sre-7599724946"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "96cecc1fe716eac0": {
       "id": "96cecc1fe716eac0",
@@ -19752,7 +20192,9 @@
         "https://himalayas.app/companies/creative-chaos/jobs/devops-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "2d6b182de85c0158": {
       "id": "2d6b182de85c0158",
@@ -19842,7 +20284,9 @@
         "https://himalayas.app/companies/perspire-tv/jobs/devops-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "cb750e6decb80bd0": {
       "id": "cb750e6decb80bd0",
@@ -19959,7 +20403,9 @@
         "https://himalayas.app/companies/nvidia/jobs/senior-devops-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "2a47851df5c52e6f": {
       "id": "2a47851df5c52e6f",
@@ -20103,7 +20549,9 @@
         "https://himalayas.app/companies/talan/jobs/cloud-devops-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "38594fcfc0a4ced8": {
       "id": "38594fcfc0a4ced8",
@@ -20215,7 +20663,9 @@
         "https://himalayas.app/companies/playtech/jobs/devops-team-leader-9613957029"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "ef919009bf814660": {
       "id": "ef919009bf814660",
@@ -20305,7 +20755,9 @@
         "https://himalayas.app/companies/clearlyagile/jobs/devops-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "3e4dfc7793b6dc18": {
       "id": "3e4dfc7793b6dc18",
@@ -20406,7 +20858,9 @@
         "https://himalayas.app/companies/gravity9/jobs/senior-devops-engineer-azure"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "6e48da00c3da58be": {
       "id": "6e48da00c3da58be",
@@ -20497,7 +20951,9 @@
         "https://himalayas.app/companies/sequoia-connect/jobs/aws-devops"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "1621fc7ad8cf1645": {
       "id": "1621fc7ad8cf1645",
@@ -20590,7 +21046,9 @@
         "https://himalayas.app/companies/swile/jobs/senior-site-reliability-engineer-sre-9096089273"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "e857f2bc4e8109e7": {
       "id": "e857f2bc4e8109e7",
@@ -20654,8 +21112,7 @@
         "closest_target_role": "Site Reliability Engineer",
         "filter_reasons": [
           "classification EXTERNAL_ATS_ONLY",
-          "no verified recruiter email",
-          "no saved evidence sentence",
+          "no contact method (email, LinkedIn DM or WhatsApp) in the post",
           "match score 59 < 60"
         ]
       },
@@ -20672,7 +21129,14 @@
         "https://himalayas.app/companies/leland/jobs/site-reliability-engineering-coach"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "freelance",
+      "contact": {
+        "method": null,
+        "email": null,
+        "whatsapp": [],
+        "dm": false
+      }
     },
     "076645be31110eb0": {
       "id": "076645be31110eb0",
@@ -20754,7 +21218,9 @@
         "https://himalayas.app/companies/docusign/jobs/lead-site-reliability-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "40c2227bbe60f4f6": {
       "id": "40c2227bbe60f4f6",
@@ -20854,7 +21320,9 @@
         "https://himalayas.app/companies/novacard/jobs/site-reliability-engineer-sre"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "90e61d6608644df1": {
       "id": "90e61d6608644df1",
@@ -20962,7 +21430,9 @@
         "https://himalayas.app/companies/ookla/jobs/site-reliability-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "f2b2e12d6a38e2af": {
       "id": "f2b2e12d6a38e2af",
@@ -21049,7 +21519,9 @@
         "https://himalayas.app/companies/akamai-technologies/jobs/senior-ii-site-reliability-engineer-lead"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "b2af45288057f959": {
       "id": "b2af45288057f959",
@@ -21171,7 +21643,9 @@
         "https://himalayas.app/companies/avid/jobs/site-reliability-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "7c13a0d87290971a": {
       "id": "7c13a0d87290971a",
@@ -21263,7 +21737,9 @@
         "https://himalayas.app/companies/exoscale/jobs/site-reliability-engineer-observability-and-databases-f-m-d"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "10bb7402f64e3aa0": {
       "id": "10bb7402f64e3aa0",
@@ -21351,7 +21827,9 @@
         "https://himalayas.app/companies/runware/jobs/senior-site-reliability-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "9fc2619dc3b40c2e": {
       "id": "9fc2619dc3b40c2e",
@@ -21438,7 +21916,9 @@
         "https://himalayas.app/companies/amerisourcebergen/jobs/site-reliability-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "52ddebd49d699395": {
       "id": "52ddebd49d699395",
@@ -21530,7 +22010,9 @@
         "https://himalayas.app/companies/zimperium/jobs/site-reliability-engineer-india"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "aa1cb7c47b8f4b76": {
       "id": "aa1cb7c47b8f4b76",
@@ -21635,7 +22117,9 @@
         "https://himalayas.app/companies/aya-healthcare/jobs/director-site-reliability-engineering"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "a7a4769caa433b5e": {
       "id": "a7a4769caa433b5e",
@@ -21761,7 +22245,9 @@
         "https://himalayas.app/companies/parallel-domain/jobs/senior-site-reliability-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "14b326ddc130fd0b": {
       "id": "14b326ddc130fd0b",
@@ -21853,7 +22339,9 @@
         "https://himalayas.app/companies/singlestore/jobs/site-reliability-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "4a29993583f74fe8": {
       "id": "4a29993583f74fe8",
@@ -21973,7 +22461,9 @@
         "https://himalayas.app/companies/neuroflow/jobs/senior-site-reliability-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "60392a6462ffa4fb": {
       "id": "60392a6462ffa4fb",
@@ -22093,7 +22583,9 @@
         "https://himalayas.app/companies/lucidya/jobs/site-reliability-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "80f02bc34aa23919": {
       "id": "80f02bc34aa23919",
@@ -22175,7 +22667,9 @@
         "https://himalayas.app/companies/quant-network/jobs/site-reliability-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "523298735b465264": {
       "id": "523298735b465264",
@@ -22260,7 +22754,9 @@
         "https://himalayas.app/companies/suncore-digital/jobs/senior-site-reliability-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "8644c065aa4ee1fb": {
       "id": "8644c065aa4ee1fb",
@@ -22352,7 +22848,9 @@
         "https://himalayas.app/companies/netflix/jobs/site-reliability-engineer-5-edge-security-reliability-open-connect"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "f7c1c43bf496ede3": {
       "id": "f7c1c43bf496ede3",
@@ -22453,7 +22951,9 @@
         "https://himalayas.app/companies/niche/jobs/manager-site-reliability-engineering"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "b505440260d0ec10": {
       "id": "b505440260d0ec10",
@@ -22552,7 +23052,9 @@
         "https://himalayas.app/companies/canonical/jobs/senior-site-reliability-gitops-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "e7b7426ef7164f47": {
       "id": "e7b7426ef7164f47",
@@ -22654,7 +23156,9 @@
         "https://himalayas.app/companies/strikeusa/jobs/site-reliability-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "c52c7e8c0f129097": {
       "id": "c52c7e8c0f129097",
@@ -22751,7 +23255,9 @@
         "https://himalayas.app/companies/coalfire/jobs/senior-site-reliability-engineer-fedramp"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "cf802928d3a90a6e": {
       "id": "cf802928d3a90a6e",
@@ -22862,7 +23368,9 @@
         "https://himalayas.app/companies/upsun-formerly-platform-sh/jobs/senior-site-reliability-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "b134c29f07ea849a": {
       "id": "b134c29f07ea849a",
@@ -22984,7 +23492,9 @@
         "https://himalayas.app/companies/tandem-diabetes-care/jobs/principal-site-reliability-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "85950d53785f5ee0": {
       "id": "85950d53785f5ee0",
@@ -23086,7 +23596,9 @@
         "https://himalayas.app/companies/draftkings-inc/jobs/senior-lead-site-reliability-engineer-database"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "f74c9d50a754d7c4": {
       "id": "f74c9d50a754d7c4",
@@ -23179,7 +23691,9 @@
         "https://himalayas.app/companies/arcadia/jobs/staff-site-reliability-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "bd0df0fbe2785a57": {
       "id": "bd0df0fbe2785a57",
@@ -23270,7 +23784,9 @@
         "https://himalayas.app/companies/okta/jobs/staff-site-reliability-engineer-4582599609"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "c027184e5e26131c": {
       "id": "c027184e5e26131c",
@@ -23360,7 +23876,9 @@
         "https://himalayas.app/companies/nebius/jobs/site-reliability-engineer-in-network-infrastructure"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "1a46c79fd54546e1": {
       "id": "1a46c79fd54546e1",
@@ -23499,7 +24017,9 @@
         "https://himalayas.app/companies/consensus-cloud-solutions-inc/jobs/site-reliability-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "d2a104dcdbce1190": {
       "id": "d2a104dcdbce1190",
@@ -23601,7 +24121,9 @@
         "https://himalayas.app/companies/axon/jobs/graduate-site-reliability-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "e82ca94fb10e1aaf": {
       "id": "e82ca94fb10e1aaf",
@@ -23710,7 +24232,9 @@
         "https://himalayas.app/companies/akamai-technologies/jobs/site-reliability-engineer-guardicore-ai-platform-remote"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "ed805196fdf52bb7": {
       "id": "ed805196fdf52bb7",
@@ -23812,7 +24336,9 @@
         "https://himalayas.app/companies/akamai-technologies/jobs/principal-site-reliability-engineer-96984780"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "25e0c785d9718b83": {
       "id": "25e0c785d9718b83",
@@ -23916,7 +24442,9 @@
         "https://himalayas.app/companies/makersite/jobs/senior-site-reliability-engineer-sre-m-f-x"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "c988720e6983006b": {
       "id": "c988720e6983006b",
@@ -24021,7 +24549,9 @@
         "https://himalayas.app/companies/bitwarden/jobs/senior-site-reliability-engineer-fedramp"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "a63e7fa3494e6695": {
       "id": "a63e7fa3494e6695",
@@ -24108,7 +24638,9 @@
         "https://himalayas.app/companies/humana/jobs/lead-site-reliability-engineer-3508211209"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "e9ffadc9dfa1131f": {
       "id": "e9ffadc9dfa1131f",
@@ -24219,7 +24751,9 @@
         "https://himalayas.app/companies/quzara-llc/jobs/site-reliability-engineer-google-cloud-platf"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "39550a159222df78": {
       "id": "39550a159222df78",
@@ -24308,7 +24842,9 @@
         "https://himalayas.app/companies/fortive/jobs/site-reliability-engineering-manager-5700567967"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "3bbbe20200549050": {
       "id": "3bbbe20200549050",
@@ -24396,7 +24932,9 @@
         "https://himalayas.app/companies/oracle-corporation/jobs/principal-site-reliability-engineer-oracle-health-us-remote-3115985857"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "85486d3b850c4e11": {
       "id": "85486d3b850c4e11",
@@ -24484,7 +25022,9 @@
         "https://himalayas.app/companies/affirm/jobs/senior-site-reliability-engineer-sre-platform-reliability-4158772942"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "a64e76cae06f9385": {
       "id": "a64e76cae06f9385",
@@ -24597,7 +25137,9 @@
         "https://himalayas.app/companies/wikimedia-foundation/jobs/staff-site-reliability-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "7ba0c4c1a243b74c": {
       "id": "7ba0c4c1a243b74c",
@@ -24703,7 +25245,9 @@
         "https://himalayas.app/companies/metasys/jobs/site-reliability-engineer-internship"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "b4c5f4de21e25956": {
       "id": "b4c5f4de21e25956",
@@ -24787,7 +25331,9 @@
         "https://himalayas.app/companies/akamai-technologies/jobs/manager-site-reliability-engineering-2315302697"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "1399adf31b6ca02a": {
       "id": "1399adf31b6ca02a",
@@ -24878,7 +25424,9 @@
         "https://himalayas.app/companies/upstart/jobs/senior-engineering-manager-site-reliability"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "eb033b2b8c33db70": {
       "id": "eb033b2b8c33db70",
@@ -24963,7 +25511,9 @@
         "https://himalayas.app/companies/be-shaping-the-future/jobs/site-reliability-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "977c2ec1c02813c2": {
       "id": "977c2ec1c02813c2",
@@ -25052,7 +25602,9 @@
         "https://himalayas.app/companies/nebius/jobs/senior-staff-site-reliability-engineer-server-infrastructure"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "93a54c819bb5ebdb": {
       "id": "93a54c819bb5ebdb",
@@ -25162,7 +25714,9 @@
         "https://himalayas.app/companies/akamai-technologies/jobs/site-reliability-engineer-ii-9405494069"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "135de4c765c88c82": {
       "id": "135de4c765c88c82",
@@ -25272,7 +25826,9 @@
         "https://himalayas.app/companies/sentinelone/jobs/staff-site-reliability-engineer-government"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "504a1f57dc46f70f": {
       "id": "504a1f57dc46f70f",
@@ -25369,7 +25925,9 @@
         "https://himalayas.app/companies/akamai-technologies/jobs/site-reliability-engineer-ii-1999468066"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "58e60b3b474f7d16": {
       "id": "58e60b3b474f7d16",
@@ -25451,7 +26009,9 @@
         "https://himalayas.app/companies/hhaexchange/jobs/director-site-reliability-engineering"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "8db907509b45a618": {
       "id": "8db907509b45a618",
@@ -25578,7 +26138,9 @@
         "https://himalayas.app/companies/abbvie/jobs/site-reliability-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "11de9429469aaf9c": {
       "id": "11de9429469aaf9c",
@@ -25696,7 +26258,9 @@
         "https://himalayas.app/companies/parser/jobs/senior-site-reliability-engineer-sre-spain"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "fb8ff38ae86f9901": {
       "id": "fb8ff38ae86f9901",
@@ -25809,7 +26373,9 @@
         "https://himalayas.app/companies/premier-inc/jobs/senior-site-reliability-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "89a8104d0afd9e5d": {
       "id": "89a8104d0afd9e5d",
@@ -25898,7 +26464,9 @@
         "https://himalayas.app/companies/kainos/jobs/lead-platform-engineer-aws"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "b3e187f1a37ba47b": {
       "id": "b3e187f1a37ba47b",
@@ -25993,7 +26561,9 @@
         "https://himalayas.app/companies/blackhawk-network/jobs/platform-engineer-i"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "54c838f428d22850": {
       "id": "54c838f428d22850",
@@ -26095,7 +26665,9 @@
         "https://himalayas.app/companies/prizepicks/jobs/data-platform-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "04126a980b2ac21e": {
       "id": "04126a980b2ac21e",
@@ -26184,7 +26756,9 @@
         "https://himalayas.app/companies/grantek/jobs/leader-ai-platform-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "6e34bc100a5dab37": {
       "id": "6e34bc100a5dab37",
@@ -26283,7 +26857,9 @@
         "https://himalayas.app/companies/centurylink/jobs/principal-engineer-database-platform-engineering-sre-remote-us"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "e41ff3fcd767f064": {
       "id": "e41ff3fcd767f064",
@@ -26367,7 +26943,9 @@
         "https://himalayas.app/companies/hire-hangar/jobs/senior-ai-platform-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "ad3805846cedd14f": {
       "id": "ad3805846cedd14f",
@@ -26461,7 +27039,9 @@
         "https://himalayas.app/companies/nvidia/jobs/senior-platform-engineer-ai-platform-security"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "1d6af56630e51d33": {
       "id": "1d6af56630e51d33",
@@ -26557,7 +27137,9 @@
         "https://himalayas.app/companies/micro1/jobs/software-engineer-staff-platform-engineering"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "ea56783a346ed566": {
       "id": "ea56783a346ed566",
@@ -26632,7 +27214,9 @@
         "https://himalayas.app/companies/vurke-inc/jobs/data-platform-engineer-5331839831"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "7b1c048818741f18": {
       "id": "7b1c048818741f18",
@@ -26716,7 +27300,9 @@
         "https://himalayas.app/companies/mercury/jobs/staff-software-engineer-services-platform"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "49763cd559442563": {
       "id": "49763cd559442563",
@@ -26814,7 +27400,9 @@
         "https://himalayas.app/companies/wego-pte-ltd/jobs/data-ai-platform-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "08cf4c8ed54a018d": {
       "id": "08cf4c8ed54a018d",
@@ -26900,7 +27488,9 @@
         "https://himalayas.app/companies/gitlab-com/jobs/senior-backend-engineer-platform-enablement"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "cfc6285023b582be": {
       "id": "cfc6285023b582be",
@@ -26985,7 +27575,9 @@
         "https://himalayas.app/companies/zocdoc/jobs/senior-staff-engineer-data-platform"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "6bb941606566a2e2": {
       "id": "6bb941606566a2e2",
@@ -27071,7 +27663,9 @@
         "https://himalayas.app/companies/joinroot/jobs/lead-platform-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "ff22862bc3980815": {
       "id": "ff22862bc3980815",
@@ -27157,7 +27751,9 @@
         "https://himalayas.app/companies/newbridge/jobs/senior-platform-engineer-global-infrastructure-automation"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "53a979b8b4f9956a": {
       "id": "53a979b8b4f9956a",
@@ -27278,7 +27874,9 @@
         "https://himalayas.app/companies/aker-systems/jobs/lead-data-platform-engineer-sc-cleared"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "8cc0988cb1b92a6d": {
       "id": "8cc0988cb1b92a6d",
@@ -27367,7 +27965,9 @@
         "https://himalayas.app/companies/praxis-precision-medicines/jobs/senior-snowflake-platform-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "094f06a0eadabc6e": {
       "id": "094f06a0eadabc6e",
@@ -27469,7 +28069,9 @@
         "https://himalayas.app/companies/saas-group/jobs/senior-platform-engineer-504438484"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "bacb2fd94ef135f4": {
       "id": "bacb2fd94ef135f4",
@@ -27580,7 +28182,9 @@
         "https://himalayas.app/companies/ensono/jobs/platform-engineer-ai-ops"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "4520a3d7466cbc2b": {
       "id": "4520a3d7466cbc2b",
@@ -27659,7 +28263,9 @@
         "https://himalayas.app/companies/indeed-jobs/jobs/staff-software-engineer-ai-platform"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "0d70166319856b8e": {
       "id": "0d70166319856b8e",
@@ -27814,7 +28420,9 @@
         "https://himalayas.app/companies/pm-consulting/jobs/devops-platform-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "bb4b92ef8f7c8e8a": {
       "id": "bb4b92ef8f7c8e8a",
@@ -27900,7 +28508,9 @@
         "https://himalayas.app/companies/ithaka/jobs/platform-security-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "d4dce5830b2bfbd7": {
       "id": "d4dce5830b2bfbd7",
@@ -28024,7 +28634,9 @@
         "https://himalayas.app/companies/peraton/jobs/senior-devsecops-platform-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "da1f9f3faf40168b": {
       "id": "da1f9f3faf40168b",
@@ -28139,7 +28751,9 @@
         "https://himalayas.app/companies/xsolla/jobs/platform-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "735580d56d761a35": {
       "id": "735580d56d761a35",
@@ -28220,7 +28834,9 @@
         "https://himalayas.app/companies/intellus-build/jobs/principal-engineer-platform-architecture"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "78fc3e61d1bfa363": {
       "id": "78fc3e61d1bfa363",
@@ -28295,7 +28911,9 @@
         "https://himalayas.app/companies/oracle-corporation/jobs/remote-principal-platform-software-engineer-oracle-health"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "77742a83ee3a45aa": {
       "id": "77742a83ee3a45aa",
@@ -28405,7 +29023,9 @@
         "https://himalayas.app/companies/people10-technologies-inc/jobs/platform-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "1d3c0cc51a2a6fd1": {
       "id": "1d3c0cc51a2a6fd1",
@@ -28490,7 +29110,9 @@
         "https://himalayas.app/companies/productiv-team/jobs/ai-platform-engineer-full-stack"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "63d5aec1a281c895": {
       "id": "63d5aec1a281c895",
@@ -28588,7 +29210,9 @@
         "https://himalayas.app/companies/partly/jobs/platform-security-engineer-nz"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "764d16de9f805d7c": {
       "id": "764d16de9f805d7c",
@@ -28677,7 +29301,9 @@
         "https://himalayas.app/companies/civicplus/jobs/principal-platform-engineer-5049695680"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "c75fa41c528d99f9": {
       "id": "c75fa41c528d99f9",
@@ -28788,7 +29414,9 @@
         "https://himalayas.app/companies/evoila-gmbh/jobs/senior-kubernetes-platform-engineer-consultant-m-f-d-8781422901"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "c8139a0a0f1d0ad8": {
       "id": "c8139a0a0f1d0ad8",
@@ -28882,7 +29510,9 @@
         "https://himalayas.app/companies/mutt-data/jobs/18-mlops-platform-engineer-lead-databricks"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "2a5b69594486e826": {
       "id": "2a5b69594486e826",
@@ -29011,7 +29641,9 @@
         "https://himalayas.app/companies/evolent/jobs/sr-platform-engineer-devops"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "5300a7f7585e3e0a": {
       "id": "5300a7f7585e3e0a",
@@ -29107,7 +29739,9 @@
         "https://himalayas.app/companies/inflow-federal/jobs/sr-platform-engineer-gitlab-practice"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "18a02be48242d98e": {
       "id": "18a02be48242d98e",
@@ -29215,7 +29849,9 @@
         "https://himalayas.app/companies/physitrack/jobs/senior-devops-engineer-platform"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "f8a7163c5c718dcf": {
       "id": "f8a7163c5c718dcf",
@@ -29294,7 +29930,9 @@
         "https://himalayas.app/companies/nebius/jobs/senior-software-engineer-ai-tooling-platform"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "8f02f064e6e0bf96": {
       "id": "8f02f064e6e0bf96",
@@ -29369,7 +30007,9 @@
         "https://himalayas.app/companies/covenant-biosciences/jobs/deployment-and-platform-engineering-lead-scientific-software"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "c9bb8afe7e1f89e9": {
       "id": "c9bb8afe7e1f89e9",
@@ -29454,7 +30094,9 @@
         "https://himalayas.app/companies/blackbaud/jobs/senior-ai-platform-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "b57560b63e7078a8": {
       "id": "b57560b63e7078a8",
@@ -29557,7 +30199,9 @@
         "https://himalayas.app/companies/curotec/jobs/ai-platform-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "71feddebcd4ff9ff": {
       "id": "71feddebcd4ff9ff",
@@ -29636,7 +30280,9 @@
         "https://himalayas.app/companies/stripe/jobs/software-engineer-platform-infrastructure-6851219787"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "b1d4caf764527899": {
       "id": "b1d4caf764527899",
@@ -29733,7 +30379,9 @@
         "https://himalayas.app/companies/form3/jobs/senior-platform-security-engineer-ai-resilience-security-enhancements-contr"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "6c5d2f4bb619e332": {
       "id": "6c5d2f4bb619e332",
@@ -29831,7 +30479,9 @@
         "https://himalayas.app/companies/irium-portugal/jobs/platform-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "936d94041c391a4b": {
       "id": "936d94041c391a4b",
@@ -29936,7 +30586,9 @@
         "https://himalayas.app/companies/techstarsgroup/jobs/senior-platform-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "c40bf109bcd0ef95": {
       "id": "c40bf109bcd0ef95",
@@ -30034,7 +30686,9 @@
         "https://himalayas.app/companies/mirantis/jobs/senior-ai-infrastructure-platform-operations-engineer-remote-in-the-us"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "70cc1b762e265e25": {
       "id": "70cc1b762e265e25",
@@ -30124,7 +30778,9 @@
         "https://himalayas.app/companies/vonage/jobs/engineer-manager-platform"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "b81319008e2c414f": {
       "id": "b81319008e2c414f",
@@ -30245,7 +30901,9 @@
         "https://himalayas.app/companies/ahead/jobs/senior-technical-consultant-ai-platform-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "8e458284430f2539": {
       "id": "8e458284430f2539",
@@ -30333,7 +30991,9 @@
         "https://himalayas.app/companies/panorama-education/jobs/senior-engineering-manager-platform"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "e6ba41402f05b2fc": {
       "id": "e6ba41402f05b2fc",
@@ -30436,7 +31096,9 @@
         "https://himalayas.app/companies/stryker/jobs/lead-engineer-cloud-and-platform-engineering"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "f5c82330f7677ad7": {
       "id": "f5c82330f7677ad7",
@@ -30531,7 +31193,9 @@
         "https://himalayas.app/companies/concept-solutions-llc/jobs/devsecops-engineer-cloud-platform-engineering"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "d0ebeeb6b2469fe4": {
       "id": "d0ebeeb6b2469fe4",
@@ -30617,7 +31281,9 @@
         "https://himalayas.app/companies/lottiefiles/jobs/senior-platform-engineer-9767879058"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "f62d2da30acc6803": {
       "id": "f62d2da30acc6803",
@@ -30717,7 +31383,9 @@
         "https://himalayas.app/companies/highlevel/jobs/staff-engineer-ai-platform"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "52383507a41b6c67": {
       "id": "52383507a41b6c67",
@@ -30811,7 +31479,9 @@
         "https://himalayas.app/companies/global-channel-management-inc/jobs/cloud-platform-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "9442f029ac965c9d": {
       "id": "9442f029ac965c9d",
@@ -30913,7 +31583,9 @@
         "https://himalayas.app/companies/infotree-global-solutions/jobs/data-platform-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "a2af46ee1a75345e": {
       "id": "a2af46ee1a75345e",
@@ -30997,7 +31669,9 @@
         "https://himalayas.app/companies/ox-security/jobs/senior-backend-engineer-platform-architecture-appsec-solution-9520108999"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "04f67f06342a6961": {
       "id": "04f67f06342a6961",
@@ -31085,7 +31759,9 @@
         "https://himalayas.app/companies/my-recruiter-inc/jobs/platform-engineer-remote-initially"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "cc934e990feac3b5": {
       "id": "cc934e990feac3b5",
@@ -31179,7 +31855,9 @@
         "https://himalayas.app/companies/lemon-io/jobs/infrastructure-security-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "b0762c7b9be07225": {
       "id": "b0762c7b9be07225",
@@ -31301,7 +31979,9 @@
         "https://himalayas.app/companies/rapinno-tech/jobs/gcp-cloud-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "ec23f9394751825c": {
       "id": "ec23f9394751825c",
@@ -31382,7 +32062,9 @@
         "https://himalayas.app/companies/softtest-pays-pty-ltd/jobs/cloud-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "23de76016a62dec6": {
       "id": "23de76016a62dec6",
@@ -31463,7 +32145,9 @@
         "https://himalayas.app/companies/appgate-cybersecurity-inc/jobs/cloud-systems-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "f5870f0f768f33cc": {
       "id": "f5870f0f768f33cc",
@@ -31558,7 +32242,9 @@
         "https://himalayas.app/companies/cloud-counselage-pvt-ltd/jobs/sr-cloud-computing-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "97a7ca60ac03c5ff": {
       "id": "97a7ca60ac03c5ff",
@@ -31650,7 +32336,9 @@
         "https://himalayas.app/companies/canonical/jobs/engineering-manager-public-cloud-python-golang"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "a27732acf5edc4f3": {
       "id": "a27732acf5edc4f3",
@@ -31750,7 +32438,9 @@
         "https://himalayas.app/companies/caci-international-inc/jobs/senior-cloud-engineer-2443448184"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "091bfb7144d4c9fe": {
       "id": "091bfb7144d4c9fe",
@@ -31842,7 +32532,9 @@
         "https://himalayas.app/companies/cloud-counselage-pvt-ltd/jobs/jr-cloud-computing-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "9da521caa38500b8": {
       "id": "9da521caa38500b8",
@@ -31932,7 +32624,9 @@
         "https://himalayas.app/companies/canonical/jobs/cloud-field-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "b14bb3173f1b301b": {
       "id": "b14bb3173f1b301b",
@@ -32044,7 +32738,9 @@
         "https://himalayas.app/companies/quantum-sky/jobs/google-cloud-security-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "04e9df33fb2e3ca7": {
       "id": "04e9df33fb2e3ca7",
@@ -32130,7 +32826,9 @@
         "https://himalayas.app/companies/finn-com/jobs/engineering-manager-cloud-security-m-f-x"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "025ddbceea4fe81f": {
       "id": "025ddbceea4fe81f",
@@ -32250,7 +32948,9 @@
         "https://himalayas.app/companies/dacodes/jobs/cloud-engineer-gcp-terraform-mexico-only"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "83a720ac2462abce": {
       "id": "83a720ac2462abce",
@@ -32333,7 +33033,9 @@
         "https://himalayas.app/companies/sapiens/jobs/senior-presales-engineer-cloud"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "5c142195836b078e": {
       "id": "5c142195836b078e",
@@ -32416,7 +33118,9 @@
         "https://himalayas.app/companies/nbcuniversal/jobs/finops-engineer-public-cloud"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "4c0dc025eb4297ba": {
       "id": "4c0dc025eb4297ba",
@@ -32506,7 +33210,9 @@
         "https://himalayas.app/companies/shaping-cloud/jobs/cloud-engineer-9804653845"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "078c5c7f5934f7e8": {
       "id": "078c5c7f5934f7e8",
@@ -32619,7 +33325,9 @@
         "https://himalayas.app/companies/computer-world-services-corp/jobs/cloud-system-engineering-lead-senior"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "08b193cf15a40875": {
       "id": "08b193cf15a40875",
@@ -32733,7 +33441,9 @@
         "https://himalayas.app/companies/caci-international-inc/jobs/cloud-devsecops-engineer-soceur"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "db94d856876bd046": {
       "id": "db94d856876bd046",
@@ -32804,8 +33514,7 @@
         "closest_target_role": "Platform Engineer",
         "filter_reasons": [
           "classification EXTERNAL_ATS_ONLY",
-          "no verified recruiter email",
-          "no saved evidence sentence",
+          "no contact method (email, LinkedIn DM or WhatsApp) in the post",
           "match score 59 < 60"
         ]
       },
@@ -32822,7 +33531,14 @@
         "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/freelancer-google-cloud-dataflow-data-platform-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "freelance",
+      "contact": {
+        "method": null,
+        "email": null,
+        "whatsapp": [],
+        "dm": false
+      }
     },
     "9abfbfdd3df7563b": {
       "id": "9abfbfdd3df7563b",
@@ -32925,7 +33641,9 @@
         "https://himalayas.app/companies/zact/jobs/cloud-devops-sre-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "2e162f2f1c935090": {
       "id": "2e162f2f1c935090",
@@ -33004,7 +33722,9 @@
         "https://himalayas.app/companies/irium-portugal/jobs/cloud-engineer-eu-remote"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "2d05b7d205953045": {
       "id": "2d05b7d205953045",
@@ -33084,7 +33804,9 @@
         "https://himalayas.app/companies/netpartners-international/jobs/arquitecto-de-integracion-data-engineer-cloud-gcp"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "df3269ee1cb34cb4": {
       "id": "df3269ee1cb34cb4",
@@ -33170,7 +33892,9 @@
         "https://himalayas.app/companies/pcg/jobs/cloud-engineer-w-m-d"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "65cd87c412d731f4": {
       "id": "65cd87c412d731f4",
@@ -33270,7 +33994,9 @@
         "https://himalayas.app/companies/lighthousehq/jobs/senior-cloud-infrastructure-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "e2e07bb8a39c18ac": {
       "id": "e2e07bb8a39c18ac",
@@ -33379,7 +34105,9 @@
         "https://himalayas.app/companies/miratech/jobs/cloud-devops-site-reliability-engineer-aws-gcp"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "137cf3cd1d564f06": {
       "id": "137cf3cd1d564f06",
@@ -33466,7 +34194,9 @@
         "https://himalayas.app/companies/pavago/jobs/cloud-network-cybersecurity-engineer-726141486"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "f1cfc0a8c41e525e": {
       "id": "f1cfc0a8c41e525e",
@@ -33595,7 +34325,9 @@
         "https://himalayas.app/companies/software-mind/jobs/mso-cloud-engineer-gcp-azure-managed-services"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "04ee4e44cf9fa319": {
       "id": "04ee4e44cf9fa319",
@@ -33674,7 +34406,9 @@
         "https://himalayas.app/companies/irium-portugal/jobs/cloud-ai-engineer-eu-remote"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "acdd809f81b90f8c": {
       "id": "acdd809f81b90f8c",
@@ -33765,7 +34499,9 @@
         "https://himalayas.app/companies/aquila-software-group/jobs/azure-cloud-infrastructure-engineer-us"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "43ac11824afea588": {
       "id": "43ac11824afea588",
@@ -33845,7 +34581,9 @@
         "https://himalayas.app/companies/shift-paradigm/jobs/strategic-data-analytics-engineer-cloud-data-agentic-infrastructure"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "863137dd5b219398": {
       "id": "863137dd5b219398",
@@ -33960,7 +34698,9 @@
         "https://himalayas.app/companies/computer-world-services-corp/jobs/cloud-system-engineer-journeyman"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "65f3d0978de103c8": {
       "id": "65f3d0978de103c8",
@@ -34057,7 +34797,9 @@
         "https://himalayas.app/companies/motum/jobs/cloud-infrastructure-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "a3632d762ba4c3d9": {
       "id": "a3632d762ba4c3d9",
@@ -34141,7 +34883,9 @@
         "https://himalayas.app/companies/keyrus-tn/jobs/data-engineer-google-cloud-platform-gcp"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "fb1dab87a0937d7e": {
       "id": "fb1dab87a0937d7e",
@@ -34226,7 +34970,9 @@
         "https://himalayas.app/companies/sitehost/jobs/software-engineer-cloud-ai"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "7d14bfeb94382f9f": {
       "id": "7d14bfeb94382f9f",
@@ -34309,7 +35055,9 @@
         "https://himalayas.app/companies/shaped/jobs/senior-software-engineer-cloud"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "7ae3a70622f3b9b9": {
       "id": "7ae3a70622f3b9b9",
@@ -34399,7 +35147,9 @@
         "https://himalayas.app/companies/juice-exchange-llc/jobs/senior-cloud-security-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "d4aee0774e610596": {
       "id": "d4aee0774e610596",
@@ -34505,7 +35255,9 @@
         "https://himalayas.app/companies/smartclip-europe-gmbh/jobs/devops-engineer-w-m-d-cloud-platform-engineering"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "ceb529abffe240c4": {
       "id": "ceb529abffe240c4",
@@ -34597,7 +35349,9 @@
         "https://himalayas.app/companies/dl-remote/jobs/cloud-platform-engineer-7026339969"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "117b871a341f701a": {
       "id": "117b871a341f701a",
@@ -34674,8 +35428,7 @@
         "closest_target_role": "DevOps Engineer",
         "filter_reasons": [
           "classification EXTERNAL_ATS_ONLY",
-          "no verified recruiter email",
-          "no saved evidence sentence"
+          "no contact method (email, LinkedIn DM or WhatsApp) in the post"
         ]
       },
       "fingerprints": {
@@ -34691,7 +35444,14 @@
         "https://himalayas.app/companies/adesso-belgium/jobs/freelance-senior-cloud-devops-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "freelance",
+      "contact": {
+        "method": null,
+        "email": null,
+        "whatsapp": [],
+        "dm": false
+      }
     },
     "e9a6c04849106d6a": {
       "id": "e9a6c04849106d6a",
@@ -34788,7 +35548,9 @@
         "https://himalayas.app/companies/american-association-of-insurance-services/jobs/director-cloud-engineering-devsecops"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "da6273f458a18c3b": {
       "id": "da6273f458a18c3b",
@@ -34893,7 +35655,9 @@
         "https://himalayas.app/companies/rapinno-tech/jobs/cloud-infrastructure-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "49ed8c9ae38f7d07": {
       "id": "49ed8c9ae38f7d07",
@@ -35028,7 +35792,9 @@
         "https://himalayas.app/companies/empyrean-benefit-solutions/jobs/staff-hybrid-cloud-engineer-6654144119"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "2914aba5c610c506": {
       "id": "2914aba5c610c506",
@@ -35133,7 +35899,9 @@
         "https://himalayas.app/companies/optimal-growth-technologies/jobs/senior-cloud-infrastrucutre-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "3182beba796e3c1f": {
       "id": "3182beba796e3c1f",
@@ -35219,7 +35987,9 @@
         "https://himalayas.app/companies/dataxstream/jobs/senior-data-engineer-sap-hana-cloud-graph-3292906364"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "9bebb9771eaab877": {
       "id": "9bebb9771eaab877",
@@ -35317,7 +36087,9 @@
         "https://himalayas.app/companies/egen-ai/jobs/lead-cloud-engineer-google-cloud"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "35d054fbcea6d306": {
       "id": "35d054fbcea6d306",
@@ -35445,7 +36217,9 @@
         "https://himalayas.app/companies/pearson/jobs/cloud-engineer-iii-7517158207"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "f70fa8daf6bd4050": {
       "id": "f70fa8daf6bd4050",
@@ -35529,7 +36303,9 @@
         "https://himalayas.app/companies/ahead/jobs/technical-consultant-cloud-platform-engineering"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "91d08103e7fb42a7": {
       "id": "91d08103e7fb42a7",
@@ -35659,7 +36435,9 @@
         "https://himalayas.app/companies/opsbrasil-servicos-cloud-ltda/jobs/aws-cloud-engineer-107"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "f1a93c8749ebc86b": {
       "id": "f1a93c8749ebc86b",
@@ -35767,7 +36545,9 @@
         "https://himalayas.app/companies/canonical/jobs/senior-site-reliability-engineer-public-cloud"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "e77da5b583a55763": {
       "id": "e77da5b583a55763",
@@ -35867,7 +36647,9 @@
         "https://himalayas.app/companies/tier-one-technologies/jobs/grc-cloud-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "baee70e4fc24b95b": {
       "id": "baee70e4fc24b95b",
@@ -35967,7 +36749,9 @@
         "https://himalayas.app/companies/nextech-systems/jobs/staff-cloud-platform-engineer-remote-us"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "bf40cbfadbab5c49": {
       "id": "bf40cbfadbab5c49",
@@ -36079,7 +36863,9 @@
         "https://himalayas.app/companies/solutions-for-information-design/jobs/cloud-security-and-infrastructure-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "6f75b0314653bd58": {
       "id": "6f75b0314653bd58",
@@ -36164,7 +36950,9 @@
         "https://himalayas.app/companies/bosch-group/jobs/ai-and-cloud-development-engineer-remote"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "2dec6dad46f7243f": {
       "id": "2dec6dad46f7243f",
@@ -36252,7 +37040,9 @@
         "https://himalayas.app/companies/appgate-cybersecurity-inc/jobs/cloud-devops-engineer"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "2e22e10c63b23259": {
       "id": "2e22e10c63b23259",
@@ -36362,7 +37152,9 @@
         "https://himalayas.app/companies/harris/jobs/senior-application-services-engineer-cloud-saas-transformation-f-m-d"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "355b4ab19a109fba": {
       "id": "355b4ab19a109fba",
@@ -36453,7 +37245,9 @@
         "https://www.linkedin.com/posts/sequoia-holdings-inc_hiring-hiringnow-cloudengineering-activity-7141543290121682944-Jt8b"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "dd3c4d74f2fe77dd": {
       "id": "dd3c4d74f2fe77dd",
@@ -36537,7 +37331,9 @@
         "https://www.linkedin.com/posts/anushalet_ust-india-is-hiring-sre-vmware-8-years-activity-6968520141282189313-1W8M"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "35fe83854ef5a970": {
       "id": "35fe83854ef5a970",
@@ -36615,7 +37411,9 @@
         "https://www.linkedin.com/posts/stephanie-sylliac_hiring-remote-platformengineer-activity-6995798899563065345-q5Ku"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "d2f658dc7296bd6e": {
       "id": "d2f658dc7296bd6e",
@@ -36708,7 +37506,9 @@
         "https://www.linkedin.com/posts/remote-jobz_hiring-bideveloper-bideveloper-activity-7150333711740219392-piiV"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "8f248828d576fe79": {
       "id": "8f248828d576fe79",
@@ -36782,7 +37582,9 @@
         "https://www.linkedin.com/posts/alyssagessleman_a-recruiter-asks-you-to-send-your-r%C3%A9sum%C3%A9-activity-7360399954952998912-xNo3"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "a239a92ab13efa79": {
       "id": "a239a92ab13efa79",
@@ -36858,7 +37660,9 @@
         "https://www.linkedin.com/posts/remotejobbd_mastering-the-art-of-applying-for-remote-activity-7120040199086096385-Yh6S"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "2a34177c069a88eb": {
       "id": "2a34177c069a88eb",
@@ -36940,7 +37744,9 @@
         "https://www.linkedin.com/posts/alina-syed-chrp-0a0485183_hiring-managerqc-qualitycontrol-activity-7536386678719057920-1Nbn"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "b633d5e3f063d019": {
       "id": "b633d5e3f063d019",
@@ -37030,7 +37836,9 @@
         "https://www.arbeitnow.com/jobs/companies/px-dynamics-gmbh/systems-engineer-berlin-93251"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "ca73bb64dfd176c6": {
       "id": "ca73bb64dfd176c6",
@@ -37124,7 +37932,9 @@
         "https://himalayas.app/companies/aethercore/jobs/site-reliability-engineer-sre"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "38099f2bc231aa8e": {
       "id": "38099f2bc231aa8e",
@@ -37198,7 +38008,9 @@
         "https://www.linkedin.com/posts/ronica-massey-3bab6894_devops-seniorengineer-cloudcomputing-activity-7531392185800499201-ZFb0"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "912502f74054d517": {
       "id": "912502f74054d517",
@@ -37278,7 +38090,9 @@
         "https://www.linkedin.com/posts/reyansys_hiringnow-activity-7530680757422407680-U42_"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "efbaa358908425b0": {
       "id": "efbaa358908425b0",
@@ -37366,7 +38180,9 @@
         "attempts": 1,
         "sent_at": "2026-12-21T18:28:48+00:00"
       },
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "a9e972e8d8be824b": {
       "id": "a9e972e8d8be824b",
@@ -37444,7 +38260,9 @@
         "https://www.linkedin.com/posts/reva-hr-solutions_hiring-itjobs-cloudjobs-activity-7533444826936086529-cook"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "8339a7841bee6ece": {
       "id": "8339a7841bee6ece",
@@ -37528,7 +38346,9 @@
         "https://www.linkedin.com/posts/soniyaa-tripaathi-a1876a1a0_hiring-cloudai-mlops-activity-7538541304075472897-Gli4"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "d7ac2d4ed9f5a04e": {
       "id": "d7ac2d4ed9f5a04e",
@@ -37602,7 +38422,9 @@
         "https://www.linkedin.com/posts/praveena-b-b087b51b7_hiring-devopsengineer-devopsjobs-activity-7533924511184764928-jGSp"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "16d10f92a7ebcc08": {
       "id": "16d10f92a7ebcc08",
@@ -37687,7 +38509,9 @@
         "https://www.linkedin.com/posts/jimerhard_devops-engineer-100-remote-azureaks-activity-7531129878608416768-LmJD"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "777a155c85c22c35": {
       "id": "777a155c85c22c35",
@@ -37777,7 +38601,9 @@
         "attempts": 1,
         "sent_at": "2026-12-21T18:28:48+00:00"
       },
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "3afdc44d3ecc9c32": {
       "id": "3afdc44d3ecc9c32",
@@ -37867,7 +38693,9 @@
         "attempts": 1,
         "sent_at": "2026-12-21T18:28:47+00:00"
       },
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "6c7eac364abe82ff": {
       "id": "6c7eac364abe82ff",
@@ -37957,7 +38785,9 @@
         "attempts": 1,
         "sent_at": "2026-12-21T18:28:47+00:00"
       },
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "66db3146b8d1c849": {
       "id": "66db3146b8d1c849",
@@ -38041,7 +38871,9 @@
         "attempts": 1,
         "sent_at": "2026-12-21T18:30:40+00:00"
       },
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "0d3dc00c7790eedc": {
       "id": "0d3dc00c7790eedc",
@@ -38118,7 +38950,9 @@
         "https://www.linkedin.com/posts/neerajpremverma_hiring-devsecops-sre-activity-7534806263529037825-G_dX"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "8d02241c3ac9222c": {
       "id": "8d02241c3ac9222c",
@@ -38206,7 +39040,9 @@
         "attempts": 1,
         "sent_at": "2026-12-21T18:28:48+00:00"
       },
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "245ce3e357e6157f": {
       "id": "245ce3e357e6157f",
@@ -38294,7 +39130,9 @@
         "https://www.linkedin.com/posts/anisha-kammanathi-2ab43227_kubernetes-devops-oms-activity-7534602898324733953-KKm2"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "53f6835ca68d2de6": {
       "id": "53f6835ca68d2de6",
@@ -38388,7 +39226,9 @@
         "attempts": 1,
         "sent_at": "2026-12-21T18:28:48+00:00"
       },
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "9d69592eab494c5f": {
       "id": "9d69592eab494c5f",
@@ -38477,7 +39317,9 @@
         "attempts": 1,
         "sent_at": "2026-12-21T18:28:48+00:00"
       },
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "0f04a98e7a4873de": {
       "id": "0f04a98e7a4873de",
@@ -38554,7 +39396,9 @@
         "https://www.linkedin.com/posts/rohith-kumar-lakkarsu-55395725_cloudengineer-srcloudengineer-srcloud-activity-7537261080599797760-K7kt"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "217ddf450dec8e73": {
       "id": "217ddf450dec8e73",
@@ -38633,7 +39477,9 @@
         "https://www.linkedin.com/posts/lakshmi-padmanabhan-a22216180_hiring-senior-devops-engineer-on-premises-activity-7531758249352511488-adUK"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "69a74a558f6ef172": {
       "id": "69a74a558f6ef172",
@@ -38712,7 +39558,9 @@
         "https://www.linkedin.com/posts/vishal-patel-java_hiring-devops-devsecops-activity-7530928142966988802-Uh9R"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "ef6f67419a551652": {
       "id": "ef6f67419a551652",
@@ -38804,7 +39652,9 @@
         "attempts": 1,
         "sent_at": "2026-12-21T18:30:40+00:00"
       },
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "aba9729c9925a6b9": {
       "id": "aba9729c9925a6b9",
@@ -38883,7 +39733,9 @@
         "https://www.linkedin.com/posts/bharathkumar-reddy-n_hiring-devops-cloud-activity-7537473647041519616--5By"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "e495aca19708ed59": {
       "id": "e495aca19708ed59",
@@ -38963,7 +39815,9 @@
         "https://www.linkedin.com/posts/venkat-n-288807141_hiring-azuredevops-devopsengineer-activity-7533547788819845121-xq7-"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "a1bb59999c218a48": {
       "id": "a1bb59999c218a48",
@@ -39047,7 +39901,9 @@
         "https://www.linkedin.com/posts/pallavi-kaushal-413386200_hiring-devops-azure-activity-7530579034632724480-6Yv2"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "f83168f7947a9fb8": {
       "id": "f83168f7947a9fb8",
@@ -39137,7 +39993,9 @@
         "attempts": 1,
         "sent_at": "2026-12-21T18:28:47+00:00"
       },
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "c335e45c435e93af": {
       "id": "c335e45c435e93af",
@@ -39211,7 +40069,9 @@
         "https://www.linkedin.com/posts/pronabroy_careermentorship-engineeringjobs-jobsearch-activity-7537511798657282048-TRMO"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "61515bf79e3d42cc": {
       "id": "61515bf79e3d42cc",
@@ -39290,7 +40150,9 @@
         "https://www.linkedin.com/posts/neenu-p-r-286a2886_job-description-synopsys-black-duck-devsecops-activity-7538522710310559744-cnxz"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "d35532e1714b9907": {
       "id": "d35532e1714b9907",
@@ -39374,7 +40236,9 @@
         "https://www.linkedin.com/posts/akurylionak_your-old-cv-might-be-talking-to-recruiters-activity-7536030152716107777-Shw4"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "635d1faed8fee811": {
       "id": "635d1faed8fee811",
@@ -39452,7 +40316,9 @@
         "https://www.linkedin.com/posts/dhirendra-s-b3556954_were-hiring-sre-trainee-apollo-layout-activity-7537553709329895424-RXb8"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "41c319e765f42985": {
       "id": "41c319e765f42985",
@@ -39534,7 +40400,9 @@
         "https://www.linkedin.com/posts/hudaq05_hiring-awsdevops-devopsengineer-activity-7538557345065439232-9byV"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "ba6a9580bbe2ab41": {
       "id": "ba6a9580bbe2ab41",
@@ -39623,7 +40491,9 @@
         "https://www.linkedin.com/posts/anushi-mishra-4a3427174_hiring-aws-devops-activity-7531332001535234050-Jfbq"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "adef1399a2380b76": {
       "id": "adef1399a2380b76",
@@ -39679,9 +40549,7 @@
         "caps_applied": [],
         "closest_target_role": "Cloud Engineer",
         "filter_reasons": [
-          "classification NO_EMAIL_FOUND",
-          "no verified recruiter email",
-          "no saved evidence sentence",
+          "no contact method (email, LinkedIn DM or WhatsApp) in the post",
           "match score 59 < 60"
         ]
       },
@@ -39697,7 +40565,14 @@
         "https://www.linkedin.com/posts/manisha-kumari-813113311_hiring-cloudengineer-seniorcloudengineer-activity-7533590595240431616-SGBi"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "freelance",
+      "contact": {
+        "method": null,
+        "email": null,
+        "whatsapp": [],
+        "dm": false
+      }
     },
     "a37e2e8e865dc73c": {
       "id": "a37e2e8e865dc73c",
@@ -39760,9 +40635,7 @@
         "caps_applied": [],
         "closest_target_role": "Cloud Engineer",
         "filter_reasons": [
-          "classification NO_EMAIL_FOUND",
-          "no verified recruiter email",
-          "no saved evidence sentence"
+          "no contact method (email, LinkedIn DM or WhatsApp) in the post"
         ]
       },
       "fingerprints": {
@@ -39777,7 +40650,14 @@
         "https://www.linkedin.com/posts/satyam-gupta-865703273_hiring-sr-aws-cloud-engineer-46-years-activity-7534622176524779520-k_kP"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "freelance",
+      "contact": {
+        "method": null,
+        "email": null,
+        "whatsapp": [],
+        "dm": false
+      }
     },
     "da9b7b5aeb7f7ce7": {
       "id": "da9b7b5aeb7f7ce7",
@@ -39855,7 +40735,9 @@
         "https://www.linkedin.com/posts/venkata-raju-yadav-b137b4265_senior-azure-devops-engineer-activity-7533532878387691522-mhcL"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "f368daf20fe0031a": {
       "id": "f368daf20fe0031a",
@@ -39949,7 +40831,9 @@
         "attempts": 1,
         "sent_at": "2026-12-21T18:28:47+00:00"
       },
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "db84536decc0458b": {
       "id": "db84536decc0458b",
@@ -40030,7 +40914,9 @@
         "https://www.linkedin.com/posts/cvangron_careers-at-lam-research-activity-7538395636631576576-bW63"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "293aa4cd55573aee": {
       "id": "293aa4cd55573aee",
@@ -40104,7 +40990,9 @@
         "https://www.linkedin.com/posts/sahajbana_5-ways-to-get-your-resume-directly-to-the-activity-7539532509911621632-egZE"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "ec4cac1ad9e6fc08": {
       "id": "ec4cac1ad9e6fc08",
@@ -40186,7 +41074,9 @@
         "https://www.linkedin.com/posts/adityaaggarwal_site-reliability-engineer-sre-activity-7530697336541417473-oYA5"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "bdaeafa00b77763b": {
       "id": "bdaeafa00b77763b",
@@ -40260,7 +41150,9 @@
         "https://www.linkedin.com/posts/terasync-tech_terasynctech-hiring-remotejobs-activity-7530186928714010624-z7Pq"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "1a50ccc736bf28c8": {
       "id": "1a50ccc736bf28c8",
@@ -40334,7 +41226,9 @@
         "https://www.linkedin.com/posts/benaiah-david-raj-pilli-2b7619211_hiring-devopsengineer-peoplesoft-activity-7533231359457349633-9NA4"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "27c320be8e8ae63b": {
       "id": "27c320be8e8ae63b",
@@ -40411,7 +41305,9 @@
         "https://www.linkedin.com/posts/rishabh-rajesh-34843a249_hiring-awsdevops-devopsengineer-activity-7536842631692140544-c47M"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "6cf338c72ee603ea": {
       "id": "6cf338c72ee603ea",
@@ -40485,7 +41381,9 @@
         "https://www.linkedin.com/posts/bharath-kumar-c-89a838262_hi-connections-we-are-hiring-for-manager-activity-7533486466518384640-Ct-t"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "98b3a60561b20e8c": {
       "id": "98b3a60561b20e8c",
@@ -40559,7 +41457,9 @@
         "https://www.linkedin.com/posts/career-bridge-inc_hiring-devopsengineer-fulltimejobs-activity-7533978886280257536-H7ST"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "300aaf5f547ccc7a": {
       "id": "300aaf5f547ccc7a",
@@ -40650,7 +41550,9 @@
         "attempts": 1,
         "sent_at": "2026-12-21T18:28:47+00:00"
       },
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "97b671f865539ec4": {
       "id": "97b671f865539ec4",
@@ -40741,7 +41643,9 @@
         "attempts": 1,
         "sent_at": "2026-12-21T18:28:47+00:00"
       },
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "8a1bba7ad336b13f": {
       "id": "8a1bba7ad336b13f",
@@ -40815,7 +41719,9 @@
         "https://www.linkedin.com/posts/kevinhakk_remotework-remotejobs-jobsearch-activity-7532486555676884992-9GU2"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "fb6e40acfe2a6d0f": {
       "id": "fb6e40acfe2a6d0f",
@@ -40889,7 +41795,9 @@
         "https://www.linkedin.com/posts/jennifer-o-leary-4aa85735_recruitinginsight-alwayshiring-nextopportunity-activity-7531038903395459072-5YtC"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "d0b27a91c34cde1d": {
       "id": "d0b27a91c34cde1d",
@@ -40978,7 +41886,9 @@
         "attempts": 1,
         "sent_at": "2026-12-21T18:28:48+00:00"
       },
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "1b54b5cde56dfb60": {
       "id": "1b54b5cde56dfb60",
@@ -41067,7 +41977,9 @@
         "attempts": 1,
         "sent_at": "2026-12-21T18:28:47+00:00"
       },
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "7cc5ca06cd04bafa": {
       "id": "7cc5ca06cd04bafa",
@@ -41147,7 +42059,9 @@
         "https://www.linkedin.com/posts/raghu-teja-b2777b67_hiring-devopsjobs-terraform-activity-7531341490648875008-U7M8"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "353c45f3232689ab": {
       "id": "353c45f3232689ab",
@@ -41221,7 +42135,9 @@
         "https://www.linkedin.com/posts/pavan-konduru-1981leader_hiring-hyderabad-deliverymanager-activity-7534392621176360960-2J5j"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "ed527c461d8cfcb7": {
       "id": "ed527c461d8cfcb7",
@@ -41294,7 +42210,9 @@
         "https://www.linkedin.com/posts/omjaju_recruiter-hiring-devops-engineers-dm-me-activity-7533528367980048384-UlhC"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "c53370bf0deadb09": {
       "id": "c53370bf0deadb09",
@@ -41374,7 +42292,9 @@
         "https://www.linkedin.com/posts/ramkumarprakash_were-hiring-senior-azure-devops-engineer-activity-7530526989049286656-PvGi"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "4ee03c25dcccdcae": {
       "id": "4ee03c25dcccdcae",
@@ -41457,7 +42377,9 @@
         "https://www.linkedin.com/posts/afshash_hiring-azuredevops-azure-activity-7537195131129716737-VGJU"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "6b353f06d88050e5": {
       "id": "6b353f06d88050e5",
@@ -41531,7 +42453,9 @@
         "https://www.linkedin.com/posts/writecvai_engineering-hiring-remotejobs-activity-7537422563543744512-naym"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "fea0c6310d23d9db": {
       "id": "fea0c6310d23d9db",
@@ -41609,7 +42533,9 @@
         "https://www.linkedin.com/posts/myekini_tell-me-about-your-kubernetes-work-youve-activity-7538138183549693952-xZhC"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "cee6a00703de8363": {
       "id": "cee6a00703de8363",
@@ -41687,7 +42613,9 @@
         "https://www.linkedin.com/posts/intverse_hiring-immediatehiring-devops-activity-7538053714281107456-o4OF"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "e0dd7b5790130cd7": {
       "id": "e0dd7b5790130cd7",
@@ -41781,7 +42709,9 @@
         "attempts": 1,
         "sent_at": "2026-12-21T18:28:47+00:00"
       },
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "5a05e32bfd697933": {
       "id": "5a05e32bfd697933",
@@ -41864,7 +42794,9 @@
         "https://www.linkedin.com/posts/srinivas-m-210654255_hiring-devops-engineer-and-dot-net-activity-7531391241649926144-ckck"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "662fc78a28566329": {
       "id": "662fc78a28566329",
@@ -41948,7 +42880,9 @@
         "attempts": 1,
         "sent_at": "2026-12-21T18:30:40+00:00"
       },
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "eb065142c69da9ad": {
       "id": "eb065142c69da9ad",
@@ -42022,7 +42956,9 @@
         "https://www.linkedin.com/posts/kiran-pitambar-bharambe-332336118_stop-sending-the-same-resume-to-100-companies-activity-7535893869469716480-7Gcs"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "22bd5cf91613f0df": {
       "id": "22bd5cf91613f0df",
@@ -42109,7 +43045,9 @@
         "https://www.linkedin.com/posts/chamakuri-lokpradeep-93a258202_hiring-aws-devops-activity-7533926390774067201-iLzd"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "a3bdcb5f8c6599f5": {
       "id": "a3bdcb5f8c6599f5",
@@ -42184,7 +43122,9 @@
         "https://www.linkedin.com/posts/datacaliper_hiring-cloudarchitect-infrastructurelead-activity-7530560470647443456-ILsM"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "e4a373789306a3cf": {
       "id": "e4a373789306a3cf",
@@ -42265,7 +43205,9 @@
         "https://www.linkedin.com/posts/lavanyakumaresan_bestplacestowork-becognizant-activity-7530883040500441088-a-J3"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "53bc13db7fadbb63": {
       "id": "53bc13db7fadbb63",
@@ -42338,7 +43280,9 @@
         "https://www.linkedin.com/posts/sandeep-choudhary-870b6861_hiring-principalengineer-platformengineering-activity-7531130886323425280-6FgT"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "4877540c29496661": {
       "id": "4877540c29496661",
@@ -42412,7 +43356,9 @@
         "https://www.linkedin.com/posts/rahul-kumar-ab84932b2_share-this-post-to-help-more-job-seekers-activity-7531365852911341568-_DN1"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "4cd737d3edddddb0": {
       "id": "4cd737d3edddddb0",
@@ -42496,7 +43442,9 @@
         "https://www.linkedin.com/posts/aretemindstechnologiesprivatelimited_hiring-devops-devsecops-activity-7533826099542224896-8yFC"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "b09e54959e1057de": {
       "id": "b09e54959e1057de",
@@ -42577,7 +43525,9 @@
         "https://www.linkedin.com/posts/anup-kumar-sharma-27734b99_hiring-devsecops-devsecopsarchitect-activity-7538169421010309120-f7Dz"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "9899fa57ea13567e": {
       "id": "9899fa57ea13567e",
@@ -42658,7 +43608,9 @@
         "https://www.linkedin.com/posts/lucky-vegi-306122221_hiring-kubernetes-gke-activity-7538348774511943680-47iG"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "5390b691ea59c653": {
       "id": "5390b691ea59c653",
@@ -42748,7 +43700,9 @@
         "attempts": 1,
         "sent_at": "2026-12-22T03:34:15+00:00"
       },
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "0d8c302df3cc1e04": {
       "id": "0d8c302df3cc1e04",
@@ -42836,7 +43790,9 @@
         "attempts": 1,
         "sent_at": "2026-12-21T18:30:40+00:00"
       },
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "af673b6d7548c43f": {
       "id": "af673b6d7548c43f",
@@ -42919,7 +43875,9 @@
         "https://www.linkedin.com/posts/jenniffer-salermo-a94741178_hiring-brussels-azure-activity-7531635085167591424-36gz"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "35e451192adebc9c": {
       "id": "35e451192adebc9c",
@@ -43004,7 +43962,9 @@
         "https://www.linkedin.com/posts/sharnya-devi-j-878a991a0_azure-devops-terraform-jenkins-kubernetes-activity-7536951733080502272-YkmN"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "c53786174415b0f2": {
       "id": "c53786174415b0f2",
@@ -43094,7 +44054,9 @@
         "attempts": 1,
         "sent_at": "2026-12-21T18:28:47+00:00"
       },
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "9104e99fa6ce2740": {
       "id": "9104e99fa6ce2740",
@@ -43167,7 +44129,9 @@
         "https://www.linkedin.com/posts/puspajitguha_forwarddeployedengineer-talentintelligence-activity-7537391536829947904-JqEr"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "edda01764b533433": {
       "id": "edda01764b533433",
@@ -43248,7 +44212,9 @@
         "https://www.linkedin.com/posts/brandonramrecruiter_baselane-devsecops-engineer-activity-7531083588885364736-LcAm"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "0c426288a3cae283": {
       "id": "0c426288a3cae283",
@@ -43326,7 +44292,9 @@
         "https://www.linkedin.com/posts/tim-stock-recruitment_devops-activity-7530911284628852736-NBQ7"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "4fe4e66b98a1f899": {
       "id": "4fe4e66b98a1f899",
@@ -43399,7 +44367,9 @@
         "https://www.linkedin.com/posts/sukeshs11_onsite-hybrid-remote-activity-7533900373103714304-1v81"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "890fd2a33dce9dde": {
       "id": "890fd2a33dce9dde",
@@ -43473,7 +44443,9 @@
         "https://www.linkedin.com/posts/sahajbana_today-5737200-job-seekers-will-apply-for-activity-7535933787776544770-k_Ky"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "92d7f84d37f2a812": {
       "id": "92d7f84d37f2a812",
@@ -43547,7 +44519,9 @@
         "https://www.linkedin.com/posts/devops-direct-job-links_immediate-devops-engineer-hiring-with-remote-activity-7536714372644040704-CaDR"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "486e7df37e6b36bf": {
       "id": "486e7df37e6b36bf",
@@ -43638,7 +44612,9 @@
         "https://www.linkedin.com/posts/devesh-kumar122_hiring-yes-hiring-activity-7534476496258715648-iS6J"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "dd0d6b10ce3212c8": {
       "id": "dd0d6b10ce3212c8",
@@ -43717,7 +44693,9 @@
         "https://www.linkedin.com/posts/vinod-bhool-ab1b3417b_hiring-activity-7537185269444272131-fWag"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "102d636ce339a590": {
       "id": "102d636ce339a590",
@@ -43791,7 +44769,9 @@
         "https://www.linkedin.com/posts/olawale-afolayan_here-are-5-reasons-you-may-not-be-landing-activity-7536495616823066624-F6nZ"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "b7d28454ea57c481": {
       "id": "b7d28454ea57c481",
@@ -43875,7 +44855,9 @@
         "attempts": 1,
         "sent_at": "2026-12-21T18:30:40+00:00"
       },
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "83b0b2682ddf99a2": {
       "id": "83b0b2682ddf99a2",
@@ -43958,7 +44940,9 @@
         "https://www.linkedin.com/posts/josefinaalbarello_hiring-platformengineering-mlops-activity-7531377683860099073-eeBv"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "6c7985a1269eb5c1": {
       "id": "6c7985a1269eb5c1",
@@ -44035,7 +45019,9 @@
         "https://www.linkedin.com/posts/imnjatharln_jobs-hiring-jobsearch-activity-7532222838682939392-htQF"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "3d4e6dabf521e599": {
       "id": "3d4e6dabf521e599",
@@ -44135,7 +45121,9 @@
         "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/software-platform-engineer-eu-traffic-london-466495"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "dad0384836a60744": {
       "id": "dad0384836a60744",
@@ -44210,7 +45198,9 @@
         "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/engineering-manager-unified-platform-london-330066"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "0f64c7d53d33f828": {
       "id": "0f64c7d53d33f828",
@@ -44298,7 +45288,9 @@
         "https://www.arbeitnow.co.uk/jobs/companies/deepl/site-reliability-engineer-london-318547"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "7a1c2c76a9cfb11e": {
       "id": "7a1c2c76a9cfb11e",
@@ -44386,7 +45378,9 @@
         "https://www.arbeitnow.ch/jobs/companies/callista-group-ag/senior-devops-engineer-genai-rag-zurich-22387"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "7b05beed3980d65f": {
       "id": "7b05beed3980d65f",
@@ -44465,7 +45459,9 @@
         "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/senior-applikations-entwickler-business-data-analyst-devops-22192-80-100-winterthur-195751"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "362013bbc4833f39": {
       "id": "362013bbc4833f39",
@@ -44566,7 +45562,9 @@
         "https://www.arbeitnow.nl/jobs/companies/dpg-media/backend-engineer-genai-platform-amsterdam-15179"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "c2ae34f850670e55": {
       "id": "c2ae34f850670e55",
@@ -44639,7 +45637,9 @@
         "https://www.linkedin.com/posts/lindsayleemyketey_tech-career-discoverability-guide-randstad-activity-7536534644951941122-MDaM"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "4b464c7563f38689": {
       "id": "4b464c7563f38689",
@@ -44713,7 +45713,9 @@
         "https://www.linkedin.com/posts/punitmiddha_linkedintips-linkedinoptimization-careerguidance-activity-7538537204441149441-cV6B"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "1f676f47f88395f1": {
       "id": "1f676f47f88395f1",
@@ -44801,7 +45803,9 @@
         "attempts": 1,
         "sent_at": "2026-12-22T03:34:15+00:00"
       },
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "adb5ae44d0b6dee6": {
       "id": "adb5ae44d0b6dee6",
@@ -44878,7 +45882,9 @@
         "https://www.linkedin.com/posts/urji-mijena_were-hiring-devops-devsecops-engineers-activity-7534570658014461953-3zCA"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "279a55853d4bb270": {
       "id": "279a55853d4bb270",
@@ -44957,7 +45963,9 @@
         "https://www.linkedin.com/posts/ananya-bhattacharjee-a9762017b_oracle-hiring-employeereferral-activity-7533921027752583168-U7WQ"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "f8adcb4451859f3f": {
       "id": "f8adcb4451859f3f",
@@ -45038,7 +46046,9 @@
         "https://www.linkedin.com/posts/sneha-n-87b5b7207_hiring-pythondeveloper-kubernetes-activity-7533399587299151873-3BEt"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "0ee8a1c561260d7c": {
       "id": "0ee8a1c561260d7c",
@@ -45116,7 +46126,9 @@
         "https://www.linkedin.com/posts/lavanyakumaresan_network-cloud-engineer-aws-azure-terraform-activity-7532284551855976448-EtgQ"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "d388bd5747c8154f": {
       "id": "d388bd5747c8154f",
@@ -45193,7 +46205,9 @@
         "https://www.linkedin.com/posts/swati-singh-1234abc_hiring-cloudinfrastructureengineer-azure-activity-7530492221549379584-pCF1"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "55d28385702d2f57": {
       "id": "55d28385702d2f57",
@@ -45271,7 +46285,9 @@
         "https://www.linkedin.com/posts/srinivas-tholem-49326b16_we-are-hiring-machine-learning-engineer-activity-7534303940901920768-6N0a"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "c579e2cfa2c45e79": {
       "id": "c579e2cfa2c45e79",
@@ -45359,7 +46375,9 @@
         "attempts": 1,
         "sent_at": "2026-12-22T03:34:15+00:00"
       },
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "9be93364616430e2": {
       "id": "9be93364616430e2",
@@ -45434,7 +46452,9 @@
         "https://www.linkedin.com/feed/update/urn:li:activity:7536973674646540288"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "63b6d84af251064e": {
       "id": "63b6d84af251064e",
@@ -45517,7 +46537,9 @@
         "https://www.linkedin.com/posts/payal-bhuriya_azure-devops-engineer-activity-7533789102085763072-Niyc"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "ccdd78dc532d9296": {
       "id": "ccdd78dc532d9296",
@@ -45591,7 +46613,9 @@
         "https://www.linkedin.com/posts/indu-cv-talentacquisition_hiring-systems-cloud-engineer-milestone-activity-7531338165140369408-4C5l"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "f0349e80aa92909b": {
       "id": "f0349e80aa92909b",
@@ -45664,7 +46688,9 @@
         "https://www.linkedin.com/posts/kashish-singhal-57b444223_hiring-cloudengineer-gcp-activity-7530712671617392640-wX8c"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "1dd3e54675d57d3f": {
       "id": "1dd3e54675d57d3f",
@@ -45741,7 +46767,9 @@
         "https://www.linkedin.com/posts/harirajaselvam_hiring-azure-devops-activity-7533955308403048448-HujK"
       ],
       "notification": {},
-      "evidence_type": "search_snippet"
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
     },
     "4d5c119402838389": {
       "id": "4d5c119402838389",
@@ -45855,7 +46883,9 @@
         "https://himalayas.app/companies/wellhub/jobs/staff-platform-engineer-observability-9089922926"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     },
     "ea32d4949a1ab587": {
       "id": "ea32d4949a1ab587",
@@ -45940,7 +46970,9 @@
         "https://himalayas.app/companies/joinroot/jobs/staff-software-engineer-ai-platform"
       ],
       "notification": {},
-      "evidence_type": "api_description"
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
     }
   }
 }

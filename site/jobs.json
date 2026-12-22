@@ -1,13 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T03:37:28+00:00",
-  "last_successful_scan": "2026-12-22T03:37:24+00:00",
-  "last_run": "2026-12-22T03:37:24+00:00",
+  "generated_at": "2026-12-22T03:44:46+00:00",
+  "last_successful_scan": "2026-12-22T03:44:40+00:00",
+  "last_run": "2026-12-22T03:44:40+00:00",
   "stats": {
     "total_discovered": 501,
     "confirmed_email_jobs": 44,
     "listed_jobs": 20,
     "review_jobs": 15,
+    "freelance_projects": 0,
     "new_today": 2,
     "new_7_days": 20,
     "strong_matches": 0,
@@ -78,6 +79,17 @@
         "listed": 0
       },
       {
+        "name": "LinkedIn freelance posts",
+        "key": "linkedin_freelance",
+        "last_run": "2026-12-22T03:44:40+00:00",
+        "last_success": "2026-12-22T03:44:40+00:00",
+        "last_status": "ok",
+        "last_error": null,
+        "last_note": "",
+        "discovered": 0,
+        "listed": 0
+      },
+      {
         "name": "LinkedIn posts",
         "key": "linkedin_posts",
         "last_run": "2026-12-22T03:28:48+00:00",
@@ -134,6 +146,7 @@
       "source": "linkedin_posts",
       "source_type": "linkedin_post",
       "evidence_type": "search_snippet",
+      "engagement": "job",
       "source_label": "LinkedIn posts",
       "sources_seen": [
         "LinkedIn posts"
@@ -154,6 +167,7 @@
       "evidence_excerpt": "Please share resume at jeet@iconma.com Must have : Recent Azure Devops experience.",
       "evidence_url": "https://www.linkedin.com/posts/jeet-pandey-674434149_azuredevopsengineer-activity-7537275323558604800-dsGt",
       "description_excerpt": "Azure DevOps Engineer Wanted - Dallas, Atlanta, New ...\nPlease share resume at jeet@iconma.com Must have : Recent Azure Devops experience. Remote Duration: 6 months with possible extension. s.maurya@iconma.com. ...",
+      "contact": null,
       "verification_status": "Email application confirmed"
     },
     {
@@ -177,6 +191,7 @@
       "source": "linkedin_posts",
       "source_type": "linkedin_post",
       "evidence_type": "search_snippet",
+      "engagement": "job",
       "source_label": "LinkedIn posts",
       "sources_seen": [
         "LinkedIn posts"
@@ -197,6 +212,7 @@
       "evidence_excerpt": "You'll need at least a year of experience, more for senior roles. send your application to info@hirexel.com.",
       "evidence_url": "https://www.linkedin.com/posts/hirexel_hiring-devops-azure-activity-7539239507448143874-_yey",
       "description_excerpt": "Azure DevOps Engineer Jobs in India\nYou'll need at least a year of experience, more for senior roles. send your application to info@hirexel.com. Full role details and the apply. Or send your CV ...",
+      "contact": null,
       "verification_status": "Email application confirmed"
     },
     {
@@ -220,6 +236,7 @@
       "source": "linkedin_posts",
       "source_type": "linkedin_post",
       "evidence_type": "search_snippet",
+      "engagement": "job",
       "source_label": "LinkedIn posts",
       "sources_seen": [
         "LinkedIn posts"
@@ -240,6 +257,7 @@
       "evidence_excerpt": "Interested candidates can please send over your resumes to careers@rmsitsolutions.com.",
       "evidence_url": "https://www.linkedin.com/posts/smeeta-mandasoppi-0a3599282_hiring-azuredevops-devopsjobs-activity-7534554299406639104-GFDN",
       "description_excerpt": "Azure DevOps Engineer Job in Randburg, South Africa\nInterested candidates can please send over your resumes to careers@rmsitsolutions.com. Email Your CV: ramya.r@spstaffing.in",
+      "contact": null,
       "verification_status": "Email application confirmed"
     },
     {
@@ -263,6 +281,7 @@
       "source": "linkedin_posts",
       "source_type": "linkedin_post",
       "evidence_type": "search_snippet",
+      "engagement": "job",
       "source_label": "LinkedIn posts",
       "sources_seen": [
         "LinkedIn posts"
@@ -283,6 +302,7 @@
       "evidence_excerpt": "Share resumes: shiv.sharma@deskpei.com.",
       "evidence_url": "https://www.linkedin.com/posts/abhishek-gupta-5b9417179_mandatoryskills-repository-devops-activity-7533255268357529600-ehpo",
       "description_excerpt": "Azure DevOps Engineer Wanted in Alpharetta GA ...\nShare resumes: shiv.sharma@deskpei.com. Interested candidates, please share your updated resume along with contact details. #Hiring #AzureDevOps",
+      "contact": null,
       "verification_status": "Email application confirmed"
     },
     {
@@ -306,6 +326,7 @@
       "source": "linkedin_posts",
       "source_type": "linkedin_post",
       "evidence_type": "search_snippet",
+      "engagement": "job",
       "source_label": "LinkedIn posts",
       "sources_seen": [
         "LinkedIn posts"
@@ -325,6 +346,7 @@
       "evidence_excerpt": "Send your resume to jalbarello@kopiustech.com.",
       "evidence_url": "https://www.linkedin.com/posts/josefinaalbarello_us-careers-hiring-activity-7537242280013746176-kNa-",
       "description_excerpt": "US DevOps SRE Platform Engineer Jobs at Kopiustech\nSend your resume to jalbarello@kopiustech.com. You'll work on AI platforms, Kubernetes-based environments, in a fully remote setup across the #US. send your ...",
+      "contact": null,
       "verification_status": "Email application confirmed"
     },
     {
@@ -348,6 +370,7 @@
       "source": "linkedin_posts",
       "source_type": "linkedin_post",
       "evidence_type": "search_snippet",
+      "engagement": "job",
       "source_label": "LinkedIn posts",
       "sources_seen": [
         "LinkedIn posts"
@@ -368,6 +391,7 @@
       "evidence_excerpt": "Please share your updated resume at: kevin.nandha@deltassi.com Please feel free to share this opportunity with your ...",
       "evidence_url": "https://www.linkedin.com/posts/kevinnandha_hiring-azuredevops-seniorazuredevopsengineer-activity-7533645345793318912-d3_O",
       "description_excerpt": "Senior Azure DevOps Engineer - Buffalo NY\nHiring: Senior Azure DevOps Engineer. Please share your updated resume at: kevin.nandha@deltassi.com Please feel free to share this opportunity with your ...",
+      "contact": null,
       "verification_status": "Email application confirmed"
     },
     {
@@ -391,6 +415,7 @@
       "source": "linkedin_posts",
       "source_type": "linkedin_post",
       "evidence_type": "search_snippet",
+      "engagement": "job",
       "source_label": "LinkedIn posts",
       "sources_seen": [
         "LinkedIn posts"
@@ -411,6 +436,7 @@
       "evidence_excerpt": "Apply: send your CV to docs@sponsorapply.com",
       "evidence_url": "https://www.linkedin.com/posts/globalremotehq_claranetitalia-cloudengineer-awsengineer-activity-7530610836982226944-emui",
       "description_excerpt": "Cloud Engineer AWS Azure Full Remote Job Claranetitalia\nCaught in a LinkedIn hiring post … 100% Remote, worldwide 💰 $100,000 – $160,000 / year. Apply: send your CV to docs@sponsorapply.com",
+      "contact": null,
       "verification_status": "Email application confirmed"
     },
     {
@@ -434,6 +460,7 @@
       "source": "linkedin_posts",
       "source_type": "linkedin_post",
       "evidence_type": "search_snippet",
+      "engagement": "job",
       "source_label": "LinkedIn posts",
       "sources_seen": [
         "LinkedIn posts"
@@ -453,6 +480,7 @@
       "evidence_excerpt": "Please share your updated CV at murali@rapinnotech.my or DM me directly.",
       "evidence_url": "https://www.linkedin.com/posts/murali-krishna-b440b723_hiring-kubernetes-sre-activity-7530192945191473152-XQUS",
       "description_excerpt": "Kubernetes SRE Engineer Job in Singapore Remote\nWE ARE HIRING | Kubernetes. Singapore Work Mode: Remote. Please share your updated CV at murali@rapinnotech.my or DM me directly. Please share your updated CV ...",
+      "contact": null,
       "verification_status": "Email application confirmed"
     },
     {
@@ -476,6 +504,7 @@
       "source": "linkedin_posts",
       "source_type": "linkedin_post",
       "evidence_type": "search_snippet",
+      "engagement": "job",
       "source_label": "LinkedIn posts",
       "sources_seen": [
         "LinkedIn posts"
@@ -494,6 +523,7 @@
       "evidence_excerpt": "Email your updated resume to titas.datta@nexaracloudlabs.com with: Contact ...",
       "evidence_url": "https://www.linkedin.com/posts/nexsphere-in_hiring-devopsjobs-cloudcomputing-activity-7539195343889113088-MWnW",
       "description_excerpt": "Infrastructure Engineer - Cloud Gaming & AI - Mumbai, India\nEmail your updated resume to titas.datta@nexaracloudlabs.com with: Contact ... HIRING | Infrastructure Specialist – AWS DevOps Nexzibyte Solutions is looking for ...",
+      "contact": null,
       "verification_status": "Email application confirmed"
     },
     {
@@ -517,6 +547,7 @@
       "source": "linkedin_posts",
       "source_type": "linkedin_post",
       "evidence_type": "search_snippet",
+      "engagement": "job",
       "source_label": "LinkedIn posts",
       "sources_seen": [
         "LinkedIn posts"
@@ -535,6 +566,7 @@
       "evidence_excerpt": "Send your resume to hr@1rivet.com.",
       "evidence_url": "https://www.linkedin.com/posts/rukshar-rangara-ba6b80189_hiring-devops-devsecops-activity-7530957048109346817-9pB2",
       "description_excerpt": "DevOps Engineer Jobs at 1Rivet India LLP\nSend your resume to hr@1rivet.com. Please mention the role and level you're ... We're looking for an AWS DevOps Engineer to join our team!",
+      "contact": null,
       "verification_status": "Email application confirmed"
     },
     {
@@ -558,6 +590,7 @@
       "source": "linkedin_posts",
       "source_type": "linkedin_post",
       "evidence_type": "search_snippet",
+      "engagement": "job",
       "source_label": "LinkedIn posts",
       "sources_seen": [
         "LinkedIn posts"
@@ -578,6 +611,7 @@
       "evidence_excerpt": "Please share your resumes:suresh@dataspectron.com 📞 Contact: +1 469 327 1767 ・ candidates currently based in the USA can share their updated resumes via DM. ...",
       "evidence_url": "https://www.linkedin.com/posts/suresh-yallavula-543191256_immediate-hiring-devops-platform-engineer-activity-7530730421186265088-OOuZ",
       "description_excerpt": "Azure DevOps Platform Engineer Job | Suresh .Yallavula ...\nPlease share your resumes:suresh@dataspectron.com 📞 Contact: +1 469 327 1767 ・ candidates currently based in the USA can share their updated resumes via DM. ...",
+      "contact": null,
       "verification_status": "Email application confirmed"
     },
     {
@@ -601,6 +635,7 @@
       "source": "linkedin_posts",
       "source_type": "linkedin_post",
       "evidence_type": "search_snippet",
+      "engagement": "job",
       "source_label": "LinkedIn posts",
       "sources_seen": [
         "LinkedIn posts"
@@ -619,6 +654,7 @@
       "evidence_excerpt": "Share your resume on parth.kognolikar@quantumcorrp.com … please DM me or share your resume at saloni@anekats.com. #Hiring #Terraform",
       "evidence_url": "https://www.linkedin.com/posts/reachvikassuhag_were-hiring-cloud-engineers-location-activity-7533912785559162880-PdmI",
       "description_excerpt": "Cloud Engineer Jobs in Alpharetta GA and NYC\nInterested candidates? Share your resume on parth.kognolikar@quantumcorrp.com … please DM me or share your resume at saloni@anekats.com. #Hiring #Terraform",
+      "contact": null,
       "verification_status": "Email application confirmed"
     },
     {
@@ -642,6 +678,7 @@
       "source": "linkedin_posts",
       "source_type": "linkedin_post",
       "evidence_type": "search_snippet",
+      "engagement": "job",
       "source_label": "LinkedIn posts",
       "sources_seen": [
         "LinkedIn posts"
@@ -662,6 +699,7 @@
       "evidence_excerpt": "Interested candidates, please share your updated resume at riya@univedgeconsulting.com #Hiring #AWS #Terraform",
       "evidence_url": "https://www.linkedin.com/posts/riya-kori-187546239_hiring-aws-terraform-activity-7536808369920131072-iYNL",
       "description_excerpt": "AWS Terraform Engineers Wanted - Contract to Hire\nWe're Hiring: AWS / Terraform Engineers. Expert-level hands-on experience in AWS & Terraform (9+/10). Interested candidates, please share your updated resume ...",
+      "contact": null,
       "verification_status": "Email application confirmed"
     },
     {
@@ -685,6 +723,7 @@
       "source": "linkedin_posts",
       "source_type": "linkedin_post",
       "evidence_type": "search_snippet",
+      "engagement": "job",
       "source_label": "LinkedIn posts",
       "sources_seen": [
         "LinkedIn posts"
@@ -703,6 +742,7 @@
       "evidence_excerpt": "Interested candidates, please share your updated resume at Saloni@anekats.com and LinkedIn profile via DM.",
       "evidence_url": "https://www.linkedin.com/posts/saloni-yadav-06767a26a_hiring-devopsengineer-githubenterprise-activity-7534633628023222272-HH1p",
       "description_excerpt": "Senior DevOps Engineer GitHub Enterprise Terraform ...\nHiring: Senior DevOps / Data Platform Engineer. Interested candidates, please share your updated resume at Saloni@anekats.com and LinkedIn profile via DM.",
+      "contact": null,
       "verification_status": "Email application confirmed"
     },
     {
@@ -726,6 +766,7 @@
       "source": "linkedin_posts",
       "source_type": "linkedin_post",
       "evidence_type": "search_snippet",
+      "engagement": "job",
       "source_label": "LinkedIn posts",
       "sources_seen": [
         "LinkedIn posts"
@@ -744,6 +785,7 @@
       "evidence_excerpt": "Kubernetes CyberArk Engineer Location: Dallas, TX (100% Remote) Please share your resume to Naresh@centillioninfotech.com.",
       "evidence_url": "https://www.linkedin.com/posts/anand-kumar-0634347a_hiring-kubernetes-cyberark-engineer-activity-7533568174995234816-el8g",
       "description_excerpt": "Kubernetes CyberArk Engineer Wanted Dallas TX Remote\nHIRING | Kubernetes CyberArk Engineer Location: Dallas, TX (100% Remote) Please share your resume to Naresh@centillioninfotech.com. Interested candidates, ...",
+      "contact": null,
       "verification_status": "Email application confirmed"
     },
     {
@@ -767,6 +809,7 @@
       "source": "linkedin_posts",
       "source_type": "linkedin_post",
       "evidence_type": "search_snippet",
+      "engagement": "job",
       "source_label": "LinkedIn posts",
       "sources_seen": [
         "LinkedIn posts"
@@ -789,6 +832,7 @@
       "evidence_excerpt": "AWS / Azure / GCP Workflow Automation & DevOps Interested candidates, please share your updated resume. saibhargavi@infogine.com #Hiring #IBMJobs #DevOps ...",
       "evidence_url": "https://www.linkedin.com/posts/bharathkumar-reddy-n_hiring-devops-devops-activity-7531718737201258496-5OwB",
       "description_excerpt": "Bharath Kumar Reddy N.'s Post\n... AWS / Azure / GCP Workflow Automation & DevOps Interested candidates, please share your updated resume. saibhargavi@infogine.com #Hiring #IBMJobs #DevOps ...",
+      "contact": null,
       "verification_status": "Email application confirmed"
     },
     {
@@ -812,6 +856,7 @@
       "source": "linkedin_posts",
       "source_type": "linkedin_post",
       "evidence_type": "search_snippet",
+      "engagement": "job",
       "source_label": "LinkedIn posts",
       "sources_seen": [
         "LinkedIn posts"
@@ -830,6 +875,7 @@
       "evidence_excerpt": "Interested candidates can share their updated resumes to contact@navthrough.incontact@navthrough.in",
       "evidence_url": "https://www.linkedin.com/posts/poorvika-r-0b4318216_hiring-nocsupportengineer-nocjobs-activity-7530883714579460096-ArZs",
       "description_excerpt": "NOC Support Engineer - FlyCT India Private Ltd\nSRE and DevOps. Interested candidates can share their updated resumes to contact@navthrough.incontact@navthrough.in",
+      "contact": null,
       "verification_status": "Email application confirmed"
     },
     {
@@ -853,6 +899,7 @@
       "source": "linkedin_posts",
       "source_type": "linkedin_post",
       "evidence_type": "search_snippet",
+      "engagement": "job",
       "source_label": "LinkedIn posts",
       "sources_seen": [
         "LinkedIn posts"
@@ -867,6 +914,7 @@
       "evidence_excerpt": "Share your updated resume at: poojitha.k.yadav@gmail.com.",
       "evidence_url": "https://www.linkedin.com/posts/poojitha-k-b-258a29259_actively-hiring-cloud-ops-engineer-activity-7534514323990405121-m8z-",
       "description_excerpt": "Full-Time Job Summary We are looking for an experienced ...\nCLOUD OPS ENGINEER Location: Bangalore, India Experience: 5+ Years. Share your updated resume at: poojitha.k.yadav@gmail.com. Share your updated resume via DM.",
+      "contact": null,
       "verification_status": "Email application confirmed"
     },
     {
@@ -890,6 +938,7 @@
       "source": "linkedin_posts",
       "source_type": "linkedin_post",
       "evidence_type": "search_snippet",
+      "engagement": "job",
       "source_label": "LinkedIn posts",
       "sources_seen": [
         "LinkedIn posts"
@@ -904,6 +953,7 @@
       "evidence_excerpt": "Immediate Interview Positions-Send resume to ranjith@gacsol.com 1.Job Title :: Power BI Architect with Microsoft Fabric exp Location :: Newark NJ or Tampa ...",
       "evidence_url": "https://www.linkedin.com/posts/ranjith-s-a888a5163_immediate-interview-positions-send-resume-activity-7533599304683315200-jPAt",
       "description_excerpt": "Power BI Architect & AI Platform Engineer Openings\nImmediate Interview Positions-Send resume to ranjith@gacsol.com 1.Job Title :: Power BI Architect with Microsoft Fabric exp Location :: Newark NJ or Tampa ...",
+      "contact": null,
       "verification_status": "Email application confirmed"
     },
     {
@@ -927,6 +977,7 @@
       "source": "linkedin_posts",
       "source_type": "linkedin_post",
       "evidence_type": "search_snippet",
+      "engagement": "job",
       "source_label": "LinkedIn posts",
       "sources_seen": [
         "LinkedIn posts"
@@ -941,9 +992,11 @@
       "evidence_excerpt": "How to Apply: Send your updated CV to hrsaudi2627@gmail.com Please include your: - Years of experience - Cloud platform expertise and certifications - ...",
       "evidence_url": "https://www.linkedin.com/posts/telenoc_telenoc-hiring-cloudengineer-activity-7537867171423555584-7krx",
       "description_excerpt": "Cloud Engineer Job Opening at TeleNoc\nHow to Apply: Send your updated CV to hrsaudi2627@gmail.com Please include your: - Years of experience - Cloud platform expertise and certifications - ...",
+      "contact": null,
       "verification_status": "Email application confirmed"
     }
   ],
+  "freelance_jobs": [],
   "review_jobs": [
     {
       "id": "57a384ee81643eef",
@@ -966,6 +1019,7 @@
       "source": "hn_whoishiring",
       "source_type": "public_board",
       "evidence_type": "api_description",
+      "engagement": "job",
       "source_label": "Hacker News",
       "sources_seen": [
         "Hacker News"
@@ -1002,6 +1056,7 @@
       "evidence_excerpt": "To apply, email your resume to tim [at] braidfi.com with \"HN – DevOps Engineer\" in the subject.",
       "evidence_url": "https://news.ycombinator.com/item?id=50766939",
       "description_excerpt": "Braid Technologies | DevOps Engineer | REMOTE (US only) | Full-time | $110k–$135k + equity | https://www.braidfi.com\nBraid makes banks \"developer friendly.\" Partner banks and fintechs use our platform to move money over ACH, wire, FedNow and card networks, so uptime, security and auditability matter every day.\nWe're hiring a DevOps Engineer to own our AWS infrastructure as code (CloudFormation). You'd also own networking (VPCs, VPN, Route 53, TLS, WAF/CloudFront, the FortiGate edge), CI/CD for our Java/Spring Boot and Python services, and the infrastructure controls behind our SOC 1 and SOC 2…",
+      "contact": null,
       "verification_status": "Email application confirmed",
       "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: location not open to the candidate (remote but restricted (REMOTE (US))"
     },
@@ -1026,6 +1081,7 @@
       "source": "jobicy",
       "source_type": "public_board",
       "evidence_type": "api_description",
+      "engagement": "job",
       "source_label": "Jobicy",
       "sources_seen": [
         "Jobicy"
@@ -1058,6 +1114,7 @@
       "evidence_excerpt": null,
       "evidence_url": null,
       "description_excerpt": "Principal Consultant (DevOps)\nXebia is a pioneering Software Engineering and IT consultancy company, transforming and executing at the intersection of Domain and Technology to create digital leaders for our people, clients, partners, and communities.\n\nWith over 20 years of experience, we help the world’s top 250 companies and category leaders overcome digital challenges, embrace innovation, adopt new technology, and implement new business models. In addition to high-quality consulting, we also provide offshoring and nearshoring services.\n\nWe are organized in complementary chapters – teams wit…",
+      "contact": null,
       "verification_status": "NEEDS_MANUAL_VERIFICATION",
       "review_reason": "Email application mentioned but the address could not be verified automatically: email application mentioned but no address present in the readable text"
     },
@@ -1082,6 +1139,7 @@
       "source": "linkedin_posts",
       "source_type": "linkedin_post",
       "evidence_type": "search_snippet",
+      "engagement": "job",
       "source_label": "LinkedIn posts",
       "sources_seen": [
         "LinkedIn posts"
@@ -1100,6 +1158,7 @@
       "evidence_excerpt": null,
       "evidence_url": null,
       "description_excerpt": "AWS DevOps Engineer Hiring in Atlanta GA\nPosition: AWS DevOps engineer Location: Atlanta, GA onsite Experience: 10+ Years Visa: W2 Only. Please share your updated resume or connect with. Email: vamsi@ ...",
+      "contact": null,
       "verification_status": "NEEDS_MANUAL_VERIFICATION",
       "review_reason": "Email application mentioned but the address could not be verified automatically: email application mentioned but no address present in the readable text"
     },
@@ -1124,6 +1183,7 @@
       "source": "linkedin_posts",
       "source_type": "linkedin_post",
       "evidence_type": "search_snippet",
+      "engagement": "job",
       "source_label": "LinkedIn posts",
       "sources_seen": [
         "LinkedIn posts"
@@ -1138,6 +1198,7 @@
       "evidence_excerpt": "Send your resume to Mathiyazhagan.Chinnadurai@innovasolutions.com or DM me here on LinkedIn.",
       "evidence_url": "https://www.linkedin.com/posts/soniyaa-tripaathi-a1876a1a0_hiring-cloudai-mlops-activity-7538541304075472897-Gli4",
       "description_excerpt": "Cloud AI Infrastructure & MLOps Engineer Wanted\nWe are looking for an experienced Cloud. Send your resume to Mathiyazhagan.Chinnadurai@innovasolutions.com or DM me here on LinkedIn. Location: PAN India 💼 ...",
+      "contact": null,
       "verification_status": "Email application confirmed",
       "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60"
     },
@@ -1162,6 +1223,7 @@
       "source": "linkedin_posts",
       "source_type": "linkedin_post",
       "evidence_type": "search_snippet",
+      "engagement": "job",
       "source_label": "LinkedIn posts",
       "sources_seen": [
         "LinkedIn posts"
@@ -1180,6 +1242,7 @@
       "evidence_excerpt": "Share your updated resume via DM or pavansaikandala.hr@gmail.com Let's connect with the right talent! 🤝 #Hiring #KubernetesJobs",
       "evidence_url": "https://www.linkedin.com/posts/anisha-kammanathi-2ab43227_kubernetes-devops-oms-activity-7534602898324733953-KKm2",
       "description_excerpt": "Kubernetes OMS Deployment Engineer Remote USA\nInterested candidates? Share your updated resume via DM or pavansaikandala.hr@gmail.com Let's connect with the right talent! 🤝 #Hiring #KubernetesJobs",
+      "contact": null,
       "verification_status": "Email application confirmed",
       "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: fewer than 2 matching core skills"
     },
@@ -1204,6 +1267,7 @@
       "source": "linkedin_posts",
       "source_type": "linkedin_post",
       "evidence_type": "search_snippet",
+      "engagement": "job",
       "source_label": "LinkedIn posts",
       "sources_seen": [
         "LinkedIn posts"
@@ -1224,6 +1288,7 @@
       "evidence_excerpt": "Share your resume at: ritu@yptllc.com HIRING",
       "evidence_url": "https://www.linkedin.com/posts/ritu-nagi-95ba78141_hiring-terraform-gcp-activity-7533528693600829441-gPaP",
       "description_excerpt": "Terraform GCP DevOps Engineer Job in New Jersey\nShare your resume at: ritu@yptllc.com HIRING | TERRAFORM GCP DEVOPS ENGINEER Location: New Jersey (Onsite) Experience: 8+ Years Mandatory Skills: Strong ...",
+      "contact": null,
       "verification_status": "Email application confirmed",
       "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 8+ yrs, candidate has 3.4"
     },
@@ -1248,6 +1313,7 @@
       "source": "linkedin_posts",
       "source_type": "linkedin_post",
       "evidence_type": "search_snippet",
+      "engagement": "job",
       "source_label": "LinkedIn posts",
       "sources_seen": [
         "LinkedIn posts"
@@ -1266,6 +1332,7 @@
       "evidence_excerpt": "Share your CV: anushi.mishra@aceiserv.com.",
       "evidence_url": "https://www.linkedin.com/posts/anushi-mishra-4a3427174_hiring-aws-devops-activity-7531332001535234050-Jfbq",
       "description_excerpt": "AWS DevOps Engineer with SecOps Experience Wanted\nInterested and CV Shared. Share your CV: anushi.mishra@aceiserv.com. Remote Employment: Contract Experience: 8–10 Years",
+      "contact": null,
       "verification_status": "Email application confirmed",
       "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 8+ yrs, candidate has 3.4"
     },
@@ -1290,6 +1357,7 @@
       "source": "linkedin_posts",
       "source_type": "linkedin_post",
       "evidence_type": "search_snippet",
+      "engagement": "job",
       "source_label": "LinkedIn posts",
       "sources_seen": [
         "LinkedIn posts"
@@ -1310,6 +1378,7 @@
       "evidence_excerpt": "Interested candidates, please share your updated resume at: npadala@aquainsys.com … 15+ years of experience ...",
       "evidence_url": "https://www.linkedin.com/posts/kartik-sana-5b07a5255_seniorazuredevopswithgithubdevopsengineerexp-activity-7534617114452590592-wnEA",
       "description_excerpt": "Senior Azure DevOps Engineer Job Dallas Phoenix\nHiring: Azure DevOps Engineer 📍 Location: Remote 💼. Interested candidates, please share your updated resume at: npadala@aquainsys.com … 15+ years of experience ...",
+      "contact": null,
       "verification_status": "Email application confirmed",
       "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 15+ yrs, candidate has 3.4"
     },
@@ -1334,6 +1403,7 @@
       "source": "linkedin_posts",
       "source_type": "linkedin_post",
       "evidence_type": "search_snippet",
+      "engagement": "job",
       "source_label": "LinkedIn posts",
       "sources_seen": [
         "LinkedIn posts"
@@ -1348,6 +1418,7 @@
       "evidence_excerpt": null,
       "evidence_url": null,
       "description_excerpt": "Terasync Tech Hiring Full Stack Developer DevOps ...\n**How to Apply:** Do NOT send CVs via LinkedIn DM. ✓ Send your updated CV along with answers to the pre-interview questions. Email: https://lnkd.in ...",
+      "contact": null,
       "verification_status": "NEEDS_MANUAL_VERIFICATION",
       "review_reason": "Email application mentioned but the address could not be verified automatically: email application mentioned but no address present in the readable text"
     },
@@ -1372,6 +1443,7 @@
       "source": "linkedin_posts",
       "source_type": "linkedin_post",
       "evidence_type": "search_snippet",
+      "engagement": "job",
       "source_label": "LinkedIn posts",
       "sources_seen": [
         "LinkedIn posts"
@@ -1392,6 +1464,7 @@
       "evidence_excerpt": "Please share me your resume at raj@convextech.com raj@convextech.com Position: Senior Azure Cloud OR Azure DevSecOps Engineer Location: Remote Duration: 6 ...",
       "evidence_url": "https://www.linkedin.com/posts/md-raj-khan-9b1498204_im-hiring-know-anyone-who-might-be-interested-activity-7530656616606625792-IVYY",
       "description_excerpt": "Senior Azure DevSecOps Engineer Wanted - Remote 6 ...\nPlease share me your resume at raj@convextech.com raj@convextech.com Position: Senior Azure Cloud OR Azure DevSecOps Engineer Location: Remote Duration: 6 ...",
+      "contact": null,
       "verification_status": "Email application confirmed",
       "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 10+ yrs, candidate has 3.4"
     },
@@ -1416,6 +1489,7 @@
       "source": "linkedin_posts",
       "source_type": "linkedin_post",
       "evidence_type": "search_snippet",
+      "engagement": "job",
       "source_label": "LinkedIn posts",
       "sources_seen": [
         "LinkedIn posts"
@@ -1436,6 +1510,7 @@
       "evidence_excerpt": "Share your CV at dev@exceltechcomputers.com.",
       "evidence_url": "https://www.linkedin.com/posts/devesh-kumar122_hiring-yes-hiring-activity-7534476496258715648-iS6J",
       "description_excerpt": "Devesh Kumar's Post\nBulk hiring for Azure DevOps. Share your CV at dev@exceltechcomputers.com. Experience Required: 9–15 Years Salary Budget: Up to ₹32 LPA Joining: Immediate",
+      "contact": null,
       "verification_status": "Email application confirmed",
       "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 9+ yrs, candidate has 3.4"
     },
@@ -1460,6 +1535,7 @@
       "source": "linkedin_posts",
       "source_type": "linkedin_post",
       "evidence_type": "search_snippet",
+      "engagement": "job",
       "source_label": "LinkedIn posts",
       "sources_seen": [
         "LinkedIn posts"
@@ -1474,6 +1550,7 @@
       "evidence_excerpt": "Kopius is looking for talented Senior Platform Engineers, Location: Remote – USA >> Send your resume to jalbarello@kopiustech.com and explore your next ...",
       "evidence_url": "https://www.linkedin.com/posts/josefinaalbarello_hiring-platformengineering-mlops-activity-7531377683860099073-eeBv",
       "description_excerpt": "Senior Platform Engineers & Engineers Wanted - Remote ...\nKopius is looking for talented Senior Platform Engineers, Location: Remote – USA >> Send your resume to jalbarello@kopiustech.com and explore your next ...",
+      "contact": null,
       "verification_status": "Email application confirmed",
       "review_reason": "Email application confirmed, but match score below threshold: match score 55 < 60"
     },
@@ -1498,6 +1575,7 @@
       "source": "hn_whoishiring",
       "source_type": "public_board",
       "evidence_type": "api_description",
+      "engagement": "job",
       "source_label": "Hacker News",
       "sources_seen": [
         "Hacker News"
@@ -1516,6 +1594,7 @@
       "evidence_excerpt": "To apply, email careers@perpetualautomata.com with a short note, GitHub or site, and the role you’re interested in.",
       "evidence_url": "https://news.ycombinator.com/item?id=50718260",
       "description_excerpt": "Perpetual Automata | Research, ML, infra, systems, GTM, ops | San Francisco | ONSITE | Full-time | up to $300k + equity | https://perpetualautomata.com/careers\nWe’re a research lab studying how AI agents behave in the most complex scenarios. Things like novel, highly sophisticated agent configurations, coordination across large swarms, and agent clusters that try to avoid discovery.\nWe build environments to run these complex scenarios and analyze them in extreme depth. Our tech enables researchers in alignment, safety, and security to better understand how malicious/misaligned agents might im…",
+      "contact": null,
       "verification_status": "Email application confirmed",
       "review_reason": "Email application confirmed, but match score below threshold: match score 53 < 60"
     },
@@ -1540,6 +1619,7 @@
       "source": "linkedin_posts",
       "source_type": "linkedin_post",
       "evidence_type": "search_snippet",
+      "engagement": "job",
       "source_label": "LinkedIn posts",
       "sources_seen": [
         "LinkedIn posts"
@@ -1554,6 +1634,7 @@
       "evidence_excerpt": "Hiring : \"DevOps Engineer\" AND \" Dot Net developer\" Send resume : Srinivas.m@eraytec.com Hiring: DevOps Engineer Location: Remote (US) Experience: 8-10 ...",
       "evidence_url": "https://www.linkedin.com/posts/srinivas-m-210654255_hiring-devops-engineer-and-dot-net-activity-7531391241649926144-ckck",
       "description_excerpt": "DevOps Engineer & .NET C# Developer Jobs - Remote US\nHiring : \"DevOps Engineer\" AND \" Dot Net developer\" Send resume : Srinivas.m@eraytec.com Hiring: DevOps Engineer Location: Remote (US) Experience: 8-10 ...",
+      "contact": null,
       "verification_status": "Email application confirmed",
       "review_reason": "Email application confirmed, but match score below threshold: match score 51 < 60"
     },
@@ -1578,6 +1659,7 @@
       "source": "hn_whoishiring",
       "source_type": "public_board",
       "evidence_type": "api_description",
+      "engagement": "job",
       "source_label": "Hacker News",
       "sources_seen": [
         "Hacker News"
@@ -1596,6 +1678,7 @@
       "evidence_excerpt": "Full job descriptions here: https://n26.com/en-eu/careers, you can email me with questions/resumes dmitrii.sergeev@n26.com",
       "evidence_url": "https://news.ycombinator.com/item?id=50806211",
       "description_excerpt": "N26 SE | Sr. and Mid SRE | Berlin, Barcelona| https://www.n26.com | Full-time\nN26 has reimagined banking for today’s digital world. Technology and design empower everything we do and it’s how we are building the global banking platform the world loves to use.\nWe've eliminated physical branches, paperwork, and hidden fees for an elegant digital experience and supreme savings. Giving people the power to live and bank their way is what gets us out of bed in the morning and inspires the work that we do.\nWe are headquartered in Berlin with offices in multiple cities across Europe, including Vienna…",
+      "contact": null,
       "verification_status": "Email application confirmed",
       "review_reason": "Email application confirmed, but match score below threshold: match score 42 < 60"
     }
