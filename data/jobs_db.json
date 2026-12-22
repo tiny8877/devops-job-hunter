@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T03:34:15+00:00",
+  "updated_at": "2026-12-22T03:36:11+00:00",
   "jobs": {
     "2981bb0c7ac8d692": {
       "id": "2981bb0c7ac8d692",
@@ -12360,7 +12360,7 @@
       "posted_at": "2026-12-20T04:00:08+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-22T03:34:04+00:00",
+      "last_seen_at": "2026-12-22T03:36:09+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-storage-management-platform-dgx-cloud-nvidia-1139306)"
@@ -12449,7 +12449,7 @@
       "posted_at": "2026-12-20T01:00:12+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-22T03:34:05+00:00",
+      "last_seen_at": "2026-12-22T03:36:09+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://remoteOK.com/remote-jobs/remote-engineering-manager-performance-reliability-feedzai-1139297)"
@@ -12539,7 +12539,7 @@
       "posted_at": "2026-12-20T00:00:08+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-22T03:34:04+00:00",
+      "last_seen_at": "2026-12-22T03:36:09+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-python-ai-platform-evaluations-gitlab-1139294)"
@@ -12629,7 +12629,7 @@
       "posted_at": "2026-12-19T11:20:07+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-22T03:34:04+00:00",
+      "last_seen_at": "2026-12-22T03:36:09+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://remoteOK.com/remote-jobs/remote-azure-cloud-engineer-i-rackspace-1139280)"
@@ -12729,7 +12729,7 @@
       "posted_at": "2026-12-18T14:00:12+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-22T03:34:04+00:00",
-      "last_seen_at": "2026-12-22T03:34:04+00:00",
+      "last_seen_at": "2026-12-22T03:36:09+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://remoteOK.com/remote-jobs/remote-full-stack-engineer-iii-infrastructure-team-remote-crowdstrike-1139237)"
@@ -12830,7 +12830,7 @@
       "posted_at": "2026-12-18T03:20:06+00:00",
       "discovered_at": "2026-12-21T17:10:02+00:00",
       "updated_at": "2026-12-21T17:10:02+00:00",
-      "last_seen_at": "2026-12-22T03:34:04+00:00",
+      "last_seen_at": "2026-12-22T03:36:09+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-python-ai-platform-ai-model-services-gitlab-1139129)"
@@ -22488,11 +22488,11 @@
       "posting_id": "himalayas:https://himalayas.app/companies/canonical/jobs/site-reliability-gitops-engineer",
       "posted_at": "2026-11-19T18:06:29+00:00",
       "discovered_at": "2026-12-21T17:10:04+00:00",
-      "updated_at": "2026-12-21T17:10:04+00:00",
+      "updated_at": "2026-12-22T03:36:10+00:00",
       "last_seen_at": "2026-12-22T03:34:08+00:00",
-      "classification": "NEEDS_MANUAL_VERIFICATION",
+      "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
-        "email application mentioned but no address present in the readable text"
+        "application through external system (https://himalayas.app/companies/canonical/jobs/site-reliability-gitops-engineer?utm_source=api)"
       ],
       "recruiter_email": null,
       "all_emails": [],
@@ -22533,7 +22533,7 @@
         "caps_applied": [],
         "closest_target_role": "Site Reliability Engineer",
         "filter_reasons": [
-          "classification NEEDS_MANUAL_VERIFICATION",
+          "classification EXTERNAL_ATS_ONLY",
           "no verified recruiter email",
           "no saved evidence sentence"
         ]
@@ -37551,16 +37551,14 @@
       "posting_id": "linkedin:7533924511184764928",
       "posted_at": "2026-12-02T16:06:17+00:00",
       "discovered_at": "2026-12-21T18:21:52+00:00",
-      "updated_at": "2026-12-22T03:34:01+00:00",
+      "updated_at": "2026-12-22T03:36:11+00:00",
       "last_seen_at": "2026-12-22T03:34:01+00:00",
-      "classification": "NEEDS_MANUAL_VERIFICATION",
+      "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
-        "ahmed.md@cis-tec.com: instruction split across truncated snippet"
+        "no email address in the posting"
       ],
       "recruiter_email": null,
-      "all_emails": [
-        "ahmed.md@cis-tec.com"
-      ],
+      "all_emails": [],
       "application_instructions": null,
       "evidence": {},
       "match": {
@@ -37586,7 +37584,7 @@
         "caps_applied": [],
         "closest_target_role": "DevOps Engineer",
         "filter_reasons": [
-          "classification NEEDS_MANUAL_VERIFICATION",
+          "classification NO_EMAIL_FOUND",
           "no verified recruiter email",
           "no saved evidence sentence",
           "match score 59 < 60"
@@ -39479,26 +39477,16 @@
       "posting_id": "linkedin:7538557345065439232",
       "posted_at": "2026-12-15T10:55:30+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
-      "updated_at": "2026-12-22T03:34:01+00:00",
+      "updated_at": "2026-12-22T03:36:11+00:00",
       "last_seen_at": "2026-12-22T03:34:01+00:00",
-      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
-        "explicit instruction 'share their updated CV' next to priya.gupta@webmobril.com",
-        "verified from search-engine indexed text of the public post"
+        "no email address in the posting"
       ],
-      "recruiter_email": "priya.gupta@webmobril.com",
-      "all_emails": [
-        "priya.gupta@webmobril.com"
-      ],
-      "application_instructions": "Interested candidates can share their updated CV at: priya.gupta@webmobril.com Please mention your Total Experience, Current CTC, Expected CTC, Notice ...",
-      "evidence": {
-        "excerpt": "Interested candidates can share their updated CV at: priya.gupta@webmobril.com Please mention your Total Experience, Current CTC, Expected CTC, Notice ...",
-        "source_url": "https://www.linkedin.com/posts/hudaq05_hiring-awsdevops-devopsengineer-activity-7538557345065439232-9byV",
-        "evidence_type": "search_snippet",
-        "matched_phrase": "share their updated CV",
-        "email": "priya.gupta@webmobril.com",
-        "obfuscated": false
-      },
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
       "match": {
         "score": 59,
         "category": "Reject",
@@ -39526,6 +39514,9 @@
         ],
         "closest_target_role": "AWS DevOps Engineer",
         "filter_reasons": [
+          "classification NO_EMAIL_FOUND",
+          "no verified recruiter email",
+          "no saved evidence sentence",
           "match score 59 < 60"
         ]
       },
@@ -42693,30 +42684,20 @@
       "posting_id": "linkedin:7536808369920131072",
       "posted_at": "2026-12-10T15:05:42+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
-      "updated_at": "2026-12-22T03:34:01+00:00",
+      "updated_at": "2026-12-22T03:36:11+00:00",
       "last_seen_at": "2026-12-22T03:34:01+00:00",
-      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
-        "explicit instruction 'share your updated resume' next to riya@univedgeconsulting.com",
-        "verified from search-engine indexed text of the public post"
+        "no email address in the posting"
       ],
-      "recruiter_email": "riya@univedgeconsulting.com",
-      "all_emails": [
-        "riya@univedgeconsulting.com"
-      ],
-      "application_instructions": "Interested candidates, please share your updated resume at riya@univedgeconsulting.com #Hiring #AWS #Terraform",
-      "evidence": {
-        "excerpt": "Interested candidates, please share your updated resume at riya@univedgeconsulting.com #Hiring #AWS #Terraform",
-        "source_url": "https://www.linkedin.com/posts/riya-kori-187546239_hiring-aws-terraform-activity-7536808369920131072-iYNL",
-        "evidence_type": "search_snippet",
-        "matched_phrase": "share your updated resume",
-        "email": "riya@univedgeconsulting.com",
-        "obfuscated": false
-      },
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
       "match": {
         "score": 66,
         "category": "Moderate Match",
-        "primary": true,
+        "primary": false,
         "matched_skills": [
           "AWS",
           "Terraform"
@@ -42738,7 +42719,11 @@
         },
         "caps_applied": [],
         "closest_target_role": "Platform Engineer",
-        "filter_reasons": []
+        "filter_reasons": [
+          "classification NO_EMAIL_FOUND",
+          "no verified recruiter email",
+          "no saved evidence sentence"
+        ]
       },
       "fingerprints": {
         "url": "d2466f2071b9be4803e3cb5202ff5456fabf39fd",
@@ -45305,16 +45290,16 @@
       "posting_id": "linkedin:7530883714579460096",
       "posted_at": "2026-11-24T06:43:14+00:00",
       "discovered_at": "2026-12-22T03:34:01+00:00",
-      "updated_at": "2026-12-22T03:34:01+00:00",
+      "updated_at": "2026-12-22T03:36:11+00:00",
       "last_seen_at": "2026-12-22T03:34:01+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
-        "explicit instruction 'share their updated resumes' next to contact@navthrough.incontact",
+        "explicit instruction 'share their updated resumes' next to contact@navthrough.in",
         "verified from search-engine indexed text of the public post"
       ],
-      "recruiter_email": "contact@navthrough.incontact",
+      "recruiter_email": "contact@navthrough.in",
       "all_emails": [
-        "contact@navthrough.incontact"
+        "contact@navthrough.in"
       ],
       "application_instructions": "Interested candidates can share their updated resumes to contact@navthrough.incontact@navthrough.in",
       "evidence": {
@@ -45322,7 +45307,7 @@
         "source_url": "https://www.linkedin.com/posts/poorvika-r-0b4318216_hiring-nocsupportengineer-nocjobs-activity-7530883714579460096-ArZs",
         "evidence_type": "search_snippet",
         "matched_phrase": "share their updated resumes",
-        "email": "contact@navthrough.incontact",
+        "email": "contact@navthrough.in",
         "obfuscated": false
       },
       "match": {
