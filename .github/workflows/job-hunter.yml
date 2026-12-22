@@ -2,7 +2,7 @@ name: job-hunter
 
 on:
   schedule:
-    - cron: "*/30 * * * *"   # GitHub may start this late; sources track their own last-run times
+    - cron: "17,47 * * * *"  # off the busy :00/:30 marks; GitHub may still delay or drop runs
   workflow_dispatch:
     inputs:
       force:
