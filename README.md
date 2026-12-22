@@ -258,6 +258,22 @@ lives in the same records, so a job is notified once even across runs.
 * Workflow inputs are passed through env vars and sanitised (no `${{ }}` interpolation inside shell).
 * Only public job information is stored: no private recruiter conversations.
 
+## Daily Gmail drafts (4 PM IST, never sent)
+
+`.github/workflows/daily-drafts.yml` runs once a day at 10:30 UTC (16:00 IST) and puts **one Gmail draft per new
+confirmed email job** (and per freelance project whose post prints an email) into your Gmail **Drafts** folder,
+addressed to the recruiter email from the post, with a short cover note and your CV PDF attached. Then it sends one
+ntfy alert ("N CV email drafts ready in Gmail"). **It never sends mail**: it only appends drafts over IMAP; there is
+no SMTP code. You review and press Send yourself.
+
+* Secrets: `GMAIL_ADDRESS`, `GMAIL_APP_PASSWORD` (Google account > Security > 2-Step Verification > App passwords),
+  `CANDIDATE_CV_B64` (`base64 -w0 cv.pdf`; GitHub secrets hold up to 48 KB).
+* Each job is drafted once (`data/drafts.json` on the data branch stores job ids and times only).
+  A second run on the same day does nothing unless started with `force`. `all_jobs` drafts every listed job not drafted yet.
+* LinkedIn-DM / WhatsApp-only freelance posts get no draft (there is no address to write to).
+* GitHub's own schedule can be late or skipped; to get the run on time, trigger it from cron-job.org
+  (`POST https://api.github.com/repos/<owner>/<repo>/actions/workflows/daily-drafts.yml/dispatches`, body `{"ref":"main"}`).
+
 ## Source notes and limitations (honest status)
 
 | Source | Status |
