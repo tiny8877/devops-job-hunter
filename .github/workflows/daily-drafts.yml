@@ -11,6 +11,10 @@ on:
         description: "Run even if drafts were already made today"
         type: boolean
         default: false
+      test:
+        description: "Only make ONE test draft (addressed to your own Gmail) and stop"
+        type: boolean
+        default: false
       all_jobs:
         description: "Draft every listed job not drafted before (not only the last day's)"
         type: boolean
@@ -68,10 +72,12 @@ jobs:
           NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}
           IN_FORCE: ${{ inputs.force }}
           IN_ALL: ${{ inputs.all_jobs }}
+          IN_TEST: ${{ inputs.test }}
         run: |
           ARGS=(--data-dir state/data)
           [ "$IN_FORCE" = "true" ] && ARGS+=(--force)
           [ "$IN_ALL" = "true" ] && ARGS+=(--all)
+          [ "$IN_TEST" = "true" ] && ARGS+=(--test)
           python -m scripts.create_drafts "${ARGS[@]}"
 
       - name: Remove CV from runner

@@ -87,3 +87,22 @@ def test_script_once_a_day_and_never_twice(tmp_path, monkeypatch):
     assert create_drafts.main(["--data-dir", str(tmp_path), "--force", "--all"]) == 0  # already drafted: none
     assert sum(len(f.appended) for f in fakes) == 1
     assert "me@example" not in (tmp_path / "drafts.json").read_text()
+
+
+def test_test_draft_goes_to_own_mailbox_and_is_not_recorded(tmp_path, monkeypatch):
+    db = JobDatabase(str(tmp_path))
+    db.upsert(job())
+    db.save()
+    cv = tmp_path / "cv.pdf"
+    cv.write_bytes(b"%PDF-1.4 fake")
+    fakes = []
+    monkeypatch.setattr(create_drafts, "GmailDrafts",
+                        lambda a, p: GmailDrafts(a, p, imap_factory=lambda h: fakes.append(FakeImap(h)) or fakes[-1]))
+    monkeypatch.setattr(create_drafts, "candidate_from_cv", lambda p: {"name": "T", "years": 3})
+    monkeypatch.setenv("GMAIL_ADDRESS", "me@example.test")
+    monkeypatch.setenv("GMAIL_APP_PASSWORD", "pw")
+    monkeypatch.setenv("CANDIDATE_CV_PATH", str(cv))
+    assert create_drafts.main(["--data-dir", str(tmp_path), "--test"]) == 0
+    raw = fakes[0].appended[0][2].decode()
+    assert "To: me@example.test" in raw and "[TEST DRAFT]" in raw and "hr@acme.test" not in raw.split("\n\n")[0]
+    assert not (tmp_path / "drafts.json").exists()

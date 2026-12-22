@@ -8,6 +8,7 @@ Only job ids and timestamps are stored in state.json; the CV and personal detail
 from __future__ import annotations
 
 import argparse
+import imaplib
 import json
 import os
 import sys
@@ -61,6 +62,38 @@ def select_jobs(db: JobDatabase, st: dict, since, include_all: bool) -> list:
     return out
 
 
+def make_test_draft(db: JobDatabase) -> int:
+    addr, pw = os.environ.get("GMAIL_ADDRESS", "").strip(), os.environ.get("GMAIL_APP_PASSWORD", "").replace(" ", "")
+    cv_path = os.environ.get("CANDIDATE_CV_PATH")
+    missing = [n for n, v in (("GMAIL_ADDRESS", addr), ("GMAIL_APP_PASSWORD", pw)) if not v]
+    if not (cv_path and Path(cv_path).exists()):
+        missing.append("CANDIDATE_CV_B64")
+    if missing:
+        print("::error::missing secret(s): " + ", ".join(missing))
+        return 1
+    picked = select_jobs(db, {}, None, True)
+    if not picked:
+        print("::error::no listed email job to use as the test sample")
+        return 1
+    job, _real_to = picked[0]
+    cand = candidate_from_cv(cv_path)
+    msg = compose(job, addr, cand, addr, Path(cv_path).read_bytes(),
+                  (cand.get("name") or "Candidate").replace(" ", "_") + "_CV.pdf")
+    subject = msg["Subject"]
+    del msg["Subject"]
+    msg["Subject"] = "[TEST DRAFT] " + subject
+    try:
+        with GmailDrafts(addr, pw) as gm:
+            gm.add(msg)
+    except imaplib.IMAP4.error as exc:
+        print(f"::error::Gmail login/draft failed: {str(exc)[:200]}. Check GMAIL_ADDRESS and that GMAIL_APP_PASSWORD "
+              "is a 16-letter App Password (2-Step Verification must be on)")
+        return 1
+    print(json.dumps({"msg": "test draft created in your own Gmail Drafts", "sample_job": job.title,
+                      "attachment_bytes": len(Path(cv_path).read_bytes())}))
+    return 0
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--data-dir", default="data")
@@ -68,6 +101,8 @@ def main(argv=None) -> int:
     ap.add_argument("--all", action="store_true", help="draft every listed job not drafted before")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--max", type=int, default=40)
+    ap.add_argument("--test", action="store_true",
+                    help="make ONE test draft of the best current job, addressed to your own GMAIL_ADDRESS; nothing recorded")
     args = ap.parse_args(argv)
 
     db = JobDatabase(args.data_dir)
@@ -75,6 +110,8 @@ def main(argv=None) -> int:
     st_path = Path(args.data_dir) / "drafts.json"
     st = load_json(st_path, default={})
     today = utcnow().astimezone(IST).date().isoformat()
+    if args.test:
+        return make_test_draft(db)
     if st.get("last_run_date") == today and not args.force:
         print(json.dumps({"msg": "drafts already prepared today", "date": today}))
         return 0
