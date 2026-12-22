@@ -58,8 +58,9 @@ def main(argv=None) -> int:
         search_config = load_search_config()
         profile, _private = load_profile(args.cv)
         if args.all_queries:
-            li = search_config.get("sources", {}).get("linkedin_posts", {})
-            li["queries_per_run"] = len(search_config.get("linkedin_queries", []))
+            for src, key in (("linkedin_posts", "linkedin_queries"), ("linkedin_freelance", "linkedin_freelance_queries")):
+                li = search_config.get("sources", {}).get(src, {})
+                li["queries_per_run"] = len(search_config.get(key, []))
     except Exception as exc:  # noqa: BLE001
         print(json.dumps({"level": "CRITICAL", "msg": f"configuration error: {exc}"}))
         return 2

@@ -179,18 +179,18 @@
     ]
   ],
   "freelance_search_terms": [
-    "freelance DevOps engineer",
-    "DevOps freelancer needed",
-    "part time DevOps engineer",
-    "freelance Kubernetes project",
-    "freelance Terraform project",
-    "Azure DevOps freelance",
-    "AWS DevOps freelance project",
-    "freelance CI/CD pipeline project",
-    "DevOps consultant short term project",
-    "part time cloud engineer remote",
-    "freelance SRE",
-    "need DevOps support project"
+    "hiring freelance DevOps engineer",
+    "looking for freelance DevOps engineer project",
+    "hiring part time DevOps engineer",
+    "looking for DevOps freelancer DM",
+    "freelance Kubernetes engineer needed project",
+    "hiring freelance Azure DevOps engineer",
+    "freelance AWS DevOps engineer project hiring",
+    "looking for freelance Terraform engineer",
+    "part time DevOps project remote hiring",
+    "freelance DevOps opportunity remote",
+    "urgent requirement freelance DevOps",
+    "hiring freelance cloud engineer project"
   ],
   "sources": {
     "linkedin_posts": {
@@ -320,18 +320,18 @@
     "note": "GitHub may delay scheduled runs; each source also has min_interval_minutes."
   },
   "linkedin_freelance_queries": [
-    "site:linkedin.com freelance DevOps engineer",
-    "site:linkedin.com DevOps freelancer needed",
-    "site:linkedin.com part time DevOps engineer",
-    "site:linkedin.com freelance Kubernetes project",
-    "site:linkedin.com freelance Terraform project",
-    "site:linkedin.com Azure DevOps freelance",
-    "site:linkedin.com AWS DevOps freelance project",
-    "site:linkedin.com freelance CI/CD pipeline project",
-    "site:linkedin.com DevOps consultant short term project",
-    "site:linkedin.com part time cloud engineer remote",
-    "site:linkedin.com freelance SRE",
-    "site:linkedin.com need DevOps support project"
+    "site:linkedin.com hiring freelance DevOps engineer",
+    "site:linkedin.com looking for freelance DevOps engineer project",
+    "site:linkedin.com hiring part time DevOps engineer",
+    "site:linkedin.com looking for DevOps freelancer DM",
+    "site:linkedin.com freelance Kubernetes engineer needed project",
+    "site:linkedin.com hiring freelance Azure DevOps engineer",
+    "site:linkedin.com freelance AWS DevOps engineer project hiring",
+    "site:linkedin.com looking for freelance Terraform engineer",
+    "site:linkedin.com part time DevOps project remote hiring",
+    "site:linkedin.com freelance DevOps opportunity remote",
+    "site:linkedin.com urgent requirement freelance DevOps",
+    "site:linkedin.com hiring freelance cloud engineer project"
   ],
   "linkedin_queries": [
     "site:linkedin.com hiring DevOps Engineer \"send your cv\"",

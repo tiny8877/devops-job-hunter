@@ -77,7 +77,8 @@ class LinkedInPostsSource(Source):
                     errors.append(f"{provider.name}: {type(exc).__name__}: {str(exc)[:120]}")
                     log(logger, logging.WARNING, "search provider failed", provider=provider.name, error=str(exc)[:200])
                     continue
-                log(logger, logging.INFO, "linkedin search", provider=provider.name, query=q, results=len(results))
+                log(logger, logging.INFO, "linkedin search", provider=provider.name, query=q, results=len(results),
+                    post_urls=sum(1 for r in results if POST_URL_RE.search(r.url or "")))
                 if results:
                     break
             for r in results:

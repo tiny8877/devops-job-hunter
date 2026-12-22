@@ -117,10 +117,13 @@ def build_linkedin_queries(titles: list[str], phrase_groups: list[list[str]], lo
 
 
 DEFAULT_FREELANCE_TERMS = [
-    "freelance DevOps engineer", "DevOps freelancer needed", "part time DevOps engineer",
-    "freelance Kubernetes project", "freelance Terraform project", "Azure DevOps freelance",
-    "AWS DevOps freelance project", "freelance CI/CD pipeline project", "DevOps consultant short term project",
-    "part time cloud engineer remote", "freelance SRE", "need DevOps support project",
+    # phrased like the posts themselves ("hiring", "looking for"), which is what returns /posts/ URLs
+    "hiring freelance DevOps engineer", "looking for freelance DevOps engineer project",
+    "hiring part time DevOps engineer", "looking for DevOps freelancer DM",
+    "freelance Kubernetes engineer needed project", "hiring freelance Azure DevOps engineer",
+    "freelance AWS DevOps engineer project hiring", "looking for freelance Terraform engineer",
+    "part time DevOps project remote hiring", "freelance DevOps opportunity remote",
+    "urgent requirement freelance DevOps", "hiring freelance cloud engineer project",
 ]
 
 
