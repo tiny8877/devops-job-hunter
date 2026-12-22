@@ -15,6 +15,7 @@ from engine.cv_matcher import CVMatcher
 from engine.dashboard_export import build_dashboard_data
 from engine.email_verifier import EmailVerifier
 from engine.freelance import contact_methods, is_freelance
+from engine.job_filter import FREELANCE_OK
 from engine.job_filter import primary_decision
 from notifications.ntfy import NtfyNotifier
 from scraper.base import SourceError
@@ -204,7 +205,8 @@ class ScanPipeline:
             n = d.get("notification") or {}
             if n.get("sent_at") or n.get("attempts", 0) >= cfg.get("max_attempts", 3):
                 continue
-            if not d.get("match", {}).get("primary"):
+            freelance_listed = d.get("engagement") == "freelance" and d.get("classification") in FREELANCE_OK
+            if not d.get("match", {}).get("primary") and not freelance_listed:
                 continue
             disc = parse_iso(d.get("discovered_at"))
             if disc and utcnow() - disc > timedelta(days=max_age):

@@ -90,3 +90,14 @@ def test_all_freelance_posts_listed_with_flags(settings):
     flags = data["freelance_jobs"][1]["freelance_flags"]
     assert any("No contact" in f for f in flags) and any("Low CV match" in f for f in flags)
     assert data["freelance_jobs"][0]["freelance_flags"] == []
+
+
+def test_flagged_freelance_alert_says_so():
+    j = mk("Freelance DevOps engineer project, remote, Kubernetes ...")
+    j.classification = C.NO_EMAIL_FOUND.value
+    j.match = {"score": 52, "primary": False, "filter_reasons": ["match score 52 < 60"]}
+    msg = build_message(j)
+    lines = msg["message"].splitlines()
+    assert lines[0] == "NEW DEVOPS FREELANCE PROJECT (CHECK)" and msg["title"].startswith("FREELANCE (check) 52/100")
+    assert any("No contact shown" in l for l in lines) and any("Low CV match" in l for l in lines)
+    assert "Not shown in the indexed post text" in msg["message"] and "LinkedIn: DM" not in msg["message"]

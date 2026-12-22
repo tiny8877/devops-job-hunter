@@ -84,8 +84,13 @@ def _freelance_message(job: Job, match: dict, why: str, original: str) -> dict:
         contact_lines.append(f"WhatsApp: +{n}")
     if c.get("dm") or not contact_lines:
         contact_lines.append("LinkedIn: DM / comment on the post (as the post asks)")
+    from engine.dashboard_export import freelance_flags
+    flags = freelance_flags(job)
+    if not c.get("method"):
+        contact_lines = ["Not shown in the indexed post text: open the post to see how to reach the poster"]
     lines = [
-        "NEW DEVOPS FREELANCE PROJECT",
+        "NEW DEVOPS FREELANCE PROJECT" + (" (CHECK)" if flags else ""),
+        *[f"Note: {f}" for f in flags],
         f"Project: {job.title}",
         f"Posted by: {job.company}",
         f"Location: {_location(job)}",
@@ -105,10 +110,10 @@ def _freelance_message(job: Job, match: dict, why: str, original: str) -> dict:
     if wa:
         actions.append({"action": "view", "label": "WhatsApp", "url": f"https://wa.me/{wa[0]}"})
     return {
-        "title": f"FREELANCE {match.get('score', 0)}/100: {job.title} @ {job.company}"[:250],
+        "title": f"FREELANCE{' (check)' if flags else ''} {match.get('score', 0)}/100: {job.title} @ {job.company}"[:250],
         "message": "\n".join(lines)[:3900],
         "tags": ["technologist", "moneybag"],
-        "priority": 4,
+        "priority": 3 if flags else 4,
         "click": original,
         "actions": actions[:3],
     }
