@@ -151,6 +151,9 @@ class ScanPipeline:
         """Re-run verification on the stored text so improved rules also fix older records."""
         if job.classification == Classification.EXPIRED_OR_CLOSED.value:
             return
+        # records merged from several postings may hold evidence from text that is no longer stored
+        if job.recruiter_email and job.recruiter_email.lower() not in (job.description or "").lower():
+            return
         res = self.verifier.verify(text=job.description, url=job.original_url, evidence_type=job.evidence_type,
                                    posted_at=job.posted_at, apply_url=job.apply_url)
         if res.classification != job.classification or res.recruiter_email != job.recruiter_email:
