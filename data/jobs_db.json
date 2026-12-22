@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T13:52:53+00:00",
+  "updated_at": "2026-12-22T13:59:31+00:00",
   "jobs": {
     "2981bb0c7ac8d692": {
       "id": "2981bb0c7ac8d692",
@@ -37964,7 +37964,7 @@
       "posted_at": "2026-11-25T16:23:43+00:00",
       "discovered_at": "2026-12-21T18:21:52+00:00",
       "updated_at": "2026-12-21T18:21:52+00:00",
-      "last_seen_at": "2026-12-22T03:34:01+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -38042,7 +38042,7 @@
       "posted_at": "2026-11-23T17:16:45+00:00",
       "discovered_at": "2026-12-21T18:21:52+00:00",
       "updated_at": "2026-12-21T18:21:52+00:00",
-      "last_seen_at": "2026-12-22T03:34:01+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "NEEDS_MANUAL_VERIFICATION",
       "classification_reasons": [
         "email application mentioned but no address present in the readable text"
@@ -38124,7 +38124,7 @@
       "posted_at": "2026-11-24T11:34:38+00:00",
       "discovered_at": "2026-12-21T18:21:52+00:00",
       "updated_at": "2026-12-21T18:21:52+00:00",
-      "last_seen_at": "2026-12-22T06:11:42+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'Send your resume' next to hr@1rivet.com",
@@ -38214,7 +38214,7 @@
       "posted_at": "2026-12-01T08:20:11+00:00",
       "discovered_at": "2026-12-21T18:21:52+00:00",
       "updated_at": "2026-12-22T03:34:01+00:00",
-      "last_seen_at": "2026-12-22T03:34:01+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -38292,7 +38292,7 @@
       "posted_at": "2026-12-15T09:51:46+00:00",
       "discovered_at": "2026-12-21T18:21:52+00:00",
       "updated_at": "2026-12-21T18:21:52+00:00",
-      "last_seen_at": "2026-12-22T03:34:01+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'Send your resume' next to mathiyazhagan.chinnadurai@innovasolutions.com",
@@ -38301,7 +38301,8 @@
       "recruiter_email": "mathiyazhagan.chinnadurai@innovasolutions.com",
       "all_emails": [
         "mathiyazhagan.chinnadurai@innovasolutions.com",
-        "mithungn@novotreeminds.com"
+        "mithungn@novotreeminds.com",
+        "swaleha.pathan@innovaesi.com"
       ],
       "application_instructions": "Send your resume to Mathiyazhagan.Chinnadurai@innovasolutions.com or DM me here on LinkedIn.",
       "evidence": {
@@ -38377,8 +38378,8 @@
       "posting_id": "linkedin:7533924511184764928",
       "posted_at": "2026-12-02T16:06:17+00:00",
       "discovered_at": "2026-12-21T18:21:52+00:00",
-      "updated_at": "2026-12-22T03:36:11+00:00",
-      "last_seen_at": "2026-12-22T03:34:01+00:00",
+      "updated_at": "2026-12-22T13:59:30+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -38459,7 +38460,7 @@
       "posted_at": "2026-11-24T23:01:24+00:00",
       "discovered_at": "2026-12-21T18:21:52+00:00",
       "updated_at": "2026-12-21T18:21:52+00:00",
-      "last_seen_at": "2026-12-22T03:34:01+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -38544,7 +38545,7 @@
       "posted_at": "2026-11-23T20:34:06+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-21T23:24:18+00:00",
-      "last_seen_at": "2026-12-22T03:34:01+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'share your resumes' next to suresh@dataspectron.com",
@@ -38552,7 +38553,8 @@
       ],
       "recruiter_email": "suresh@dataspectron.com",
       "all_emails": [
-        "suresh@dataspectron.com"
+        "suresh@dataspectron.com",
+        "npadala@aquainsys.com"
       ],
       "application_instructions": "Please share your resumes:suresh@dataspectron.com 📞 Contact: +1 469 327 1767 ・ candidates currently based in the USA can share their updated resumes via DM. ...",
       "evidence": {
@@ -38711,8 +38713,8 @@
       "company": "deltassi.com (from email domain)",
       "location": "Not specified",
       "work_mode": "unknown",
-      "experience_text": null,
-      "exp_min": null,
+      "experience_text": "12+ Years",
+      "exp_min": 12.0,
       "exp_max": null,
       "skills": [
         "Azure",
@@ -38727,8 +38729,8 @@
       "posting_id": "linkedin:7533645345793318912",
       "posted_at": "2026-12-01T21:36:58+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
-      "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-22T03:34:01+00:00",
+      "updated_at": "2026-12-22T13:59:27+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'share your updated resume' next to kevin.nandha@deltassi.com",
@@ -38748,9 +38750,9 @@
         "obfuscated": false
       },
       "match": {
-        "score": 72,
-        "category": "Good Match",
-        "primary": true,
+        "score": 59,
+        "category": "Reject",
+        "primary": false,
         "matched_skills": [
           "Azure",
           "Azure DevOps"
@@ -38758,21 +38760,25 @@
         "missing_skills": [],
         "matched_certifications": [],
         "missing_certifications": [],
-        "explanation": "Skills: Azure, Azure DevOps; title close to 'Azure DevOps Engineer'; experience requirement not stated; location not stated",
-        "gaps": "senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
+        "explanation": "Skills: Azure, Azure DevOps; title close to 'Azure DevOps Engineer'; needs 12+ yrs (candidate 3.4); location not stated",
+        "gaps": "needs 12+ yrs (candidate 3.4); senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
         "breakdown": {
           "title": 1.0,
           "skills": 0.708,
           "cloud": 1.0,
-          "experience": 0.5,
+          "experience": 0.0,
           "seniority": 0.65,
           "location": 0.5,
           "projects": 0.0,
           "certifications": 0.7
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 12+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "Azure DevOps Engineer",
-        "filter_reasons": []
+        "filter_reasons": [
+          "match score 59 < 60"
+        ]
       },
       "fingerprints": {
         "url": "1d6281e3c33f93a20b904899e3dc878da387f515",
@@ -38905,7 +38911,7 @@
       "posted_at": "2026-12-05T02:30:03+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-22T03:34:01+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -38984,7 +38990,7 @@
       "posted_at": "2026-12-01T16:30:19+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-22T06:11:42+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'share your resume' next to naresh@centillioninfotech.com",
@@ -39074,7 +39080,7 @@
       "posted_at": "2026-12-04T13:01:57+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-22T03:34:01+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'Share your updated resume' next to pavansaikandala.hr@gmail.com",
@@ -39165,7 +39171,7 @@
       "posted_at": "2026-12-01T13:53:26+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-22T10:49:50+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'Share your resume' next to ritu@yptllc.com",
@@ -39260,7 +39266,7 @@
       "posted_at": "2026-12-02T15:19:41+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-22T10:49:50+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'Share your resume' next to parth.kognolikar@quantumcorrp.com",
@@ -39333,8 +39339,8 @@
       "source_type": "linkedin_post",
       "title": "Senior Cloud Engineer",
       "company": "Unknown company",
-      "location": "Not specified",
-      "work_mode": "unknown",
+      "location": "Remote",
+      "work_mode": "remote",
       "experience_text": "5+ years",
       "exp_min": 5.0,
       "exp_max": null,
@@ -39350,8 +39356,8 @@
       "posting_id": "linkedin:7537261080599797760",
       "posted_at": "2026-12-11T21:04:37+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
-      "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-22T10:49:50+00:00",
+      "updated_at": "2026-12-22T13:59:30+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -39361,8 +39367,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 66,
-        "category": "Moderate Match",
+        "score": 71,
+        "category": "Good Match",
         "primary": false,
         "matched_skills": [
           "Terraform"
@@ -39370,7 +39376,7 @@
         "missing_skills": [],
         "matched_certifications": [],
         "missing_certifications": [],
-        "explanation": "Skills: Terraform; title close to 'Cloud Engineer'; needs 5+ yrs (candidate 3.4); location not stated",
+        "explanation": "Skills: Terraform; title close to 'Cloud Engineer'; needs 5+ yrs (candidate 3.4); remote",
         "gaps": "needs 5+ yrs (candidate 3.4); senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
         "breakdown": {
           "title": 1.0,
@@ -39378,7 +39384,7 @@
           "cloud": 0.5,
           "experience": 0.52,
           "seniority": 0.65,
-          "location": 0.5,
+          "location": 1.0,
           "projects": 0.0,
           "certifications": 0.7
         },
@@ -39411,7 +39417,7 @@
       "source": "linkedin_posts",
       "source_type": "linkedin_post",
       "title": "Experienced Sr. AWS DevOps Engineer",
-      "company": "Unknown company",
+      "company": "voltoconsulting.com (from email domain)",
       "location": "India",
       "work_mode": "unknown",
       "experience_text": "12–15 Years",
@@ -39430,16 +39436,26 @@
       "posting_id": "linkedin:7531758249352511488",
       "posted_at": "2026-11-26T16:38:19+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
-      "updated_at": "2026-12-22T10:49:50+00:00",
-      "last_seen_at": "2026-12-22T10:49:50+00:00",
-      "classification": "NO_EMAIL_FOUND",
+      "updated_at": "2026-12-22T13:59:27+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
-        "no email address in the posting"
+        "explicit instruction 'share their CV' next to saraswathy.p@voltoconsulting.com",
+        "verified from search-engine indexed text of the public post"
       ],
-      "recruiter_email": null,
-      "all_emails": [],
-      "application_instructions": null,
-      "evidence": {},
+      "recruiter_email": "saraswathy.p@voltoconsulting.com",
+      "all_emails": [
+        "saraswathy.p@voltoconsulting.com"
+      ],
+      "application_instructions": "Interested candidates can share their CV at: Interested candidates can share their updated CV at: saraswathy.p@voltoconsulting.com.",
+      "evidence": {
+        "excerpt": "Interested candidates can share their CV at: Interested candidates can share their updated CV at: saraswathy.p@voltoconsulting.com.",
+        "source_url": "https://www.linkedin.com/posts/lakshmi-padmanabhan-a22216180_hiring-senior-devops-engineer-on-premises-activity-7531758249352511488-adUK",
+        "evidence_type": "search_snippet",
+        "matched_phrase": "share their CV",
+        "email": "saraswathy.p@voltoconsulting.com",
+        "obfuscated": false
+      },
       "match": {
         "score": 59,
         "category": "Reject",
@@ -39468,15 +39484,14 @@
         ],
         "closest_target_role": "DevOps Engineer",
         "filter_reasons": [
-          "classification NO_EMAIL_FOUND",
-          "no verified recruiter email",
-          "no saved evidence sentence",
           "match score 59 < 60"
         ]
       },
       "fingerprints": {
         "url": "f5be47f96e65bb0b4d6355ba9358aa81282f57c5",
         "posting_id": "217ddf450dec8e739496f14d1002cfbbe3fa188d",
+        "company_title_email": "21ae7a861ca6263222ef825e6832a5d84c090a55",
+        "company_title": "173f4d39764a82f2c6ccf4b892f1a570a2ee9dce",
         "description": "e8b61577b53b515bbfb699cd73566cec9303e416"
       },
       "sources_seen": [
@@ -39597,7 +39612,7 @@
       "posted_at": "2026-11-26T14:01:19+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-22T03:34:01+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'share your updated resume' next to saibhargavi@infogine.com",
@@ -39605,7 +39620,8 @@
       ],
       "recruiter_email": "saibhargavi@infogine.com",
       "all_emails": [
-        "saibhargavi@infogine.com"
+        "saibhargavi@infogine.com",
+        "jobs+407@goognu.com"
       ],
       "application_instructions": "AWS / Azure / GCP Workflow Automation & DevOps Interested candidates, please share your updated resume. saibhargavi@infogine.com #Hiring #IBMJobs #DevOps ...",
       "evidence": {
@@ -39671,7 +39687,7 @@
       "source_type": "linkedin_post",
       "title": "Experienced Azure DevOps Engineer",
       "company": "Unknown company",
-      "location": "Not specified",
+      "location": "Chennai, Coimbatore, Bangalore",
       "work_mode": "unknown",
       "experience_text": "Minimum 3 years",
       "exp_min": 3.0,
@@ -39689,8 +39705,8 @@
       "posting_id": "linkedin:7537473647041519616",
       "posted_at": "2026-12-12T11:09:16+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
-      "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-22T13:52:41+00:00",
+      "updated_at": "2026-12-22T13:59:27+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -39700,7 +39716,7 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 78,
+        "score": 79,
         "category": "Good Match",
         "primary": false,
         "matched_skills": [
@@ -39710,7 +39726,7 @@
         "missing_skills": [],
         "matched_certifications": [],
         "missing_certifications": [],
-        "explanation": "Skills: Azure, Azure DevOps; title close to 'DevOps Engineer'; 3.4 yrs fits 3+ yrs; location not stated",
+        "explanation": "Skills: Azure, Azure DevOps; title close to 'DevOps Engineer'; 3.4 yrs fits 3+ yrs; in India",
         "gaps": "full skill list not visible in the indexed post text: open the post to check",
         "breakdown": {
           "title": 0.95,
@@ -39718,11 +39734,13 @@
           "cloud": 1.0,
           "experience": 1.0,
           "seniority": 0.8,
-          "location": 0.5,
+          "location": 0.85,
           "projects": 0.0,
           "certifications": 0.7
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 79: only a short search snippet was readable"
+        ],
         "closest_target_role": "DevOps Engineer",
         "filter_reasons": [
           "classification NO_EMAIL_FOUND",
@@ -39771,7 +39789,7 @@
       "posted_at": "2026-12-01T15:09:19+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-22T03:34:01+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -39854,7 +39872,7 @@
       "posted_at": "2026-11-23T10:32:33+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-21T18:28:46+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -40087,11 +40105,11 @@
       "source": "linkedin_posts",
       "source_type": "linkedin_post",
       "title": "Synopsys Black Duck DevSecOps Specialist",
-      "company": "Unknown company",
+      "company": "thetechgalore.com (from email domain)",
       "location": "Remote",
       "work_mode": "remote",
-      "experience_text": null,
-      "exp_min": null,
+      "experience_text": "7+ Years",
+      "exp_min": 7.0,
       "exp_max": null,
       "skills": [
         "Black Duck",
@@ -40106,19 +40124,29 @@
       "posting_id": "linkedin:7538522710310559744",
       "posted_at": "2026-12-15T08:37:53+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
-      "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-21T18:28:46+00:00",
-      "classification": "NO_EMAIL_FOUND",
+      "updated_at": "2026-12-22T13:59:27+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
-        "no email address in the posting"
+        "explicit instruction 'share your cv' next to shalma@thetechgalore.com",
+        "verified from search-engine indexed text of the public post"
       ],
-      "recruiter_email": null,
-      "all_emails": [],
-      "application_instructions": null,
-      "evidence": {},
+      "recruiter_email": "shalma@thetechgalore.com",
+      "all_emails": [
+        "shalma@thetechgalore.com"
+      ],
+      "application_instructions": "Remote Immediate Joiners preferred Interested can share your cv to shalma@thetechgalore.com … 7+ Years #Budget: ₹90K/Month",
+      "evidence": {
+        "excerpt": "Remote Immediate Joiners preferred Interested can share your cv to shalma@thetechgalore.com … 7+ Years #Budget: ₹90K/Month",
+        "source_url": "https://www.linkedin.com/posts/neenu-p-r-286a2886_job-description-synopsys-black-duck-devsecops-activity-7538522710310559744-cnxz",
+        "evidence_type": "search_snippet",
+        "matched_phrase": "share your cv",
+        "email": "shalma@thetechgalore.com",
+        "obfuscated": false
+      },
       "match": {
-        "score": 61,
-        "category": "Moderate Match",
+        "score": 55,
+        "category": "Reject",
         "primary": false,
         "matched_skills": [
           "Black Duck",
@@ -40127,13 +40155,13 @@
         "missing_skills": [],
         "matched_certifications": [],
         "missing_certifications": [],
-        "explanation": "Skills: Black Duck, DevSecOps; experience requirement not stated; remote",
-        "gaps": "full skill list not visible in the indexed post text: open the post to check",
+        "explanation": "Skills: Black Duck, DevSecOps; needs 7+ yrs (candidate 3.4); remote",
+        "gaps": "needs 7+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
         "breakdown": {
           "title": 0.372,
           "skills": 0.767,
           "cloud": 0.5,
-          "experience": 0.5,
+          "experience": 0.0,
           "seniority": 0.8,
           "location": 1.0,
           "projects": 0.0,
@@ -40142,14 +40170,14 @@
         "caps_applied": [],
         "closest_target_role": "DevSecOps Engineer",
         "filter_reasons": [
-          "classification NO_EMAIL_FOUND",
-          "no verified recruiter email",
-          "no saved evidence sentence"
+          "match score 55 < 60"
         ]
       },
       "fingerprints": {
         "url": "b5ba6d67782da4b2ace9bb18e531123abda7829d",
         "posting_id": "61515bf79e3d42ccd0102b99fccb0aa09b288d09",
+        "company_title_email": "3202cc8612097c85e07e4d3e481fccc648f09675",
+        "company_title": "95709e61a917a14e7dbd4ff19cb2b8ce3997ac3f",
         "description": "9dcc1f025759db1667637d4537b021a919c4321d"
       },
       "sources_seen": [
@@ -40189,7 +40217,7 @@
       "posted_at": "2026-12-08T11:33:21+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-22T03:34:01+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -40352,16 +40380,26 @@
       "posting_id": "linkedin:7538557345065439232",
       "posted_at": "2026-12-15T10:55:30+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
-      "updated_at": "2026-12-22T03:36:11+00:00",
-      "last_seen_at": "2026-12-22T03:34:01+00:00",
-      "classification": "NO_EMAIL_FOUND",
+      "updated_at": "2026-12-22T13:59:27+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
-        "no email address in the posting"
+        "explicit instruction 'share their updated CV' next to priya.gupta@webmobril.com",
+        "verified from search-engine indexed text of the public post"
       ],
-      "recruiter_email": null,
-      "all_emails": [],
-      "application_instructions": null,
-      "evidence": {},
+      "recruiter_email": "priya.gupta@webmobril.com",
+      "all_emails": [
+        "priya.gupta@webmobril.com"
+      ],
+      "application_instructions": "Interested candidates can share their updated CV at: priya.gupta@webmobril.com Please mention your Total",
+      "evidence": {
+        "excerpt": "Interested candidates can share their updated CV at: priya.gupta@webmobril.com Please mention your Total",
+        "source_url": "https://www.linkedin.com/posts/hudaq05_hiring-awsdevops-devopsengineer-activity-7538557345065439232-9byV",
+        "evidence_type": "search_snippet",
+        "matched_phrase": "share their updated CV",
+        "email": "priya.gupta@webmobril.com",
+        "obfuscated": false
+      },
       "match": {
         "score": 59,
         "category": "Reject",
@@ -40389,9 +40427,6 @@
         ],
         "closest_target_role": "AWS DevOps Engineer",
         "filter_reasons": [
-          "classification NO_EMAIL_FOUND",
-          "no verified recruiter email",
-          "no saved evidence sentence",
           "match score 59 < 60"
         ]
       },
@@ -40437,7 +40472,7 @@
       "posted_at": "2026-11-25T12:24:34+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-22T03:34:01+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'Share your CV' next to anushi.mishra@aceiserv.com",
@@ -40517,7 +40552,7 @@
       "exp_max": null,
       "skills": [],
       "certifications": [],
-      "description": "Senior Cloud Engineer Jobs in Alpharetta GA and NYC\nCloud Infrastructure team. Share your updated resume and expected hourly rate. Recruiter 276-910-0121 Ext. 1084",
+      "description": "Senior Cloud Engineer Jobs in Alpharetta GA and NYC\nWe are looking for an experienced Senior Cloud Engineer to join our Cloud Infrastructure team. Share your updated resume and expected hourly rate. Technical ...",
       "original_url": "https://www.linkedin.com/posts/manisha-kumari-813113311_hiring-cloudengineer-seniorcloudengineer-activity-7533590595240431616-SGBi",
       "linkedin_url": "https://www.linkedin.com/posts/manisha-kumari-813113311_hiring-cloudengineer-seniorcloudengineer-activity-7533590595240431616-SGBi",
       "career_url": null,
@@ -40525,8 +40560,8 @@
       "posting_id": "linkedin:7533590595240431616",
       "posted_at": "2026-12-01T17:59:25+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
-      "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-21T18:28:46+00:00",
+      "updated_at": "2026-12-22T13:59:27+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -40697,20 +40732,30 @@
       "posting_id": "linkedin:7533532878387691522",
       "posted_at": "2026-12-01T14:10:04+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
-      "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-22T03:34:01+00:00",
-      "classification": "NO_EMAIL_FOUND",
+      "updated_at": "2026-12-22T13:59:27+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
-        "no email address in the posting"
+        "explicit instruction 'share your updated resume' next to saddam@workingvet.com",
+        "verified from search-engine indexed text of the public post"
       ],
-      "recruiter_email": null,
-      "all_emails": [],
-      "application_instructions": null,
-      "evidence": {},
+      "recruiter_email": "saddam@workingvet.com",
+      "all_emails": [
+        "saddam@workingvet.com"
+      ],
+      "application_instructions": "Interested candidates, please share your updated resume along with your contact details. 📧 saddam@workingvet.com.",
+      "evidence": {
+        "excerpt": "Interested candidates, please share your updated resume along with your contact details. 📧 saddam@workingvet.com.",
+        "source_url": "https://www.linkedin.com/posts/venkata-raju-yadav-b137b4265_senior-azure-devops-engineer-activity-7533532878387691522-mhcL",
+        "evidence_type": "search_snippet",
+        "matched_phrase": "share your updated resume",
+        "email": "saddam@workingvet.com",
+        "obfuscated": false
+      },
       "match": {
         "score": 65,
         "category": "Moderate Match",
-        "primary": false,
+        "primary": true,
         "matched_skills": [
           "Azure"
         ],
@@ -40731,15 +40776,12 @@
         },
         "caps_applied": [],
         "closest_target_role": "Azure Cloud Engineer",
-        "filter_reasons": [
-          "classification NO_EMAIL_FOUND",
-          "no verified recruiter email",
-          "no saved evidence sentence"
-        ]
+        "filter_reasons": []
       },
       "fingerprints": {
         "url": "1d39203b6fa7ada7a7aa12f61617c03ec4e55647",
         "posting_id": "da9b7b5aeb7f7ce76609548044a69e45cb52ecbc",
+        "company_title_email": "824e96abeb7b767449fc095cc24d93bcc444b7f3",
         "company_title": "975e9a0a914dbdc1800da682d6cbaa5196abce96",
         "description": "5389f4b597f371b079dade55b56d92abf5a43437"
       },
@@ -40749,7 +40791,10 @@
       "urls_seen": [
         "https://www.linkedin.com/posts/venkata-raju-yadav-b137b4265_senior-azure-devops-engineer-activity-7533532878387691522-mhcL"
       ],
-      "notification": {},
+      "notification": {
+        "attempts": 1,
+        "sent_at": "2026-12-22T13:59:31+00:00"
+      },
       "evidence_type": "search_snippet",
       "engagement": "job",
       "contact": {}
@@ -40779,7 +40824,7 @@
       "posted_at": "2026-12-04T13:58:26+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-22T03:34:01+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'share your updated resume' next to npadala@aquainsys.com",
@@ -40787,7 +40832,8 @@
       ],
       "recruiter_email": "npadala@aquainsys.com",
       "all_emails": [
-        "npadala@aquainsys.com"
+        "npadala@aquainsys.com",
+        "kumar@eversoftit.com"
       ],
       "application_instructions": "Interested candidates, please share your updated resume at: npadala@aquainsys.com … 15+ years of experience ...",
       "evidence": {
@@ -41034,7 +41080,7 @@
       "posted_at": "2026-11-23T18:22:38+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-22T03:34:01+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "LINKEDIN_DIRECT_APPLICATION",
       "classification_reasons": [
         "application only via LinkedIn (apply button / DM / comment)"
@@ -41268,20 +41314,30 @@
       "posting_id": "linkedin:7536842631692140544",
       "posted_at": "2026-12-10T17:21:51+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
-      "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-21T18:28:46+00:00",
-      "classification": "NO_EMAIL_FOUND",
+      "updated_at": "2026-12-22T13:59:27+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
-        "no email address in the posting"
+        "explicit instruction 'Email your resume' next to nandip8011@gmail.com",
+        "verified from search-engine indexed text of the public post"
       ],
-      "recruiter_email": null,
-      "all_emails": [],
-      "application_instructions": null,
-      "evidence": {},
+      "recruiter_email": "nandip8011@gmail.com",
+      "all_emails": [
+        "nandip8011@gmail.com"
+      ],
+      "application_instructions": "... hire fast Apply in 2 minutes: Email your resume + availability to nandip8011@gmail.com Subject: DevOps Engineer – Your Name ✓ We reply within 24 hours. # ...",
+      "evidence": {
+        "excerpt": "... hire fast Apply in 2 minutes: Email your resume + availability to nandip8011@gmail.com Subject: DevOps Engineer – Your Name ✓ We reply within 24 hours. # ...",
+        "source_url": "https://www.linkedin.com/posts/rishabh-rajesh-34843a249_hiring-awsdevops-devopsengineer-activity-7536842631692140544-c47M",
+        "evidence_type": "search_snippet",
+        "matched_phrase": "Email your resume",
+        "email": "nandip8011@gmail.com",
+        "obfuscated": false
+      },
       "match": {
         "score": 66,
         "category": "Moderate Match",
-        "primary": false,
+        "primary": true,
         "matched_skills": [
           "AWS"
         ],
@@ -41302,15 +41358,12 @@
         },
         "caps_applied": [],
         "closest_target_role": "AWS DevOps Engineer",
-        "filter_reasons": [
-          "classification NO_EMAIL_FOUND",
-          "no verified recruiter email",
-          "no saved evidence sentence"
-        ]
+        "filter_reasons": []
       },
       "fingerprints": {
         "url": "d2f9e52a1ee482f020d9c0622a4da6cc187233e2",
         "posting_id": "27c320be8e8ae63be723f97c6283587c8a36832e",
+        "company_title_email": "9b21c44e87abd8eb010a84f19deb2bf4a4462c5a",
         "description": "674e94bbd32f5059a7006fbb566a25a9b34e02cd"
       },
       "sources_seen": [
@@ -41319,7 +41372,10 @@
       "urls_seen": [
         "https://www.linkedin.com/posts/rishabh-rajesh-34843a249_hiring-awsdevops-devopsengineer-activity-7536842631692140544-c47M"
       ],
-      "notification": {},
+      "notification": {
+        "attempts": 1,
+        "sent_at": "2026-12-22T13:59:30+00:00"
+      },
       "evidence_type": "search_snippet",
       "engagement": "job",
       "contact": {}
@@ -41405,7 +41461,7 @@
       "source": "linkedin_posts",
       "source_type": "linkedin_post",
       "title": "Skilled DevOps Engineer",
-      "company": "Unknown company",
+      "company": "careersbridges.com (from email domain)",
       "location": "Not specified",
       "work_mode": "unknown",
       "experience_text": null,
@@ -41421,16 +41477,27 @@
       "posting_id": "linkedin:7533978886280257536",
       "posted_at": "2026-12-02T19:42:21+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
-      "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-22T03:34:01+00:00",
-      "classification": "NO_EMAIL_FOUND",
+      "updated_at": "2026-12-22T13:59:27+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
-        "no email address in the posting"
+        "explicit instruction 'Share your updated resume' next to info@careersbridges.com",
+        "verified from search-engine indexed text of the public post"
       ],
-      "recruiter_email": null,
-      "all_emails": [],
-      "application_instructions": null,
-      "evidence": {},
+      "recruiter_email": "info@careersbridges.com",
+      "all_emails": [
+        "info@careersbridges.com",
+        "nanc@careersbridges.com"
+      ],
+      "application_instructions": "Share your updated resume at info@careersbridges.com / nanc@careersbridges.com be a good fit? # ...",
+      "evidence": {
+        "excerpt": "Share your updated resume at info@careersbridges.com / nanc@careersbridges.com be a good fit? # ...",
+        "source_url": "https://www.linkedin.com/posts/career-bridge-inc_hiring-devopsengineer-fulltimejobs-activity-7533978886280257536-H7ST",
+        "evidence_type": "search_snippet",
+        "matched_phrase": "Share your updated resume",
+        "email": "info@careersbridges.com",
+        "obfuscated": false
+      },
       "match": {
         "score": 59,
         "category": "Reject",
@@ -41454,15 +41521,14 @@
         "caps_applied": [],
         "closest_target_role": "DevOps Engineer",
         "filter_reasons": [
-          "classification NO_EMAIL_FOUND",
-          "no verified recruiter email",
-          "no saved evidence sentence",
           "match score 59 < 60"
         ]
       },
       "fingerprints": {
         "url": "373c743820d4bea31fd83c3c61b6a94967c670d9",
         "posting_id": "98b3a60561b20e8c694548966c8fd4918f9970d4",
+        "company_title_email": "513ed2a9aba5ec1404caf8d72da04dedc5a544a1",
+        "company_title": "4f19e911889e30ff625b332ef91a745c936343a4",
         "description": "0357bb1707e09d313e8a5c4dd2d9c8a7413ac6af"
       },
       "sources_seen": [
@@ -41501,7 +41567,7 @@
       "posted_at": "2026-12-04T09:48:50+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-22T03:34:01+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'send over your resumes' next to careers@rmsitsolutions.com",
@@ -41577,8 +41643,8 @@
       "company": "iconma.com (from email domain)",
       "location": "Remote",
       "work_mode": "remote",
-      "experience_text": null,
-      "exp_min": null,
+      "experience_text": "10+ Years",
+      "exp_min": 10.0,
       "exp_max": null,
       "skills": [
         "Azure",
@@ -41593,8 +41659,8 @@
       "posting_id": "linkedin:7537275323558604800",
       "posted_at": "2026-12-11T22:01:12+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
-      "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-22T03:34:01+00:00",
+      "updated_at": "2026-12-22T13:59:27+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'share resume' next to jeet@iconma.com",
@@ -41615,9 +41681,9 @@
         "obfuscated": false
       },
       "match": {
-        "score": 78,
-        "category": "Good Match",
-        "primary": true,
+        "score": 59,
+        "category": "Reject",
+        "primary": false,
         "matched_skills": [
           "Azure",
           "Azure DevOps"
@@ -41625,21 +41691,25 @@
         "missing_skills": [],
         "matched_certifications": [],
         "missing_certifications": [],
-        "explanation": "Skills: Azure, Azure DevOps; title close to 'Azure DevOps Engineer'; experience requirement not stated; remote",
-        "gaps": "full skill list not visible in the indexed post text: open the post to check",
+        "explanation": "Skills: Azure, Azure DevOps; title close to 'Azure DevOps Engineer'; needs 10+ yrs (candidate 3.4); remote",
+        "gaps": "needs 10+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
         "breakdown": {
           "title": 1.0,
           "skills": 0.708,
           "cloud": 1.0,
-          "experience": 0.5,
+          "experience": 0.0,
           "seniority": 0.8,
           "location": 1.0,
           "projects": 0.0,
           "certifications": 0.7
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 10+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "Azure DevOps Engineer",
-        "filter_reasons": []
+        "filter_reasons": [
+          "match score 59 < 60"
+        ]
       },
       "fingerprints": {
         "url": "c0d55c5b789ee910577bbff1c75206c6b3c97456",
@@ -41684,7 +41754,7 @@
       "posted_at": "2026-11-28T16:52:21+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-22T03:34:01+00:00",
-      "last_seen_at": "2026-12-22T03:34:01+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -41930,7 +42000,7 @@
       "posted_at": "2026-12-11T19:49:54+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-21T18:28:46+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'Send your resume' next to jalbarello@kopiustech.com",
@@ -42021,7 +42091,7 @@
       "posted_at": "2026-11-25T13:02:16+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-21T18:28:46+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -42175,8 +42245,8 @@
       "posting_id": "linkedin:7533528367980048384",
       "posted_at": "2026-12-01T13:52:09+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
-      "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-21T18:28:46+00:00",
+      "updated_at": "2026-12-22T13:59:30+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -42338,7 +42408,7 @@
       "posted_at": "2026-12-11T16:42:33+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-21T18:28:46+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -42418,7 +42488,7 @@
       "posted_at": "2026-12-12T07:46:17+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-21T18:28:46+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -42496,7 +42566,7 @@
       "posted_at": "2026-12-14T07:09:54+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-22T03:34:01+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -42576,7 +42646,7 @@
       "posted_at": "2026-12-14T01:34:15+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-22T03:34:01+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -42657,7 +42727,7 @@
       "posted_at": "2026-11-23T15:40:50+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-22T03:34:01+00:00",
-      "last_seen_at": "2026-12-22T03:34:01+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'share me your resume' next to raj@convextech.com",
@@ -42750,7 +42820,7 @@
       "posted_at": "2026-11-25T16:19:58+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-22T03:34:01+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'Send resume' next to srinivas.m@eraytec.com",
@@ -42835,7 +42905,7 @@
       "posted_at": "2026-12-01T18:34:01+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-22T03:34:01+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'Send resume' next to ranjith@gacsol.com",
@@ -42921,7 +42991,7 @@
       "posted_at": "2026-12-08T02:31:48+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-21T18:28:46+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -43246,7 +43316,7 @@
       "posted_at": "2026-11-24T23:05:24+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-21T18:28:46+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "LINKEDIN_DIRECT_APPLICATION",
       "classification_reasons": [
         "application only via LinkedIn (apply button / DM / comment)"
@@ -43485,7 +43555,7 @@
       "posted_at": "2026-12-14T09:14:02+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-22T03:34:01+00:00",
-      "last_seen_at": "2026-12-22T03:34:01+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -43569,7 +43639,7 @@
       "posted_at": "2026-12-14T21:06:43+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-22T03:34:01+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -43652,7 +43722,7 @@
       "posted_at": "2026-12-10T15:05:42+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-22T03:36:11+00:00",
-      "last_seen_at": "2026-12-22T10:49:50+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'share your updated resume' next to riya@univedgeconsulting.com",
@@ -43922,7 +43992,7 @@
       "posted_at": "2026-12-11T00:35:22+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-21T18:28:46+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -44006,7 +44076,7 @@
       "posted_at": "2026-12-17T08:06:10+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-22T03:34:01+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'send your application' next to info@hirexel.com",
@@ -44174,7 +44244,7 @@
       "posted_at": "2026-11-24T19:57:28+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-21T18:28:46+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -44255,7 +44325,7 @@
       "posted_at": "2026-11-24T08:32:47+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-21T18:28:46+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "LINKEDIN_DIRECT_APPLICATION",
       "classification_reasons": [
         "application only via LinkedIn (apply button / DM / comment)"
@@ -44333,7 +44403,7 @@
       "posted_at": "2026-12-02T14:30:22+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-21T18:28:46+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -44484,7 +44554,7 @@
       "posted_at": "2026-12-10T08:52:11+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-22T03:34:01+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -44563,7 +44633,7 @@
       "posted_at": "2026-12-04T04:39:40+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-22T03:34:01+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'Share your CV' next to dev@exceltechcomputers.com",
@@ -44734,7 +44804,7 @@
       "posted_at": "2026-12-09T18:22:56+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-21T18:28:46+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -44810,7 +44880,7 @@
       "posted_at": "2026-12-13T13:13:00+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-21T18:28:46+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'Send your updated CV' next to hrsaudi2627@gmail.com",
@@ -45603,7 +45673,7 @@
       "posted_at": "2026-12-09T20:58:01+00:00",
       "discovered_at": "2026-12-22T03:34:01+00:00",
       "updated_at": "2026-12-22T03:34:01+00:00",
-      "last_seen_at": "2026-12-22T03:34:01+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -45678,7 +45748,7 @@
       "posted_at": "2026-12-15T09:35:28+00:00",
       "discovered_at": "2026-12-22T03:34:01+00:00",
       "updated_at": "2026-12-22T03:34:01+00:00",
-      "last_seen_at": "2026-12-22T03:34:01+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -46008,7 +46078,7 @@
       "posted_at": "2026-12-01T05:20:25+00:00",
       "discovered_at": "2026-12-22T03:34:01+00:00",
       "updated_at": "2026-12-22T03:34:01+00:00",
-      "last_seen_at": "2026-12-22T03:34:01+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -46248,7 +46318,7 @@
       "posted_at": "2026-12-03T17:14:00+00:00",
       "discovered_at": "2026-12-22T03:34:01+00:00",
       "updated_at": "2026-12-22T03:34:01+00:00",
-      "last_seen_at": "2026-12-22T03:34:01+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -46328,7 +46398,7 @@
       "posted_at": "2026-11-24T06:43:14+00:00",
       "discovered_at": "2026-12-22T03:34:01+00:00",
       "updated_at": "2026-12-22T03:36:11+00:00",
-      "last_seen_at": "2026-12-22T03:34:01+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'share their updated resumes' next to contact@navthrough.in",
@@ -46496,7 +46566,7 @@
       "posted_at": "2026-12-02T07:08:12+00:00",
       "discovered_at": "2026-12-22T03:34:01+00:00",
       "updated_at": "2026-12-22T03:34:01+00:00",
-      "last_seen_at": "2026-12-22T03:34:01+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -46578,7 +46648,7 @@
       "posted_at": "2026-11-25T12:49:04+00:00",
       "discovered_at": "2026-12-22T03:34:01+00:00",
       "updated_at": "2026-12-22T03:34:01+00:00",
-      "last_seen_at": "2026-12-22T03:34:01+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -46637,7 +46707,7 @@
       "source": "linkedin_posts",
       "source_type": "linkedin_post",
       "title": "Experienced Cloud Engineer",
-      "company": "Unknown company",
+      "company": "verazinc.com (from email domain)",
       "location": "Remote",
       "work_mode": "remote",
       "experience_text": null,
@@ -46653,20 +46723,30 @@
       "posting_id": "linkedin:7530712671617392640",
       "posted_at": "2026-11-23T19:23:34+00:00",
       "discovered_at": "2026-12-22T03:34:01+00:00",
-      "updated_at": "2026-12-22T03:34:01+00:00",
-      "last_seen_at": "2026-12-22T03:34:01+00:00",
-      "classification": "NO_EMAIL_FOUND",
+      "updated_at": "2026-12-22T13:59:27+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
-        "no email address in the posting"
+        "explicit instruction 'Share your resume' next to imran.khan@verazinc.com",
+        "verified from search-engine indexed text of the public post"
       ],
-      "recruiter_email": null,
-      "all_emails": [],
-      "application_instructions": null,
-      "evidence": {},
+      "recruiter_email": "imran.khan@verazinc.com",
+      "all_emails": [
+        "imran.khan@verazinc.com"
+      ],
+      "application_instructions": "Share your resume at: imran.khan@verazinc.com",
+      "evidence": {
+        "excerpt": "Share your resume at: imran.khan@verazinc.com",
+        "source_url": "https://www.linkedin.com/posts/kashish-singhal-57b444223_hiring-cloudengineer-gcp-activity-7530712671617392640-wX8c",
+        "evidence_type": "search_snippet",
+        "matched_phrase": "Share your resume",
+        "email": "imran.khan@verazinc.com",
+        "obfuscated": false
+      },
       "match": {
         "score": 64,
         "category": "Moderate Match",
-        "primary": false,
+        "primary": true,
         "matched_skills": [],
         "missing_skills": [],
         "matched_certifications": [],
@@ -46685,15 +46765,13 @@
         },
         "caps_applied": [],
         "closest_target_role": "Cloud Engineer",
-        "filter_reasons": [
-          "classification NO_EMAIL_FOUND",
-          "no verified recruiter email",
-          "no saved evidence sentence"
-        ]
+        "filter_reasons": []
       },
       "fingerprints": {
         "url": "6bab94c8971cefd587975402604ccc8f13b41d25",
         "posting_id": "f0349e80aa92909b479d35eea64f3b90e8521a28",
+        "company_title_email": "a5fb413741323cf4bf3529f524cde07cde16ab04",
+        "company_title": "b367ccc12ac13453711670e17f2b01bf4c9a2b1d",
         "description": "41eeac19ee38f4a9dd028429df0d783855cb3057"
       },
       "sources_seen": [
@@ -46702,7 +46780,10 @@
       "urls_seen": [
         "https://www.linkedin.com/posts/kashish-singhal-57b444223_hiring-cloudengineer-gcp-activity-7530712671617392640-wX8c"
       ],
-      "notification": {},
+      "notification": {
+        "attempts": 1,
+        "sent_at": "2026-12-22T13:59:31+00:00"
+      },
       "evidence_type": "search_snippet",
       "engagement": "job",
       "contact": {}
@@ -47011,7 +47092,7 @@
       "posted_at": "2026-12-01T08:45:49+00:00",
       "discovered_at": "2026-12-22T03:48:42+00:00",
       "updated_at": "2026-12-22T03:48:42+00:00",
-      "last_seen_at": "2026-12-22T06:11:42+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -47078,9 +47159,9 @@
       "company": "Unknown company",
       "location": "Remote",
       "work_mode": "remote",
-      "experience_text": null,
-      "exp_min": null,
-      "exp_max": null,
+      "experience_text": "4–6 Years",
+      "exp_min": 4.0,
+      "exp_max": 6.0,
       "skills": [
         "AWS",
         "Azure"
@@ -47094,8 +47175,8 @@
       "posting_id": "linkedin:7534601742940987392",
       "posted_at": "2026-12-04T12:57:21+00:00",
       "discovered_at": "2026-12-22T03:48:42+00:00",
-      "updated_at": "2026-12-22T03:48:42+00:00",
-      "last_seen_at": "2026-12-22T06:11:42+00:00",
+      "updated_at": "2026-12-22T13:59:27+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "LINKEDIN_DIRECT_APPLICATION",
       "classification_reasons": [
         "application only via LinkedIn (apply button / DM / comment)"
@@ -47105,7 +47186,7 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 70,
+        "score": 74,
         "category": "Good Match",
         "primary": true,
         "matched_skills": [
@@ -47115,13 +47196,13 @@
         "missing_skills": [],
         "matched_certifications": [],
         "missing_certifications": [],
-        "explanation": "Skills: AWS, Azure; title close to 'DevOps Engineer'; experience requirement not stated; remote",
-        "gaps": "full skill list not visible in the indexed post text: open the post to check",
+        "explanation": "Skills: AWS, Azure; title close to 'DevOps Engineer'; needs 4+ yrs (candidate 3.4); remote",
+        "gaps": "needs 4+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
         "breakdown": {
           "title": 0.95,
           "skills": 0.5,
           "cloud": 1.0,
-          "experience": 0.5,
+          "experience": 0.82,
           "seniority": 0.8,
           "location": 1.0,
           "projects": 0.0,
@@ -47702,7 +47783,7 @@
       "posted_at": "2026-12-16T19:27:52+00:00",
       "discovered_at": "2026-12-22T06:11:42+00:00",
       "updated_at": "2026-12-22T06:11:42+00:00",
-      "last_seen_at": "2026-12-22T06:11:42+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'Share your resume' next to akashdeep.r@federalsoftsystems.com",
@@ -50267,6 +50348,743 @@
       "evidence_type": "api_description",
       "engagement": "job",
       "contact": {}
+    },
+    "f137474320b7dccb": {
+      "id": "f137474320b7dccb",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "Cloud Engineer",
+      "company": "Unknown company",
+      "location": "Not specified",
+      "work_mode": "hybrid",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [
+        "AWS",
+        "Azure",
+        "GCP",
+        "Terraform"
+      ],
+      "certifications": [],
+      "description": "Cloud Engineers Wanted AWS Azure GCP Terraform\nWe are hiring Cloud Engineers for full-time, hybrid roles based in Alpharetta, GA, and New York City, NY. We are looking for hands-on, ...",
+      "original_url": "https://www.linkedin.com/posts/ronica-massey-3bab6894_cloudengineering-hiring-aws-activity-7533571704170848257-_2AD",
+      "linkedin_url": "https://www.linkedin.com/posts/ronica-massey-3bab6894_cloudengineering-hiring-aws-activity-7533571704170848257-_2AD",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7533571704170848257",
+      "posted_at": "2026-12-01T16:44:21+00:00",
+      "discovered_at": "2026-12-22T13:59:27+00:00",
+      "updated_at": "2026-12-22T13:59:27+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
+      "classification": "NO_EMAIL_FOUND",
+      "classification_reasons": [
+        "no email address in the posting"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 73,
+        "category": "Good Match",
+        "primary": false,
+        "matched_skills": [
+          "AWS",
+          "Azure",
+          "GCP",
+          "Terraform"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: AWS, Azure, GCP, Terraform; title close to 'Cloud Engineer'; experience requirement not stated; location not stated",
+        "gaps": "full skill list not visible in the indexed post text: open the post to check",
+        "breakdown": {
+          "title": 1.0,
+          "skills": 0.708,
+          "cloud": 1.0,
+          "experience": 0.5,
+          "seniority": 0.8,
+          "location": 0.5,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "Cloud Engineer",
+        "filter_reasons": [
+          "classification NO_EMAIL_FOUND",
+          "no verified recruiter email",
+          "no saved evidence sentence"
+        ]
+      },
+      "fingerprints": {
+        "url": "4b53596295805a75b1b2e7ffd87eb8df618c3e7b",
+        "posting_id": "f137474320b7dccb5baa980315b40a8428a3d100",
+        "description": "b723555cac704cf728fbba13493acbcf806458cf"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/ronica-massey-3bab6894_cloudengineering-hiring-aws-activity-7533571704170848257-_2AD"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
+    },
+    "159315880162cd02": {
+      "id": "159315880162cd02",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "AWS DevOps Engineer",
+      "company": "Unknown company",
+      "location": "Not specified",
+      "work_mode": "unknown",
+      "experience_text": "8-10 Years",
+      "exp_min": 8.0,
+      "exp_max": 10.0,
+      "skills": [
+        "AWS"
+      ],
+      "certifications": [],
+      "description": "AWS DevOps Engineer Wanted - 8-10 Years Experience\nInterested or know someone who might be a great fit? Please share your updated resume and availability to interview via DM or email. #Hiring #AWS #AWSDevOps ...",
+      "original_url": "https://www.linkedin.com/posts/satyam-gupta-865703273_satyam-gupta-valzo-soft-solutions-linkedin-activity-7536790425962180608-Lv2y",
+      "linkedin_url": "https://www.linkedin.com/posts/satyam-gupta-865703273_satyam-gupta-valzo-soft-solutions-linkedin-activity-7536790425962180608-Lv2y",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7536790425962180608",
+      "posted_at": "2026-12-10T13:54:24+00:00",
+      "discovered_at": "2026-12-22T13:59:27+00:00",
+      "updated_at": "2026-12-22T13:59:27+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
+      "classification": "NEEDS_MANUAL_VERIFICATION",
+      "classification_reasons": [
+        "email application mentioned but no address present in the readable text"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 59,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [
+          "AWS"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: AWS; title close to 'AWS DevOps Engineer'; needs 8+ yrs (candidate 3.4); location not stated",
+        "gaps": "needs 8+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+        "breakdown": {
+          "title": 1.0,
+          "skills": 0.5,
+          "cloud": 1.0,
+          "experience": 0.0,
+          "seniority": 0.8,
+          "location": 0.5,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [
+          "capped at 59: needs 8+ yrs, candidate has 3.4"
+        ],
+        "closest_target_role": "AWS DevOps Engineer",
+        "filter_reasons": [
+          "classification NEEDS_MANUAL_VERIFICATION",
+          "no verified recruiter email",
+          "no saved evidence sentence",
+          "match score 59 < 60"
+        ]
+      },
+      "fingerprints": {
+        "url": "000a544da82d5e38c6bd66821298105328ed1100",
+        "posting_id": "159315880162cd0220c4192f5732f1cb860aabd8",
+        "description": "732cd24e75f50227d724c5ae627f7b23ba1666f5"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/satyam-gupta-865703273_satyam-gupta-valzo-soft-solutions-linkedin-activity-7536790425962180608-Lv2y"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
+    },
+    "356f3250a9d3ca83": {
+      "id": "356f3250a9d3ca83",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "Lead DevSecOps Engineer",
+      "company": "Unknown company",
+      "location": "Not specified",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [
+        "DevSecOps"
+      ],
+      "certifications": [],
+      "description": "Lead DevSecOps Engineer Job in Austin, TX\nHello Connections, We are hiring a Lead Application Security / DevSecOps Solution Engineer in Austin, TX (W2 payroll only).",
+      "original_url": "https://www.linkedin.com/posts/amtex-enterprises_lead-application-security-devsecops-solution-activity-7533879661592805376-D693",
+      "linkedin_url": "https://www.linkedin.com/posts/amtex-enterprises_lead-application-security-devsecops-solution-activity-7533879661592805376-D693",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7533879661592805376",
+      "posted_at": "2026-12-02T13:08:04+00:00",
+      "discovered_at": "2026-12-22T13:59:27+00:00",
+      "updated_at": "2026-12-22T13:59:27+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
+      "classification": "NO_EMAIL_FOUND",
+      "classification_reasons": [
+        "no email address in the posting"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 64,
+        "category": "Moderate Match",
+        "primary": false,
+        "matched_skills": [
+          "DevSecOps"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: DevSecOps; title close to 'DevSecOps Engineer'; experience requirement not stated; location not stated",
+        "gaps": "lead level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
+        "breakdown": {
+          "title": 1.0,
+          "skills": 0.708,
+          "cloud": 0.5,
+          "experience": 0.5,
+          "seniority": 0.3,
+          "location": 0.5,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "DevSecOps Engineer",
+        "filter_reasons": [
+          "classification NO_EMAIL_FOUND",
+          "no verified recruiter email",
+          "no saved evidence sentence"
+        ]
+      },
+      "fingerprints": {
+        "url": "046ac6e75ea6046172245f3c71c7a58c219cf29e",
+        "posting_id": "356f3250a9d3ca83ee1c7ee6507c8203b6edd124",
+        "description": "468880ec4412962776be2882f9ac8873f72dcdab"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/amtex-enterprises_lead-application-security-devsecops-solution-activity-7533879661592805376-D693"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
+    },
+    "13755b507abab7e3": {
+      "id": "13755b507abab7e3",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "Senior DevSecOps Engineer",
+      "company": "Unknown company",
+      "location": "Not specified",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [
+        "DevSecOps"
+      ],
+      "certifications": [],
+      "description": "Senior DevSecOps Engineer Davidson NC\nWe're Hiring | Davidson, NC Looking for a hands-on, technically strong Senior DevSecOps Engineer who enjoys solving complex problems, collaborating across ...",
+      "original_url": "https://www.linkedin.com/posts/anuradha-arora-1558581b_devsecops-engineer-sr-job-in-digitalit-activity-7530753726920286208-vSdh",
+      "linkedin_url": "https://www.linkedin.com/posts/anuradha-arora-1558581b_devsecops-engineer-sr-job-in-digitalit-activity-7530753726920286208-vSdh",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7530753726920286208",
+      "posted_at": "2026-11-23T22:06:43+00:00",
+      "discovered_at": "2026-12-22T13:59:27+00:00",
+      "updated_at": "2026-12-22T13:59:27+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
+      "classification": "NO_EMAIL_FOUND",
+      "classification_reasons": [
+        "no email address in the posting"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 66,
+        "category": "Moderate Match",
+        "primary": false,
+        "matched_skills": [
+          "DevSecOps"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: DevSecOps; title close to 'DevSecOps Engineer'; experience requirement not stated; location not stated",
+        "gaps": "senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
+        "breakdown": {
+          "title": 1.0,
+          "skills": 0.708,
+          "cloud": 0.5,
+          "experience": 0.5,
+          "seniority": 0.65,
+          "location": 0.5,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "DevSecOps Engineer",
+        "filter_reasons": [
+          "classification NO_EMAIL_FOUND",
+          "no verified recruiter email",
+          "no saved evidence sentence"
+        ]
+      },
+      "fingerprints": {
+        "url": "d2b0690b9892e9a1f82e321a6538c1def60b7b8f",
+        "posting_id": "13755b507abab7e37e6f8df94e15f11042c26f3a",
+        "description": "95efda10aa6a2e68dc04dc53ec405a00b29235d6"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/anuradha-arora-1558581b_devsecops-engineer-sr-job-in-digitalit-activity-7530753726920286208-vSdh"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
+    },
+    "8f9c54c934e84c3b": {
+      "id": "8f9c54c934e84c3b",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "Senior Cloud Data Infrastructure Engineer",
+      "company": "ClickHouse",
+      "location": "Remote",
+      "work_mode": "remote",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [],
+      "certifications": [],
+      "description": "ClickHouse Hiring Senior Cloud Data Infrastructure ...\nClickHouse is hiring a Senior Cloud Data Infrastructure Engineer, remote in the US. You will build a cloud-native database platform on public cloud,",
+      "original_url": "https://www.linkedin.com/posts/reach-resume_senior-cloud-data-infrastructure-engineer-activity-7537632884812083200-R08s",
+      "linkedin_url": "https://www.linkedin.com/posts/reach-resume_senior-cloud-data-infrastructure-engineer-activity-7537632884812083200-R08s",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7537632884812083200",
+      "posted_at": "2026-12-12T21:42:02+00:00",
+      "discovered_at": "2026-12-22T13:59:27+00:00",
+      "updated_at": "2026-12-22T13:59:27+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
+      "classification": "NO_EMAIL_FOUND",
+      "classification_reasons": [
+        "no email address in the posting"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 63,
+        "category": "Moderate Match",
+        "primary": false,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "title close to 'Infrastructure Engineer'; experience requirement not stated; remote",
+        "gaps": "senior level is above candidate's mid level; full skill list not visible in the indexed post text: open the post to check",
+        "breakdown": {
+          "title": 0.95,
+          "skills": 0.5,
+          "cloud": 0.5,
+          "experience": 0.5,
+          "seniority": 0.65,
+          "location": 1.0,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "Infrastructure Engineer",
+        "filter_reasons": [
+          "classification NO_EMAIL_FOUND",
+          "no verified recruiter email",
+          "no saved evidence sentence"
+        ]
+      },
+      "fingerprints": {
+        "url": "1b5a7278d4dc40a717f4ea577c7ae03a284fc49c",
+        "posting_id": "8f9c54c934e84c3b85738340d30638cd6e11602f",
+        "company_title": "19040ee2166e44e4312d8ff1b76b1ac4b8109475",
+        "description": "d12cf599018c4943444babc14c449ea1142ccb79"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/reach-resume_senior-cloud-data-infrastructure-engineer-activity-7537632884812083200-R08s"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
+    },
+    "07495d0077c9812e": {
+      "id": "07495d0077c9812e",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "Unknown role",
+      "company": "Unknown company",
+      "location": "Not specified",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [],
+      "certifications": [],
+      "description": "Match Resume to Job Description for Better Interviews\nI marked up my own LinkedIn the same way I mark up a resume. Here's what I'd keep and what I'd fix. What's working: The banner says what I do in one line.",
+      "original_url": "https://www.linkedin.com/posts/thomas-placzkowski_most-resumes-i-see-describe-the-right-work-activity-7532549492563181568-Mq1i",
+      "linkedin_url": "https://www.linkedin.com/posts/thomas-placzkowski_most-resumes-i-see-describe-the-right-work-activity-7532549492563181568-Mq1i",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7532549492563181568",
+      "posted_at": "2026-11-28T21:02:27+00:00",
+      "discovered_at": "2026-12-22T13:59:27+00:00",
+      "updated_at": "2026-12-22T13:59:27+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
+      "classification": "NO_EMAIL_FOUND",
+      "classification_reasons": [
+        "no email address in the posting"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 46,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "experience requirement not stated; location not stated",
+        "gaps": "full skill list not visible in the indexed post text: open the post to check",
+        "breakdown": {
+          "title": 0.29,
+          "skills": 0.5,
+          "cloud": 0.5,
+          "experience": 0.5,
+          "seniority": 0.8,
+          "location": 0.5,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "Kubernetes Engineer",
+        "filter_reasons": [
+          "classification NO_EMAIL_FOUND",
+          "no verified recruiter email",
+          "no saved evidence sentence",
+          "match score 46 < 60"
+        ]
+      },
+      "fingerprints": {
+        "url": "2b1b9502667579b81a2e6fe5d6c2d9a763c4fabd",
+        "posting_id": "07495d0077c9812ee700c739dba2e8fb28ba049a",
+        "description": "65d8e8af46c939c1989c3231b6432d064ea38785"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/thomas-placzkowski_most-resumes-i-see-describe-the-right-work-activity-7532549492563181568-Mq1i"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
+    },
+    "932575ddd13df39a": {
+      "id": "932575ddd13df39a",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "AWS DevOps Engineer",
+      "company": "Unknown company",
+      "location": "Pune",
+      "work_mode": "hybrid",
+      "experience_text": "12–15 Years",
+      "exp_min": 12.0,
+      "exp_max": 15.0,
+      "skills": [
+        "AWS"
+      ],
+      "certifications": [],
+      "description": "AWS DevOps Engineer Job in Pune\nWe're Hiring | Senior AWS Platform Engineer / AWS DevOps Engineer Location: Pune Experience: 12–15 Years Work Mode: Hybrid Mandatory Skills: Strong ...",
+      "original_url": "https://www.linkedin.com/posts/monika-anjaneya-0b1b95184_hiring-aws-awsdevops-activity-7531587193954525184-FE3d",
+      "linkedin_url": "https://www.linkedin.com/posts/monika-anjaneya-0b1b95184_hiring-aws-awsdevops-activity-7531587193954525184-FE3d",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7531587193954525184",
+      "posted_at": "2026-11-26T05:18:37+00:00",
+      "discovered_at": "2026-12-22T13:59:27+00:00",
+      "updated_at": "2026-12-22T13:59:27+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
+      "classification": "NO_EMAIL_FOUND",
+      "classification_reasons": [
+        "no email address in the posting"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 59,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [
+          "AWS"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: AWS; title close to 'AWS DevOps Engineer'; needs 12+ yrs (candidate 3.4); hybrid in India",
+        "gaps": "needs 12+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+        "breakdown": {
+          "title": 1.0,
+          "skills": 0.5,
+          "cloud": 1.0,
+          "experience": 0.0,
+          "seniority": 0.8,
+          "location": 0.85,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [
+          "capped at 59: needs 12+ yrs, candidate has 3.4"
+        ],
+        "closest_target_role": "AWS DevOps Engineer",
+        "filter_reasons": [
+          "classification NO_EMAIL_FOUND",
+          "no verified recruiter email",
+          "no saved evidence sentence",
+          "match score 59 < 60"
+        ]
+      },
+      "fingerprints": {
+        "url": "16483f423134062718462616a1054b4ef120ebe8",
+        "posting_id": "932575ddd13df39a273e8b4f888ffc58527152eb",
+        "description": "02de0017b86fe0fb8845f9bf8b40f66c63985741"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/monika-anjaneya-0b1b95184_hiring-aws-awsdevops-activity-7531587193954525184-FE3d"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
+    },
+    "bbe8fa5a04784d88": {
+      "id": "bbe8fa5a04784d88",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "AWS DevOps Security & Governance Specialist",
+      "company": "techopusin.com (from email domain)",
+      "location": "Pune",
+      "work_mode": "unknown",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [
+        "AWS"
+      ],
+      "certifications": [],
+      "description": "AWS DevOps Security & Governance Specialist - Pune\nWe are hiring for a client AWS DevOps. Interested candidates: Share your updated resume at career@techopusin.com Please mention “AWS Infrastructure",
+      "original_url": "https://www.linkedin.com/posts/vamshi-krishna-mandapuri-83863716b_hiring-awsdevops-awssecurity-activity-7533465618751152129-RKYS",
+      "linkedin_url": "https://www.linkedin.com/posts/vamshi-krishna-mandapuri-83863716b_hiring-awsdevops-awssecurity-activity-7533465618751152129-RKYS",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7533465618751152129",
+      "posted_at": "2026-12-01T09:42:48+00:00",
+      "discovered_at": "2026-12-22T13:59:27+00:00",
+      "updated_at": "2026-12-22T13:59:27+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "classification_reasons": [
+        "explicit instruction 'Share your updated resume' next to career@techopusin.com",
+        "verified from search-engine indexed text of the public post"
+      ],
+      "recruiter_email": "career@techopusin.com",
+      "all_emails": [
+        "career@techopusin.com"
+      ],
+      "application_instructions": "Interested candidates: Share your updated resume at career@techopusin.com Please mention “AWS Infrastructure",
+      "evidence": {
+        "excerpt": "Interested candidates: Share your updated resume at career@techopusin.com Please mention “AWS Infrastructure",
+        "source_url": "https://www.linkedin.com/posts/vamshi-krishna-mandapuri-83863716b_hiring-awsdevops-awssecurity-activity-7533465618751152129-RKYS",
+        "evidence_type": "search_snippet",
+        "matched_phrase": "Share your updated resume",
+        "email": "career@techopusin.com",
+        "obfuscated": false
+      },
+      "match": {
+        "score": 59,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [
+          "AWS"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: AWS; experience requirement not stated; in India",
+        "gaps": "full skill list not visible in the indexed post text: open the post to check",
+        "breakdown": {
+          "title": 0.45,
+          "skills": 0.5,
+          "cloud": 1.0,
+          "experience": 0.5,
+          "seniority": 0.8,
+          "location": 0.85,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "AWS DevOps Engineer",
+        "filter_reasons": [
+          "match score 59 < 60"
+        ]
+      },
+      "fingerprints": {
+        "url": "883d9cb11b85e52b9c73e6b8483b9393f4a10739",
+        "posting_id": "bbe8fa5a04784d8888162c6114711e06026a486c",
+        "company_title_email": "676d41e28e5be3e9572bdf3238196b4b52f51d08",
+        "company_title": "88d6c76d2276d9f44d8208f0df42485c81dc239b",
+        "description": "e556958b35b1c81adf775f36ad2e0efb01e99f4d"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/vamshi-krishna-mandapuri-83863716b_hiring-awsdevops-awssecurity-activity-7533465618751152129-RKYS"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
+    },
+    "6ee260c92a421294": {
+      "id": "6ee260c92a421294",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "AWS/Azure DevOps Engineer",
+      "company": "Unknown company",
+      "location": "Bangalore",
+      "work_mode": "unknown",
+      "experience_text": "6-10 Years",
+      "exp_min": 6.0,
+      "exp_max": 10.0,
+      "skills": [
+        "AWS",
+        "Azure",
+        "Azure DevOps"
+      ],
+      "certifications": [],
+      "description": "AWS/Azure DevOps Engineer Wanted in Bangalore\nWe're Hiring : AWS/Azure Devops Engineer ! Experience Required: 6-10 Years. Interested freelance professionals can share their updated CV via DM.",
+      "original_url": "https://www.linkedin.com/posts/sudip-kumar-das-52166b192_docker-amazoneks-aks-activity-7533772139427139585-R7Qb",
+      "linkedin_url": "https://www.linkedin.com/posts/sudip-kumar-das-52166b192_docker-amazoneks-aks-activity-7533772139427139585-R7Qb",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7533772139427139585",
+      "posted_at": "2026-12-02T06:00:48+00:00",
+      "discovered_at": "2026-12-22T13:59:27+00:00",
+      "updated_at": "2026-12-22T13:59:27+00:00",
+      "last_seen_at": "2026-12-22T13:59:27+00:00",
+      "classification": "NO_EMAIL_FOUND",
+      "classification_reasons": [
+        "no email address in the posting"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 72,
+        "category": "Good Match",
+        "primary": false,
+        "matched_skills": [
+          "AWS",
+          "Azure",
+          "Azure DevOps"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: AWS, Azure, Azure DevOps; title close to 'DevOps Engineer'; needs 6+ yrs (candidate 3.4); in India",
+        "gaps": "needs 6+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+        "breakdown": {
+          "title": 0.95,
+          "skills": 0.708,
+          "cloud": 1.0,
+          "experience": 0.22,
+          "seniority": 0.8,
+          "location": 0.85,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "DevOps Engineer",
+        "filter_reasons": [
+          "no contact method (email, LinkedIn DM or WhatsApp) in the post"
+        ]
+      },
+      "fingerprints": {
+        "url": "d208b3150bc9baaad977de0085d121ef0d5d85ca",
+        "posting_id": "6ee260c92a421294fac6a9162e05afe4f64a13e9",
+        "description": "7a6b0a8eea9c305a3eb0c7e551e5fe6ae7bb4ef9"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/sudip-kumar-das-52166b192_docker-amazoneks-aks-activity-7533772139427139585-R7Qb"
+      ],
+      "notification": {
+        "attempts": 1,
+        "sent_at": "2026-12-22T13:59:30+00:00"
+      },
+      "evidence_type": "search_snippet",
+      "engagement": "freelance",
+      "contact": {
+        "method": null,
+        "email": null,
+        "whatsapp": [],
+        "dm": false
+      }
     }
   }
 }
