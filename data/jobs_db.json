@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T03:54:19+00:00",
+  "updated_at": "2026-12-22T03:56:25+00:00",
   "jobs": {
     "2981bb0c7ac8d692": {
       "id": "2981bb0c7ac8d692",
@@ -509,7 +509,10 @@
       "urls_seen": [
         "https://news.ycombinator.com/item?id=50893107"
       ],
-      "notification": {},
+      "notification": {
+        "attempts": 1,
+        "sent_at": "2026-12-22T03:56:25+00:00"
+      },
       "evidence_type": "api_description",
       "engagement": "freelance",
       "contact": {
@@ -2522,7 +2525,10 @@
       "urls_seen": [
         "https://news.ycombinator.com/item?id=50758564"
       ],
-      "notification": {},
+      "notification": {
+        "attempts": 1,
+        "sent_at": "2026-12-22T03:56:25+00:00"
+      },
       "evidence_type": "api_description",
       "engagement": "freelance",
       "contact": {
@@ -40564,7 +40570,10 @@
       "urls_seen": [
         "https://www.linkedin.com/posts/manisha-kumari-813113311_hiring-cloudengineer-seniorcloudengineer-activity-7533590595240431616-SGBi"
       ],
-      "notification": {},
+      "notification": {
+        "attempts": 1,
+        "sent_at": "2026-12-22T03:56:25+00:00"
+      },
       "evidence_type": "search_snippet",
       "engagement": "freelance",
       "contact": {
@@ -40649,7 +40658,10 @@
       "urls_seen": [
         "https://www.linkedin.com/posts/satyam-gupta-865703273_hiring-sr-aws-cloud-engineer-46-years-activity-7534622176524779520-k_kP"
       ],
-      "notification": {},
+      "notification": {
+        "attempts": 1,
+        "sent_at": "2026-12-22T03:56:24+00:00"
+      },
       "evidence_type": "search_snippet",
       "engagement": "freelance",
       "contact": {
@@ -47042,7 +47054,10 @@
       "urls_seen": [
         "https://www.linkedin.com/posts/jigar-brahmbhatt-0400b3217_hiring-freelance-dataengineer-activity-7533451279101009921-AXWH"
       ],
-      "notification": {},
+      "notification": {
+        "attempts": 1,
+        "sent_at": "2026-12-22T03:56:25+00:00"
+      },
       "evidence_type": "search_snippet",
       "engagement": "freelance",
       "contact": {
@@ -47211,7 +47226,10 @@
       "urls_seen": [
         "https://www.linkedin.com/posts/shaikhnafisa_softwareengineering-dotnet-azuredevops-activity-7536642683071791104-677l"
       ],
-      "notification": {},
+      "notification": {
+        "attempts": 1,
+        "sent_at": "2026-12-22T03:56:24+00:00"
+      },
       "evidence_type": "search_snippet",
       "engagement": "freelance",
       "contact": {
@@ -47296,7 +47314,10 @@
       "urls_seen": [
         "https://www.linkedin.com/posts/dion-zwinkels-a03851150_%3F%3F%3F%3F%3F%3F%3F%3F%3F-%3F%3F%3F%3F%3F-%3F%3F%3F%3F%3F-activity-7536892692287594496-HbLv"
       ],
-      "notification": {},
+      "notification": {
+        "attempts": 1,
+        "sent_at": "2026-12-22T03:56:25+00:00"
+      },
       "evidence_type": "search_snippet",
       "engagement": "freelance",
       "contact": {
@@ -47375,7 +47396,10 @@
       "urls_seen": [
         "https://www.linkedin.com/posts/sallysanaie_hiring-freelance-platformengineering-activity-7532070465713061888-IM1X"
       ],
-      "notification": {},
+      "notification": {
+        "attempts": 1,
+        "sent_at": "2026-12-22T03:56:25+00:00"
+      },
       "evidence_type": "search_snippet",
       "engagement": "freelance",
       "contact": {
@@ -47467,7 +47491,10 @@
       "urls_seen": [
         "https://www.linkedin.com/posts/professional-community-of-freelance-translators-and-interpreters_devops-engineer-caught-in-a-linkedin-hiring-activity-7537796142890270720-By1O"
       ],
-      "notification": {},
+      "notification": {
+        "attempts": 1,
+        "sent_at": "2026-12-22T03:56:24+00:00"
+      },
       "evidence_type": "search_snippet",
       "engagement": "freelance",
       "contact": {
@@ -47545,7 +47572,10 @@
       "urls_seen": [
         "https://www.linkedin.com/posts/professional-community-of-freelance-translators-and-interpreters_devops-engineer-caught-in-a-linkedin-hiring-activity-7538868267667398656-xnrP"
       ],
-      "notification": {},
+      "notification": {
+        "attempts": 1,
+        "sent_at": "2026-12-22T03:56:25+00:00"
+      },
       "evidence_type": "search_snippet",
       "engagement": "freelance",
       "contact": {
