@@ -73,3 +73,20 @@ def test_freelance_section_message_and_validation(tmp_path, settings):
     data["jobs"] = [fj]  # a freelance project must never appear in the email-jobs list
     (tmp_path / "jobs.json").write_text(json.dumps(data))
     assert any("freelance project in the email-jobs list" in e for e in validate(tmp_path, None, None))
+
+
+def test_all_freelance_posts_listed_with_flags(settings):
+    good = mk(DM_POST)
+    good.classification, good.match = C.NO_EMAIL_FOUND.value, {"score": 75, "primary": True}
+    nocontact = mk("Freelance DevOps engineer project, remote, Kubernetes ...",
+                   "https://www.linkedin.com/posts/z-activity-7405000000000000009-x")
+    nocontact.classification = C.NO_EMAIL_FOUND.value
+    nocontact.match = {"score": 52, "primary": False, "filter_reasons": ["no contact method", "match score 52 < 60"]}
+    ats = mk("Freelance DevOps project. Apply on greenhouse", "https://www.linkedin.com/posts/q-activity-7405000000000000008-x")
+    ats.classification, ats.match = C.EXTERNAL_ATS_ONLY.value, {"score": 80, "primary": False}
+    data = build_dashboard_data([good, nocontact, ats], {"sources": {}}, settings)
+    ids = [j["id"] for j in data["freelance_jobs"]]
+    assert ids == [good.id, nocontact.id]  # ATS-only still excluded; clear match first
+    flags = data["freelance_jobs"][1]["freelance_flags"]
+    assert any("No contact" in f for f in flags) and any("Low CV match" in f for f in flags)
+    assert data["freelance_jobs"][0]["freelance_flags"] == []

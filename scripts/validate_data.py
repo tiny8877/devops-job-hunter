@@ -77,8 +77,8 @@ def validate(site_dir: Path, data_dir: Path | None, cv_path: str | None) -> list
             errors.append(f"{jid}: non-freelance entry in freelance list")
         if j.get("classification") not in free_ok:
             errors.append(f"{jid}: freelance list contains {j.get('classification')}")
-        if not (j.get("contact") or {}).get("method"):
-            errors.append(f"{jid}: freelance project without a contact method")
+        if not (j.get("contact") or {}).get("method") and not j.get("freelance_flags"):
+            errors.append(f"{jid}: freelance project without a contact method is not flagged")
         if not (j.get("original_url") or "").startswith("https://"):
             errors.append(f"{jid}: original_url is not https")
     for j in data.get("review_jobs", []):

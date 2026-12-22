@@ -34,6 +34,17 @@ def public_contact(job: Job) -> dict | None:
             "dm": bool(c.get("dm")), "post_url": job.linkedin_url or job.original_url}
 
 
+def freelance_flags(job: Job) -> list[str]:
+    flags = []
+    if not (job.contact or {}).get("method"):
+        flags.append("No contact shown in the indexed post text: open the post to see how to reach the poster")
+    if not job.match.get("primary"):
+        low = [r for r in job.match.get("filter_reasons", []) if "score" in r]
+        if low:
+            flags.append("Low CV match (" + low[0] + ")")
+    return flags
+
+
 def to_public(job: Job, excerpt_chars: int = 600) -> dict:
     d = {f: getattr(job, f) for f in PUBLIC_FIELDS}
     m = job.match or {}
@@ -65,8 +76,12 @@ def build_dashboard_data(jobs: list[Job], state: dict, settings: dict) -> dict:
     today = now.date()
 
     listed = [j for j in jobs if j.engagement != "freelance" and j.classification in include and j.match.get("primary")]
-    freelance = [j for j in jobs if j.engagement == "freelance" and j.match.get("primary")]
-    freelance.sort(key=lambda j: (j.match.get("score", 0), j.posted_at or j.discovered_at), reverse=True)
+    # Freelance: list every freelance post that is not Easy Apply / ATS-only / expired (Kishan asked for all of them);
+    # ones without a visible contact or below the match threshold are flagged, and only primary ones are notified.
+    from engine.job_filter import FREELANCE_OK
+    freelance = [j for j in jobs if j.engagement == "freelance" and j.classification in FREELANCE_OK]
+    freelance.sort(key=lambda j: (bool(j.match.get("primary")), j.match.get("score", 0), j.posted_at or j.discovered_at),
+                   reverse=True)
     listed.sort(key=lambda j: (j.match.get("score", 0), j.posted_at or j.discovered_at), reverse=True)
     listed = listed[: cfg.get("max_jobs", 2000)]
 
@@ -123,7 +138,7 @@ def build_dashboard_data(jobs: list[Job], state: dict, settings: dict) -> dict:
             "by_source": sources,
         },
         "jobs": [to_public(j, cfg.get("description_excerpt_chars", 600)) for j in listed],
-        "freelance_jobs": [to_public(j, cfg.get("description_excerpt_chars", 600))
+        "freelance_jobs": [{**to_public(j, cfg.get("description_excerpt_chars", 600)), "freelance_flags": freelance_flags(j)}
                            for j in freelance[: cfg.get("max_freelance_jobs", 200)]],
         "review_jobs": [{**to_public(j, cfg.get("description_excerpt_chars", 600)), "review_reason": truncate(r, 300)}
                         for j, r in review[: cfg.get("max_review_jobs", 200)]],

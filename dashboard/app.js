@@ -188,6 +188,7 @@
       ["Discovered", fmtDate(j.discovered_at)], ["Source", j.source_label],
       ["Status", j.verification_status + (j.evidence_type === "search_snippet" ? " (from indexed post text)" : "")]]
       .forEach(([k, v]) => { const li = document.createElement("li"); const b = document.createElement("strong"); b.textContent = k + ": "; li.append(b, v); meta.append(li); });
+    if (j.freelance_flags && j.freelance_flags.length) { const rr = node.querySelector(".review-reason"); rr.hidden = false; rr.textContent = "Check: " + j.freelance_flags.join(" · "); }
     if (j.review_reason) { const rr = node.querySelector(".review-reason"); rr.hidden = false; rr.textContent = "Needs review: " + j.review_reason; }
     const em = node.querySelector(".email");
     if (j.engagement === "freelance" && j.contact) {
@@ -196,7 +197,8 @@
       const fe = j.contact.email || j.recruiter_email;
       if (fe) parts.push(Object.assign(document.createElement("a"), { className: "email", textContent: fe, href: "mailto:" + encodeURIComponent(fe).replace("%40", "@") }));
       (j.contact.whatsapp || []).forEach((n) => { if (/^\d{10,15}$/.test(n)) parts.push(Object.assign(document.createElement("a"), { className: "email", textContent: "WhatsApp +" + n, href: "https://wa.me/" + n, target: "_blank", rel: "noopener" })); });
-      if (j.contact.dm || parts.length === 1) parts.push(link(j.contact.post_url || j.original_url, "DM / comment on LinkedIn post ↗"));
+      if (j.contact.dm) parts.push(link(j.contact.post_url || j.original_url, "DM / comment on LinkedIn post ↗"));
+      else if (parts.length === 1) parts.push(link(j.contact.post_url || j.original_url, "No contact shown: open the post ↗"));
       row.replaceChildren(...parts.filter(Boolean));
     } else if (j.recruiter_email) {
       em.textContent = j.recruiter_email; em.href = "mailto:" + encodeURIComponent(j.recruiter_email).replace("%40", "@");
