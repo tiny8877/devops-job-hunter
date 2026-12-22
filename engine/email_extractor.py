@@ -10,8 +10,10 @@ import re
 from dataclasses import dataclass
 
 EMAIL_RE = re.compile(
-    r"(?<![A-Za-z0-9._%+\-])([A-Za-z0-9][A-Za-z0-9._%+\-]{0,63}@(?:[A-Za-z0-9](?:[A-Za-z0-9\-]{0,61}[A-Za-z0-9])?\.)+[A-Za-z]{2,24})(?![A-Za-z0-9\-])"
+    r"(?<![A-Za-z0-9._%+\-@])([A-Za-z0-9][A-Za-z0-9._%+\-]{0,63}@(?:[A-Za-z0-9](?:[A-Za-z0-9\-]{0,61}[A-Za-z0-9])?\.)+[A-Za-z]{2,24})(?![A-Za-z0-9\-@])"
 )
+GLUED_REPEAT = re.compile(r"([A-Za-z0-9._%+\-]+@[A-Za-z0-9\-.]+?\.[A-Za-z]{2,24}?)\1")
+GLUED_TLD = re.compile(r"\.([a-z]{2,})([A-Z][A-Za-z]*)$")  # "hr@x.comContact" -> "hr@x.com"
 _AT = r"\s*(?:\[\s*at\s*\]|\(\s*at\s*\)|\{\s*at\s*\}|<\s*at\s*>|\s+at\s+(?=[a-z0-9\-]+\s*(?:\[|\(|\{|<)?\s*dot))\s*"
 _DOT = r"\s*(?:\[\s*dot\s*\]|\(\s*dot\s*\)|\{\s*dot\s*\}|<\s*dot\s*>|\s+dot\s+)\s*"
 OBFUSCATED_RE = re.compile(
@@ -40,6 +42,8 @@ def extract_emails(text: str, *, placeholder_domains=None, ignored_local_parts=N
     placeholder_domains = {d.lower() for d in (placeholder_domains or [])}
     ignored_local_parts = {l.lower() for l in (ignored_local_parts or [])}
     found: dict[str, FoundEmail] = {}
+    # some posts glue a repeated address: "hr@x.inhr@x.in" -> "hr@x.in hr@x.in" (same length + 1 per hit)
+    text = GLUED_REPEAT.sub(lambda m: m.group(1) + " " + m.group(1), text)
 
     def accept(addr: str) -> bool:
         if "@" not in addr or FILE_LIKE.search(addr):
@@ -56,9 +60,13 @@ def extract_emails(text: str, *, placeholder_domains=None, ignored_local_parts=N
         return True
 
     for m in EMAIL_RE.finditer(text):
-        addr = _clean(m.group(1))
+        raw = m.group(1)
+        g = GLUED_TLD.search(raw)
+        if g:
+            raw = raw[: g.start(2)]
+        addr = _clean(raw)
         if accept(addr) and addr not in found:
-            found[addr] = FoundEmail(addr, m.start(1), m.end(1), False)
+            found[addr] = FoundEmail(addr, m.start(1), m.start(1) + len(raw), False)
 
     for m in OBFUSCATED_RE.finditer(text):
         local = m.group(1)

@@ -147,10 +147,26 @@ class ScanPipeline:
             counts["classifications"][res.classification] = counts["classifications"].get(res.classification, 0) + 1
         return counts
 
+    def reverify(self, job):
+        """Re-run verification on the stored text so improved rules also fix older records."""
+        if job.classification == Classification.EXPIRED_OR_CLOSED.value:
+            return
+        res = self.verifier.verify(text=job.description, url=job.original_url, evidence_type=job.evidence_type,
+                                   posted_at=job.posted_at, apply_url=job.apply_url)
+        if res.classification != job.classification or res.recruiter_email != job.recruiter_email:
+            job.classification = res.classification
+            job.classification_reasons = res.reasons
+            job.recruiter_email = res.recruiter_email
+            job.all_emails = res.all_emails
+            job.application_instructions = res.instructions
+            job.evidence = res.evidence
+            job.updated_at = iso(utcnow())
+
     def rescore_all(self) -> int:
         primary = 0
         for jid in list(self.db.jobs):
             job = self.db.get(jid)
+            self.reverify(job)
             job.match = self.matcher.score(job)
             ok, reasons = primary_decision(job, self.search_config)
             job.match["primary"] = ok

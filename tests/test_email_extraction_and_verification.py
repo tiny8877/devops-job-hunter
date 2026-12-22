@@ -132,3 +132,9 @@ def test_never_manufactures_addresses(verifier):
     r = classify(verifier, "Acme Corp (acme.test) is hiring a DevOps Engineer. Send your CV to our HR team.")
     assert r.recruiter_email is None
     assert r.classification != C.EMAIL_APPLICATION_CONFIRMED.value
+
+
+def test_glued_addresses_are_split_correctly():
+    found = [e.address for e in extract_emails("share resumes to contact@navthrough.incontact@navthrough.in")]
+    assert found == ["contact@navthrough.in"]
+    assert [e.address for e in extract_emails("Send CV: hr@acme.comContact us anytime")] == ["hr@acme.com"]
