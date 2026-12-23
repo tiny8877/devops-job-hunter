@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T23:09:01+00:00",
+  "updated_at": "2026-12-23T03:20:49+00:00",
   "jobs": {
     "2981bb0c7ac8d692": {
       "id": "2981bb0c7ac8d692",
@@ -26,7 +26,7 @@
       "posted_at": "2026-12-16T16:37:54+00:00",
       "discovered_at": "2026-12-21T17:09:59+00:00",
       "updated_at": "2026-12-21T17:09:59+00:00",
-      "last_seen_at": "2026-12-22T23:08:45+00:00",
+      "last_seen_at": "2026-12-23T03:20:46+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -8059,7 +8059,7 @@
       "posted_at": "2026-12-21T03:27:09+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-22T23:08:46+00:00",
+      "last_seen_at": "2026-12-23T03:20:47+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/pigment/junior-data-automation-engineer-paris-56956)"
@@ -8148,7 +8148,7 @@
       "posted_at": "2026-12-21T03:27:08+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-22T23:08:46+00:00",
+      "last_seen_at": "2026-12-23T03:20:47+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/margo/devops-practice-cloud-transformation-paris-311627)"
@@ -8319,7 +8319,7 @@
       "posted_at": "2026-12-21T09:31:29+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-22T23:08:46+00:00",
+      "last_seen_at": "2026-12-23T03:20:47+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-platform-engineer-basel-173766)"
@@ -8410,7 +8410,7 @@
       "posted_at": "2026-12-21T03:27:09+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-22T23:08:46+00:00",
+      "last_seen_at": "2026-12-23T03:20:47+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/jobgether/adoption-specialist-infrastructure-agentic-switzerland-435469)"
@@ -8497,7 +8497,7 @@
       "posted_at": "2026-12-20T03:07:34+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-22T23:08:46+00:00",
+      "last_seen_at": "2026-12-23T03:20:47+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/sonarsource/senior-site-reliability-engineer-code-security-geneva-459697)"
@@ -8600,7 +8600,7 @@
       "posted_at": "2026-12-19T06:20:10+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-22T23:08:46+00:00",
+      "last_seen_at": "2026-12-23T03:20:47+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/crypto-finance/senior-cloud-devops-engineer-zurich-135938)"
@@ -8696,7 +8696,7 @@
       "posted_at": "2026-12-21T03:31:36+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-22T23:08:46+00:00",
+      "last_seen_at": "2026-12-23T03:20:47+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/unive/business-informatie-analist-backend-platform-assen-457663)"
@@ -8775,7 +8775,7 @@
       "posted_at": "2026-12-21T03:31:36+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-22T23:08:46+00:00",
+      "last_seen_at": "2026-12-23T03:20:47+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/unive/it-specialist-backend-platform-assen-100838)"
@@ -8860,7 +8860,7 @@
       "posted_at": "2026-12-20T22:20:11+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-22T23:08:47+00:00",
+      "last_seen_at": "2026-12-23T03:20:47+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/belmont-lavan-ltd/platform-architect-openshift-6-months-contract-amsterdam-55260)"
@@ -8949,7 +8949,7 @@
       "posted_at": "2026-12-20T00:55:25+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-22T23:08:46+00:00",
+      "last_seen_at": "2026-12-23T03:20:47+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/nebius/site-reliability-engineer-gpu-cluster-qualification-performance-amsterdam-312386)"
@@ -10150,7 +10150,7 @@
       "posted_at": "2026-12-19T03:31:24+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-22T23:08:46+00:00",
+      "last_seen_at": "2026-12-23T03:20:47+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/microsoft-cloud-infrastructure-architect-zurich-240408)"
@@ -10232,7 +10232,7 @@
       "posted_at": "2026-12-19T03:06:50+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-22T23:08:46+00:00",
+      "last_seen_at": "2026-12-23T03:20:47+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/wingtra-2/reliability-engineer-zurich-241832)"
@@ -10314,7 +10314,7 @@
       "posted_at": "2026-12-18T21:31:36+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-22T23:08:46+00:00",
+      "last_seen_at": "2026-12-23T03:20:47+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/aveniq-ag/sap-business-ai-platform-integration-development-consultant-baden-108108)"
@@ -10397,7 +10397,7 @@
       "posted_at": "2026-12-18T16:31:12+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-22T23:08:46+00:00",
+      "last_seen_at": "2026-12-23T03:20:47+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/senior-ai-engineer-genai-engineer-rag-azure-refnr-48631-zurich-499072)"
@@ -10486,7 +10486,7 @@
       "posted_at": "2026-12-18T14:31:10+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-22T23:08:46+00:00",
+      "last_seen_at": "2026-12-23T03:20:47+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/senior-ai-engineer-python-rag-azure-llmops-zurich-23188)"
@@ -10569,7 +10569,7 @@
       "posted_at": "2026-12-18T12:31:50+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-22T23:08:47+00:00",
+      "last_seen_at": "2026-12-23T03:20:47+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/ontarget-communications/senior-mechatronics-systems-engineer-stans-178694)"
@@ -10734,7 +10734,7 @@
       "posted_at": "2026-12-19T03:40:18+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-22T23:08:47+00:00",
+      "last_seen_at": "2026-12-23T03:20:47+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/clickhouse/cloud-qa-engineer-amsterdam-421894)"
@@ -10825,7 +10825,7 @@
       "posted_at": "2026-12-19T03:40:18+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-22T23:08:47+00:00",
+      "last_seen_at": "2026-12-23T03:20:47+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/clickhouse/engineering-manager-clickpipes-platform-amsterdam-100859)"
@@ -10910,7 +10910,7 @@
       "posted_at": "2026-12-19T03:40:17+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-21T17:10:01+00:00",
-      "last_seen_at": "2026-12-22T23:08:47+00:00",
+      "last_seen_at": "2026-12-23T03:20:47+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/mollie/platform-partner-manager-amsterdam-23563)"
@@ -38548,7 +38548,7 @@
       "posted_at": "2026-11-23T20:34:06+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-21T23:24:18+00:00",
-      "last_seen_at": "2026-12-22T13:59:27+00:00",
+      "last_seen_at": "2026-12-23T03:20:46+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'share your resumes' next to suresh@dataspectron.com",
@@ -39253,9 +39253,9 @@
       "company": "quantumcorrp.com (from email domain)",
       "location": "Not specified",
       "work_mode": "unknown",
-      "experience_text": null,
-      "exp_min": null,
-      "exp_max": null,
+      "experience_text": "7–11 Years",
+      "exp_min": 7.0,
+      "exp_max": 11.0,
       "skills": [
         "Terraform"
       ],
@@ -39268,8 +39268,8 @@
       "posting_id": "linkedin:7533912785559162880",
       "posted_at": "2026-12-02T15:19:41+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
-      "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-22T13:59:27+00:00",
+      "updated_at": "2026-12-23T03:20:46+00:00",
+      "last_seen_at": "2026-12-23T03:20:46+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'Share your resume' next to parth.kognolikar@quantumcorrp.com",
@@ -39290,30 +39290,34 @@
         "obfuscated": false
       },
       "match": {
-        "score": 67,
-        "category": "Moderate Match",
-        "primary": true,
+        "score": 59,
+        "category": "Reject",
+        "primary": false,
         "matched_skills": [
           "Terraform"
         ],
         "missing_skills": [],
         "matched_certifications": [],
         "missing_certifications": [],
-        "explanation": "Skills: Terraform; title close to 'Cloud Engineer'; experience requirement not stated; location not stated",
-        "gaps": "full skill list not visible in the indexed post text: open the post to check",
+        "explanation": "Skills: Terraform; title close to 'Cloud Engineer'; needs 7+ yrs (candidate 3.4); location not stated",
+        "gaps": "needs 7+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
         "breakdown": {
           "title": 1.0,
           "skills": 0.708,
           "cloud": 0.5,
-          "experience": 0.5,
+          "experience": 0.0,
           "seniority": 0.8,
           "location": 0.5,
           "projects": 0.0,
           "certifications": 0.7
         },
-        "caps_applied": [],
+        "caps_applied": [
+          "capped at 59: needs 7+ yrs, candidate has 3.4"
+        ],
         "closest_target_role": "Cloud Engineer",
-        "filter_reasons": []
+        "filter_reasons": [
+          "match score 59 < 60"
+        ]
       },
       "fingerprints": {
         "url": "a468596c82169210017ba5b43248b60e0322cc2a",
@@ -39440,7 +39444,7 @@
       "posted_at": "2026-11-26T16:38:19+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-22T13:59:27+00:00",
-      "last_seen_at": "2026-12-22T23:08:44+00:00",
+      "last_seen_at": "2026-12-23T03:20:46+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'share their CV' next to saraswathy.p@voltoconsulting.com",
@@ -39448,7 +39452,8 @@
       ],
       "recruiter_email": "saraswathy.p@voltoconsulting.com",
       "all_emails": [
-        "saraswathy.p@voltoconsulting.com"
+        "saraswathy.p@voltoconsulting.com",
+        "shilpa.m@saanvitechin.com"
       ],
       "application_instructions": "Interested candidates can share their CV at: Interested candidates can share their updated CV at: saraswathy.p@voltoconsulting.com.",
       "evidence": {
@@ -40736,7 +40741,7 @@
       "posted_at": "2026-12-01T14:10:04+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-22T13:59:27+00:00",
-      "last_seen_at": "2026-12-22T13:59:27+00:00",
+      "last_seen_at": "2026-12-23T03:20:46+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'share your updated resume' next to saddam@workingvet.com",
@@ -40827,7 +40832,7 @@
       "posted_at": "2026-12-04T13:58:26+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-22T13:59:27+00:00",
+      "last_seen_at": "2026-12-23T03:20:46+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'share your updated resume' next to npadala@aquainsys.com",
@@ -45409,7 +45414,7 @@
       "posted_at": "2026-12-21T21:31:26+00:00",
       "discovered_at": "2026-12-21T23:24:18+00:00",
       "updated_at": "2026-12-21T23:24:18+00:00",
-      "last_seen_at": "2026-12-22T23:08:45+00:00",
+      "last_seen_at": "2026-12-23T03:20:46+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/callista-group-ag/senior-devops-engineer-genai-rag-zurich-22387)"
@@ -45494,7 +45499,7 @@
       "posted_at": "2026-12-21T18:30:57+00:00",
       "discovered_at": "2026-12-21T23:24:18+00:00",
       "updated_at": "2026-12-21T23:24:18+00:00",
-      "last_seen_at": "2026-12-22T23:08:46+00:00",
+      "last_seen_at": "2026-12-23T03:20:47+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/senior-applikations-entwickler-business-data-analyst-devops-22192-80-100-winterthur-195751)"
@@ -45586,7 +45591,7 @@
       "posted_at": "2026-12-21T18:31:54+00:00",
       "discovered_at": "2026-12-21T23:24:18+00:00",
       "updated_at": "2026-12-21T23:24:18+00:00",
-      "last_seen_at": "2026-12-22T23:08:46+00:00",
+      "last_seen_at": "2026-12-23T03:20:47+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/dpg-media/backend-engineer-genai-platform-amsterdam-15179)"
@@ -47884,7 +47889,7 @@
       "posted_at": "2026-12-22T03:07:40+00:00",
       "discovered_at": "2026-12-22T06:11:42+00:00",
       "updated_at": "2026-12-22T06:11:42+00:00",
-      "last_seen_at": "2026-12-22T23:08:46+00:00",
+      "last_seen_at": "2026-12-23T03:20:47+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/innocraft/senior-infrastructure-devops-engineer-100-remote-germany-frankfurt-370801)"
@@ -47971,7 +47976,7 @@
       "posted_at": "2026-12-22T02:20:08+00:00",
       "discovered_at": "2026-12-22T06:11:42+00:00",
       "updated_at": "2026-12-22T06:11:42+00:00",
-      "last_seen_at": "2026-12-22T23:08:46+00:00",
+      "last_seen_at": "2026-12-23T03:20:47+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-1270-devsecops-engineer-english-and-french-france-189347)"
@@ -48536,7 +48541,7 @@
       "posted_at": "2026-12-22T09:01:49+00:00",
       "discovered_at": "2026-12-22T10:49:50+00:00",
       "updated_at": "2026-12-22T10:49:50+00:00",
-      "last_seen_at": "2026-12-22T23:08:46+00:00",
+      "last_seen_at": "2026-12-23T03:20:47+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/agex-it-gmbh/devops-engineer-ditzingen-279659)"
@@ -48715,7 +48720,7 @@
       "posted_at": "2026-12-22T11:31:28+00:00",
       "discovered_at": "2026-12-22T13:52:41+00:00",
       "updated_at": "2026-12-22T13:52:41+00:00",
-      "last_seen_at": "2026-12-22T23:08:45+00:00",
+      "last_seen_at": "2026-12-23T03:20:47+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/aroundhome/senior-data-engineer-modern-data-platform-ai-all-genders-berlin-hybrid-or-remote-20197)"
@@ -48815,7 +48820,7 @@
       "posted_at": "2026-12-22T11:01:08+00:00",
       "discovered_at": "2026-12-22T13:52:41+00:00",
       "updated_at": "2026-12-22T13:52:41+00:00",
-      "last_seen_at": "2026-12-22T23:08:45+00:00",
+      "last_seen_at": "2026-12-23T03:20:47+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/collaboration-betters-the-world-gmbh/senior-cloud-platform-engineer-data-ai-frankfurt-am-main-475413)"
@@ -48932,7 +48937,7 @@
       "posted_at": "2026-12-22T11:01:07+00:00",
       "discovered_at": "2026-12-22T13:52:41+00:00",
       "updated_at": "2026-12-22T13:52:41+00:00",
-      "last_seen_at": "2026-12-22T23:08:45+00:00",
+      "last_seen_at": "2026-12-23T03:20:47+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/collaboration-betters-the-world-gmbh/senior-devops-engineer-berlin-58823)"
@@ -49216,7 +49221,7 @@
       "posted_at": "2026-12-22T12:51:41+00:00",
       "discovered_at": "2026-12-22T13:52:41+00:00",
       "updated_at": "2026-12-22T13:52:41+00:00",
-      "last_seen_at": "2026-12-22T23:08:45+00:00",
+      "last_seen_at": "2026-12-23T03:20:47+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/itility-bv/remote-senior-test-automation-engineer-playwright-ai-driven-testing-eindhoven-280253)"
@@ -51123,7 +51128,7 @@
       "posted_at": "2026-12-22T14:30:35+00:00",
       "discovered_at": "2026-12-22T16:18:35+00:00",
       "updated_at": "2026-12-22T16:18:35+00:00",
-      "last_seen_at": "2026-12-22T23:08:45+00:00",
+      "last_seen_at": "2026-12-23T03:20:47+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/sustaind-gmbh/senior-devops-engineer-berlin-487024)"
@@ -51314,7 +51319,7 @@
       "posted_at": "2026-12-22T21:40:12+00:00",
       "discovered_at": "2026-12-22T23:08:45+00:00",
       "updated_at": "2026-12-22T23:08:45+00:00",
-      "last_seen_at": "2026-12-22T23:08:45+00:00",
+      "last_seen_at": "2026-12-23T03:20:46+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/tonies/remote-senior-embedded-software-engineer-device-platform-all-genders-376036)"
@@ -51404,7 +51409,7 @@
       "posted_at": "2026-12-22T18:31:32+00:00",
       "discovered_at": "2026-12-22T23:08:45+00:00",
       "updated_at": "2026-12-22T23:08:45+00:00",
-      "last_seen_at": "2026-12-22T23:08:45+00:00",
+      "last_seen_at": "2026-12-23T03:20:46+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-cloud-developer-bonn-371389)"
@@ -51496,7 +51501,7 @@
       "posted_at": "2026-12-22T18:31:32+00:00",
       "discovered_at": "2026-12-22T23:08:45+00:00",
       "updated_at": "2026-12-22T23:08:45+00:00",
-      "last_seen_at": "2026-12-22T23:08:45+00:00",
+      "last_seen_at": "2026-12-23T03:20:46+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-platform-engineer-betrieb-bonn-486301)"
@@ -51584,7 +51589,7 @@
       "posted_at": "2026-12-22T18:31:32+00:00",
       "discovered_at": "2026-12-22T23:08:45+00:00",
       "updated_at": "2026-12-22T23:08:45+00:00",
-      "last_seen_at": "2026-12-22T23:08:45+00:00",
+      "last_seen_at": "2026-12-23T03:20:46+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-cloud-software-engineer-bonn-218839)"
@@ -51675,7 +51680,7 @@
       "posted_at": "2026-12-22T16:20:09+00:00",
       "discovered_at": "2026-12-22T23:08:45+00:00",
       "updated_at": "2026-12-22T23:08:45+00:00",
-      "last_seen_at": "2026-12-22T23:08:45+00:00",
+      "last_seen_at": "2026-12-23T03:20:46+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/all-your-bi/data-reliability-engineer-trustflow-berlin-56027)"
@@ -51759,7 +51764,7 @@
       "posted_at": "2026-12-22T15:40:22+00:00",
       "discovered_at": "2026-12-22T23:08:45+00:00",
       "updated_at": "2026-12-22T23:08:45+00:00",
-      "last_seen_at": "2026-12-22T23:08:45+00:00",
+      "last_seen_at": "2026-12-23T03:20:46+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/nsc-global/ot-infrastructure-specialist-penzberg-103147)"
@@ -51852,7 +51857,7 @@
       "posted_at": "2026-12-22T21:55:16+00:00",
       "discovered_at": "2026-12-22T23:08:45+00:00",
       "updated_at": "2026-12-22T23:08:45+00:00",
-      "last_seen_at": "2026-12-22T23:08:45+00:00",
+      "last_seen_at": "2026-12-23T03:20:46+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/twilio/devops-engineer-observability-395776)"
@@ -51957,7 +51962,7 @@
       "posted_at": "2026-12-22T21:40:13+00:00",
       "discovered_at": "2026-12-22T23:08:45+00:00",
       "updated_at": "2026-12-22T23:08:45+00:00",
-      "last_seen_at": "2026-12-22T23:08:45+00:00",
+      "last_seen_at": "2026-12-23T03:20:46+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/mimica/senior-lead-platform-engineer-remote-europe-348403)"
@@ -52055,7 +52060,7 @@
       "posted_at": "2026-12-22T18:40:16+00:00",
       "discovered_at": "2026-12-22T23:08:45+00:00",
       "updated_at": "2026-12-22T23:08:45+00:00",
-      "last_seen_at": "2026-12-22T23:08:45+00:00",
+      "last_seen_at": "2026-12-23T03:20:46+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/arkane-cloud/growth-acquisition-manager-cloud-ia-f-h-lyon-355550)"
@@ -52145,7 +52150,7 @@
       "posted_at": "2026-12-22T21:55:19+00:00",
       "discovered_at": "2026-12-22T23:08:45+00:00",
       "updated_at": "2026-12-22T23:08:45+00:00",
-      "last_seen_at": "2026-12-22T23:08:45+00:00",
+      "last_seen_at": "2026-12-23T03:20:46+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/schubergphilis/kubernetes-platform-engineer-rotterdam-69751)"
@@ -52236,7 +52241,7 @@
       "posted_at": "2026-12-22T21:31:33+00:00",
       "discovered_at": "2026-12-22T23:08:45+00:00",
       "updated_at": "2026-12-22T23:08:45+00:00",
-      "last_seen_at": "2026-12-22T23:08:45+00:00",
+      "last_seen_at": "2026-12-23T03:20:46+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/priva/software-engineer-cloud-de-lier-194915)"
@@ -52323,7 +52328,7 @@
       "posted_at": "2026-12-22T15:55:26+00:00",
       "discovered_at": "2026-12-22T23:08:45+00:00",
       "updated_at": "2026-12-22T23:08:45+00:00",
-      "last_seen_at": "2026-12-22T23:08:45+00:00",
+      "last_seen_at": "2026-12-23T03:20:47+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/hudl/software-engineer-ii-embedded-platform-den-bosch-392450)"
@@ -52420,7 +52425,7 @@
       "posted_at": "2026-12-22T15:40:22+00:00",
       "discovered_at": "2026-12-22T23:08:45+00:00",
       "updated_at": "2026-12-22T23:08:45+00:00",
-      "last_seen_at": "2026-12-22T23:08:45+00:00",
+      "last_seen_at": "2026-12-23T03:20:47+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/cogna/platform-engineer-london-236617)"
@@ -52817,6 +52822,300 @@
       ],
       "urls_seen": [
         "https://himalayas.app/companies/atlas-technica/jobs/cloud-engineer"
+      ],
+      "notification": {},
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
+    },
+    "92f0067681f7e6d7": {
+      "id": "92f0067681f7e6d7",
+      "source": "arbeitnow",
+      "source_type": "public_board",
+      "title": "Principal Technical Product Manager Platform (w/m/d/x)",
+      "company": "EMIL Group GmbH",
+      "location": "Berlin",
+      "work_mode": "remote",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [
+        "Microservices"
+      ],
+      "certifications": [],
+      "description": "Principal Technical Product Manager Platform (w/m/d/x)\nDEINE ROLLE\n\nJedes Versicherungsprodukt auf der EMIL Insurance Suite nutzt dieselben Plattformdienste, von Login und Berechtigungen bis zu Dokumenten und Workflows. Als Principal Technical Product Manager Platform (w/m/d/x) verantwortest du diese Domäne mit mehreren Teams und triffst mit Engineering die größeren Produkt- und Architekturentscheidungen. Wenn du in APIs und Systemgrenzen genauso selbstverständlich denkst wie in Nutzerbedürfnissen, ist das deine Rolle.\n\nWAS DICH ERWARTET\n\nEntwickle Vision und Strategie für deine Domäne, richte die Roadmaps mehrerer Teams darauf aus und triff die größeren Produktentscheidungen\n\nVerantworte die gemeinsamen Plattformdienste, z. B. Login, Mandanten, Berechtigungen, Dokumente, Benachrichtigungen und Workflows, und mache sie sicher, konfigurierbar und bereit für Enterprise-Kunden\n\nPräge die Plattformarchitektur gemeinsam mit Staff Engineers: Definiere APIs, Datenmodelle und Servicegrenzen und wäge zwischen Geschwindigkeit, Skalierbarkeit und technischen Schulden ab\n\nFühre Discovery mit Fachteams und den IT-Teams der Kunden durch und übersetze sie in klare Anforderungen für APIs, Webhooks und Integrationen, die Partner leicht übernehmen\n\nVerantworte Sicherheit, Performance, Verfügbarkeit und Auditfähigkeit, damit die Plattform die Erwartungen regulierter Versicherer erfüllt\n\nArbeite auf technischem Niveau mit KI, baue selbst Prototypen in Code, lies Pull Requests und coache die Product Manager deiner Domäne darin\n\nWAS DU MITBRINGST\n\n10+ Jahre Erfahrung im Produktmanagement für B2B SaaS oder Enterprise-Software, davon mehrere Jahre als Technical Product Manager mit mehreren Teams\n\nErfahrung mit Plattform- oder API-Produkten im Enterprise SaaS, idealerweise mit Identitäts- und Zugriffsmanagement, Mandantenfähigkeit oder Integrationen\n\nTechnische Tiefe aus der Softwareentwicklung oder vergleichbarer praktischer Erfahrung: Du liest Code, entwirfst APIs mit Engineers und diskutierst Architektur auf Augenhöhe\n\nKenntnisse in Cloud-Architekturen, Microservices, ereignisgesteuerter Integration sowie OAuth 2.0 und OpenID Connect\n\nFortgeschrittene AI Fluency: Du arbeitest mit Coding Agents auf echten Codebasen, mit eigenen Kontextdateien, wiederverwendbaren Skills und Tool-Anbindungen (z. B. über MCP), und bringst eine Idee von der Spezifikation bis zum Prototyp oder Pull Request. Du prüfst ihre Ergebnisse mit Tests und Evaluationen, kennst die Leitplanken einer mandantenfähigen Plattform, z. B. eng gefasste Berechtigungen, Audit-Logs und menschliche Freigaben, und kannst uns ein selbst gebautes Setup zeigen\n\nDeutsch auf C2-Niveau und verhandlungssicheres Englisch (C1), um zwischen Kunden, Business und Tech souverän zu vermitteln\n\nWAS WIR BIETEN\n\nEin attraktives Gehaltspaket, das sich an deiner Erfahrung, Qualifikation und Verantwortung orientiert\n\nEin remote-freundliches Arbeitsmodell mit gelegentlichen Reisen zu unserem Berliner Office\n\n30 Tage Erholungsurlaub, zusätzlich schenken wir dir am 24.+ 31.12. den halben Tag frei\n\nEin persönliches Weiterbildungsbudget von mindestens 500€ ggf. mehr mit dem wir gemeinsam in deine Weiterentwicklung investieren\n\nSpannende Möglichkeiten dich intern weiterzuentwickeln dank eines festen Role-Development-Modells, festen Feedbackcycles und Performance Reviews.\n\nEinen Company-Zuschuss zur Urban Sports Club Mitgliedschaft zur Unterstützung deines Ausgleichs zum Arbeitsalltag\n\nEine stark bezuschusste betriebliche Altersvorsorge, mit der wir gemeinsam optimal für deine Zukunft vorsorgen\n\nWir bieten dir moderne Hardware, ob Windows oder iOS entscheidet du selbst\n\nMit wöchentlichen Company Lunchs und einer prall gefüllten Snackbar steht für den kleinen Hunger zwischendurch alles bereit\n\nAls Teil eines dynamischen und motivierten Teams von Fachexperten profitierst du direkt vom Wissen deiner Kollegen, denn Teamgeist und gegenseitige Unterstützung sind ein essenzieller Teil unserer Kultur\n\nFind Jobs in Germany on Arbeitnow",
+      "original_url": "https://www.arbeitnow.com/jobs/companies/emil-group-gmbh/principal-technical-product-manager-platform-x-berlin-38349",
+      "linkedin_url": null,
+      "career_url": null,
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/emil-group-gmbh/principal-technical-product-manager-platform-x-berlin-38349",
+      "posting_id": "arbeitnow:principal-technical-product-manager-platform-x-berlin-38349",
+      "posted_at": "2026-12-22T23:30:42+00:00",
+      "discovered_at": "2026-12-23T03:20:46+00:00",
+      "updated_at": "2026-12-23T03:20:46+00:00",
+      "last_seen_at": "2026-12-23T03:20:46+00:00",
+      "classification": "EXTERNAL_ATS_ONLY",
+      "classification_reasons": [
+        "application through external system (https://www.arbeitnow.com/jobs/companies/emil-group-gmbh/principal-technical-product-manager-platform-x-berlin-38349)"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 52,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [
+          "Microservices"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: Microservices; experience requirement not stated; remote; relevant experience: microservices",
+        "gaps": "principal level is above candidate's mid level",
+        "breakdown": {
+          "title": 0.284,
+          "skills": 0.65,
+          "cloud": 0.5,
+          "experience": 0.5,
+          "seniority": 0.0,
+          "location": 1.0,
+          "projects": 0.333,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "Infrastructure Automation Engineer",
+        "filter_reasons": [
+          "classification EXTERNAL_ATS_ONLY",
+          "no verified recruiter email",
+          "no saved evidence sentence",
+          "match score 52 < 60"
+        ]
+      },
+      "fingerprints": {
+        "url": "9750fec8057e71fcc1fa305f2b9881d4043d2e84",
+        "posting_id": "92f0067681f7e6d703d815da3b73aae97975189f",
+        "company_title": "9d7f516036cb106477be4794fbe673b05061e3c5",
+        "description": "f1bf74c8a73c5a8687d26849c5815f7fac4134d1"
+      },
+      "sources_seen": [
+        "arbeitnow"
+      ],
+      "urls_seen": [
+        "https://www.arbeitnow.com/jobs/companies/emil-group-gmbh/principal-technical-product-manager-platform-x-berlin-38349"
+      ],
+      "notification": {},
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
+    },
+    "9457d5bfa9535ce7": {
+      "id": "9457d5bfa9535ce7",
+      "source": "arbeitnow",
+      "source_type": "public_board",
+      "title": "Platform Engineering Intern",
+      "company": "Outsight",
+      "location": "Paris",
+      "work_mode": "remote",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [
+        "Observability",
+        "AWS",
+        "CI/CD",
+        "Git",
+        "Kubernetes",
+        "GitLab CI",
+        "Infrastructure as Code",
+        "Terraform",
+        "GitOps",
+        "ArgoCD",
+        "Helm",
+        "Python",
+        "Docker",
+        "Linux",
+        "GCP",
+        "Azure"
+      ],
+      "certifications": [],
+      "description": "Platform Engineering Intern\nOutsight's software solutions track the motion of people and vehicles using 3D LiDAR data.\n\nOperators of transportation hubs like airports and train stations but also sport venues, road infrastructures and industrial sites can now access accurate and anonymous Spatial Intelligence data, in order to improve operations and increase user safety and satisfaction.\n\nOur international team of scientists and engineers drive the development of our solutions from Paris, San Francisco, Sophia-Antipolis (Nice) & Hong Kong. To support our global outreach, we also operate a commercial office in Spain.\n\nYou can find below an interesting link about who we are and what we do :\n\nInsights about Outsight\n\nOur Passenger Flow Traffic Monitoring solution is trusted by the world's leading airports and train stations across four continents, including the most renowned hubs celebrated for their operational excellence and exceptional passenger experience. We also deploy our solutions in other markets such as Tourism, Retail and Sports.\n\nAdditionally, our Car Traffic Remote Monitoring product is trusted by several Tier 1 customers, including BMW.\n\nContext\n\nThe Platform team builds and runs the infrastructure and the tooling behind Shift, Outsight's software suite. This covers our cloud on AWS, the edge appliances installed at customer sites, the CI/CD pipelines and development environments, and the daily operation of the sites we manage for our customers.\n\nThe other engineering teams are our customers. Our goal is to make them autonomous: they should be able to build, test and release without waiting on us. So we treat the platform as a product, with documentation, self-service and a clear way to ask for help.\n\nToday, what a developer needs is spread across several tools: Git repositories, CI pipelines, Kubernetes clusters, cloud accounts and wiki pages. We want to give them one entry point, an Internal Developer Portal, with the catalogue of our services and their owners, the documentation next to the code, and self-service actions for the most common requests.\n\nYou will join the Platform team in Paris and work with a tutor from the team. You will set the exact scope of your project with your tutor at the start of the internship. It can evolve with the team's priorities.\n\nResponsibilities\n\nDepending on the team's needs, you will work on one or more of these areas. The first one is the planned main project.\n\nInternal Developer Portal\n\nCompare the options (an open-source framework such as Backstage, a SaaS portal, a lighter in-house solution) against the needs of our engineering teams, and recommend one.\n\nBuild a first version of the software catalogue: our services with their owners, repositories, pipelines and environments, filled automatically from GitLab and Kubernetes.\n\nBring the technical documentation into the portal (docs-as-code), so each service has one up-to-date page.\n\nAdd one or two self-service actions. For example: create a new service from a template, or request a development or test environment.\n\nMeasure adoption with the engineering teams and improve the portal from their feedback.\n\nDeveloper tooling and automation\n\nImprove our CI/CD templates and our release and promotion pipeline in GitLab CI.\n\nAutomate recurring requests made to the Platform team, with scripts, bots or AI agents.\n\nWrite the how-to pages that let a team use a platform service on its own.\n\nCloud and Kubernetes platform\n\nContribute to our infrastructure as code (Terraform / OpenTofu) and to our GitOps deployments (Argo CD, Helm) on AWS.\n\nImprove the monitoring and the dashboards of the platform.\n\nInvestigate production issues with the team.\n\nRequirements for the role\n\nFinal-year student in a Master's or engineering school programme, in computer science, software engineering or cloud / DevOps.\n\nGood Python skills.\n\nKnowledge of Git, Docker, CI/CD and Linux.\n\nA first experience with Kubernetes or a public cloud (AWS, GCP or Azure), in a school or personal project.\n\nYou like to talk to users to understand what they need.\n\nA plus: Backstage or another developer portal, Terraform, GitOps, web front-end development.\n\nEnglish for written work. French is a plus.\n\nWhy join us?\n\nA fast-growing leader in the burgeoning field of 3D Edge AI software (73 patents filed, many customers all around the world), awarded the 2023 Edge AI and Vision Product of the Year, among many others.\n\nThe opportunity to work in an international start-up on the rise with significant resources and high growth, working with dynamic, experienced and multidisciplinary teams.\n\nAn internship in which you can grow quickly and express your creativity & potential.\n\nWorking with visionary and passionate management and colleagues.\n\nOutsight is an Equal Employment Opportunity employer that pursues and hires a diverse workforce. Outsighters don't make employment decisions on the basis of race, color, religion, ethnic or national origin, nationality, sex, gender, gender identity, sexual orientation, disability, age, military status, or any other basis protected by local, state, or federal laws. Outsight also strives for a healthy and safe workplace, and prohibits harassment of any kind. If you have a disability or special need that requires accommodation, please let us know.\n\nFind Jobs in France on Arbeitnow",
+      "original_url": "https://www.arbeitnow.fr/jobs/companies/outsight/platform-engineering-intern-paris-400817",
+      "linkedin_url": null,
+      "career_url": null,
+      "apply_url": "https://www.arbeitnow.fr/jobs/companies/outsight/platform-engineering-intern-paris-400817",
+      "posting_id": "arbeitnow:platform-engineering-intern-paris-400817",
+      "posted_at": "2026-12-23T00:27:51+00:00",
+      "discovered_at": "2026-12-23T03:20:46+00:00",
+      "updated_at": "2026-12-23T03:20:46+00:00",
+      "last_seen_at": "2026-12-23T03:20:46+00:00",
+      "classification": "EXTERNAL_ATS_ONLY",
+      "classification_reasons": [
+        "application through external system (https://www.arbeitnow.fr/jobs/companies/outsight/platform-engineering-intern-paris-400817)"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 80,
+        "category": "Strong Match",
+        "primary": false,
+        "matched_skills": [
+          "AWS",
+          "GCP",
+          "Azure",
+          "Observability",
+          "CI/CD",
+          "Git",
+          "Kubernetes",
+          "Infrastructure as Code",
+          "Terraform",
+          "GitOps",
+          "Helm",
+          "Python",
+          "Docker",
+          "Linux"
+        ],
+        "missing_skills": [
+          "GitLab CI",
+          "ArgoCD"
+        ],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: AWS, GCP, Azure, Kubernetes, Terraform, GitOps, Helm, Python; title close to 'Platform Engineer'; experience requirement not stated; remote; relevant experience: gitops",
+        "gaps": "Missing: GitLab CI, ArgoCD; intern level",
+        "breakdown": {
+          "title": 0.95,
+          "skills": 0.812,
+          "cloud": 1.0,
+          "experience": 0.5,
+          "seniority": 0.6,
+          "location": 1.0,
+          "projects": 0.333,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "Platform Engineer",
+        "filter_reasons": [
+          "classification EXTERNAL_ATS_ONLY",
+          "no verified recruiter email",
+          "no saved evidence sentence",
+          "excluded job type: internship"
+        ]
+      },
+      "fingerprints": {
+        "url": "6e890b2ee3f2a0d4ff0cd3058fc5e07ca2fb19bb",
+        "posting_id": "9457d5bfa9535ce7f82721ce2b6d682f339026fc",
+        "company_title": "cd903235abd2e840a779e61140ed09bc3d0455f1",
+        "description": "633b37e9b39c55a386d0ac708fc88bcc8c1d7ddc"
+      },
+      "sources_seen": [
+        "arbeitnow"
+      ],
+      "urls_seen": [
+        "https://www.arbeitnow.fr/jobs/companies/outsight/platform-engineering-intern-paris-400817"
+      ],
+      "notification": {},
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
+    },
+    "4fbb0d8aab823d2e": {
+      "id": "4fbb0d8aab823d2e",
+      "source": "arbeitnow",
+      "source_type": "public_board",
+      "title": "Cloud FinOps Engineering Intern",
+      "company": "Outsight",
+      "location": "Paris",
+      "work_mode": "remote",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [
+        "Observability",
+        "AWS",
+        "CI/CD",
+        "Infrastructure as Code",
+        "Terraform",
+        "Kubernetes",
+        "Python",
+        "Git",
+        "Docker",
+        "GCP",
+        "Azure"
+      ],
+      "certifications": [],
+      "description": "Cloud FinOps Engineering Intern\nOutsight's software solutions track the motion of people and vehicles using 3D LiDAR data.\n\nOperators of transportation hubs like airports and train stations but also sport venues, road infrastructures and industrial sites can now access accurate and anonymous Spatial Intelligence data, in order to improve operations and increase user safety and satisfaction.\n\nOur international team of scientists and engineers drive the development of our solutions from Paris, San Francisco, Sophia-Antipolis (Nice) & Hong Kong. To support our global outreach, we also operate a commercial office in Spain.\n\nYou can find below an interesting link about who we are and what we do :\n\nInsights about Outsight\n\nOur Passenger Flow Traffic Monitoring solution is trusted by the world's leading airports and train stations across four continents, including the most renowned hubs celebrated for their operational excellence and exceptional passenger experience. We also deploy our solutions in other markets such as Tourism, Retail and Sports.\n\nAdditionally, our Car Traffic Remote Monitoring product is trusted by several Tier 1 customers, including BMW.\n\nContext\n\nThe Platform team builds and runs the infrastructure and the tooling behind Shift, Outsight's software suite. This covers our cloud on AWS, the edge appliances installed at customer sites, the CI/CD pipelines and development environments, and the daily operation of the sites we manage for our customers.\n\nMore and more of our customers use Shift as a managed service, hosted in our AWS cloud. Each new site adds compute, storage and network usage. So we need to know what each site costs today and what it will cost in the coming months, for engineering and for the business. Keeping the cloud cost visible and controlled is one of the outcomes the team is accountable for.\n\nWe have started this work with a tagging strategy that links each cloud resource to a customer, an environment and a team, and with the first cost views. The next step is to anticipate instead of reading past invoices: forecast the cost, detect anomalies early, and estimate the cost of a new site before we deploy it.\n\nYou will join the Platform team in Paris and work with a tutor from the team. You will set the exact scope of your project with your tutor at the start of the internship. It can evolve with the team's priorities.\n\nResponsibilities\n\nDepending on the team's needs, you will work on one or more of these areas. The first one is the planned main project.\n\nCloud cost forecasting tool\n\nCollect and model our AWS cost and usage data (Cost and Usage Reports, Cost Explorer API), together with our own data such as the tags, the number of sites and their size.\n\nDesign and compare forecasting approaches, from simple statistical baselines to time-series and machine learning models. Measure their accuracy on our history.\n\nBuild the tool end to end: the data pipeline, the forecasting service and a dashboard that shows the forecast per customer site, environment and team.\n\nDetect anomalies, send an alert when the spending moves away from the forecast, and explain the main causes of the change.\n\nEstimate the cost of a new site before its deployment, from its expected size.\n\nFinOps and cost optimisation\n\nHelp roll out our tagging strategy and measure its coverage, so each cost has an owner.\n\nFind savings: right-sizing, storage lifecycle, commitments (Savings Plans, Reserved Instances), unused resources. Quantify them and propose an action plan.\n\nBuild the cost reports per site and per team that engineering and finance use.\n\nCloud platform and automation\n\nContribute to our infrastructure as code (Terraform / OpenTofu) on AWS and to the cost allocation of our Kubernetes clusters.\n\nAutomate reports and cost controls in our CI pipelines.\n\nDocument your work and present your results to the engineering teams.\n\nRequirements for the role\n\nFinal-year student in a Master's or engineering school programme, in computer science, data science, data engineering or cloud.\n\nGood Python skills.\n\nComfortable with SQL and data modeling.\n\nBasics in statistics or machine learning, ideally time-series forecasting.\n\nKnowledge of Git, Docker and CI.\n\nA first experience with a public cloud (AWS, GCP or Azure), in a school or personal project.\n\nA plus: FinOps concepts, AWS billing tools (Cost Explorer, Cost and Usage Reports), Terraform, Kubernetes, a dashboard or BI tool.\n\nEnglish for written work. French is a plus.\n\nWhy join us?\n\nA fast-growing leader in the burgeoning field of 3D Edge AI software (73 patents filed, many customers all around the world), awarded the 2023 Edge AI and Vision Product of the Year, among many others.\n\nThe opportunity to work in an international start-up on the rise with significant resources and high growth, working with dynamic, experienced and multidisciplinary teams.\n\nAn internship in which you can grow quickly and express your creativity & potential.\n\nWorking with visionary and passionate management and colleagues.\n\nOutsight is an Equal Employment Opportunity employer that pursues and hires a diverse workforce. Outsighters don't make employment decisions on the basis of race, color, religion, ethnic or national origin, nationality, sex, gender, gender identity, sexual orientation, disability, age, military status, or any other basis protected by local, state, or federal laws. Outsight also strives for a healthy and safe workplace, and prohibits harassment of any kind. If you have a disability or special need that requires accommodation, please let us know.\n\nFind more English Speaking Jobs in France on Arbeitnow",
+      "original_url": "https://www.arbeitnow.fr/jobs/companies/outsight/cloud-finops-engineering-intern-paris-133332",
+      "linkedin_url": null,
+      "career_url": null,
+      "apply_url": "https://www.arbeitnow.fr/jobs/companies/outsight/cloud-finops-engineering-intern-paris-133332",
+      "posting_id": "arbeitnow:cloud-finops-engineering-intern-paris-133332",
+      "posted_at": "2026-12-23T00:27:51+00:00",
+      "discovered_at": "2026-12-23T03:20:46+00:00",
+      "updated_at": "2026-12-23T03:20:46+00:00",
+      "last_seen_at": "2026-12-23T03:20:46+00:00",
+      "classification": "EXTERNAL_ATS_ONLY",
+      "classification_reasons": [
+        "application through external system (https://www.arbeitnow.fr/jobs/companies/outsight/cloud-finops-engineering-intern-paris-133332)"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 72,
+        "category": "Good Match",
+        "primary": false,
+        "matched_skills": [
+          "AWS",
+          "GCP",
+          "Azure",
+          "Observability",
+          "CI/CD",
+          "Infrastructure as Code",
+          "Terraform",
+          "Kubernetes",
+          "Python",
+          "Git",
+          "Docker"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: AWS, GCP, Azure, Terraform, Kubernetes, Python; title close to 'Cloud DevOps Engineer'; experience requirement not stated; remote",
+        "gaps": "intern level",
+        "breakdown": {
+          "title": 0.623,
+          "skills": 0.825,
+          "cloud": 1.0,
+          "experience": 0.5,
+          "seniority": 0.6,
+          "location": 1.0,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "Cloud DevOps Engineer",
+        "filter_reasons": [
+          "classification EXTERNAL_ATS_ONLY",
+          "no verified recruiter email",
+          "no saved evidence sentence",
+          "excluded job type: internship"
+        ]
+      },
+      "fingerprints": {
+        "url": "ee9674a0b1bf8c5da7960b55a1926443a724ae19",
+        "posting_id": "4fbb0d8aab823d2ec7503ef67111b100e69babd1",
+        "company_title": "71481020bd6da90d41fc6c6a4c8cfc213ee56fec",
+        "description": "7005a5d0676b7441233925b1507db9e7b3af6c27"
+      },
+      "sources_seen": [
+        "arbeitnow"
+      ],
+      "urls_seen": [
+        "https://www.arbeitnow.fr/jobs/companies/outsight/cloud-finops-engineering-intern-paris-133332"
       ],
       "notification": {},
       "evidence_type": "api_description",

@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T23:09:01+00:00",
-  "last_successful_scan": "2026-12-22T23:08:01+00:00",
-  "last_run": "2026-12-22T23:08:01+00:00",
+  "generated_at": "2026-12-23T03:20:49+00:00",
+  "last_successful_scan": "2026-12-23T03:20:35+00:00",
+  "last_run": "2026-12-23T03:20:35+00:00",
   "stats": {
-    "total_discovered": 563,
+    "total_discovered": 566,
     "confirmed_email_jobs": 54,
-    "listed_jobs": 22,
-    "review_jobs": 24,
+    "listed_jobs": 21,
+    "review_jobs": 25,
     "freelance_projects": 12,
-    "new_today": 4,
-    "new_7_days": 22,
+    "new_today": 0,
+    "new_7_days": 21,
     "strong_matches": 0,
     "average_match_score": 67.5,
     "by_classification": {
       "NO_EMAIL_FOUND": 106,
-      "EXTERNAL_ATS_ONLY": 359,
+      "EXTERNAL_ATS_ONLY": 362,
       "EMAIL_CONTACT_FOUND_NOT_APPLICATION_CONFIRMED": 14,
       "EMAIL_APPLICATION_CONFIRMED": 54,
       "EXPIRED_OR_CLOSED": 21,
@@ -26,12 +26,12 @@
       {
         "name": "Arbeitnow",
         "key": "arbeitnow",
-        "last_run": "2026-12-22T23:08:20+00:00",
-        "last_success": "2026-12-22T23:08:20+00:00",
+        "last_run": "2026-12-23T03:20:43+00:00",
+        "last_success": "2026-12-23T03:20:43+00:00",
         "last_status": "ok",
         "last_error": null,
         "last_note": null,
-        "discovered": 92,
+        "discovered": 95,
         "listed": 0
       },
       {
@@ -59,8 +59,8 @@
       {
         "name": "Hacker News",
         "key": "hn_whoishiring",
-        "last_run": "2026-12-22T23:08:12+00:00",
-        "last_success": "2026-12-22T23:08:12+00:00",
+        "last_run": "2026-12-23T03:20:41+00:00",
+        "last_success": "2026-12-23T03:20:41+00:00",
         "last_status": "ok",
         "last_error": null,
         "last_note": null,
@@ -92,13 +92,13 @@
       {
         "name": "LinkedIn posts",
         "key": "linkedin_posts",
-        "last_run": "2026-12-22T23:08:01+00:00",
-        "last_success": "2026-12-22T23:08:01+00:00",
+        "last_run": "2026-12-23T03:20:35+00:00",
+        "last_success": "2026-12-23T03:20:35+00:00",
         "last_status": "ok",
         "last_error": null,
-        "last_note": "2 post(s) used search-indexed text because the original page is not fetchable under LinkedIn's robots.txt",
+        "last_note": "5 post(s) used search-indexed text because the original page is not fetchable under LinkedIn's robots.txt",
         "discovered": 118,
-        "listed": 22
+        "listed": 21
       },
       {
         "name": "Remote OK",
@@ -564,49 +564,6 @@
       "evidence_excerpt": "Interested candidates can share their updated resumes at: DM me or share your CV at shilpa@hafman.ca #Hiring #DevOps #DevSecOps ...",
       "evidence_url": "https://www.linkedin.com/posts/himanshutailor1996_devops-cloudengineer-azure-activity-7537080281766281216-DEST",
       "description_excerpt": "DevOps & Cloud Engineer Jobs at NS Global Corporation ...\n... of DevOps and security tools. Interested candidates can share their updated resumes at: DM me or share your CV at shilpa@hafman.ca #Hiring #DevOps #DevSecOps ...",
-      "contact": null,
-      "verification_status": "Email application confirmed"
-    },
-    {
-      "id": "9d69592eab494c5f",
-      "title": "Cloud Engineer",
-      "company": "quantumcorrp.com (from email domain)",
-      "location": "Not specified",
-      "work_mode": "unknown",
-      "experience_text": null,
-      "exp_min": null,
-      "exp_max": null,
-      "recruiter_email": "parth.kognolikar@quantumcorrp.com",
-      "application_instructions": "Share your resume on parth.kognolikar@quantumcorrp.com … please DM me or share your resume at saloni@anekats.com. #Hiring #Terraform",
-      "original_url": "https://www.linkedin.com/posts/reachvikassuhag_were-hiring-cloud-engineers-location-activity-7533912785559162880-PdmI",
-      "linkedin_url": "https://www.linkedin.com/posts/reachvikassuhag_were-hiring-cloud-engineers-location-activity-7533912785559162880-PdmI",
-      "career_url": null,
-      "posted_at": "2026-12-02T15:19:41+00:00",
-      "discovered_at": "2026-12-21T18:28:46+00:00",
-      "updated_at": "2026-12-21T18:28:46+00:00",
-      "classification": "EMAIL_APPLICATION_CONFIRMED",
-      "source": "linkedin_posts",
-      "source_type": "linkedin_post",
-      "evidence_type": "search_snippet",
-      "engagement": "job",
-      "source_label": "LinkedIn posts",
-      "sources_seen": [
-        "LinkedIn posts"
-      ],
-      "skills": [
-        "Terraform"
-      ],
-      "match_score": 67,
-      "match_category": "Moderate Match",
-      "matched_skills": [
-        "Terraform"
-      ],
-      "missing_skills": [],
-      "match_explanation": "Skills: Terraform; title close to 'Cloud Engineer'; experience requirement not stated; location not stated",
-      "match_gaps": "full skill list not visible in the indexed post text: open the post to check",
-      "evidence_excerpt": "Share your resume on parth.kognolikar@quantumcorrp.com … please DM me or share your resume at saloni@anekats.com. #Hiring #Terraform",
-      "evidence_url": "https://www.linkedin.com/posts/reachvikassuhag_were-hiring-cloud-engineers-location-activity-7533912785559162880-PdmI",
-      "description_excerpt": "Cloud Engineer Jobs in Alpharetta GA and NYC\nInterested candidates? Share your resume on parth.kognolikar@quantumcorrp.com … please DM me or share your resume at saloni@anekats.com. #Hiring #Terraform",
       "contact": null,
       "verification_status": "Email application confirmed"
     },
@@ -2052,6 +2009,50 @@
       "contact": null,
       "verification_status": "Email application confirmed",
       "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 8+ yrs, candidate has 3.4"
+    },
+    {
+      "id": "9d69592eab494c5f",
+      "title": "Cloud Engineer",
+      "company": "quantumcorrp.com (from email domain)",
+      "location": "Not specified",
+      "work_mode": "unknown",
+      "experience_text": "7–11 Years",
+      "exp_min": 7.0,
+      "exp_max": 11.0,
+      "recruiter_email": "parth.kognolikar@quantumcorrp.com",
+      "application_instructions": "Share your resume on parth.kognolikar@quantumcorrp.com … please DM me or share your resume at saloni@anekats.com. #Hiring #Terraform",
+      "original_url": "https://www.linkedin.com/posts/reachvikassuhag_were-hiring-cloud-engineers-location-activity-7533912785559162880-PdmI",
+      "linkedin_url": "https://www.linkedin.com/posts/reachvikassuhag_were-hiring-cloud-engineers-location-activity-7533912785559162880-PdmI",
+      "career_url": null,
+      "posted_at": "2026-12-02T15:19:41+00:00",
+      "discovered_at": "2026-12-21T18:28:46+00:00",
+      "updated_at": "2026-12-23T03:20:46+00:00",
+      "classification": "EMAIL_APPLICATION_CONFIRMED",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "source_label": "LinkedIn posts",
+      "sources_seen": [
+        "LinkedIn posts"
+      ],
+      "skills": [
+        "Terraform"
+      ],
+      "match_score": 59,
+      "match_category": "Reject",
+      "matched_skills": [
+        "Terraform"
+      ],
+      "missing_skills": [],
+      "match_explanation": "Skills: Terraform; title close to 'Cloud Engineer'; needs 7+ yrs (candidate 3.4); location not stated",
+      "match_gaps": "needs 7+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+      "evidence_excerpt": "Share your resume on parth.kognolikar@quantumcorrp.com … please DM me or share your resume at saloni@anekats.com. #Hiring #Terraform",
+      "evidence_url": "https://www.linkedin.com/posts/reachvikassuhag_were-hiring-cloud-engineers-location-activity-7533912785559162880-PdmI",
+      "description_excerpt": "Cloud Engineer Jobs in Alpharetta GA and NYC\nInterested candidates? Share your resume on parth.kognolikar@quantumcorrp.com … please DM me or share your resume at saloni@anekats.com. #Hiring #Terraform",
+      "contact": null,
+      "verification_status": "Email application confirmed",
+      "review_reason": "Email application confirmed, but match score below threshold: match score 59 < 60; capped at 59: needs 7+ yrs, candidate has 3.4"
     },
     {
       "id": "217ddf450dec8e73",
