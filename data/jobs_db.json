@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T12:54:54+00:00",
+  "updated_at": "2026-12-23T17:54:56+00:00",
   "jobs": {
     "2981bb0c7ac8d692": {
       "id": "2981bb0c7ac8d692",
@@ -26,7 +26,7 @@
       "posted_at": "2026-12-16T16:37:54+00:00",
       "discovered_at": "2026-12-21T17:09:59+00:00",
       "updated_at": "2026-12-21T17:09:59+00:00",
-      "last_seen_at": "2026-12-23T12:54:40+00:00",
+      "last_seen_at": "2026-12-23T17:54:51+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -8696,7 +8696,7 @@
       "posted_at": "2026-12-21T03:31:36+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-23T12:54:42+00:00",
+      "last_seen_at": "2026-12-23T17:54:52+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/unive/business-informatie-analist-backend-platform-assen-457663)"
@@ -8775,7 +8775,7 @@
       "posted_at": "2026-12-21T03:31:36+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-23T12:54:42+00:00",
+      "last_seen_at": "2026-12-23T17:54:52+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/unive/it-specialist-backend-platform-assen-100838)"
@@ -8860,7 +8860,7 @@
       "posted_at": "2026-12-20T22:20:11+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-23T12:54:42+00:00",
+      "last_seen_at": "2026-12-23T17:54:52+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/belmont-lavan-ltd/platform-architect-openshift-6-months-contract-amsterdam-55260)"
@@ -8949,7 +8949,7 @@
       "posted_at": "2026-12-20T00:55:25+00:00",
       "discovered_at": "2026-12-21T17:10:00+00:00",
       "updated_at": "2026-12-21T17:10:00+00:00",
-      "last_seen_at": "2026-12-23T12:54:42+00:00",
+      "last_seen_at": "2026-12-23T17:54:52+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/nebius/site-reliability-engineer-gpu-cluster-qualification-performance-amsterdam-312386)"
@@ -10150,7 +10150,7 @@
       "posted_at": "2026-12-19T03:31:24+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-23T10:58:04+00:00",
-      "last_seen_at": "2026-12-23T12:54:41+00:00",
+      "last_seen_at": "2026-12-23T17:54:52+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/microsoft-cloud-infrastructure-architect-zurich-240408)"
@@ -10649,7 +10649,7 @@
       "posted_at": "2026-12-18T12:31:49+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-23T10:58:04+00:00",
-      "last_seen_at": "2026-12-23T12:54:41+00:00",
+      "last_seen_at": "2026-12-23T17:54:52+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/iot-embedded-systems-engineer-bern-25128)"
@@ -11747,7 +11747,7 @@
       "posted_at": "2026-12-18T12:31:49+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-23T10:58:04+00:00",
-      "last_seen_at": "2026-12-23T12:54:41+00:00",
+      "last_seen_at": "2026-12-23T17:54:52+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/cloud-and-platform-engineer-zurich-261365)"
@@ -11838,7 +11838,7 @@
       "posted_at": "2026-12-18T12:31:49+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-23T10:58:04+00:00",
-      "last_seen_at": "2026-12-23T12:54:41+00:00",
+      "last_seen_at": "2026-12-23T17:54:52+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-infrastructure-engineer-bern-122345)"
@@ -38309,7 +38309,7 @@
       "posted_at": "2026-12-15T09:51:46+00:00",
       "discovered_at": "2026-12-21T18:21:52+00:00",
       "updated_at": "2026-12-21T18:21:52+00:00",
-      "last_seen_at": "2026-12-23T12:54:40+00:00",
+      "last_seen_at": "2026-12-23T17:54:51+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'Send your resume' next to mathiyazhagan.chinnadurai@innovasolutions.com",
@@ -41360,7 +41360,7 @@
       "posted_at": "2026-12-10T17:21:51+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-22T13:59:27+00:00",
-      "last_seen_at": "2026-12-23T04:48:16+00:00",
+      "last_seen_at": "2026-12-23T17:54:51+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'Email your resume' next to nandip8011@gmail.com",
@@ -41523,7 +41523,7 @@
       "posted_at": "2026-12-02T19:42:21+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-22T13:59:27+00:00",
-      "last_seen_at": "2026-12-23T04:48:16+00:00",
+      "last_seen_at": "2026-12-23T17:54:51+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'Share your updated resume' next to info@careersbridges.com",
@@ -41532,7 +41532,8 @@
       "recruiter_email": "info@careersbridges.com",
       "all_emails": [
         "info@careersbridges.com",
-        "nanc@careersbridges.com"
+        "nanc@careersbridges.com",
+        "rec33@asciigroup.com"
       ],
       "application_instructions": "Share your updated resume at info@careersbridges.com / nanc@careersbridges.com be a good fit? # ...",
       "evidence": {
@@ -45451,7 +45452,7 @@
       "posted_at": "2026-12-21T21:31:26+00:00",
       "discovered_at": "2026-12-21T23:24:18+00:00",
       "updated_at": "2026-12-21T23:24:18+00:00",
-      "last_seen_at": "2026-12-23T12:54:41+00:00",
+      "last_seen_at": "2026-12-23T17:54:52+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/callista-group-ag/senior-devops-engineer-genai-rag-zurich-22387)"
@@ -45536,7 +45537,7 @@
       "posted_at": "2026-12-21T18:30:57+00:00",
       "discovered_at": "2026-12-21T23:24:18+00:00",
       "updated_at": "2026-12-21T23:24:18+00:00",
-      "last_seen_at": "2026-12-23T12:54:41+00:00",
+      "last_seen_at": "2026-12-23T17:54:52+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/senior-applikations-entwickler-business-data-analyst-devops-22192-80-100-winterthur-195751)"
@@ -45628,7 +45629,7 @@
       "posted_at": "2026-12-21T18:31:54+00:00",
       "discovered_at": "2026-12-21T23:24:18+00:00",
       "updated_at": "2026-12-21T23:24:18+00:00",
-      "last_seen_at": "2026-12-23T12:54:41+00:00",
+      "last_seen_at": "2026-12-23T17:54:52+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/dpg-media/backend-engineer-genai-platform-amsterdam-15179)"
@@ -49258,7 +49259,7 @@
       "posted_at": "2026-12-22T12:51:41+00:00",
       "discovered_at": "2026-12-22T13:52:41+00:00",
       "updated_at": "2026-12-22T13:52:41+00:00",
-      "last_seen_at": "2026-12-23T12:54:41+00:00",
+      "last_seen_at": "2026-12-23T17:54:52+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/itility-bv/remote-senior-test-automation-engineer-playwright-ai-driven-testing-eindhoven-280253)"
@@ -50504,7 +50505,7 @@
       "posted_at": "2026-12-10T13:54:24+00:00",
       "discovered_at": "2026-12-22T13:59:27+00:00",
       "updated_at": "2026-12-22T13:59:27+00:00",
-      "last_seen_at": "2026-12-23T04:48:16+00:00",
+      "last_seen_at": "2026-12-23T17:54:51+00:00",
       "classification": "NEEDS_MANUAL_VERIFICATION",
       "classification_reasons": [
         "email application mentioned but no address present in the readable text"
@@ -51368,7 +51369,7 @@
       "posted_at": "2026-12-22T21:40:12+00:00",
       "discovered_at": "2026-12-22T23:08:45+00:00",
       "updated_at": "2026-12-22T23:08:45+00:00",
-      "last_seen_at": "2026-12-23T12:54:41+00:00",
+      "last_seen_at": "2026-12-23T17:54:52+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/tonies/remote-senior-embedded-software-engineer-device-platform-all-genders-376036)"
@@ -51458,7 +51459,7 @@
       "posted_at": "2026-12-22T18:31:32+00:00",
       "discovered_at": "2026-12-22T23:08:45+00:00",
       "updated_at": "2026-12-22T23:08:45+00:00",
-      "last_seen_at": "2026-12-23T12:54:41+00:00",
+      "last_seen_at": "2026-12-23T17:54:52+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-cloud-developer-bonn-371389)"
@@ -51550,7 +51551,7 @@
       "posted_at": "2026-12-22T18:31:32+00:00",
       "discovered_at": "2026-12-22T23:08:45+00:00",
       "updated_at": "2026-12-22T23:08:45+00:00",
-      "last_seen_at": "2026-12-23T12:54:41+00:00",
+      "last_seen_at": "2026-12-23T17:54:52+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-platform-engineer-betrieb-bonn-486301)"
@@ -51638,7 +51639,7 @@
       "posted_at": "2026-12-22T18:31:32+00:00",
       "discovered_at": "2026-12-22T23:08:45+00:00",
       "updated_at": "2026-12-22T23:08:45+00:00",
-      "last_seen_at": "2026-12-23T12:54:41+00:00",
+      "last_seen_at": "2026-12-23T17:54:52+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-cloud-software-engineer-bonn-218839)"
@@ -51729,7 +51730,7 @@
       "posted_at": "2026-12-22T16:20:09+00:00",
       "discovered_at": "2026-12-22T23:08:45+00:00",
       "updated_at": "2026-12-22T23:08:45+00:00",
-      "last_seen_at": "2026-12-23T12:54:41+00:00",
+      "last_seen_at": "2026-12-23T17:54:52+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/all-your-bi/data-reliability-engineer-trustflow-berlin-56027)"
@@ -51813,7 +51814,7 @@
       "posted_at": "2026-12-22T15:40:22+00:00",
       "discovered_at": "2026-12-22T23:08:45+00:00",
       "updated_at": "2026-12-22T23:08:45+00:00",
-      "last_seen_at": "2026-12-23T12:54:41+00:00",
+      "last_seen_at": "2026-12-23T17:54:52+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/nsc-global/ot-infrastructure-specialist-penzberg-103147)"
@@ -51906,7 +51907,7 @@
       "posted_at": "2026-12-22T21:55:16+00:00",
       "discovered_at": "2026-12-22T23:08:45+00:00",
       "updated_at": "2026-12-22T23:08:45+00:00",
-      "last_seen_at": "2026-12-23T12:54:41+00:00",
+      "last_seen_at": "2026-12-23T17:54:52+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/twilio/devops-engineer-observability-395776)"
@@ -52011,7 +52012,7 @@
       "posted_at": "2026-12-22T21:40:13+00:00",
       "discovered_at": "2026-12-22T23:08:45+00:00",
       "updated_at": "2026-12-22T23:08:45+00:00",
-      "last_seen_at": "2026-12-23T12:54:41+00:00",
+      "last_seen_at": "2026-12-23T17:54:52+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/mimica/senior-lead-platform-engineer-remote-europe-348403)"
@@ -52109,7 +52110,7 @@
       "posted_at": "2026-12-22T18:40:16+00:00",
       "discovered_at": "2026-12-22T23:08:45+00:00",
       "updated_at": "2026-12-22T23:08:45+00:00",
-      "last_seen_at": "2026-12-23T12:54:41+00:00",
+      "last_seen_at": "2026-12-23T17:54:52+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/arkane-cloud/growth-acquisition-manager-cloud-ia-f-h-lyon-355550)"
@@ -52199,7 +52200,7 @@
       "posted_at": "2026-12-22T21:55:19+00:00",
       "discovered_at": "2026-12-22T23:08:45+00:00",
       "updated_at": "2026-12-22T23:08:45+00:00",
-      "last_seen_at": "2026-12-23T12:54:41+00:00",
+      "last_seen_at": "2026-12-23T17:54:52+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/schubergphilis/kubernetes-platform-engineer-rotterdam-69751)"
@@ -52290,7 +52291,7 @@
       "posted_at": "2026-12-22T21:31:33+00:00",
       "discovered_at": "2026-12-22T23:08:45+00:00",
       "updated_at": "2026-12-22T23:08:45+00:00",
-      "last_seen_at": "2026-12-23T12:54:41+00:00",
+      "last_seen_at": "2026-12-23T17:54:52+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/priva/software-engineer-cloud-de-lier-194915)"
@@ -52377,7 +52378,7 @@
       "posted_at": "2026-12-22T15:55:26+00:00",
       "discovered_at": "2026-12-22T23:08:45+00:00",
       "updated_at": "2026-12-22T23:08:45+00:00",
-      "last_seen_at": "2026-12-23T12:54:41+00:00",
+      "last_seen_at": "2026-12-23T17:54:52+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/hudl/software-engineer-ii-embedded-platform-den-bosch-392450)"
@@ -52901,7 +52902,7 @@
       "posted_at": "2026-12-22T23:30:42+00:00",
       "discovered_at": "2026-12-23T03:20:46+00:00",
       "updated_at": "2026-12-23T03:20:46+00:00",
-      "last_seen_at": "2026-12-23T12:54:41+00:00",
+      "last_seen_at": "2026-12-23T17:54:52+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/emil-group-gmbh/principal-technical-product-manager-platform-x-berlin-38349)"
@@ -52997,7 +52998,7 @@
       "posted_at": "2026-12-23T00:27:51+00:00",
       "discovered_at": "2026-12-23T03:20:46+00:00",
       "updated_at": "2026-12-23T03:20:46+00:00",
-      "last_seen_at": "2026-12-23T12:54:41+00:00",
+      "last_seen_at": "2026-12-23T17:54:52+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/outsight/platform-engineering-intern-paris-400817)"
@@ -53104,7 +53105,7 @@
       "posted_at": "2026-12-23T00:27:51+00:00",
       "discovered_at": "2026-12-23T03:20:46+00:00",
       "updated_at": "2026-12-23T03:20:46+00:00",
-      "last_seen_at": "2026-12-23T12:54:41+00:00",
+      "last_seen_at": "2026-12-23T17:54:52+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/outsight/cloud-finops-engineering-intern-paris-133332)"
@@ -54446,7 +54447,7 @@
       "posted_at": "2026-12-23T10:00:50+00:00",
       "discovered_at": "2026-12-23T10:58:04+00:00",
       "updated_at": "2026-12-23T10:58:04+00:00",
-      "last_seen_at": "2026-12-23T12:54:40+00:00",
+      "last_seen_at": "2026-12-23T17:54:51+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/wettercom-group-gmbh/ai-transformation-lead-ai-platform-enablement-munich-320923)"
@@ -54523,7 +54524,7 @@
       "posted_at": "2026-12-23T09:40:11+00:00",
       "discovered_at": "2026-12-23T10:58:04+00:00",
       "updated_at": "2026-12-23T10:58:04+00:00",
-      "last_seen_at": "2026-12-23T12:54:40+00:00",
+      "last_seen_at": "2026-12-23T17:54:51+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/wemolo/senior-product-manager-all-genders-core-parking-platform-munchen-276360)"
@@ -54602,7 +54603,7 @@
       "posted_at": "2026-12-23T09:40:11+00:00",
       "discovered_at": "2026-12-23T10:58:04+00:00",
       "updated_at": "2026-12-23T10:58:04+00:00",
-      "last_seen_at": "2026-12-23T12:54:41+00:00",
+      "last_seen_at": "2026-12-23T17:54:52+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/synthesia/director-of-cloud-infrastructure-london-127750)"
@@ -54690,7 +54691,7 @@
       "posted_at": "2026-12-23T08:30:51+00:00",
       "discovered_at": "2026-12-23T10:58:04+00:00",
       "updated_at": "2026-12-23T10:58:04+00:00",
-      "last_seen_at": "2026-12-23T12:54:41+00:00",
+      "last_seen_at": "2026-12-23T17:54:51+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/senior-net-software-engineer-aws-bern-291503)"
@@ -54775,7 +54776,7 @@
       "posted_at": "2026-12-23T09:31:29+00:00",
       "discovered_at": "2026-12-23T10:58:04+00:00",
       "updated_at": "2026-12-23T10:58:04+00:00",
-      "last_seen_at": "2026-12-23T12:54:41+00:00",
+      "last_seen_at": "2026-12-23T17:54:51+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/unive/functioneel-applicatiebeheerder-backend-platform-assen-427738)"
@@ -55327,7 +55328,7 @@
       "posted_at": "2026-12-23T12:01:02+00:00",
       "discovered_at": "2026-12-23T12:54:40+00:00",
       "updated_at": "2026-12-23T12:54:40+00:00",
-      "last_seen_at": "2026-12-23T12:54:40+00:00",
+      "last_seen_at": "2026-12-23T17:54:51+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/rhymeq-technologies-gmbh/lead-software-engineer-platform-karlsruhe-116800)"
@@ -55414,7 +55415,7 @@
       "posted_at": "2026-12-23T11:30:54+00:00",
       "discovered_at": "2026-12-23T12:54:40+00:00",
       "updated_at": "2026-12-23T12:54:40+00:00",
-      "last_seen_at": "2026-12-23T12:54:40+00:00",
+      "last_seen_at": "2026-12-23T17:54:51+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/pcb-arts-gmbh/embedded-systems-engineer-furth-263992)"
@@ -55501,7 +55502,7 @@
       "posted_at": "2026-12-23T11:00:41+00:00",
       "discovered_at": "2026-12-23T12:54:41+00:00",
       "updated_at": "2026-12-23T12:54:41+00:00",
-      "last_seen_at": "2026-12-23T12:54:41+00:00",
+      "last_seen_at": "2026-12-23T17:54:51+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/data-engineer-azure-databricks-data-lakehouse-zurich-448388)"
@@ -55586,7 +55587,7 @@
       "posted_at": "2026-12-23T11:00:41+00:00",
       "discovered_at": "2026-12-23T12:54:41+00:00",
       "updated_at": "2026-12-23T12:54:41+00:00",
-      "last_seen_at": "2026-12-23T12:54:41+00:00",
+      "last_seen_at": "2026-12-23T17:54:51+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/upgreat-ag/systems-engineer-it-operations-80-100-m-w-bern-429952)"
@@ -55917,6 +55918,1051 @@
       ],
       "urls_seen": [
         "https://jobicy.com/jobs/170790-senior-data-platform-engineer-3"
+      ],
+      "notification": {},
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
+    },
+    "3466977004c1912d": {
+      "id": "3466977004c1912d",
+      "source": "arbeitnow",
+      "source_type": "public_board",
+      "title": "DevSecOps Engineer",
+      "company": "Würth Cloud Services GmbH",
+      "location": "Berlin",
+      "work_mode": "onsite",
+      "experience_text": "3+ years",
+      "exp_min": 3.0,
+      "exp_max": null,
+      "skills": [
+        "DevSecOps",
+        "CI/CD",
+        "Infrastructure as Code",
+        "Observability",
+        "Docker",
+        "AWS",
+        "Serverless",
+        "APIM",
+        "Python",
+        "Git",
+        "GitHub Actions",
+        "CloudFormation",
+        "IAM",
+        "Kubernetes",
+        "OpenShift"
+      ],
+      "certifications": [],
+      "description": "DevSecOps Engineer\nWhat we are looking for\n\nYou should have solid experience in DevSecOps, security engineering or cloud engineering, a strong understanding of secure software delivery and the ability to implement improvements directly in code, infrastructure and pipelines.\n\nWe are looking for someone who proactively investigates emerging threats, takes ownership of our DevSecOps tooling and works closely with engineering teams to resolve vulnerabilities and strengthen security across development and operations. If you match most of these requirements rather than every single one, we still encourage you to apply.\n\nYour Responsibilities:\n\nProactively monitor emerging vulnerabilities, CVEs, and vendor advisories, assess their relevance to our applications and infrastructure, and initiate appropriate action.\n\nDrive vulnerability remediation from investigation to verified deployment, prioritizing critical exposure and coordinating fixes with the responsible engineering teams.\n\nImplement patches, dependency upgrades, infrastructure changes, and temporary mitigations directly alongside our developers.\n\nOwn and evolve our DevSecOps toolchain, including tool evaluation, implementation, integration, operation, maintenance, and upgrades. Manage configurations, access, documentation, and licensing together with relevant stakeholders.\n\nEstablish centralized Software Bill of Materials (SBOM) management and continuous vulnerability analysis, connecting findings to deployed software versions, affected services, and responsible teams.\n\nIntegrate and maintain automated code, dependency, container, infrastructure, and secrets scanning within repositories, CI/CD pipelines, and container registries.\n\nImprove security tooling coverage and reliability, resolve scanning failures, reduce false positives, and automate actionable alerts and remediation workflows.\n\nDevelop and improve CI/CD pipelines and deployment practices, ensuring that security controls support reliable and efficient software delivery.\n\nStrengthen our cloud environments through infrastructure as code, including identity and access management, secrets handling, network controls, and security logging.\n\nCollaborate on architecture reviews, threat modeling, and secure coding practices, helping teams prevent recurring vulnerabilities.\n\nSupport operational security monitoring and incident investigations, contribute to containment and recovery, and turn findings into practical improvements.\n\nTrack outstanding risks and remediation progress, communicate findings clearly, and escalate blockers promptly.\n\nUse automation and AI-assisted engineering tools to accelerate investigations, improve implementation quality, and reduce repetitive work.\n\nYour Profile / Required Skills:\n\n3+ years of relevant experience in DevSecOps, security engineering, DevOps, or software/platform engineering, including practical responsibility for security.\n\nA proactive, structured working style with strong ownership: you identify issues independently and follow through until improvements are implemented and verified.\n\nPractical experience investigating and remediating vulnerabilities in application dependencies, containers, runtimes, or cloud infrastructure.\n\nExperience implementing and operating security tooling, including configuration, integrations, troubleshooting, and ongoing maintenance.\n\nAn understanding of vulnerability management and the ability to prioritize findings based on exposure, exploitability, and business impact.\n\nSolid experience with AWS and cloud security fundamentals; familiarity with serverless services such as Lambda and API Gateway is advantageous.\n\nProficiency in Python or another programming language, with the ability to write maintainable automation and contribute code changes.\n\nExperience with Git, CI/CD pipelines, Docker, and infrastructure as code, preferably GitHub Actions and AWS CloudFormation/SAM.\n\nFamiliarity with software composition analysis, SBOMs, and automated security scanning.\n\nAn understanding of authentication and authorization, least-privilege access, secrets management, and network security fundamentals.\n\nStrong collaboration and communication skills, including the ability to explain security findings and coordinate remediation across teams.\n\nExperience with Kubernetes/OpenShift, threat modeling, incident response, or SBOM formats such as CycloneDX and SPDX is a plus.\n\nPractical experience with AI-assisted development tools and agentic workflows for automation, debugging, testing, or remediation is advantageous.\n\nApply with your resume to help us secure the digital tools that support craftsmen worldwide.\n\nFind more English Speaking Jobs in Germany on Arbeitnow",
+      "original_url": "https://www.arbeitnow.com/jobs/companies/wurth-cloud-services-gmbh/devsecops-engineer-berlin-390897",
+      "linkedin_url": null,
+      "career_url": null,
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/wurth-cloud-services-gmbh/devsecops-engineer-berlin-390897",
+      "posting_id": "arbeitnow:devsecops-engineer-berlin-390897",
+      "posted_at": "2026-12-23T14:00:51+00:00",
+      "discovered_at": "2026-12-23T17:54:51+00:00",
+      "updated_at": "2026-12-23T17:54:51+00:00",
+      "last_seen_at": "2026-12-23T17:54:51+00:00",
+      "classification": "EXTERNAL_ATS_ONLY",
+      "classification_reasons": [
+        "application through external system (https://www.arbeitnow.com/jobs/companies/wurth-cloud-services-gmbh/devsecops-engineer-berlin-390897)"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 87,
+        "category": "Strong Match",
+        "primary": false,
+        "matched_skills": [
+          "AWS",
+          "DevSecOps",
+          "CI/CD",
+          "Infrastructure as Code",
+          "Observability",
+          "Docker",
+          "APIM",
+          "Python",
+          "Git",
+          "GitHub Actions",
+          "CloudFormation",
+          "IAM",
+          "Kubernetes"
+        ],
+        "missing_skills": [
+          "OpenShift"
+        ],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: AWS, DevSecOps, APIM, Python, GitHub Actions, CloudFormation, IAM, Kubernetes; title close to 'DevSecOps Engineer'; 3.4 yrs fits 3+ yrs; onsite outside India; relevant experience: incident, serverless",
+        "gaps": "Missing: OpenShift",
+        "breakdown": {
+          "title": 1.0,
+          "skills": 0.938,
+          "cloud": 1.0,
+          "experience": 1.0,
+          "seniority": 0.8,
+          "location": 0.35,
+          "projects": 0.667,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "DevSecOps Engineer",
+        "filter_reasons": [
+          "classification EXTERNAL_ATS_ONLY",
+          "no verified recruiter email",
+          "no saved evidence sentence"
+        ]
+      },
+      "fingerprints": {
+        "url": "63b113dee140c3b102d4db0f4a15a735f425a691",
+        "posting_id": "3466977004c1912dc862f055abb2b948b44e3e46",
+        "company_title": "1446cef0045eed13f7beac8b7849da6e384eba81",
+        "description": "d0435a554383dda8770cfce11369411c6d7c3305"
+      },
+      "sources_seen": [
+        "arbeitnow"
+      ],
+      "urls_seen": [
+        "https://www.arbeitnow.com/jobs/companies/wurth-cloud-services-gmbh/devsecops-engineer-berlin-390897"
+      ],
+      "notification": {},
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
+    },
+    "35a581bfd7653cab": {
+      "id": "35a581bfd7653cab",
+      "source": "arbeitnow",
+      "source_type": "public_board",
+      "title": "Consultant Hybrid Cloud & Agentic AI (all genders)",
+      "company": "Accenture",
+      "location": "Frankfurt am Main",
+      "work_mode": "hybrid",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [
+        "AWS",
+        "Azure",
+        "GCP",
+        "Python",
+        "Bash",
+        "CI/CD",
+        "Jenkins",
+        "GitLab CI",
+        "Infrastructure as Code",
+        "Git",
+        "Ansible",
+        "Terraform",
+        "CloudFormation",
+        "Linux",
+        "Docker",
+        "Kubernetes"
+      ],
+      "certifications": [],
+      "description": "Consultant Hybrid Cloud & Agentic AI (all genders)\nVeränderung ist auch dein neues \"normal\"?\n\nDann werde Innovationstreiber:in bei Accenture und helfe unseren Kunden, den sich ständig ändernden Anforderungen und dem beschleunigten Tempo des digitalen Wandels gerecht zu werden. Denn Unternehmen suchen nach Flexibilität und digitalen Möglichkeiten und du willst zeigen, was in dir steckt. Als Berater:in für Hybrid-Cloud-Lösungen ermöglichst du globalen Kunden den Weg in die Cloud. Darüber hinaus unterstützt du sie dabei, das Potenzial von Generative AI und Agentic AI für ihre Geschäftsprozesse zu erschließen und zukunftsfähige digitale Betriebsmodelle zu entwickeln.\n\nDie Position ist auf mehreren Karriereleveln zu besetzen. Je nach Erfahrung übernimmst du technische, konzeptionelle oder strategisch-beratende Verantwortung in unseren Transformationsprojekten.\n\nDabei legen wir enormen Wert auf deine persönliche Weiterentwicklung – und zwar mit jeder Menge Lernangeboten und Mentor:innen, damit dein Wissen und das deines agilen Teams kontinuierlich wächst.\n\nDas erwartet dich\n\nWenn unsere weltweiten Kunden ihre eigenen Rechenzentren aufgeben bist du da – und zwar mit hybriden Cloud- Lösungen, mit denen unsere Kunden ihre Geschäfts- und Nachhaltigkeitsziele erreichen. Du ebnest ihnen den Weg ins digitale Zeitalter, befreist sie von IT-Altlasten, sorgst so für deren Agilität und förderst gleichzeitig ihre Wettbewerbsfähigkeit\n\nZusätzlich unterstützt du unsere Kunden dabei, moderne Cloud- und Infrastrukturplattformen als Grundlage für den erfolgreichen Einsatz von Generative AI und Agentic AI auszubauen. Hierzu berätst du zu skalierbaren Architekturen, Plattform-Services sowie den technologischen Voraussetzungen für die sichere und effiziente Integration AI-gestützter Lösungen\n\nDabei arbeitest du in ebenso smarten wie internationalen Teams voller unterschiedlicher Persönlichkeiten, Berufe und Hintergründe und erleichterst für unsere Kunden den Weg in die Cloud\n\nLong story short: Du hilfst Kunden bei der Umstellung auf Hybrid-Cloud-Lösungen der nächsten Generation – wie z. B. von AWS, Azure, GCP oder Redhat – und meisterst alle Schritte von Analyse, Konzeption über Implementierung bis hin zur Migration\n\nDarauf freuen wir uns\n\nAbgeschlossenes Studium oder Ausbildung mit IT-Schwerpunkt, z. B. in (Fach-)Informatik, Software Engineering oder einem anderen MINT-Fach\n\nFundierte Erfahrung im Projektmanagement und Einblicke ins Consulting-Umfeld, abhängig vom individuellen Einstiegslevel\n\nPraktische Kenntnisse im Umgang mit Cloud-Hyperscalern (z. B. Azure, AWS, Google Cloud)\n\nKnow-how in den Bereichen IT-Infrastruktur-Architekturen, Netzwerk, Security sowie Automatisierung (z. B. Python, Bash-Scripting),\nCI/CD-Pipelines (Jenkins, GitLab CI), Deployment- und Staging-Strategien, Infrastructure as Code (Git, Ansible, Terraform, CloudFormation)\nund Containerisierung (Linux, Docker, Kubernetes)\n\nInteresse an der Rolle moderner Cloud-Plattformen als Enabler für Generative AI und Agentic AI sowie ein grundlegendes Verständnis der technischen Anforderungen AI-gestützter Lösungen\n\nJe nach Erfahrungsebene bringst du die nötige technische Tiefe oder strategische Weitsicht mit, um Projekte erfolgreich zu gestalten\n\nDeine Vorteile bei Accenture\n\nDu als Mensch bist uns wichtig. Das wirst du täglich spüren und erleben. Denn unsere Arbeitswelt ist auf dich ausgerichtet und bietet dir die umfassenden Benefits eines großen, verantwortungsvollen Arbeitgebers. Dein zukünftiges Team schätzt vor allem\n\nflexible Arbeitszeitmodelle, mobiles Arbeiten und die Option, in Teilzeit und/oder Remote zu arbeiten\n\numfassende Trainingsangebote, Fort- und Weiterbildungsmöglichkeiten\n\ninteressante Karriereoptionen\n\nunsere Arbeitskultur, die Diversität & Inklusion fördert\n\neine Aufgabe, die unfassbar viel Spaß macht und von enormer Bedeutung ist – nicht nur für deine Kunden\n\nVergütung\n\nDas Gehalt für diese Position liegt bei EUR 53,000–110,000 p.a.\n\nDein Start\n\nDu bringst fundierte Erfahrung in der Cloud-Architektur oder im Consulting mit und möchtest komplexe Transformationen vorantreiben. Bewirb dich jetzt, um Teil unseres Teams zu werden.\n\nFind more English Speaking Jobs in Germany on Arbeitnow",
+      "original_url": "https://www.arbeitnow.com/jobs/companies/accenture/consultant-hybrid-cloud-agentic-ai-all-genders-frankfurt-am-main-329602",
+      "linkedin_url": null,
+      "career_url": null,
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/accenture/consultant-hybrid-cloud-agentic-ai-all-genders-frankfurt-am-main-329602",
+      "posting_id": "arbeitnow:consultant-hybrid-cloud-agentic-ai-all-genders-frankfurt-am-main-329602",
+      "posted_at": "2026-12-23T14:00:51+00:00",
+      "discovered_at": "2026-12-23T17:54:51+00:00",
+      "updated_at": "2026-12-23T17:54:51+00:00",
+      "last_seen_at": "2026-12-23T17:54:51+00:00",
+      "classification": "EXTERNAL_ATS_ONLY",
+      "classification_reasons": [
+        "application through external system (https://www.arbeitnow.com/jobs/companies/accenture/consultant-hybrid-cloud-agentic-ai-all-genders-frankfurt-am-main-329602)"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 64,
+        "category": "Moderate Match",
+        "primary": false,
+        "matched_skills": [
+          "AWS",
+          "Azure",
+          "GCP",
+          "Python",
+          "Bash",
+          "CI/CD",
+          "Jenkins",
+          "Infrastructure as Code",
+          "Git",
+          "Terraform",
+          "CloudFormation",
+          "Linux",
+          "Docker",
+          "Kubernetes"
+        ],
+        "missing_skills": [
+          "GitLab CI",
+          "Ansible"
+        ],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: AWS, Azure, GCP, Python, Bash, Jenkins, Terraform, CloudFormation; experience requirement not stated; hybrid outside India",
+        "gaps": "Missing: GitLab CI, Ansible",
+        "breakdown": {
+          "title": 0.409,
+          "skills": 0.876,
+          "cloud": 1.0,
+          "experience": 0.5,
+          "seniority": 0.8,
+          "location": 0.35,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "Azure Cloud Engineer",
+        "filter_reasons": [
+          "classification EXTERNAL_ATS_ONLY",
+          "no verified recruiter email",
+          "no saved evidence sentence"
+        ]
+      },
+      "fingerprints": {
+        "url": "2437272efd40af93f8cfb1b6ca09637160836608",
+        "posting_id": "35a581bfd7653cabbdb2eda877cd51dcf7d89bb5",
+        "company_title": "3140d92dbb005710ce1319323216efb7242b2ca8",
+        "description": "b04bda02cbbb80ca5afe5d1a5fb074e5c2dd324f"
+      },
+      "sources_seen": [
+        "arbeitnow"
+      ],
+      "urls_seen": [
+        "https://www.arbeitnow.com/jobs/companies/accenture/consultant-hybrid-cloud-agentic-ai-all-genders-frankfurt-am-main-329602"
+      ],
+      "notification": {},
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
+    },
+    "a99adad510dcf0ac": {
+      "id": "a99adad510dcf0ac",
+      "source": "arbeitnow",
+      "source_type": "public_board",
+      "title": "Test Automation Engineer – Python (m/w/d) Vorstellung auf CTO-Ebene",
+      "company": "wabcon",
+      "location": "Dresden",
+      "work_mode": "onsite",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [
+        "Python",
+        "Git",
+        "CI/CD",
+        "Linux"
+      ],
+      "certifications": [],
+      "description": "Test Automation Engineer – Python (m/w/d) Vorstellung auf CTO-Ebene\nÜber das Unternehmen\n\nFür dich bedeutet Testautomatisierung mehr als die automatisierte Ausführung vorgegebener Testfälle? Du möchtest technische Zusammenhänge verstehen, geeignete Teststrategien entwickeln und mit deinem Code einen nachhaltigen Beitrag zur Qualität anspruchsvoller Produkte leisten?\n\nFür unseren Mandanten, ein technologieorientiertes Unternehmen im Bereich komplexer elektronischer Systeme, suchen wir einen entwicklungsorientierten Test Automation Engineer mit fundierten Python-Kenntnissen und einem ausgeprägten Verständnis für systematische Testentwicklung.\n\nIn dieser Position gestaltest du die Qualitätssicherung technologisch anspruchsvoller Produkte aktiv mit und entwickelst automatisierte Testlösungen, die den gesamten Produktentwicklungsprozess begleiten.\n\nWir stellen bei dieser Position Kandidaten direkt beim Entscheidungsträger auf CTO-Ebene vor. Bitte beachte, wir sind bis 4.1.2027 in den Weihnachtsferien. Ein Feedback können wir erst ab 5.1.2027 geben.\n\nAufgabengebiet\n\nKonzeption, Programmierung und Weiterentwicklung automatisierter Testlösungen auf Basis von Python\n\nAnalyse technischer und funktionaler Anforderungen sowie deren Überführung in strukturierte, aussagekräftige Testfälle\n\nEntwicklung geeigneter Testmethoden und Testszenarien unter Berücksichtigung des vorgesehenen Produktverhaltens und relevanter Anwendungsfälle\n\nSicherstellung einer nachvollziehbaren Zuordnung zwischen Produktanforderungen, Testfällen und Testergebnissen\n\nAufbau, Pflege und kontinuierliche Optimierung wiederverwendbarer Testframeworks und automatisierter Testumgebungen\n\nEinbindung automatisierter Testabläufe in bestehende Entwicklungs- und Integrationsprozesse\n\nSystematische Analyse auffälliger Testergebnisse sowie Unterstützung bei der Identifikation und Eingrenzung technischer Fehlerursachen\n\nSicherstellung der Zuverlässigkeit, Wartbarkeit und Aussagekraft der entwickelten Testlösungen\n\nEnge Zusammenarbeit mit spezialisierten Entwicklungsteams zur kontinuierlichen Verbesserung der Produktqualität\n\nBegleitung unterschiedlicher Entwicklungs- und Reifephasen bis hin zur Serienreife\n\nAnforderungsprofil\n\nAbgeschlossenes Studium im Bereich Informatik, Informationstechnik, Elektrotechnik oder eine vergleichbare Qualifikation\n\nPraktische Berufserfahrung in der Entwicklung und Automatisierung von Tests\n\nFundierte Programmierkenntnisse in Python und Erfahrung in der eigenständigen Entwicklung strukturierter, wartbarer Softwarelösungen\n\nGutes methodisches Verständnis für die Ableitung, Gestaltung und Bewertung von Testfällen\n\nErfahrung im anforderungsbasierten Testen sowie Verständnis für die Nachvollziehbarkeit zwischen Anforderungen und Testergebnissen\n\nFähigkeit, funktionale Zusammenhänge und Anwendungsszenarien zu erfassen und in geeignete Testkonzepte zu übersetzen\n\nErfahrung im Umgang mit Werkzeugen und Frameworks zur Testautomatisierung, idealerweise mit dem Robot Framework oder vergleichbaren Lösungen\n\nKenntnisse in Git, Continuous Integration und automatisierten Entwicklungsprozessen sind von Vorteil\n\nBerührungspunkte mit Linux-basierten Systemen oder virtualisierten Testumgebungen sind wünschenswert\n\nEine Zertifizierung im Bereich Softwaretesting, beispielsweise ISTQB, ist willkommen, aber keine Voraussetzung\n\nSehr gute Deutsch- und Englischkenntnisse\n\nWas dich persönlich auszeichnet\nDu hinterfragst nicht nur, ob ein Test erfolgreich ausgeführt wurde, sondern auch, ob er tatsächlich das Richtige überprüft.\n\nDu besitzt ein ausgeprägtes analytisches Denkvermögen, erkennst technische und funktionale Zusammenhänge und gehst komplexen Fehlerbildern systematisch auf den Grund.\n\nDabei arbeitest du eigenverantwortlich, bringst eigene Ideen zur Verbesserung bestehender Testlösungen ein und hast den Anspruch, nachhaltige und technisch durchdachte Ergebnisse zu erzielen.\n\nDie Zusammenarbeit mit unterschiedlichen technischen Fachdisziplinen bereitet dir Freude, und du bist motiviert, dich kontinuierlich in neue Technologien, Methoden und Entwicklungsumgebungen einzuarbeiten.\n\nBenefits\n\nTechnologische Perspektive: Anspruchsvolle Entwicklungsaufgaben mit einem hohen Maß an technischer Eigenverantwortung und Gestaltungsmöglichkeiten\n\nKollegiales Arbeitsumfeld: Eine wertschätzende Unternehmenskultur mit direkter Kommunikation, kurzen Entscheidungswegen und einem technologiebegeisterten Team\n\nFlexibilität im Berufsalltag: Flexible Arbeitszeitgestaltung und die Möglichkeit zum mobilen Arbeiten nach individueller Abstimmung\n\nZeit für Erholung: 30 Tage Jahresurlaub für deine persönliche Auszeit\n\nModerne Arbeitsbedingungen: Ergonomisch gestaltete Arbeitsplätze und eine zeitgemäße technische Ausstattung\n\nNachhaltige Mobilität: Die Möglichkeit, ein Fahrrad über ein betriebliches Leasingangebot zu beziehen\n\nUnkomplizierter Arbeitsweg: Eine gute Anbindung an den öffentlichen Nahverkehr sowie kostenfreie Parkmöglichkeiten\n\nGelebter Teamgeist: Gemeinsame Aktivitäten und Veranstaltungen, die den persönlichen Austausch fördern\n\nAngenehmer Arbeitsalltag: Kostenfreie Getränke am Arbeitsplatz\n\nDu möchtest deine Programmierkompetenz mit systematischer Testentwicklung verbinden und die Qualität anspruchsvoller technischer Produkte aktiv mitgestalten? Dann freuen wir uns auf einen vertraulichen Austausch mit dir.\n\nKontakt\n\nHast Du Fragen?\nAnsprechpartner: Alexander Wuthenow, Tel: 030 2065 84-59\n* Gleichberechtigung ist uns wichtig. Diese Stellenanzeige richtet sich an alle Menschen. Bei der Stellenvergabe spielt die ethnische Herkunft, das Geschlecht, das Alter, die sexuelle Identität oder Behinderungen weder mittelbar noch unmittelbar eine Rolle.\n\n 23. Dezember 2026\n\nFind Jobs in Germany on Arbeitnow",
+      "original_url": "https://www.arbeitnow.com/jobs/companies/wabcon/test-automation-engineer-python-vorstellung-auf-cto-ebene-dresden-493073",
+      "linkedin_url": null,
+      "career_url": null,
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/wabcon/test-automation-engineer-python-vorstellung-auf-cto-ebene-dresden-493073",
+      "posting_id": "arbeitnow:test-automation-engineer-python-vorstellung-auf-cto-ebene-dresden-493073",
+      "posted_at": "2026-12-23T13:01:10+00:00",
+      "discovered_at": "2026-12-23T17:54:51+00:00",
+      "updated_at": "2026-12-23T17:54:51+00:00",
+      "last_seen_at": "2026-12-23T17:54:51+00:00",
+      "classification": "EXTERNAL_ATS_ONLY",
+      "classification_reasons": [
+        "application through external system (https://www.arbeitnow.com/jobs/companies/wabcon/test-automation-engineer-python-vorstellung-auf-cto-ebene-dresden-493073)"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 53,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [
+          "Python",
+          "Git",
+          "CI/CD",
+          "Linux"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: Python; experience requirement not stated; onsite outside India",
+        "gaps": "",
+        "breakdown": {
+          "title": 0.408,
+          "skills": 0.708,
+          "cloud": 0.5,
+          "experience": 0.5,
+          "seniority": 0.8,
+          "location": 0.35,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "Infrastructure Automation Engineer",
+        "filter_reasons": [
+          "classification EXTERNAL_ATS_ONLY",
+          "no verified recruiter email",
+          "no saved evidence sentence",
+          "match score 53 < 60"
+        ]
+      },
+      "fingerprints": {
+        "url": "594e72b646bff6e6639d9fcee83f3dd29567ecce",
+        "posting_id": "a99adad510dcf0acbc319d00d43124d82d3f4025",
+        "company_title": "a74343ab408f5263b466cde82dfddace566b46d2",
+        "description": "3072e758b66998faad71ffc38180dc709e57efa8"
+      },
+      "sources_seen": [
+        "arbeitnow"
+      ],
+      "urls_seen": [
+        "https://www.arbeitnow.com/jobs/companies/wabcon/test-automation-engineer-python-vorstellung-auf-cto-ebene-dresden-493073"
+      ],
+      "notification": {},
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
+    },
+    "0ab66d714cec9136": {
+      "id": "0ab66d714cec9136",
+      "source": "arbeitnow",
+      "source_type": "public_board",
+      "title": "Senior DevSecOps Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Nürnberg, Mittelfranken, Bayern, Deutschland",
+      "work_mode": "remote",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [
+        "DevSecOps",
+        "Linux",
+        "Kubernetes",
+        "Docker",
+        "Oracle Cloud",
+        "CI/CD",
+        "GitOps",
+        "Git",
+        "GitLab CI",
+        "GitHub Actions",
+        "Helm",
+        "ArgoCD",
+        "Infrastructure as Code",
+        "Terraform",
+        "Python",
+        "Bash",
+        "IAM",
+        "Observability",
+        "Microservices"
+      ],
+      "certifications": [],
+      "description": "Senior DevSecOps Engineer (m/w/d)\nAls IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Customer Cluster Defense.\n\nDEINE MISSION\n\nAls Senior DevSecOps Engineer (m/w/d) verbindest Automatisierung mit Sicherheit und bringst Cloud-Anwendungen zuverlässig in den Betrieb. Du gestaltest bei virtual7 die technische Basis für die Digitalisierung des öffentlichen Sektors – mit Eigenverantwortung, fachlicher Expertise und Raum für deine Ideen.\n\nDeine Aufgaben \n\nAufbau, Weiterentwicklung und Betrieb von Cloud- und Containerumgebungen auf Basis von Linux, Kubernetes und Docker/OCI\n\nMigration bestehender Anwendungen in Cloud-Umgebungen sowie deren automatisierte Bereitstellung und Integration\n\nAufbau und Optimierung von CI/CD-Pipelines und GitOps-Prozessen mit Git, GitLab CI/CD oder GitHub Actions sowie Helm und ArgoCD\n\nAutomatisierung der Infrastrukturbereitstellung und -konfiguration mit Infrastructure as Code, beispielsweise Terraform, sowie Python oder Bash\n\nAbsicherung von Cloud-, Kubernetes- und Linux-Umgebungen durch Härtung, Rollen- und Rechtekonzepte sowie die Umsetzung des Least-Privilege-Prinzips\n\nSicherstellung eines stabilen Betriebs durch Monitoring, Logging und kontinuierliche Optimierung sowie Weiterentwicklung der technischen Qualität durch Code Reviews und fachlichen Austausch\n\nDAS IST UNS WICHTIG\n\nAbgeschlossenes IT-Studium sowie fundierte praktische Erfahrung im Aufbau und Betrieb von Cloud-nativen Umgebungen und ein gutes Verständnis von Microservices-Architekturen\n\nSehr gute Linux-Kenntnisse und fundierte Erfahrung mit Kubernetes, Docker/OCI sowie Open-Source-Virtualisierungs- und Containerumgebungen\n\nSicherer Umgang mit CI/CD und GitOps, insbesondere mit Git, GitLab CI/CD oder GitHub Actions sowie Helm und ArgoCD\n\nFundierte Erfahrung mit Infrastructure as Code, beispielsweise Terraform, sowie sicherer Einsatz von Python, Bash oder vergleichbaren Sprachen zur Automatisierung\n\nErfahrung mit Identity and Access Management (IAM), Least-Privilege-Konzepten und der Härtung von Linux-, Container-, Kubernetes- und Cloud-Umgebungen\n\nVerständnis für Monitoring, Logging und den Betrieb produktiver Systeme sowie Vertrautheit mit agilen Arbeitsweisen, Branching, Clean Code und Peer Reviews\n\nDEIN NEUER ARBEITSPLATZ\n\nWas bei uns zählt? Klar definierte Rollen, echtes Miteinander und ein gemeinsames Ziel. Wir nennen das Responsiveness – transparent, wertschätzend und zielorientiert.\n\nHier bist du am Wandel direkt beteiligt, wenn du möchtest. – Nimm Teil an Projekten, die uns als Unternehmen weiterentwickeln.\n\nFlexible Arbeitszeiten und Remote Work? – Sind selbstverständlich.\n\nIndividuelles Hardware-Budget? – Stell dir deinen Arbeitsplatz so zusammen, wie du dich am wohlsten fühlst.\n\nMental Health? – Dein mentales Wohlbefinden ist uns wichtig. Mit OpenUp unterstützen wir dich und bieten dir jederzeit kostenlosen Zugang zu professioneller psychologischer Unterstützung.\n\nIndividuelles Weiterbildungsbudget? – Egal ob die nächste Zertifizierung oder ein lang ersehnter Sprachkurs – du entscheidest, worin und wann du dich weiterbildest.\n\nMitarbeiter:innen-PC-Programm? – Lease dir dein nächstes Device zur rein privaten Nutzung einfach über virtual7.\n\nJobRad oder Firmenwagen? – Wir helfen dir dabei, so mobil zu sein, wie du es brauchst.\n\nErzähl mir, wer du bist und wann du anfangen kannst. Gerne auch über \n\nNina Gasper\n\nRecruiting Specialist\n+49 151 70670511\n\nFind more English Speaking Jobs in Germany on Arbeitnow",
+      "original_url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-devsecops-engineer-nurnberg-mittelfranken-8560",
+      "linkedin_url": null,
+      "career_url": null,
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-devsecops-engineer-nurnberg-mittelfranken-8560",
+      "posting_id": "arbeitnow:senior-devsecops-engineer-nurnberg-mittelfranken-8560",
+      "posted_at": "2026-12-23T12:31:53+00:00",
+      "discovered_at": "2026-12-23T17:54:51+00:00",
+      "updated_at": "2026-12-23T17:54:51+00:00",
+      "last_seen_at": "2026-12-23T17:54:51+00:00",
+      "classification": "EXTERNAL_ATS_ONLY",
+      "classification_reasons": [
+        "application through external system (https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-devsecops-engineer-nurnberg-mittelfranken-8560)"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 73,
+        "category": "Good Match",
+        "primary": false,
+        "matched_skills": [
+          "DevSecOps",
+          "Linux",
+          "Kubernetes",
+          "Docker",
+          "CI/CD",
+          "GitOps",
+          "Git",
+          "GitHub Actions",
+          "Helm",
+          "Infrastructure as Code",
+          "Terraform",
+          "Python",
+          "Bash",
+          "IAM",
+          "Observability"
+        ],
+        "missing_skills": [
+          "Oracle Cloud",
+          "GitLab CI",
+          "ArgoCD"
+        ],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: DevSecOps, Kubernetes, GitOps, GitHub Actions, Helm, Terraform, Python, Bash; title close to 'DevSecOps Engineer'; experience requirement not stated; remote; relevant experience: gitops, microservices",
+        "gaps": "Missing: Oracle Cloud, GitLab CI, ArgoCD; senior level is above candidate's mid level",
+        "breakdown": {
+          "title": 0.95,
+          "skills": 0.907,
+          "cloud": 0.0,
+          "experience": 0.5,
+          "seniority": 0.65,
+          "location": 1.0,
+          "projects": 0.667,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "DevSecOps Engineer",
+        "filter_reasons": [
+          "classification EXTERNAL_ATS_ONLY",
+          "no verified recruiter email",
+          "no saved evidence sentence"
+        ]
+      },
+      "fingerprints": {
+        "url": "5a7f37c2d77f517e9aab33952c0e3f824c051b81",
+        "posting_id": "0ab66d714cec9136d0763a6f946f7b41aa95edca",
+        "company_title": "7e3dada0fa5ebe334504bffbdf114e6cbb7d1ec1",
+        "description": "0e8e278de4b99356d452f013a794b260b2f29c26"
+      },
+      "sources_seen": [
+        "arbeitnow"
+      ],
+      "urls_seen": [
+        "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-devsecops-engineer-nurnberg-mittelfranken-8560"
+      ],
+      "notification": {},
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
+    },
+    "f8537991e6621ebe": {
+      "id": "f8537991e6621ebe",
+      "source": "arbeitnow",
+      "source_type": "public_board",
+      "title": "Senior GCA Infrastructure Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Homeoffice",
+      "work_mode": "remote",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [
+        "Kubernetes",
+        "Linux",
+        "Bash",
+        "Python",
+        "DNS",
+        "TLS/SSL",
+        "Istio",
+        "Ansible",
+        "Prometheus",
+        "Grafana",
+        "Loki",
+        "Splunk",
+        "ELK",
+        "Terraform"
+      ],
+      "certifications": [],
+      "description": "Senior GCA Infrastructure Engineer (m/w/d)\nBei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden eine:n Senior GCA Infrastructure Engineer (m/w/d).\n\nProjektstandort: deutschlandweit\n\nZeitraum: 8. Februar 2027 bis 30. Juni 2027\n\nArbeitsmix: 82 Tage Remote/ 8 Tage vor Ort\n\nWichtig: Remote Arbeit nur im Bundesgebiet möglich\n\nWichtig: Erfüllung der Kriterien zur SÜ2 nach § 9 SÜG Geheim/Sabotageschutz\n\nDEINE MISSION\n\nIm Projekt geht es darum, eine hochsichere Cloud-Infrastruktur auf Basis von Google Distributed Cloud Air-gapped (GCA) im öffentlichen Sektor aufzubauen. Ziel des Projekts ist es, eine abgeschottete Cloud-Umgebung bereitzustellen und deren sicheren und stabilen Betrieb zu gewährleisten.\n\nDie Aufgaben im Detail:\n\nDeployment, Installation und Betrieb von GCA-Instanzen gemäß Google Operator Documentation\n\nBegleitung und Überprüfung von Hardwareanlieferungen einschließlich Transportschäden, Siegeln, Plomben und Hardware Delivery Checklists\n\nDurchführung von Rack-Inspektionen (Verkabelung, Patchpanels, Statusanzeigen, Boot Loops und redundante Stromversorgung) sowie Hardware-Resets\n\nBearbeitung von Incident-, Service- und Change-Tickets\n\nDokumentation technischer Aktivitäten in Jira, SharePoint und Confluence\n\nMUST-HAVES FÜR DIESE POSITION\n\nAbgeschlossenes Google GCA Infrastructure Operator Training oder vergleichbares Training\n\nMindestens ein eigenständig durchgeführtes GCA-Deployment gemäß Google Operator Documentation\n\nMindestens 5 Jahre Erfahrung in der Kubernetes-Administration\n\nMindestens 5 Jahre Erfahrung in der Linux-Administration (OS- und Netzwerkmanagement, Troubleshooting, PXE Boot, systemd, journalctl, Container, Namespaces, Bash, Vim, tmux, SSH sowie Bash- oder Python-Scripting)\n\nMindestens 5 Jahre Erfahrung im Networking (Switching, VLANs, Subnetting, Routing, IP-Adressierung und -Konfiguration, DHCP, DNS, TLS, Troubleshooting und Paketanalyse, Linux-Netzwerktools sowie OOB-Schnittstellen)\n\nMindestens 5 Jahre Erfahrung mit Hardware und Rechenzentrumsinfrastruktur (iLO, OOB, Verkabelung, Storage Appliances, HSM, Server, NTP-Server, Switches und Firewalls)\n\nMindestens 3 Jahre Erfahrung im Advanced Networking (Cisco-Switch-Konsolen, VXLAN, EVPN, VRF, OSPF, LLDP und BGP)\n\nMindestens 3 Jahre Erfahrung mit Istio, Service-Mesh-Konzepten und Envoy Proxy\n\nMindestens 3 Jahre Erfahrung mit PKI (SSL-/TLS-Zertifikate, Root CA, Intermediate CA, CSR, Zertifikatserneuerung und OpenSSL)\n\nJeweils mindestens 3 Jahre Erfahrung mit Ansible, Prometheus, Cilium, Grafana/Loki und Virtualisierung in Kubernetes\n\nMindestens 3 Jahre Erfahrung mit Scrum und ITIL\n\nNice to have:\n\nMindestens 3 Jahre Erfahrung mit ServiceNow\n\nMindestens 3 Jahre Erfahrung mit Security-Tools (Nessus, Splunk, Trellix EDR/ENS, Elasticsearch, Burp Suite und ClamAV)\n\nMindestens 3 Jahre Erfahrung mit Terraform\n\nDEIN NEUER PROJEKTEINSATZ\n\nFlexible Arbeitszeiten: Aufgaben können zeitlich flexibel erledigt werden.\n\nRemote-Möglichkeit: Ortsunabhängiges Arbeiten, z. B. im Homeoffice oder mobil.\n\nFreie Projektwahl: Projekte werden passend zum Profil und zu den Interessen ausgewählt.\n\nSelbstbestimmte Organisation: Eigenständige Planung und Strukturierung der Arbeit.\n\nFairer Austausch: Klare Kommunikation und wertschätzende Zusammenarbeit auf Augenhöhe.\n\n#LI-DNI\n\nWenn du Interesse und aktuell freie Kapazitäten hast, freuen wir uns auf deine Bewerbung. Unser Recruiting-Team – rund um Alicja Okuniewicz, Anna-Lena Röcker und Jörg Becker – freut sich darauf, mit dir ins Gespräch zu kommen.\n\nJörg, Anna-Lena und Alicja\n\nvirtual7 Recruiting-Team\n\nAlicja Okuniewicz, Anna-Lena Röcker und Jörg Becker\n+49 721 619017 31\n\nFind Jobs in Germany on Arbeitnow",
+      "original_url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-385201",
+      "linkedin_url": null,
+      "career_url": null,
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-385201",
+      "posting_id": "arbeitnow:remote-senior-gca-infrastructure-engineer-bonn-385201",
+      "posted_at": "2026-12-23T12:31:53+00:00",
+      "discovered_at": "2026-12-23T17:54:51+00:00",
+      "updated_at": "2026-12-23T17:54:51+00:00",
+      "last_seen_at": "2026-12-23T17:54:51+00:00",
+      "classification": "EXTERNAL_ATS_ONLY",
+      "classification_reasons": [
+        "application through external system (https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-385201)"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 73,
+        "category": "Good Match",
+        "primary": false,
+        "matched_skills": [
+          "Kubernetes",
+          "Linux",
+          "Bash",
+          "Python",
+          "DNS",
+          "TLS/SSL",
+          "Grafana",
+          "Loki",
+          "Terraform"
+        ],
+        "missing_skills": [
+          "Istio",
+          "Ansible",
+          "Prometheus",
+          "Splunk",
+          "ELK"
+        ],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: Kubernetes, Bash, Python, DNS, Grafana, Loki, Terraform; title close to 'Infrastructure Engineer'; experience requirement not stated; remote; relevant experience: incident",
+        "gaps": "Missing: Istio, Ansible, Prometheus, Splunk, ELK; senior level is above candidate's mid level",
+        "breakdown": {
+          "title": 0.95,
+          "skills": 0.75,
+          "cloud": 0.5,
+          "experience": 0.5,
+          "seniority": 0.65,
+          "location": 1.0,
+          "projects": 0.333,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "Infrastructure Engineer",
+        "filter_reasons": [
+          "classification EXTERNAL_ATS_ONLY",
+          "no verified recruiter email",
+          "no saved evidence sentence"
+        ]
+      },
+      "fingerprints": {
+        "url": "8f711da7de5d740b68ce77d5a3ffc4a5682739b6",
+        "posting_id": "f8537991e6621ebedb4676a4897d49fb24e25201",
+        "company_title": "955bf29734d3c579df712c5fc268c4fa5e0a1c32",
+        "description": "4171db0310c81d67da6e482f18cc7cd528af56b1"
+      },
+      "sources_seen": [
+        "arbeitnow"
+      ],
+      "urls_seen": [
+        "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-385201"
+      ],
+      "notification": {},
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
+    },
+    "df8fcceb2af91a45": {
+      "id": "df8fcceb2af91a45",
+      "source": "arbeitnow",
+      "source_type": "public_board",
+      "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Homeoffice",
+      "work_mode": "remote",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [
+        "DevSecOps",
+        "Kubernetes",
+        "Oracle Cloud",
+        "Helm",
+        "Go",
+        "Python",
+        "CI/CD",
+        "Linux",
+        "Infrastructure as Code",
+        "GitOps",
+        "Git",
+        "JFrog Artifactory"
+      ],
+      "certifications": [],
+      "description": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)\nBei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden eine:n Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d).\n\nProjektstandort: Bonn\n\nZeitraum: 8.Februar 2027 bis 30. Juni 2027\n\nArbeitsmix: 82 Tage Remote/ 8 Tage vor Ort\n\nWichtig: Remote Arbeit nur im Bundesgebiet möglich\n\nWichtig: Erfüllung der Kriterien zur SÜ2 nach § 9 SÜG Geheim/Sabotageschutz\n\nDEINE MISSION\n\nIm Projekt geht es darum, eine sichere Software Supply Chain für eine hochsichere, physisch isolierte Multi-Cloud-Plattform (Air-gapped) im öffentlichen Sektor weiterzuentwickeln. Ziel des Projekts ist es, den automatisierten, sicheren und nachvollziehbaren Transfer von Software-Artefakten aus externen Quellen in isolierte Cloud-Umgebungen zu ermöglichen.\n\nDie Aufgaben im Detail:\n\nKonzeption und Weiterentwicklung einer flexiblen Secure Software Supply Chain für unterschiedliche Cloud-Technologie-Stacks\n\nAutomatisierter Bezug von Software-Artefakten aus externen Repositories\n\nIntegration skalierbarer, Kubernetes-basierter Antivirus-Scanner in Artefakt-Import-Pipelines\n\nVerarbeitung unterschiedlicher Artefaktformate (OCI Container Images, Helm Charts, ISO-Images, Archive und Binärdateien)\n\nSicherstellung der Artefakt-Integrität durch kryptografische Prüfsummen und Signaturen (z. B. Cosign)\n\nBündelung, Kompression und Vorbereitung von Artefakten für den Air-Gap-Transfer (z. B. OCI, TAR, OCM)\n\nBetrieb einer skalierbaren, mandantenfähigen Artefakt-Registry-Infrastruktur auf Kubernetes\n\nEntwicklung und Betrieb von Kubernetes-Operatoren in Go (Golang) und API Extensions zur automatisierten Beschaffung, Verwaltung und Prüfung von Artefakten\n\nMUST-HAVES FÜR DIESE POSITION\n\nMindestens 3 Jahre Erfahrung mit Go (Golang), Python und der Entwicklung von Kubernetes-Operatoren\n\nMindestens 3 Jahre Erfahrung im Bereich DevOps oder DevSecOps, insbesondere im Aufbau und in der Nutzung von CI/CD-Pipelines\n\nMindestens 3 Jahre Erfahrung im Aufbau und Betrieb von Kubernetes-Umgebungen\n\nMindestens 3 Jahre Erfahrung mit Linux, Automatisierung und Scripting\n\nMindestens 3 Jahre Erfahrung mit Infrastructure as Code (IaC) und GitOps\n\nMindestens 3 Jahre Erfahrung mit SDLC, Codeversionierung und Git\n\nMindestens 3 Jahre Erfahrung mit Ceph, Rook und Object Storage\n\nMindestens 3 Jahre Erfahrung im Betrieb von OCI-Registries auf Kubernetes (z. B. Harbor, Nexus Repository, Artifactory, Zot)\n\nMindestens 3 Jahre Erfahrung mit Artefakt-Signierung, kryptografischen Hashes (SHA-256/512) und Provenance (Herkunftsnachweis)\n\nMindestens 3 Jahre Erfahrung mit SBOMs (Software Bill of Materials) und automatisierten Security-Scannern (z. B. Falco)\n\nMindestens 3 Jahre Erfahrung in der Dokumentation von User Stories und Features in Jira\n\nMindestens 3 Jahre Erfahrung mit agilen Methoden (Scrum oder Kanban)\n\nMindestens 2 Jahre Erfahrung mit physisch oder logisch isolierten IT-Umgebungen (Air-gapped)\n\nNice to have:\n\nMindestens 2 Jahre Erfahrung in der resilienten Verarbeitung von Großdateien über 10 GB (Multipart-Downloads, Chunking, Resume-Mechanismen und On-the-fly-Prüfsummenvalidierung)\n\nDEIN NEUER PROJEKTEINSATZ\n\nFlexible Arbeitszeiten: Aufgaben können zeitlich flexibel erledigt werden.\n\nRemote-Möglichkeit: Ortsunabhängiges Arbeiten, z. B. im Homeoffice oder mobil.\n\nFreie Projektwahl: Projekte werden passend zum Profil und zu den Interessen ausgewählt.\n\nSelbstbestimmte Organisation: Eigenständige Planung und Strukturierung der Arbeit.\n\nFairer Austausch: Klare Kommunikation und wertschätzende Zusammenarbeit auf Augenhöhe.\n\n#LI-DNI\n\nWenn du Interesse und aktuell freie Kapazitäten hast, freuen wir uns auf deine Bewerbung. Unser Recruiting-Team – rund um Alicja Okuniewicz, Anna-Lena Röcker und Jörg Becker – freut sich darauf, mit dir ins Gespräch zu kommen.\n\nJörg, Anna-Lena und Alicja\n\nvirtual7 Recruiting-Team\n\nAlicja Okuniewicz, Anna-Lena Röcker und Jörg Becker\n+49 721 619017 31\n\nFind Jobs in Germany on Arbeitnow",
+      "original_url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-376347",
+      "linkedin_url": null,
+      "career_url": null,
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-376347",
+      "posting_id": "arbeitnow:remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-376347",
+      "posted_at": "2026-12-23T12:31:53+00:00",
+      "discovered_at": "2026-12-23T17:54:51+00:00",
+      "updated_at": "2026-12-23T17:54:51+00:00",
+      "last_seen_at": "2026-12-23T17:54:51+00:00",
+      "classification": "EXTERNAL_ATS_ONLY",
+      "classification_reasons": [
+        "application through external system (https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-376347)"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 73,
+        "category": "Good Match",
+        "primary": false,
+        "matched_skills": [
+          "DevSecOps",
+          "Kubernetes",
+          "Helm",
+          "Python",
+          "CI/CD",
+          "Linux",
+          "Infrastructure as Code",
+          "GitOps",
+          "Git",
+          "JFrog Artifactory"
+        ],
+        "missing_skills": [
+          "Oracle Cloud",
+          "Go"
+        ],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: DevSecOps, Kubernetes, Helm, Python, GitOps, JFrog Artifactory; title close to 'DevSecOps Engineer'; experience requirement not stated; remote; relevant experience: gitops",
+        "gaps": "Missing: Oracle Cloud, Go",
+        "breakdown": {
+          "title": 0.95,
+          "skills": 0.928,
+          "cloud": 0.0,
+          "experience": 0.5,
+          "seniority": 0.8,
+          "location": 1.0,
+          "projects": 0.333,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "DevSecOps Engineer",
+        "filter_reasons": [
+          "classification EXTERNAL_ATS_ONLY",
+          "no verified recruiter email",
+          "no saved evidence sentence"
+        ]
+      },
+      "fingerprints": {
+        "url": "4272e63c6144823c1e1337f18a85368157ec6c5b",
+        "posting_id": "df8fcceb2af91a45a5706b2bcc52744eb3caed06",
+        "company_title": "0489cad2d4cf29ae9dc44ca1e79cf4bca7dfd9cb",
+        "description": "a65bf3aa3be77355ce55cbaa1faa3f518f950acb"
+      },
+      "sources_seen": [
+        "arbeitnow"
+      ],
+      "urls_seen": [
+        "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-376347"
+      ],
+      "notification": {},
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
+    },
+    "897a12d8c712ec4e": {
+      "id": "897a12d8c712ec4e",
+      "source": "arbeitnow",
+      "source_type": "public_board",
+      "title": "Staff Release Engineer",
+      "company": "Kaluza",
+      "location": "Bristol, UK",
+      "work_mode": "hybrid",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [
+        "CI/CD",
+        "SRE",
+        "Infrastructure as Code",
+        "GitHub Actions",
+        "Terraform",
+        "AWS",
+        "Kubernetes",
+        "ArgoCD"
+      ],
+      "certifications": [],
+      "description": "Staff Release Engineer\nLocation: Bristol or London, UK (hybrid, three days a week in the office)\n\nLevel: Staff Engineer TL2\n\nTeam: Release Engineering\n\nSalary: £97,600 - £125,000 + discretionary bonus\n\nContract: Permanent\n\nReporting To: Software Engineering manager\n\nPlease note: This role requires an existing right to work in the UK. We can’t offer visa sponsorship, but we review sponsorship role by role, so keep an eye on our careers site for future opportunities.\n\nAbout Kaluza\n\nKaluza is the Energy Intelligence Platform, turning energy complexity into seamless coordination. We help energy companies overcome today’s challenges while accelerating the shift to a clean, electrified future.\n\nOur platform orchestrates millions of real-time decisions across homes, devices, markets and grids. By combining predictive algorithms with human-centred design, Kaluza makes clean energy dependable, affordable and adaptive to everyday life.\n\nWith teams across Europe, Asia and Australia, and a joint venture with Mitsubishi Corporation in Japan, we power leading companies including OVO, AGL and ENGIE, as well as innovators like Volvo and Volkswagen.\n\nWhat you'll do\n\nAs a Staff Release Engineer, you will set the technical strategy and global architecture for Kaluza’s continuous integration, delivery, and automated release ecosystems. You will empower our entire engineering organization to deploy high-quality software safely, frequently, and with minimal friction.\n\nArchitect Release Ecosystems: Lead the high-level design and long-term roadmap definition for building, scaling, and governing the systems and practices that reliably move software from source to production through centralized developer tooling across all Kaluza engineering domains. \n\nDrive Engineering Productivity & SRE Practices: Strategize and embed automated deployment & release mechanisms, testing frameworks, Site Reliability Engineering principles and AI tooling to drastically reduce toil and accelerate software delivery speed and safety across the organization. \n\nEstablish Global Standards & Metrics: Lead the definition, continuous improvement and enforcement of company-wide DevOps practices, standards, and frameworks such as DORA for compliance and auditability but also to measure and target improvements that elevate engineering productivity.\n\nOrchestrate Complex Infrastructure Tooling: Own the strategy for deployment platforms and infrastructure-as-code tools (e.g., GitHub Actions, Terraform, AWS, Kubernetes, ArgoCD), ensuring multi-tenant SaaS environments are secure, scalable, and efficient.\n\nMentor & Upskill: Provide technical ownership, guidance, and mentorship to engineers across Kaluza, fostering deep expertise in automated delivery, developer experience, and modern release engineering practices including AI enablement.\n\nHands-off & Hands-on Technical Leadership: Drive platform-wide release architecture through audits and strategic design, while retaining the capability to build high-impact proofs-of-concept for mission-critical release infrastructure.\n\nWhat you'll bring\n\nIdeally you'll have:\n\nStrategic CI/CD & Release Architect: Deep experience architecting, scaling, and maintaining enterprise-grade CI/CD frameworks, release pipelines, and internal developer platforms in cloud-native environments.\n\nDevOps & DORA Expert: Comprehensive mastery of DevOps practices, software development lifecycle (SDLC) automation, and practical application of DORA metrics to drive measurable engineering productivity.\n\nTechnical Mentor & Leader: A proven track record of upskilling senior engineering talent, driving technical strategy, and establishing consensus across multi-disciplinary engineering domains.\n\nInfrastructure & Automation Mastery: Extensive hands-on experience with cloud infrastructure (AWS), Infrastructure as Code (Terraform), container orchestration (Kubernetes, ArgoCD), and workflow automation (GitHub Actions). Experience of GitHub Enterprise administration and GitHubAsCode experience would be a bonus.\n\nDeveloper-Centric & Data-Driven: Strong customer obsession—viewing developers as your primary customers—paired with data-driven decision-making to optimize developer experience and eliminate toil.\n\nWhat will set you apart:\n\nLLM Integration Experience: Hands-on experience integrating large language models into production applications or developer workflows, whether via APIs (e.g., OpenAI, Anthropic, AWS Bedrock) or open-source models, with a solid understanding of prompt engineering, context management, and evaluation.\n\nAI Tooling Advocacy: A track record of introducing AI-assisted developer tooling and workflows (e.g., Copilot, Cursor, Claude, or similar) into a team and upskilling colleagues, not just using it personally.\n\nEnterprise Release Strategy & Domain Exposure: Experience designing, building, and governance-proofing release architectures specifically for enterprise clients or highly regulated global platforms, ideally with direct domain exposure to energy technology, smart device orchestration, billing SaaS platforms, or high-throughput IoT platforms.\n\nOur Values\n\nFive values guide how we work at Kaluza:\n\nPlay to win: Collective pride in decarbonising energy at scale.\n\nSolve the real problem: Cutting through complexity to focus on real-world outcomes.\n\nBuild trust every day: Consistency, transparency and doing what we say.\n\nOwn the outcome: Full accountability, wins and setbacks, without ego.\n\nGo further together: Collaboration, respect and different perspectives.\n\nOur Perks\n\nTime off and family: 26 days’ holiday, plus 26 weeks’ full pay for new parents with no qualifying service period\n\nHealth and security: Private medical insurance with virtual GP, life assurance, pension scheme, free mortgage advice and eye tests\n\nPay and flexibility: Discretionary bonus, a Flex Fund of 5% [of salary] to spend on the benefits you want most, retail discounts through Perks at Work\n\nGrowth and setup: Personal learning budget, home office budget\n\nClimate: Furthr, our climate action app\n\nCome as you are\n\nWe want to meet people from all walks of life. The more inclusive we are, the better our work will be, and we recognise talent on merit and potential. If you’re excited about the role but don’t tick every box, we’d still love to hear from you.\n\nFind out more on our careers page and LinkedIn. Our Applicant Data Protection Policy is here.\n\nFind more English Speaking Jobs in United Kingdom on Arbeitnow",
+      "original_url": "https://www.arbeitnow.co.uk/jobs/companies/kaluza/staff-release-engineer-bristol-141251",
+      "linkedin_url": null,
+      "career_url": null,
+      "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/kaluza/staff-release-engineer-bristol-141251",
+      "posting_id": "arbeitnow:staff-release-engineer-bristol-141251",
+      "posted_at": "2026-12-23T15:40:23+00:00",
+      "discovered_at": "2026-12-23T17:54:51+00:00",
+      "updated_at": "2026-12-23T17:54:51+00:00",
+      "last_seen_at": "2026-12-23T17:54:51+00:00",
+      "classification": "EXTERNAL_ATS_ONLY",
+      "classification_reasons": [
+        "application through external system (https://www.arbeitnow.co.uk/jobs/companies/kaluza/staff-release-engineer-bristol-141251)"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 70,
+        "category": "Good Match",
+        "primary": false,
+        "matched_skills": [
+          "AWS",
+          "CI/CD",
+          "Infrastructure as Code",
+          "GitHub Actions",
+          "Terraform",
+          "Kubernetes"
+        ],
+        "missing_skills": [
+          "ArgoCD"
+        ],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: AWS, GitHub Actions, Terraform, Kubernetes; title close to 'Build and Release Engineer'; experience requirement not stated; abroad, relocation/visa support mentioned",
+        "gaps": "Missing: ArgoCD; staff level is above candidate's mid level",
+        "breakdown": {
+          "title": 0.95,
+          "skills": 0.695,
+          "cloud": 1.0,
+          "experience": 0.5,
+          "seniority": 0.3,
+          "location": 0.65,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "Build and Release Engineer",
+        "filter_reasons": [
+          "classification EXTERNAL_ATS_ONLY",
+          "no verified recruiter email",
+          "no saved evidence sentence"
+        ]
+      },
+      "fingerprints": {
+        "url": "b86d76a09fdebb6dbefbae3355c8d45c542c83cd",
+        "posting_id": "897a12d8c712ec4e2a244bd7f45f3b6e40104b57",
+        "company_title": "ebc302079832ca71914ab8009b366d304eaa2331",
+        "description": "6519fac5bccdf198321f67735d1244c5be7bd064"
+      },
+      "sources_seen": [
+        "arbeitnow"
+      ],
+      "urls_seen": [
+        "https://www.arbeitnow.co.uk/jobs/companies/kaluza/staff-release-engineer-bristol-141251"
+      ],
+      "notification": {},
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
+    },
+    "2ddf4102c7631dbd": {
+      "id": "2ddf4102c7631dbd",
+      "source": "arbeitnow",
+      "source_type": "public_board",
+      "title": "Senior Radar Systems Engineer",
+      "company": "Chaosindustries",
+      "location": "London",
+      "work_mode": "onsite",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [
+        "Python"
+      ],
+      "certifications": [],
+      "description": "Senior Radar Systems Engineer\nCHAOS Industries is redefining modern defense with a multi-product portfolio that gives the ultimate advantage—domain dominance. The company's products are powered by Coherent Distributed Networks (CDN™), empowering warfighters, commercial air operators, and border protection teams to act faster, adapt rapidly, and stay ahead of evolving threats.\n\nCHAOS Industries was founded in 2022 and has raised a total of $1 billion in funding from leading investors, including 8VC, Accel, and Valor Equity Partners. The company is headquartered in Los Angeles, with offices in Washington, D.C., San Francisco, San Diego, Seattle, and London. For more information, please visit www.chaosinc.com.\n\nRole Overview: \n\nYou’ll join the systems engineering team working across London and Los Angeles, in support of deployments of our radars across Europe and the Middle East.\n\nOur Mission team deploys and operates the systems on customer sites; you own how they perform. You’ll build deep expertise in how our radars behave in the real world, and turn data from live deployments and field testing into tuning, calibration, and product improvements.\n\nWhat You’ll Do:\n\nDeployed Performance - own radar performance for systems in the field. Diagnose RF, detection, and tracking problems on live deployments, and turn what you find into concrete fixes.\n\nTuning & Calibration - calibrate, configure, and tune radar modes for the environments we operate in, and become the expert on how our products behave in the real world.\n\nPerformance Analysis - characterise detection, tracking, and false-alarm performance against truth data. Quantify what the system does and find where it falls short.\n\nField Testing - plan and lead test campaigns and data collections, then analyse the results and turn the findings into product improvements.\n\nTooling & Enablement - build the tooling, diagnostics, and playbooks that let Mission team engineers independently deploy, tune, and troubleshoot in the field, using AI coding tools to build and ship faster than a team your size otherwise could.\n\nSystems Engineering - contribute to requirements, specifications, and acceptance criteria across both sides of the V, grounded in what you’ve seen deployed.\n\nWhat We’re Looking For:\n\nWe’re looking for engineers with real depth in radar who are excited by hard technical problems and systems that matter. You don’t need every specialism listed below - we value strong fundamentals, curiosity, and the ability to learn quickly.\n\nYou’ll thrive in this role if you:\n\nHave several years of hands-on radar systems experience, with a deep understanding of radar principles and modes.\n\nUnderstand the signal processing chain well enough to reason about it end to end - waveform design, matched filtering, Doppler processing, detection, and clutter rejection.\n\nHave hands-on experience calibrating RF systems and measuring their performance.\n\nEnjoy digging into radar data to work out why a system behaves the way it does.\n\nAre fluent in Python.\n\nAre AI-native - you reach for coding agents and AI tools by default, get real leverage from them, and have a considered view on what to delegate to them and what not to.\n\nBring systems engineering experience with RF systems, across both sides of the V.\n\nAre comfortable working in the field, on customer sites, and under operational pressure.\n\nCommunicate well with people outside your own discipline, technical or not.\n\nRequirements:\n\nRight to work in the UK.\n\nWillingness to travel. You’ll be based in our Soho office in London.\n\nExpect to travel around 25% of the time, in blocks around deployments and test campaigns across Europe and the Middle East, plus time co-locating with the systems engineering team in Los Angeles.\n\nEligible for UK security clearance.\n\nThe stated compensation range reflects only the targeted base compensation range and excludes additional earnings such as bonus, equity, and benefits. If your compensation requirements fall outside of the range, we still encourage you to apply. The salary range for this role is an estimate based on a range of compensation factors, inclusive of base salary only. Actual salary offer may vary based on (but not limited to) work experience, education and/or training, critical skills, and/or business considerations. \n\nWhy CHAOS?\n\nCompensation Components: competitive base salaries, generous pre-IPO stock option grants, relocation assistance, and annual bonuses\n\nBenefits: life insurance, lifestyle spending account, family care including fertility benefits, and unlimited PTO\n\nPerks: free daily lunch while working onsite, fully-stocked kitchen, casual dress code\n\nBenefits by location\n\nUnited States: medical, dental, and vision benefits 100% paid for by the company for you + your dependents; 401k with company match, FSA, HSA\n\nUnited Kingdom: private medical, dental, and vision benefits 100% paid for by the company for you + your dependents; 5% pension match\n\nRecruiting Agencies: CHAOS Industries does not accept unsolicited resumes or outreach. Unsolicited submissions will not be reviewed or compensated.\n\n#LI-onsite\n\nFind more English Speaking Jobs in United Kingdom on Arbeitnow",
+      "original_url": "https://www.arbeitnow.co.uk/jobs/companies/chaosindustries/senior-radar-systems-engineer-london-299369",
+      "linkedin_url": null,
+      "career_url": null,
+      "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/chaosindustries/senior-radar-systems-engineer-london-299369",
+      "posting_id": "arbeitnow:senior-radar-systems-engineer-london-299369",
+      "posted_at": "2026-12-23T12:55:16+00:00",
+      "discovered_at": "2026-12-23T17:54:51+00:00",
+      "updated_at": "2026-12-23T17:54:51+00:00",
+      "last_seen_at": "2026-12-23T17:54:51+00:00",
+      "classification": "EXTERNAL_ATS_ONLY",
+      "classification_reasons": [
+        "application through external system (https://www.arbeitnow.co.uk/jobs/companies/chaosindustries/senior-radar-systems-engineer-london-299369)"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 59,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [
+          "Python"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: Python; experience requirement not stated; abroad, relocation/visa support mentioned",
+        "gaps": "senior level is above candidate's mid level",
+        "breakdown": {
+          "title": 0.585,
+          "skills": 0.708,
+          "cloud": 0.5,
+          "experience": 0.5,
+          "seniority": 0.65,
+          "location": 0.65,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "DevSecOps Engineer",
+        "filter_reasons": [
+          "classification EXTERNAL_ATS_ONLY",
+          "no verified recruiter email",
+          "no saved evidence sentence",
+          "match score 59 < 60"
+        ]
+      },
+      "fingerprints": {
+        "url": "321b776638868121ca5486b2217c22cf2d9e9720",
+        "posting_id": "2ddf4102c7631dbd9bf2163f444ac42f80c2b31e",
+        "company_title": "913a2f0763dab78e0bbe5096404f1ab203ddcec9",
+        "description": "5b9ac2d4375133a255802f44fee20a80397f6357"
+      },
+      "sources_seen": [
+        "arbeitnow"
+      ],
+      "urls_seen": [
+        "https://www.arbeitnow.co.uk/jobs/companies/chaosindustries/senior-radar-systems-engineer-london-299369"
+      ],
+      "notification": {},
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
+    },
+    "8361c7c3c9e075a3": {
+      "id": "8361c7c3c9e075a3",
+      "source": "arbeitnow",
+      "source_type": "public_board",
+      "title": "Senior SRE / DevOps Engineer",
+      "company": "Parallel",
+      "location": "Paris",
+      "work_mode": "hybrid",
+      "experience_text": "8+ years",
+      "exp_min": 8.0,
+      "exp_max": null,
+      "skills": [
+        "SRE",
+        "AWS",
+        "GCP",
+        "Azure",
+        "ECS",
+        "GKE",
+        "Docker",
+        "VPN",
+        "Ansible",
+        "CI/CD",
+        "GitHub Actions",
+        "Observability",
+        "Infrastructure as Code",
+        "Terraform",
+        "Packer",
+        "Kubernetes"
+      ],
+      "certifications": [],
+      "description": "Senior SRE / DevOps Engineer\nAt Parallel, we build AI agents that run hospitals' hardest workflows\n\nWe build a platform of AI agents that take on the complex, repetitive workflows clogging hospitals, so doctors and staff can get back to patients.\n\nOur agents work directly on the systems hospitals already run, without heavy integration projects. That's our edge, and it's a hard technical problem.\nOur first agent automates medical coding.\n\nWe're in hypergrowth: seed and a $20M Series A led by Index Ventures closed in under a year, 800+ customers, a team of 40+ and an international expansion underway.\n\nAnd it's still day one! The architecture, the agent platform and the engineering culture are yours to shape.\n\nContext\n\nReducing administrative workload in hospitals means running AI systems that doctors and care teams can actually rely on — securely, inside real hospital environments, every single day. That reliability layer doesn't exist yet at Parallel, and we're looking for the person who will build it.\n\nThis is a founding SRE / DevOps role: you'll be the first and only DevOps engineer on the team, working hands-on alongside the founders and a freelance partner. There's no existing infra team to lean on and no one else to do the work at the start — you'll own it end to end, from cloud architecture to on-premise deployments inside hospital networks.\n\nYour mission\n\nBuild and run the infrastructure that makes Parallel's AI systems reliable, secure, and deployable at scale across hospitals — spanning multi-cloud and on-premise environments, under strict health-data compliance (HDS).\n\nOutcomes\n\nMulti-cloud infrastructure & container orchestration: design, implement, and maintain our infra across AWS, GCP, and Azure (ECS/Fargate, GKE Autopilot, Docker).\n\nSecurity & health-data compliance: guarantee HDS compliance and data protection; proactively identify and resolve security risks.\n\nOn-premise & hybrid deployments: deploy and maintain infrastructure inside hospital networks, bridging cloud and client-site VMs via site-to-site VPN and Ansible, in constrained network environments where you don't own the full stack.\n\nCI/CD & deployment workflows: set up pipelines (GitHub Actions) and build scalable, observable systems (logging, monitoring, tracing).\n\nReliability & DevOps culture: resolve reliability bottlenecks and define our DevOps processes from the ground up — incident response and infrastructure as code (Terraform, Terragrunt, Packer, Ansible).\n\nYou you are :\n\nThis job is for you if:\n\nYou've owned infrastructure topics in production over the long term — not executed tickets handed down by a lead. The marker for us isn't a number of years (the role sits around 7/8+ years of experience as an indication), it's real long-term ownership in production.\n\nYou're very senior, very autonomous, and comfortable holding a solo role in a fast-paced startup.\n\nYou're hands-on first: you want to build, not manage a team (at least to start).\n\nYou have strong production experience across at least 3 of our 4 core topics: Kubernetes, MLOps, Ansible, on-prem + cloud — with Kubernetes and multi-cloud being non-negotiable.\n\nYou've mastered Terraform in production (not just seen it), and ideally Terragrunt, Packer, and Ansible.\n\nYou're hands-on across AWS, GCP, and Azure in a real multi-cloud setup, with container orchestration (ECS/Fargate, GKE Autopilot, Docker) and CI/CD (GitHub Actions).\n\nYou've worked on on-premise / hybrid deployments, with configuration management (Ansible) and site-to-site VPN connectivity.\n\nYou have a strong security mindset, ideally with exposure to health-data regulations (HDS, HIPAA).\n\nBonus: you've built or run AI/ML systems in production (serving, scaling, observability).\n\nHiring process\n\nFirst chat with the Hiring team (30 min)\n\nChat with our CTO, Chris\n\nCase study + meeting with our CEO, Paul, at our office in Paris\n\nWhy should you join us?\n\nA rare founding opportunity: you lay the foundations of a mission-critical health-tech platform from day one, with very high ownership and direct work alongside the founders.\n\nA path to grow: this role is designed to scale into leading the DevOps team as we accelerate (acquisitions, international, multiple on-prem deployments) — if you want it and you deliver, you'll build your own team.\n\nReal impact: your work directly frees up medical staff to focus on patients instead of administrative work.\n\nPackage & perks: competitive salary and meaningful equity, Alan health insurance, Swile meal vouchers, Apple equipment, 50% public-transport coverage, and a \"Mobilité Douce\" scheme.\n\nOn-site in Paris (Strasbourg Saint-Denis), 100% in person — because building this from scratch works best shoulder to shoulder.\n\nWe care about who you are, not just what's on your CV.\nIf you're drawn to what we're building but don't meet every requirement, we still want to hear from you. Studies show that women in particular tend to apply only when they meet 100% of the criteria. If that's you, please don't let that hold you back. We'd love to receive your application.\n\nFind Jobs in France on Arbeitnow",
+      "original_url": "https://www.arbeitnow.fr/jobs/companies/parallel/senior-sre-devops-engineer-paris-451287",
+      "linkedin_url": null,
+      "career_url": null,
+      "apply_url": "https://www.arbeitnow.fr/jobs/companies/parallel/senior-sre-devops-engineer-paris-451287",
+      "posting_id": "arbeitnow:senior-sre-devops-engineer-paris-451287",
+      "posted_at": "2026-12-23T12:40:13+00:00",
+      "discovered_at": "2026-12-23T17:54:51+00:00",
+      "updated_at": "2026-12-23T17:54:51+00:00",
+      "last_seen_at": "2026-12-23T17:54:51+00:00",
+      "classification": "EXTERNAL_ATS_ONLY",
+      "classification_reasons": [
+        "application through external system (https://www.arbeitnow.fr/jobs/companies/parallel/senior-sre-devops-engineer-paris-451287)"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 59,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [
+          "AWS",
+          "GCP",
+          "Azure",
+          "ECS",
+          "Docker",
+          "VPN",
+          "CI/CD",
+          "GitHub Actions",
+          "Observability",
+          "Infrastructure as Code",
+          "Terraform",
+          "Kubernetes"
+        ],
+        "missing_skills": [
+          "GKE",
+          "Ansible",
+          "Packer"
+        ],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: AWS, GCP, Azure, ECS, VPN, GitHub Actions, Terraform, Kubernetes; title close to 'DevOps Engineer'; needs 8+ yrs (candidate 3.4); hybrid outside India; relevant experience: incident",
+        "gaps": "Missing: GKE, Ansible, Packer; needs 8+ yrs (candidate 3.4); senior level is above candidate's mid level",
+        "breakdown": {
+          "title": 0.95,
+          "skills": 0.747,
+          "cloud": 1.0,
+          "experience": 0.0,
+          "seniority": 0.65,
+          "location": 0.35,
+          "projects": 0.333,
+          "certifications": 0.7
+        },
+        "caps_applied": [
+          "capped at 59: needs 8+ yrs, candidate has 3.4"
+        ],
+        "closest_target_role": "DevOps Engineer",
+        "filter_reasons": [
+          "classification EXTERNAL_ATS_ONLY",
+          "no contact method (email, LinkedIn DM or WhatsApp) in the post",
+          "match score 59 < 60"
+        ]
+      },
+      "fingerprints": {
+        "url": "ff8eb9e40f7c0b5aaf5fe9c428c0a6479ffeb34b",
+        "posting_id": "8361c7c3c9e075a3ccca6b6146b71903606783f4",
+        "company_title": "ea353cadb00185e124850fbcf3963a1791730c34",
+        "description": "f0b966488cb163b74c18d4b66393a767d06933ed"
+      },
+      "sources_seen": [
+        "arbeitnow"
+      ],
+      "urls_seen": [
+        "https://www.arbeitnow.fr/jobs/companies/parallel/senior-sre-devops-engineer-paris-451287"
+      ],
+      "notification": {},
+      "evidence_type": "api_description",
+      "engagement": "freelance",
+      "contact": {
+        "method": null,
+        "email": null,
+        "whatsapp": [],
+        "dm": false
+      }
+    },
+    "aa785c1f73de7529": {
+      "id": "aa785c1f73de7529",
+      "source": "arbeitnow",
+      "source_type": "public_board",
+      "title": "(Senior) DevOps Engineer",
+      "company": "Oepfelbaum IT Management AG",
+      "location": "Zürich, Zürich, Schweiz",
+      "work_mode": "onsite",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [
+        "CI/CD",
+        "Jenkins",
+        "Infrastructure as Code",
+        "Observability",
+        "Java",
+        "Git",
+        "Docker",
+        "Kubernetes",
+        "OpenShift",
+        "Azure",
+        "AWS",
+        "GCP",
+        "Terraform",
+        "Ansible",
+        "Prometheus",
+        "Grafana",
+        "ELK",
+        "Bash",
+        "Python",
+        "DevSecOps",
+        "SonarQube"
+      ],
+      "certifications": [],
+      "description": "(Senior) DevOps Engineer\nÜber uns\n\nDu willst etwas bewegen? Dann bist du bei uns richtig. Seit 2001 arbeiten wir Oepfelbäumler:innen an der Schnittstelle von Banking und Technologie. Unsere Kunden sind grosse und mittelgrosse Banken in der Deutschschweiz und in Liechtenstein, unser Büro liegt mitten im Zürcher Bankenplatz. Unsere Wurzeln liegen in der Technologie, unser Know-how reicht tief ins Bankgeschäft. Wir beraten, entwerfen Lösungen, entwickeln sie und begleiten deren Umsetzung. Dabei machen wir aus komplexen Herausforderungen klare Konzepte und aus guten Ideen Lösungen, die etwas bewegen. Über 150 Projekte in Wealth Management, Trading und Risk haben uns gelehrt: Gute Beratung braucht Erfahrung, einen klaren Kopf und den Mut, unbequeme Fragen zu stellen.\n\nBei uns zählt, was jemand kann, und nicht, wer am lautesten ist. Wir sind über 30 Leute, die mitdenken, Klartext reden und auch über sich selbst lachen können. Verantwortung übernimmst du hier vom ersten Tag an. Wir suchen keine Äpfel, die nur schön glänzen. Wir suchen welche mit Biss. #oeppisbewege\n\nAufgaben\n\nCI/CD verantworten: Du konzipierst, optimierst und automatisierst Build- und Deployment-Pipelines (u. a. Jenkins), von der Codebasis bis zur Produktion.\n\nCloud-Migration vorantreiben: Du gestaltest die Migration bestehender Applikationen in die Cloud aktiv mit und entwickelst Betriebs- und Plattformkonzepte weiter.\n\nInfrastruktur automatisieren: Du setzt Infrastructure as Code, Containerisierung und Konfigurationsmanagement um und machst Umgebungen reproduzierbar.\n\nStabilen Betrieb sicherstellen: Monitoring, Logging, Alerting und Incident-Analyse über den gesamten Lifecycle liegen bei dir. Du kümmerst dich um die Ursachen, nicht nur um Symptome.\n\nNah an der Entwicklung bleiben: Wo nötig, entwickelst du selbst an der Java/Angular-Applikation mit, vor allem bei Performance, Wartbarkeit und Betriebsfähigkeit.\n\nSicherheit und Compliance einbauen: Du integrierst Security- und Qualitätschecks in die Pipelines und berücksichtigst die Anforderungen eines regulierten Bankenumfelds.\n\nPrägen und befähigen: Du treibst DevOps-Standards und Best Practices im Team und beim Kunden voran, berätst Stakeholder und begleitest weniger erfahrene Kolleginnen und Kollegen.\n\nDas zeichnet dich aus\n\nHier sind die erforderlichen Anforderungen für die Position:\n\nAbgeschlossenes Studium (Universität, FH, HF) oder eine vergleichbare Aus- und Weiterbildung\n\nMindestens 4 Jahre Erfahrung im DevOps- oder Platform-Engineering-Umfeld, für Senior mindestens 7 Jahre mit nachweislicher Verantwortung für Pipelines oder Plattformen\n\nFundierte Erfahrung mit CI/CD-Pipelines, insbesondere Jenkins, sowie mit Git-basierten Workflows\n\nPraxis mit Containern und Orchestrierung (Docker, Kubernetes bzw. OpenShift)\n\nErfahrung mit mindestens einer Cloud-Plattform [Zielplattform des Kunden einsetzen: Azure / AWS / GCP] sowie mit Infrastructure as Code (z. B. Terraform, Ansible)\n\nErfahrung mit Monitoring und Logging (z. B. Prometheus, Grafana, ELK)\n\nEntwicklungshintergrund in Java/Spring Boot: Du verstehst den Code, den du deployst, und kannst selbst Hand anlegen\n\nScripting-Kenntnisse (z. B. Bash, Python)\n\nPraxis in agilen Umfeldern (Scrum und/oder SAFe)\n\nErfahrung im Banken- oder einem anderen regulierten Umfeld\n\nIdealerweise Kenntnisse in Angular, SQL/PL/SQL, PostgreSQL oder Kotlin\n\nErfahrung mit DevSecOps-Tools (z. B. SonarQube, Dependency-/Container-Scanning)\n\nSicheres Auftreten gegenüber Kunden, sehr gute Deutschkenntnisse und gute Englischkenntnisse\n\nDas zeichnet Oepfelbaum aus\n\nVier Werte prägen, wie wir zusammenarbeiten.\n\n#VerantwortungLeben\nWir stehen für unsere Ergebnisse ein, halten unsere Zusagen und bringen Themen proaktiv voran, auch wenn noch nicht alles geklärt ist.\n\n#MitOptimismusZumZiel\nWir sehen in Herausforderungen Chancen, arbeiten mit Energie und Leidenschaft und behalten dabei unseren Humor.\n\n#GemeinsamGewinnen\nWir stellen den Teamerfolg über Einzelinteressen, unterstützen uns gegenseitig und begegnen uns ehrlich und auf Augenhöhe.\n\n#NieAusgelernt\nWir sind neugierig, lernen jeden Tag dazu und setzen uns hohe Ansprüche.\n\nBitte beachten Sie, dass Bewerberdossiers von Personalvermittlungen oder Headhuntern nur nach vorheriger Absprache berücksichtigt werden. Unaufgefordert eingereichte Dossiers werden als Direktbewerbungen behandelt.\n\nKontakt bei Rückfragen:\n\nHana Ramosaj, Executive Assistant\n\nFind more English Speaking Jobs in Switzerland on Arbeitnow",
+      "original_url": "https://www.arbeitnow.ch/jobs/companies/oepfelbaum-it-management-ag/senior-devops-engineer-zurich-22801",
+      "linkedin_url": null,
+      "career_url": null,
+      "apply_url": "https://www.arbeitnow.ch/jobs/companies/oepfelbaum-it-management-ag/senior-devops-engineer-zurich-22801",
+      "posting_id": "arbeitnow:senior-devops-engineer-zurich-22801",
+      "posted_at": "2026-12-23T15:31:34+00:00",
+      "discovered_at": "2026-12-23T17:54:51+00:00",
+      "updated_at": "2026-12-23T17:54:51+00:00",
+      "last_seen_at": "2026-12-23T17:54:51+00:00",
+      "classification": "EXTERNAL_ATS_ONLY",
+      "classification_reasons": [
+        "application through external system (https://www.arbeitnow.ch/jobs/companies/oepfelbaum-it-management-ag/senior-devops-engineer-zurich-22801)"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 74,
+        "category": "Good Match",
+        "primary": false,
+        "matched_skills": [
+          "Azure",
+          "AWS",
+          "GCP",
+          "CI/CD",
+          "Jenkins",
+          "Infrastructure as Code",
+          "Observability",
+          "Git",
+          "Docker",
+          "Kubernetes",
+          "Terraform",
+          "Grafana",
+          "Bash",
+          "Python",
+          "DevSecOps",
+          "SonarQube"
+        ],
+        "missing_skills": [
+          "Java",
+          "OpenShift",
+          "Ansible",
+          "Prometheus",
+          "ELK"
+        ],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: Azure, AWS, GCP, Jenkins, Kubernetes, Terraform, Grafana, Bash; title close to 'DevOps Engineer'; experience requirement not stated; onsite outside India; relevant experience: incident",
+        "gaps": "Missing: Java, OpenShift, Ansible, Prometheus, ELK; senior level is above candidate's mid level",
+        "breakdown": {
+          "title": 1.0,
+          "skills": 0.79,
+          "cloud": 1.0,
+          "experience": 0.5,
+          "seniority": 0.65,
+          "location": 0.35,
+          "projects": 0.333,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "DevOps Engineer",
+        "filter_reasons": [
+          "classification EXTERNAL_ATS_ONLY",
+          "no verified recruiter email",
+          "no saved evidence sentence"
+        ]
+      },
+      "fingerprints": {
+        "url": "8b9d3535ded3449e647d1d4495873968238c852c",
+        "posting_id": "aa785c1f73de7529b98b2c72db6c660860b4ae35",
+        "company_title": "729bb5160846784fc81dd77cd69e0be62f81057a",
+        "description": "3b57ffdc26727d1190e6a2ef85be9f9edc8b7da9"
+      },
+      "sources_seen": [
+        "arbeitnow"
+      ],
+      "urls_seen": [
+        "https://www.arbeitnow.ch/jobs/companies/oepfelbaum-it-management-ag/senior-devops-engineer-zurich-22801"
       ],
       "notification": {},
       "evidence_type": "api_description",
