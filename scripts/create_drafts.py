@@ -54,9 +54,8 @@ def select_jobs(db: JobDatabase, st: dict, since, include_all: bool) -> list:
         to = draft_eligible(job)
         if not to or jid in drafted:
             continue
-        disc = parse_iso(job.discovered_at)
-        if not include_all and since and disc and disc < since:
-            continue
+        # every listed job not drafted before: older posts can become a match later (more text indexed),
+        # so "discovered since the last run" would miss them; drafts.json already prevents repeats
         out.append((job, to))
     out.sort(key=lambda x: -x[0].match.get("score", 0))
     return out
