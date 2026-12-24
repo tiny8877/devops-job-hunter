@@ -17,7 +17,7 @@ DEFAULT_PHRASE_GROUPS = [
 INDIA_HUBS = ["India", "Bengaluru", "Bangalore", "Pune", "Hyderabad", "Chennai", "Gurugram", "Gurgaon",
               "Noida", "Delhi NCR", "Mumbai", "Ahmedabad", "Jaipur", "Kolkata", "Indore", "Chandigarh"]
 
-PRESERVED_KEYS = ("sources", "freelance_search_terms", "linkedin_search_titles", "search_phrases", "phrase_groups", "excluded_job_types", "min_match_score",
+PRESERVED_KEYS = ("sources", "freelance_search_terms", "extra_linkedin_terms", "linkedin_search_titles", "search_phrases", "phrase_groups", "excluded_job_types", "min_match_score",
                   "search_frequency", "locations", "remote_preferences", "linkedin", "extra_job_titles",
                   "blocked_companies")
 
@@ -127,6 +127,26 @@ DEFAULT_FREELANCE_TERMS = [
 ]
 
 
+# Different wordings that recruiters use in India posts; they surface posts the title x phrase grid misses.
+DEFAULT_EXTRA_LINKEDIN_TERMS = [
+    "hiring DevOps engineer immediate joiners share resume", "DevOps engineer notice period 30 days send CV",
+    "urgent hiring DevOps engineer mail your resume", "DevOps opening 3+ years share your CV",
+    "Azure DevOps engineer 2-5 years share resume", "AWS DevOps engineer 3-6 years send resume",
+    "Kubernetes engineer opening drop your resume", "Terraform engineer hiring share CV email",
+    "DevOps C2H opening share resume", "DevOps contract to hire India send CV",
+    "hiring DevOps Bangalore share resume at", "hiring DevOps Pune send your CV to",
+    "hiring DevOps Hyderabad email resume", "hiring DevOps Noida Gurgaon share CV",
+    "hiring DevOps Chennai send resume", "hiring DevOps Mumbai share profile",
+    "hiring DevOps Jaipur Ahmedabad Indore share CV", "work from home DevOps engineer India send resume",
+    "SRE opening India share your resume at", "cloud engineer Azure opening share CV mail",
+    "GCP DevOps engineer hiring share resume", "DevSecOps engineer opening India send CV",
+    "platform engineer Kubernetes India mail resume", "CI/CD engineer Jenkins hiring share resume",
+    "Azure cloud engineer AKS hiring send resume", "AWS EKS engineer hiring India share CV",
+    "MLOps DevOps engineer hiring send resume", "DevOps engineer walk-in drive resume",
+    "we are hiring DevOps referral share resume", "#hiring #devops email your CV",
+]
+
+
 def build_freelance_queries(terms: list[str]) -> list[str]:
     """One plain query per term; providers adapt `site:` (Serper free plan turns it into a keyword)."""
     return [f"site:linkedin.com {t}" for t in terms]
@@ -163,6 +183,7 @@ def generate_search_config(profile: dict, existing: dict | None = None) -> dict:
         ],
         "phrase_groups": DEFAULT_PHRASE_GROUPS,
         "freelance_search_terms": DEFAULT_FREELANCE_TERMS,
+        "extra_linkedin_terms": DEFAULT_EXTRA_LINKEDIN_TERMS,
         "sources": default_sources(),
         "excluded_job_types": ["internship", "unpaid", "freelance-only bidding", "linkedin easy apply",
                                "linkedin-only application", "ats-only application"],
@@ -182,4 +203,5 @@ def generate_search_config(profile: dict, existing: dict | None = None) -> dict:
                 cfg[key] = existing[key]
     cfg["linkedin_freelance_queries"] = build_freelance_queries(cfg.get("freelance_search_terms", DEFAULT_FREELANCE_TERMS))
     cfg["linkedin_queries"] = build_linkedin_queries(cfg["linkedin_search_titles"], cfg["phrase_groups"], cfg["locations"])
+    cfg["linkedin_queries"] += [f"site:linkedin.com {t}" for t in cfg.get("extra_linkedin_terms", DEFAULT_EXTRA_LINKEDIN_TERMS)]
     return cfg
