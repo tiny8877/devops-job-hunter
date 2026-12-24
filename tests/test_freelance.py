@@ -101,3 +101,7 @@ def test_flagged_freelance_alert_says_so():
     assert lines[0] == "NEW DEVOPS FREELANCE PROJECT (CHECK)" and msg["title"].startswith("FREELANCE (check) 52/100")
     assert any("No contact shown" in l for l in lines) and any("Low CV match" in l for l in lines)
     assert "Not shown in the indexed post text" in msg["message"] and "LinkedIn: DM" not in msg["message"]
+
+
+def test_freelance_recruiters_line_is_not_a_freelance_project():
+    assert not is_freelance("DevOps Engineer", "Share CV via DM. Recruitment Vendors & Freelance Recruiters: welcome")

@@ -9,7 +9,7 @@ from __future__ import annotations
 import re
 
 FREELANCE_RE = re.compile(
-    r"\b(freelanc\w*|part[- ]time|project[- ]based|per[- ]project|hourly(?: rate| basis)?|per hour|/\s?hr\b|"
+    r"\b(freelanc\w*(?!\s+(?:recruit|vendor|translator|interpreter|consultants? welcome))|part[- ]time|project[- ]based|per[- ]project|hourly(?: rate| basis)?|per hour|/\s?hr\b|"
     r"gig\b|side project|short[- ]term (?:project|engagement|assignment)|one[- ]time (?:project|task)|"
     r"looking for an? (?:devops )?consultant for a project|weekend (?:support|work)|remote project)\b",
     re.I,
