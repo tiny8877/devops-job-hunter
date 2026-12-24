@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T22:58:10+00:00",
+  "updated_at": "2026-12-24T03:16:39+00:00",
   "jobs": {
     "2981bb0c7ac8d692": {
       "id": "2981bb0c7ac8d692",
@@ -26,7 +26,7 @@
       "posted_at": "2026-12-16T16:37:54+00:00",
       "discovered_at": "2026-12-21T17:09:59+00:00",
       "updated_at": "2026-12-21T17:09:59+00:00",
-      "last_seen_at": "2026-12-23T22:57:59+00:00",
+      "last_seen_at": "2026-12-24T03:16:34+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -10150,7 +10150,7 @@
       "posted_at": "2026-12-19T03:31:24+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-23T10:58:04+00:00",
-      "last_seen_at": "2026-12-23T22:58:00+00:00",
+      "last_seen_at": "2026-12-24T03:16:35+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/microsoft-cloud-infrastructure-architect-zurich-240408)"
@@ -10649,7 +10649,7 @@
       "posted_at": "2026-12-18T12:31:49+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-23T10:58:04+00:00",
-      "last_seen_at": "2026-12-23T22:58:00+00:00",
+      "last_seen_at": "2026-12-24T03:16:35+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/iot-embedded-systems-engineer-bern-25128)"
@@ -11747,7 +11747,7 @@
       "posted_at": "2026-12-18T12:31:49+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-23T10:58:04+00:00",
-      "last_seen_at": "2026-12-23T22:58:00+00:00",
+      "last_seen_at": "2026-12-24T03:16:35+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/cloud-and-platform-engineer-zurich-261365)"
@@ -11838,7 +11838,7 @@
       "posted_at": "2026-12-18T12:31:49+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-23T10:58:04+00:00",
-      "last_seen_at": "2026-12-23T22:58:00+00:00",
+      "last_seen_at": "2026-12-24T03:16:35+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-infrastructure-engineer-bern-122345)"
@@ -20981,6 +20981,7 @@
       "exp_max": null,
       "skills": [
         "SRE",
+        "Node.js",
         "Java",
         "Go",
         "Python",
@@ -20991,7 +20992,7 @@
         "Datadog"
       ],
       "certifications": [],
-      "description": "Senior Site Reliability Engineer (SRE)\nAt Swile, we believe that good products can help reduce friction in daily professional life and boost employee satisfaction. Today, we provide innovative solutions in various areas such as Fintech, Travel, HR, and Employee Benefits to more than 5.5 million users in 85,000 companies in France and Brazil.\n\nYour role as a Senior Site Reliability Engineer (SRE) centers around creatively solving problems, ensuring a balance between speed, reliability, pragmatism and excellence. It's less about the specific technologies used and more about crafting innovative solutions to business and engineering challenges. \n\nKey Responsibilities:\n\nAs a Senior Site Reliability Engineer, your mission will be to:\n\nDemonstrate proficiency in problem analysis; \n\nCollaborate with a variety of teams to offer pragmatic solutions to real world problems and be accountable for their end to end execution;\n\nCreate, design, develop and operate the shared infrastructure platform to support Swile's growth, new products and international development;\n\nPerpetually improve the developer experience by considering the platform as a product (simplifying stuff, improving the time to market, automating everything that can be and that makes software engineers life better)\n\nTrain, coach and support software engineers to make teams autonomous on DevOps & SRE practices (to enable our “you build it, you run it” philosophy at scale)Take care of platform security, compliance and keep costs under control;\n\nObtain a good understanding of the business to provide relevant solutions to users and clients;\n\nStay up-to-date on new technologies and architectures. Demonstrate good judgment in their potential Swile applications;\n\nProvide positive, constructive and qualitative feedback during code reviews. Mentor and promote tech growth within the team.\n\n✨It will be a perfect match if you:\n\nWe welcome individuals with entrepreneurial backgrounds as well as those from established organizations. At Swile, we believe that delivering impactful products requires engineers to understand the needs of users and clients as well as the code itself.\n\nHave significant site reliability engineering experience;\n\nValue code simplicity, quality, security;\n\nPerformance and maintainability;\n\nCan design pragmatic & simple architectures to solve problems at scale;\n\nWant to work in a fast, high-growth startup environment that respects its engineers and customers.\n\n⚙️ Our Tech stack\n\nYou do not need to be familiar with our technical stack or any specific functional area, but we have a strong willingness to learn and adapt quickly.\n\nRuby/Rails, Typescript/React/, Android(Kotlin), iOS(Swift), Java, Golang, Python;\n\nAWS, Terraform, Kubernetes, PostgreSQL, Kafka, Redis, Snowflake, Github, Datadog.\n\n💡What’s in it for you ?\n\nAn opportunity to join an international tech company and a team of talented engineers;\n\nA collaborative work environment that values innovation and creativity;\n\nCompetitive salary and benefits package;\n\nProfessional development and career growth opportunities.\n\nOriginally posted on Himalayas",
+      "description": "Senior Site Reliability Engineer (SRE)\nAt Swile, we believe that good products can help reduce friction in daily professional life and boost employee satisfaction. Today, we provide innovative solutions in various areas such as Fintech, Travel, HR, and Employee Benefits to more than 5.5 million users in 85,000 companies in France and Brazil.\n\nYour role as a Senior Site Reliability Engineer (SRE) centers around creatively solving problems, ensuring a balance between speed, reliability, pragmatism and excellence. It's less about the specific technologies used and more about crafting innovative solutions to business and engineering challenges. \n\nKey Responsibilities:\n\nAs a Senior Site Reliability Engineer, your mission will be to:\n\nDemonstrate proficiency in problem analysis \n\nCollaborate with a variety of teams to offer pragmatic solutions to real world problems and be accountable for their end to end execution\n\nCreate, design, develop and operate the shared infrastructure platform to support Swile's growth, new products and international development\n\nPerpetually improve the developer experience by considering the platform as a product (simplifying stuff, improving the time to market, automating everything that can be and that makes software engineers life better)\n\nTrain, coach and support software engineers to make teams autonomous on DevOps & SRE practices (to enable our “you build it, you run it” philosophy at scale)\n\nTake care of platform security, compliance and keep costs under control \n\nObtain a good understanding of the business to provide relevant solutions to users and clients\n\nStay up-to-date on new technologies and architectures.\n\nDemonstrate good judgment in their potential Swile applications\n\nProvide positive, constructive and qualitative feedback during code reviews.\n\nMentor and promote tech growth within the team\n\n✨It will be a perfect match if you:\n\nWe welcome individuals with entrepreneurial backgrounds as well as those from established organizations.\n\nAt Swile, we believe that delivering impactful products requires engineers to understand the needs of users and clients as well as the code itself.\n\nHave significant site reliability engineering experience\n\nValue code simplicity, quality, security, performance and maintainability\n\nCan design pragmatic & simple architectures to solve problems at scale\n\nWant to work in a fast, high-growth startup environment that respects its engineers and customers\n\nIf you are a future responsible Swiler: you share our commitment to the environment, diversity, fairness and inclusion and are prepared to work every day to improve individual and collective performance.\n\n⚙️ Our Tech stack\n\nYou do not need to be familiar with our technical stack or any specific functional area, but we have a strong willingness to learn and adapt quickly.\n\nRuby/Rails, Typescript/React/Node.js, Android(Kotlin), iOS(Swift), Java, Golang, Python\n\nAWS, Terraform, Kubernetes, PostgreSQL, Kafka, Redis, Snowflake, Github, Datadog\n\n💡 What’s in it for you ?\n\nAn opportunity to join an international tech company and a team of talented engineers\n\nA collaborative work environment that values innovation and creativity\n\nCompetitive salary and benefits package\n\nProfessional development and career growth opportunities\n\nFind Jobs in France on Arbeitnow",
       "original_url": "https://himalayas.app/companies/swile/jobs/senior-site-reliability-engineer-sre-9096089273",
       "linkedin_url": null,
       "career_url": null,
@@ -20999,8 +21000,8 @@
       "posting_id": "himalayas:https://himalayas.app/companies/swile/jobs/senior-site-reliability-engineer-sre-9096089273",
       "posted_at": "2026-11-19T18:08:42+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
-      "updated_at": "2026-12-21T17:10:03+00:00",
-      "last_seen_at": "2026-12-23T22:58:02+00:00",
+      "updated_at": "2026-12-24T03:16:34+00:00",
+      "last_seen_at": "2026-12-24T03:16:34+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/swile/jobs/senior-site-reliability-engineer-sre-9096089273?utm_source=api)"
@@ -21010,8 +21011,8 @@
       "application_instructions": null,
       "evidence": {},
       "match": {
-        "score": 70,
-        "category": "Good Match",
+        "score": 69,
+        "category": "Moderate Match",
         "primary": false,
         "matched_skills": [
           "AWS",
@@ -21020,6 +21021,7 @@
           "Kubernetes"
         ],
         "missing_skills": [
+          "Node.js",
           "Java",
           "Go",
           "Datadog"
@@ -21027,10 +21029,10 @@
         "matched_certifications": [],
         "missing_certifications": [],
         "explanation": "Skills: AWS, Python, Terraform, Kubernetes; title close to 'Site Reliability Engineer'; experience requirement not stated; remote",
-        "gaps": "Missing: Java, Go, Datadog; senior level is above candidate's mid level",
+        "gaps": "Missing: Node.js, Java, Go, Datadog; senior level is above candidate's mid level",
         "breakdown": {
           "title": 1.0,
-          "skills": 0.5,
+          "skills": 0.454,
           "cloud": 1.0,
           "experience": 0.5,
           "seniority": 0.65,
@@ -21053,10 +21055,12 @@
         "description": "33b407a4258887fdee885c4072f58aac5271643f"
       },
       "sources_seen": [
-        "himalayas"
+        "himalayas",
+        "arbeitnow"
       ],
       "urls_seen": [
-        "https://himalayas.app/companies/swile/jobs/senior-site-reliability-engineer-sre-9096089273"
+        "https://himalayas.app/companies/swile/jobs/senior-site-reliability-engineer-sre-9096089273",
+        "https://www.arbeitnow.fr/jobs/companies/swile/senior-site-reliability-engineer-sre-paris-france-242619"
       ],
       "notification": {},
       "evidence_type": "api_description",
@@ -38141,7 +38145,7 @@
       "posted_at": "2026-11-24T11:34:38+00:00",
       "discovered_at": "2026-12-21T18:21:52+00:00",
       "updated_at": "2026-12-21T18:21:52+00:00",
-      "last_seen_at": "2026-12-23T04:48:16+00:00",
+      "last_seen_at": "2026-12-24T03:16:34+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'Send your resume' next to hr@1rivet.com",
@@ -39283,7 +39287,7 @@
       "posted_at": "2026-12-02T15:19:41+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-23T04:48:16+00:00",
-      "last_seen_at": "2026-12-23T10:58:04+00:00",
+      "last_seen_at": "2026-12-24T03:16:34+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'Share your resume' next to parth.kognolikar@quantumcorrp.com",
@@ -45452,7 +45456,7 @@
       "posted_at": "2026-12-21T21:31:26+00:00",
       "discovered_at": "2026-12-21T23:24:18+00:00",
       "updated_at": "2026-12-21T23:24:18+00:00",
-      "last_seen_at": "2026-12-23T22:58:00+00:00",
+      "last_seen_at": "2026-12-24T03:16:35+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/callista-group-ag/senior-devops-engineer-genai-rag-zurich-22387)"
@@ -45537,7 +45541,7 @@
       "posted_at": "2026-12-21T18:30:57+00:00",
       "discovered_at": "2026-12-21T23:24:18+00:00",
       "updated_at": "2026-12-21T23:24:18+00:00",
-      "last_seen_at": "2026-12-23T22:58:00+00:00",
+      "last_seen_at": "2026-12-24T03:16:35+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/senior-applikations-entwickler-business-data-analyst-devops-22192-80-100-winterthur-195751)"
@@ -49259,7 +49263,7 @@
       "posted_at": "2026-12-22T12:51:41+00:00",
       "discovered_at": "2026-12-22T13:52:41+00:00",
       "updated_at": "2026-12-22T13:52:41+00:00",
-      "last_seen_at": "2026-12-23T22:58:00+00:00",
+      "last_seen_at": "2026-12-24T03:16:35+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/itility-bv/remote-senior-test-automation-engineer-playwright-ai-driven-testing-eindhoven-280253)"
@@ -51369,7 +51373,7 @@
       "posted_at": "2026-12-22T21:40:12+00:00",
       "discovered_at": "2026-12-22T23:08:45+00:00",
       "updated_at": "2026-12-22T23:08:45+00:00",
-      "last_seen_at": "2026-12-23T22:58:00+00:00",
+      "last_seen_at": "2026-12-24T03:16:35+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/tonies/remote-senior-embedded-software-engineer-device-platform-all-genders-376036)"
@@ -51814,7 +51818,7 @@
       "posted_at": "2026-12-22T15:40:22+00:00",
       "discovered_at": "2026-12-22T23:08:45+00:00",
       "updated_at": "2026-12-22T23:08:45+00:00",
-      "last_seen_at": "2026-12-23T22:58:00+00:00",
+      "last_seen_at": "2026-12-24T03:16:35+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/nsc-global/ot-infrastructure-specialist-penzberg-103147)"
@@ -52200,7 +52204,7 @@
       "posted_at": "2026-12-22T21:55:19+00:00",
       "discovered_at": "2026-12-22T23:08:45+00:00",
       "updated_at": "2026-12-22T23:08:45+00:00",
-      "last_seen_at": "2026-12-23T22:58:00+00:00",
+      "last_seen_at": "2026-12-24T03:16:35+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/schubergphilis/kubernetes-platform-engineer-rotterdam-69751)"
@@ -52291,7 +52295,7 @@
       "posted_at": "2026-12-22T21:31:33+00:00",
       "discovered_at": "2026-12-22T23:08:45+00:00",
       "updated_at": "2026-12-22T23:08:45+00:00",
-      "last_seen_at": "2026-12-23T22:58:00+00:00",
+      "last_seen_at": "2026-12-24T03:16:35+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/priva/software-engineer-cloud-de-lier-194915)"
@@ -52378,7 +52382,7 @@
       "posted_at": "2026-12-22T15:55:26+00:00",
       "discovered_at": "2026-12-22T23:08:45+00:00",
       "updated_at": "2026-12-22T23:08:45+00:00",
-      "last_seen_at": "2026-12-23T22:58:00+00:00",
+      "last_seen_at": "2026-12-24T03:16:35+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/hudl/software-engineer-ii-embedded-platform-den-bosch-392450)"
@@ -52902,7 +52906,7 @@
       "posted_at": "2026-12-22T23:30:42+00:00",
       "discovered_at": "2026-12-23T03:20:46+00:00",
       "updated_at": "2026-12-23T03:20:46+00:00",
-      "last_seen_at": "2026-12-23T22:58:00+00:00",
+      "last_seen_at": "2026-12-24T03:16:35+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/emil-group-gmbh/principal-technical-product-manager-platform-x-berlin-38349)"
@@ -54447,7 +54451,7 @@
       "posted_at": "2026-12-23T10:00:50+00:00",
       "discovered_at": "2026-12-23T10:58:04+00:00",
       "updated_at": "2026-12-23T10:58:04+00:00",
-      "last_seen_at": "2026-12-23T22:58:00+00:00",
+      "last_seen_at": "2026-12-24T03:16:35+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/wettercom-group-gmbh/ai-transformation-lead-ai-platform-enablement-munich-320923)"
@@ -54524,7 +54528,7 @@
       "posted_at": "2026-12-23T09:40:11+00:00",
       "discovered_at": "2026-12-23T10:58:04+00:00",
       "updated_at": "2026-12-23T10:58:04+00:00",
-      "last_seen_at": "2026-12-23T22:58:00+00:00",
+      "last_seen_at": "2026-12-24T03:16:35+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/wemolo/senior-product-manager-all-genders-core-parking-platform-munchen-276360)"
@@ -54691,7 +54695,7 @@
       "posted_at": "2026-12-23T08:30:51+00:00",
       "discovered_at": "2026-12-23T10:58:04+00:00",
       "updated_at": "2026-12-23T10:58:04+00:00",
-      "last_seen_at": "2026-12-23T22:58:00+00:00",
+      "last_seen_at": "2026-12-24T03:16:35+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/senior-net-software-engineer-aws-bern-291503)"
@@ -54776,7 +54780,7 @@
       "posted_at": "2026-12-23T09:31:29+00:00",
       "discovered_at": "2026-12-23T10:58:04+00:00",
       "updated_at": "2026-12-23T10:58:04+00:00",
-      "last_seen_at": "2026-12-23T22:58:00+00:00",
+      "last_seen_at": "2026-12-24T03:16:35+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/unive/functioneel-applicatiebeheerder-backend-platform-assen-427738)"
@@ -55328,7 +55332,7 @@
       "posted_at": "2026-12-23T12:01:02+00:00",
       "discovered_at": "2026-12-23T12:54:40+00:00",
       "updated_at": "2026-12-23T12:54:40+00:00",
-      "last_seen_at": "2026-12-23T22:58:00+00:00",
+      "last_seen_at": "2026-12-24T03:16:35+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/rhymeq-technologies-gmbh/lead-software-engineer-platform-karlsruhe-116800)"
@@ -55415,7 +55419,7 @@
       "posted_at": "2026-12-23T11:30:54+00:00",
       "discovered_at": "2026-12-23T12:54:40+00:00",
       "updated_at": "2026-12-23T12:54:40+00:00",
-      "last_seen_at": "2026-12-23T22:58:00+00:00",
+      "last_seen_at": "2026-12-24T03:16:35+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/pcb-arts-gmbh/embedded-systems-engineer-furth-263992)"
@@ -55502,7 +55506,7 @@
       "posted_at": "2026-12-23T11:00:41+00:00",
       "discovered_at": "2026-12-23T12:54:41+00:00",
       "updated_at": "2026-12-23T12:54:41+00:00",
-      "last_seen_at": "2026-12-23T22:58:00+00:00",
+      "last_seen_at": "2026-12-24T03:16:35+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/data-engineer-azure-databricks-data-lakehouse-zurich-448388)"
@@ -55587,7 +55591,7 @@
       "posted_at": "2026-12-23T11:00:41+00:00",
       "discovered_at": "2026-12-23T12:54:41+00:00",
       "updated_at": "2026-12-23T12:54:41+00:00",
-      "last_seen_at": "2026-12-23T22:58:00+00:00",
+      "last_seen_at": "2026-12-24T03:16:35+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/upgreat-ag/systems-engineer-it-operations-80-100-m-w-bern-429952)"
@@ -55962,7 +55966,7 @@
       "posted_at": "2026-12-23T14:00:51+00:00",
       "discovered_at": "2026-12-23T17:54:51+00:00",
       "updated_at": "2026-12-23T17:54:51+00:00",
-      "last_seen_at": "2026-12-23T22:57:59+00:00",
+      "last_seen_at": "2026-12-24T03:16:35+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/wurth-cloud-services-gmbh/devsecops-engineer-berlin-390897)"
@@ -56071,7 +56075,7 @@
       "posted_at": "2026-12-23T14:00:51+00:00",
       "discovered_at": "2026-12-23T17:54:51+00:00",
       "updated_at": "2026-12-23T17:54:51+00:00",
-      "last_seen_at": "2026-12-23T22:57:59+00:00",
+      "last_seen_at": "2026-12-24T03:16:35+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/accenture/consultant-hybrid-cloud-agentic-ai-all-genders-frankfurt-am-main-329602)"
@@ -56170,7 +56174,7 @@
       "posted_at": "2026-12-23T13:01:10+00:00",
       "discovered_at": "2026-12-23T17:54:51+00:00",
       "updated_at": "2026-12-23T17:54:51+00:00",
-      "last_seen_at": "2026-12-23T22:58:00+00:00",
+      "last_seen_at": "2026-12-24T03:16:35+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/wabcon/test-automation-engineer-python-vorstellung-auf-cto-ebene-dresden-493073)"
@@ -56272,7 +56276,7 @@
       "posted_at": "2026-12-23T12:31:53+00:00",
       "discovered_at": "2026-12-23T17:54:51+00:00",
       "updated_at": "2026-12-23T17:54:51+00:00",
-      "last_seen_at": "2026-12-23T22:58:00+00:00",
+      "last_seen_at": "2026-12-24T03:16:35+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-devsecops-engineer-nurnberg-mittelfranken-8560)"
@@ -56383,7 +56387,7 @@
       "posted_at": "2026-12-23T12:31:53+00:00",
       "discovered_at": "2026-12-23T17:54:51+00:00",
       "updated_at": "2026-12-23T17:54:51+00:00",
-      "last_seen_at": "2026-12-23T22:58:00+00:00",
+      "last_seen_at": "2026-12-24T03:16:35+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-385201)"
@@ -56488,7 +56492,7 @@
       "posted_at": "2026-12-23T12:31:53+00:00",
       "discovered_at": "2026-12-23T17:54:51+00:00",
       "updated_at": "2026-12-23T17:54:51+00:00",
-      "last_seen_at": "2026-12-23T22:58:00+00:00",
+      "last_seen_at": "2026-12-24T03:16:35+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-376347)"
@@ -56587,7 +56591,7 @@
       "posted_at": "2026-12-23T15:40:23+00:00",
       "discovered_at": "2026-12-23T17:54:51+00:00",
       "updated_at": "2026-12-23T17:54:51+00:00",
-      "last_seen_at": "2026-12-23T22:58:00+00:00",
+      "last_seen_at": "2026-12-24T03:16:35+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/kaluza/staff-release-engineer-bristol-141251)"
@@ -56674,7 +56678,7 @@
       "posted_at": "2026-12-23T12:55:16+00:00",
       "discovered_at": "2026-12-23T17:54:51+00:00",
       "updated_at": "2026-12-23T17:54:51+00:00",
-      "last_seen_at": "2026-12-23T22:58:00+00:00",
+      "last_seen_at": "2026-12-24T03:16:35+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/chaosindustries/senior-radar-systems-engineer-london-299369)"
@@ -56770,7 +56774,7 @@
       "posted_at": "2026-12-23T12:40:13+00:00",
       "discovered_at": "2026-12-23T17:54:51+00:00",
       "updated_at": "2026-12-23T17:54:51+00:00",
-      "last_seen_at": "2026-12-23T22:58:00+00:00",
+      "last_seen_at": "2026-12-24T03:16:35+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/parallel/senior-sre-devops-engineer-paris-451287)"
@@ -56892,7 +56896,7 @@
       "posted_at": "2026-12-23T15:31:34+00:00",
       "discovered_at": "2026-12-23T17:54:51+00:00",
       "updated_at": "2026-12-23T17:54:51+00:00",
-      "last_seen_at": "2026-12-23T22:58:00+00:00",
+      "last_seen_at": "2026-12-24T03:16:35+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/oepfelbaum-it-management-ag/senior-devops-engineer-zurich-22801)"
@@ -56998,7 +57002,7 @@
       "posted_at": "2026-12-23T21:31:54+00:00",
       "discovered_at": "2026-12-23T22:57:59+00:00",
       "updated_at": "2026-12-23T22:57:59+00:00",
-      "last_seen_at": "2026-12-23T22:57:59+00:00",
+      "last_seen_at": "2026-12-24T03:16:34+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/working-student-data-engineering-mlops-munich-363574)"
@@ -57109,7 +57113,7 @@
       "posted_at": "2026-12-23T18:55:31+00:00",
       "discovered_at": "2026-12-23T22:57:59+00:00",
       "updated_at": "2026-12-23T22:57:59+00:00",
-      "last_seen_at": "2026-12-23T22:57:59+00:00",
+      "last_seen_at": "2026-12-24T03:16:35+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/firmus/senior-ai-infrastructure-engineer-kubernetes-sydney-australia-252261)"
@@ -57218,7 +57222,7 @@
       "posted_at": "2026-12-23T18:55:26+00:00",
       "discovered_at": "2026-12-23T22:57:59+00:00",
       "updated_at": "2026-12-23T22:58:00+00:00",
-      "last_seen_at": "2026-12-23T22:58:00+00:00",
+      "last_seen_at": "2026-12-24T03:16:35+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/algolia/senior-product-manager-core-platform-london-95168)"
@@ -57304,7 +57308,7 @@
       "posted_at": "2026-12-23T21:55:45+00:00",
       "discovered_at": "2026-12-23T22:57:59+00:00",
       "updated_at": "2026-12-23T22:57:59+00:00",
-      "last_seen_at": "2026-12-23T22:57:59+00:00",
+      "last_seen_at": "2026-12-24T03:16:34+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/ddome/senior-product-manager-platform-data-73247)"
@@ -57393,7 +57397,7 @@
       "posted_at": "2026-12-23T18:55:35+00:00",
       "discovered_at": "2026-12-23T22:57:59+00:00",
       "updated_at": "2026-12-23T22:57:59+00:00",
-      "last_seen_at": "2026-12-23T22:57:59+00:00",
+      "last_seen_at": "2026-12-24T03:16:34+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/decathlontechnology/devops-network-engineer-lille-btwin-village-nord-124183)"
@@ -57488,7 +57492,7 @@
       "posted_at": "2026-12-23T17:20:09+00:00",
       "discovered_at": "2026-12-23T22:58:00+00:00",
       "updated_at": "2026-12-23T22:58:00+00:00",
-      "last_seen_at": "2026-12-23T22:58:00+00:00",
+      "last_seen_at": "2026-12-24T03:16:35+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/exotec/senior-hardware-devops-engineer-linux-bare-metal-lille-126286)"
@@ -57588,7 +57592,7 @@
       "posted_at": "2026-12-23T18:31:35+00:00",
       "discovered_at": "2026-12-23T22:58:00+00:00",
       "updated_at": "2026-12-23T22:58:00+00:00",
-      "last_seen_at": "2026-12-23T22:58:00+00:00",
+      "last_seen_at": "2026-12-24T03:16:35+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/hiltermann-lease-bv/cloud-engineer-hoofddorp-160031)"
@@ -58180,6 +58184,290 @@
       ],
       "urls_seen": [
         "https://jobicy.com/jobs/170841-senior-program-manager-network-infrastructure"
+      ],
+      "notification": {},
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
+    },
+    "f27848c40ce471aa": {
+      "id": "f27848c40ce471aa",
+      "source": "arbeitnow",
+      "source_type": "public_board",
+      "title": "Senior Agentic Platform Engineer (m/f/d)",
+      "company": "Codesphere",
+      "location": "Karlsruhe",
+      "work_mode": "hybrid",
+      "experience_text": "5+ years",
+      "exp_min": 5.0,
+      "exp_max": null,
+      "skills": [
+        "IAM",
+        "Docker",
+        "Kubernetes",
+        "Observability",
+        "DevSecOps"
+      ],
+      "certifications": [],
+      "description": "Senior Agentic Platform Engineer (m/f/d)\nAbout Codesphere\n\nCodesphere is a Virtual Cloud Provider from Germany building the future of sovereign cloud infrastructure. Our platform gives enterprises and governments full sovereignty without giving up modern cloud capability – a vision recently validated by a series of multi-million European government tenders.\n\nSince our founding in Karlsruhe in 2020, we’ve expanded into an international team of 60+ experts. Based in Karlsruhe and Munich and backed by top-tier investors, we are chasing a bold vision.\n\nWe’re scaling fast and would love for you to join us and grow alongside us 🚀\n\nWhat you'll drive\n\nYou build the AI-native layer of our sovereign cloud: a developer and operations platform where AI agents build, deploy and run software alongside engineers.\n\nYou make the platform itself AI-native: you integrate AI into the product and design how agents work within and with the platform, through APIs, MCP servers and tools that let them create environments, deploy, read logs and metrics, and fix issues.\n\nYou build agentic operations: agents that triage alerts, investigate incidents and propose fixes, with human approval for anything that touches production.\n\nYou build secure, isolated environments for agent workloads: sandboxing, least-privilege credentials and audit trails that meet our customers’ sovereignty requirements.\n\nYou make agents reliable: measure what they get right and wrong, add guardrails, and feed the findings back into the platform.\n\nYou own features from the customer problem to running them in production and measuring the impact.\n\nYou talk to users: join customer calls, read feedback and turn what you learn into product decisions.\n\nYou shape what we build, not just how: you challenge requirements, propose ideas, and cut scope to ship the smallest thing that solves the problem.\n\nYou lead technical design for the AI-native platform and mentor other engineers.\n\nYou shape the roadmap for your area with Product and write the RFCs behind it.\n\nYou build the tools you’d want to use yourself as an engineer, and try them in our own engineering workflows first.\n\nYou build with AI coding agents and workflows every day and own what ships: AI-generated code meets the same review bar as your own.\n\nWhat makes you a great fit\n\nYour Profile\n\n5+ years of professional software development, ideally on developer platforms, infrastructure or distributed systems\n\nHands-on experience building with LLMs and agents in production, e.g. tool calling, MCP, agent loops or evaluations\n\nSolid experience with containers and Kubernetes, and with running services in production\n\nTrack record of leading the design of platform or distributed systems, including reliability and scaling\n\nSecurity mindset for systems that act on their own: isolation, least privilege, auditability\n\nProfessional proficiency in English, written and spoken\n\nStrong communication skills and a collaborative mindset\n\nWhat sets you apart\n\nExperience in building and/or operating cloud infrastructure components, ideally in a cloud-native environment e.g. message queues, SQL / NoSQL DBs\n\nExperience with secure agent harness engineering and LLM infrastructure, e.g. model gateways, routing, cost control, sandboxing and isolation technologies\n\nExperience building and/or operating monitoring and logging systems\n\nDevSecOps mindset and hands-on experience, including data protection and sovereignty requirements\n\nExperience with product analytics or experiments to decide what to build next\n\nMissing a few points? Apply anyway. We care more about passion and how you solve problems than about a perfect match.\n\nWhat's in it for you\n\n32 days of paid time off – 30 regular vacation days plus Christmas Eve and New Year's Eve off\n\nMeal allowance – up to 15 digital vouchers per month, adding up to over €100 net for you\n\nFlexibility – hybrid work setup with mobile work options and flexibility around core hours\n\nSteep learning curve – fast-moving environment, real ownership, and a front-row seat to scaling a company\n\nJob-Rad – lease a bike through us, tax-free\n\nEGYM Wellpass & on-site gym – get access to thousands of sports and wellness facilities nationwide, plus our free in-house gym in Karlsruhe\n\nEmployee events – from team offsites to regular get-togethers\n\nCompany pension scheme – company-supported pension to set you up for later\n\nGreat public transport links – both offices are within walking distance of tram and metro stops\n\nFind more English Speaking Jobs in Germany on Arbeitnow",
+      "original_url": "https://www.arbeitnow.com/jobs/companies/codesphere/senior-agentic-platform-engineer-karlsruhe-430648",
+      "linkedin_url": null,
+      "career_url": null,
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/codesphere/senior-agentic-platform-engineer-karlsruhe-430648",
+      "posting_id": "arbeitnow:senior-agentic-platform-engineer-karlsruhe-430648",
+      "posted_at": "2026-12-24T00:40:10+00:00",
+      "discovered_at": "2026-12-24T03:16:34+00:00",
+      "updated_at": "2026-12-24T03:16:34+00:00",
+      "last_seen_at": "2026-12-24T03:16:34+00:00",
+      "classification": "EXTERNAL_ATS_ONLY",
+      "classification_reasons": [
+        "application through external system (https://www.arbeitnow.com/jobs/companies/codesphere/senior-agentic-platform-engineer-karlsruhe-430648)"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 69,
+        "category": "Moderate Match",
+        "primary": false,
+        "matched_skills": [
+          "IAM",
+          "Docker",
+          "Kubernetes",
+          "Observability",
+          "DevSecOps"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: IAM, Kubernetes, DevSecOps; title close to 'Platform Engineer'; needs 5+ yrs (candidate 3.4); hybrid outside India; relevant experience: incident",
+        "gaps": "needs 5+ yrs (candidate 3.4); senior level is above candidate's mid level",
+        "breakdown": {
+          "title": 0.95,
+          "skills": 0.825,
+          "cloud": 0.5,
+          "experience": 0.52,
+          "seniority": 0.65,
+          "location": 0.35,
+          "projects": 0.333,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "Platform Engineer",
+        "filter_reasons": [
+          "classification EXTERNAL_ATS_ONLY",
+          "no verified recruiter email",
+          "no saved evidence sentence"
+        ]
+      },
+      "fingerprints": {
+        "url": "bd6fa3f24e36379bfaad67848f42f44700400f17",
+        "posting_id": "f27848c40ce471aa4a0e38395a29fa81a0d84faf",
+        "company_title": "de3f07b574716bf0056d7a2d8d13aad4daf4c2a8",
+        "description": "39c6b9d6eeaaaecf2e13c239832c807fa787cd28"
+      },
+      "sources_seen": [
+        "arbeitnow"
+      ],
+      "urls_seen": [
+        "https://www.arbeitnow.com/jobs/companies/codesphere/senior-agentic-platform-engineer-karlsruhe-430648"
+      ],
+      "notification": {},
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
+    },
+    "d5ec96df32266af4": {
+      "id": "d5ec96df32266af4",
+      "source": "arbeitnow",
+      "source_type": "public_board",
+      "title": "SecOps Engineer - CDI - Theodo Cloud - Paris",
+      "company": "Theodo",
+      "location": "Paris",
+      "work_mode": "onsite",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [
+        "DevSecOps",
+        "SRE",
+        "Kubernetes",
+        "AWS",
+        "GCP",
+        "GitHub Actions",
+        "ArgoCD",
+        "Terraform",
+        "Docker"
+      ],
+      "certifications": [
+        "CKS"
+      ],
+      "description": "SecOps Engineer - CDI - Theodo Cloud - Paris\nTheodo Cloud est la startup DevSecOps de Theodo, spécialisée dans la construction d’infrastructures et la cybersécurité cloud.\n\nNotre mission : aider les scale-ups et grands comptes à résoudre leurs problématiques business grâce à la tech.\n\nNos équipes construisent des infrastructures scalables, résilientes et sécurisées pour les développeurs et les utilisateurs finaux. L’objectif : faire de l’infrastructure un levier de croissance plutôt qu’un frein.\n\nEn 2021, Theodo Cloud lance une équipe experte en cybersécurité pour aider nos clients à sécuriser leur environnement Cloud.\n\nAujourd’hui, l'équipe compte 11 SecOps Engineers.\n\nPour continuer à nous développer, nous faisons grandir l’équipe et recrutons un ou une SecOps Engineer en CDI.\n\n🎯 Les missions d’un(e) SecOps Engineer\n\nNous intervenons sur deux typologies de projets :\n\n- des projets spécifiques, liés à la sécurisation des infrastructures de nos clients (pentest, forensic et remédiations)\n\n- des projets transverses à Theodo Cloud pour implémenter la sécurité By-Design chez nos clients\n\nDans tous les cas, nous intervenons toujours en équipe : Lead SecOps, SecOps, SRE, Agile Project Managers travaillent main dans la main pour garantir l’impact de nos actions chez nos clients !\n\nEn tant que SecOps Engineer, tu interviendras sur des projets :\n\n- d’audit et de pentest\n\n- en boîte blanche, grise ou noire selon les besoins du client, sur des périmètres qui peuvent aller des applications mobiles aux clusters Kubernetes, en passant par les applications web et les infrastructures cloud\n\n- de sécurisation d’infrastructure, avec une équipe 100% SecOps ou intégré à une équipe Ops\n\n- ces projets mélangent construction d’infrastructure, sécurisation, outillage et formation des équipes client\n\nTon rôle sera de comprendre et répondre aux besoins d’un client à l’aide des outils les plus pertinents sur le marché. Kubernetes, Checkov, Falco, AWS, Google Cloud, Github Actions, Argo CD, Terraform… feront partie de ton quotidien !\n\n👉 L’accompagnement que nous proposons\n\nChez Theodo Cloud, on est convaincu que c’est difficile de progresser seul. On a donc développé un esprit d’équipe fort pour s’entraider, et des moyens concrets pour t’accompagner au mieux :\n\n- une méthodologie unique basée sur le scrum et le Lean Management, pour identifier rapidement les problèmes et tirer l’amélioration continue\n\n- des formations techniques toutes les semaines pour développer tes compétences (les Rikaï et l’Université)\n\n- le financement des certifications : OSCP, Certified Kubernetes Security Specialist, AWS Certified Security Specialty et Professional Cloud Security Engineer (GCP)\n\n- un management de qualité, assuré par l’un de nos Leads SecOps (Thibault, Philippe ou Anne-Flore)\n\n- un coaching personnalisé hebdomadaire, assuré par un(e) Theodoer\n\n🚀 Les opportunités d’évolution\n\nLa première étape d’évolution chez Theodo Cloud est de devenir Lead SecOps sur les projets, et d’être ainsi garant de la stratégie technique et de la montée en compétences de ton équipe. Nous proposons ensuite deux tracks d’évolution possibles :\n\n- une track Management, qui t’emmènera vers un rôle d’Engineering Manager\n\n- une track Expertise, qui te permettra d’accéder à un rôle de Staff Engineer\n\n💜 Les avantages à travailler chez Theodo Cloud\n\n- du télétravail : jusqu’à 3 jours par semaine si tu le souhaites !\n\n- un coaching personnalisé\n\n- des formations toutes les semaines\n\n- des soirées mensuelles et un weekend entre collègues tous les ans\n\n- un budget de 2500€ par an pour choisir ton matériel de travail\n\n- de l’actionnariat salarié sous forme d’AGA (Acquisition Gratuite d’Actions)\n\n- des places en crèche pour tous les jeunes parents\n\n🔎 Profil recherché :\n\nNous recherchons une personne ayant :\n\n- une solide formation académique en école d’ingénieur\n\n- une 1ère expérience professionnelle avec les technologies infra / Cloud (Kubernetes, Docker, AWS, GCP...) et une appétence pour la cybersécurité ou une 1ère expérience professionnelle en cybersécurité avec une appétence infra/Cloud\n\n- une forte envie de progresser\n\n- l’envie de travailler en équipe\n\nTu ne coches pas 100% des critères mais tu penses tout de même correspondre à notre recherche ? Ne t’auto-censure pas et envoie-nous ta candidature, on se fera un plaisir de l’étudier !\n\nPour information :\n\n- Le poste est proposé en CDI, basé depuis nos locaux à Paris.\n\n- Nous permettons à nos équipes de télé-travailler jusqu’à 3 jours par semaine.\n\n- Le salaire proposé dépend du niveau d’expérience de chacun : nous en parlons toujours dès le premier appel téléphonique.\n\n🤝 Déroulement des entretiens\n\nNous répondons à toutes les candidatures dans un délai de 3 jours.\n\nSi ton profil nous plait, nous te proposons le process suivant :\n\n- un appel téléphonique de 30 minutes avec un membre de l’équipe recrutement, pour comprendre tes critères de recherche\n\n- un entretien d’une heure avec le recruteur ou la recruteuse avec qui tu as échangé à la première étape, pour parler plus en détail de la culture Theodo\n\n- un entretien de logique de 45 minutes\n\n- un entretien technique de débug sur Docker de 45 minutes\n\n- un entretien technique de 30 minutes pour évaluer tes compétences en cybersécurité\n\n- un échange de 30 minutes un membre de l’équipe dirigeante de Theodo Cloud.\n\nNotre process dure 2 à 3 semaines en moyenne.\n\nTu seras accompagné(e) par une personne de l’équipe recrutement, qui sera là pour te coacher tout au long du process.\n\nFind Jobs in France on Arbeitnow",
+      "original_url": "https://www.arbeitnow.fr/jobs/companies/theodo/secops-engineer-cdi-theodo-cloud-paris-130394",
+      "linkedin_url": null,
+      "career_url": null,
+      "apply_url": "https://www.arbeitnow.fr/jobs/companies/theodo/secops-engineer-cdi-theodo-cloud-paris-130394",
+      "posting_id": "arbeitnow:secops-engineer-cdi-theodo-cloud-paris-130394",
+      "posted_at": "2026-12-24T00:27:14+00:00",
+      "discovered_at": "2026-12-24T03:16:34+00:00",
+      "updated_at": "2026-12-24T03:16:34+00:00",
+      "last_seen_at": "2026-12-24T03:16:34+00:00",
+      "classification": "EXTERNAL_ATS_ONLY",
+      "classification_reasons": [
+        "application through external system (https://www.arbeitnow.fr/jobs/companies/theodo/secops-engineer-cdi-theodo-cloud-paris-130394)"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 60,
+        "category": "Moderate Match",
+        "primary": false,
+        "matched_skills": [
+          "AWS",
+          "GCP",
+          "DevSecOps",
+          "Kubernetes",
+          "GitHub Actions",
+          "Terraform",
+          "Docker"
+        ],
+        "missing_skills": [
+          "ArgoCD"
+        ],
+        "matched_certifications": [],
+        "missing_certifications": [
+          "CKS"
+        ],
+        "explanation": "Skills: AWS, GCP, DevSecOps, Kubernetes, GitHub Actions, Terraform; experience requirement not stated; onsite outside India",
+        "gaps": "Missing: ArgoCD; Certs asked: CKS",
+        "breakdown": {
+          "title": 0.482,
+          "skills": 0.765,
+          "cloud": 1.0,
+          "experience": 0.5,
+          "seniority": 0.8,
+          "location": 0.35,
+          "projects": 0.0,
+          "certifications": 0.3
+        },
+        "caps_applied": [],
+        "closest_target_role": "DevSecOps Engineer",
+        "filter_reasons": [
+          "classification EXTERNAL_ATS_ONLY",
+          "no verified recruiter email",
+          "no saved evidence sentence"
+        ]
+      },
+      "fingerprints": {
+        "url": "60c4b6cf8097cfcc6b2fd6986b2338ce96abdd40",
+        "posting_id": "d5ec96df32266af423a8159502c3a9f584b552e4",
+        "company_title": "a3afb3ca0179d71b967e7f2c4cce3b203c861f83",
+        "description": "b5d85236810ac976ed829f28fdde1495d51f459a"
+      },
+      "sources_seen": [
+        "arbeitnow"
+      ],
+      "urls_seen": [
+        "https://www.arbeitnow.fr/jobs/companies/theodo/secops-engineer-cdi-theodo-cloud-paris-130394"
+      ],
+      "notification": {},
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
+    },
+    "4f535db90ca50468": {
+      "id": "4f535db90ca50468",
+      "source": "arbeitnow",
+      "source_type": "public_board",
+      "title": "Plateform Security Engineer - CDI Paris - Theodo Cloud",
+      "company": "Theodo",
+      "location": "Paris",
+      "work_mode": "onsite",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [
+        "IAM",
+        "CI/CD",
+        "DevSecOps",
+        "Kubernetes",
+        "Terraform",
+        "AWS",
+        "GCP",
+        "Azure",
+        "Cloud Networking"
+      ],
+      "certifications": [],
+      "description": "Plateform Security Engineer - CDI Paris - Theodo Cloud\nL’histoire du groupe Theodo et son succès\n\nTheodo accompagne depuis 2009 les entreprises innovantes dans la conception, le développement et le déploiement de produits digitaux ingénieux - tels que la plateforme TF1+, l'application LCL Pro ou l'application France Identité Numérique - en tirant parti du meilleur de la technologie et de l’approche Lean.\n\nTheodo connait une croissance exceptionnelle depuis 15 ans : nos équipes rassemblent plus de 750 Theodoers, principalement des Software Engineers, passionnés de technologie et d’amélioration continue. En 2025, le groupe Theodo génère 100M€ de CA.\n\nEn 2021, Theodo lance une practice experte en cybersécurité pour aider nos clients à sécuriser leur environnement Cloud. Aujourd'hui, l'équipe compte 11 SecOps Engineers. \n\nTes missions\n\nNous intervenons en équipe sur l'essentiel de nos projets : Plateform Security Engineer, SecOps et Project Manager travaillent main dans la main pour garantir l'impact de nos actions chez nos clients.\n\nEn tant que Plateform Security Engineer, tu partages ton temps entre trois dimensions: \n\nLe delivery technique: tu gardes les mains dans la tech pour contribuer directement à l'avancée des projets : IAM, sécurité réseau, pentest, outils de sécurité Cloud et CI/CD, hardening, secrets management font partie de ton quotidien.\n\nLa stratégie sécurité: tu es responsable de la stratégie sécurité des projets sur lesquels tu interviens : audits de sécurité, identification de failles, conception d'architectures “secure-by-design”, remédiations pragmatiques, mise en conformité.\n\nLa montée en compétence de l'équipe: tu contribues à la progression des SecOps avec qui tu travailles, via de la formation, du pair programming et du coaching.\n\nTu auras également l'opportunité de t'impliquer sur des projets internes à Theodo Cloud : l'amélioration de nos standards de sécurité, la construction de formations, la veille technique et le thought leadership (articles, talks).\n\nLes opportunités d'évolution\n\nNous proposons une évolution possible à nos Plateform Security Engineers vers un rôle d'Engineering Manager, que ce soit sur un axe management et/ou un axe expertise technique.\n\nProfil recherché\n\nNous recherchons une personne ayant :\n\n3 à 5 ans d'expérience minimum sur un poste de Plateform Security Engineer ou DevSecOps\n\nL'habitude de travailler sur une stack technique moderne : Kubernetes, Terraform, cloud providers publics (AWS, GCP, Azure)…\n\nUne maîtrise des concepts de sécurité infrastructure : IAM avancé, sécurité réseau (VPC, firewalls, WAF), CI/CD, méthodologies de pentest et d'audit\n\nLe goût du partage de compétences : tu as déjà accompagné la montée en compétence d'un ou plusieurs collègues (pair programming, mentoring, formation) et ça te donne envie d'en faire plus\n\nL'envie de contribuer à la croissance d'une practice encore jeune, en participant à la structuration de nos méthodes, de nos formations ou de notre présence externe (articles, talks)\n\nTu ne coches pas 100% des critères mais tu penses tout de même correspondre à notre recherche ? Ne t'auto-censure pas et envoie-nous ta candidature, on se fera un plaisir de l'étudier !\n\nPour information\n\nLe poste est proposé en CDI, basé depuis nos locaux à Paris.\n\nNous permettons à nos équipes de télé-travailler jusqu'à 2 jours par semaine.\n\nLe salaire proposé dépend du niveau d’expérience de chacun : nous en parlons toujours dès le premier appel téléphonique.\n\nDéroulement des entretiens\n\nNous répondons à toutes les candidatures dans un délai de 3 jours.\n\nSi ton profil nous intéresse, nous te proposons le process suivant :\n\nUn appel téléphonique de 30 minutes avec un membre de l'équipe recrutement, pour comprendre tes critères de recherche.\n\nUn entretien d'une heure avec le recruteur ou la recruteuse avec qui tu as échangé à la première étape, pour parler plus en détail de la culture Theodo Cloud.\n\nUn entretien technique d'1h de mise en situation autour d’un schéma d’architecture\n\nUn entretien technique d’1h autour d’un exercice sur une VM\n\nUn échange avec notre Partner cybersécurité.\n\nNotre process dure en moyenne 2 semaines.\n\nTu seras accompagné(e) par une personne de l'équipe recrutement, qui sera là pour te coacher tout au long du process.\n\nPourquoi rejoindre Theodo Cloud ?\n\nL'environnement : \n\n💼 Rejoindre un groupe de 750 personnes avec de nombreuses possibilités d’évolutions cross-entités\n\n🤝 Chaque Theodoer est accompagné par un coach interne. Son objectif : t’épauler dans ton quotidien et parler objectifs de carrière via des séances de coaching hebdomadaires.\n\n🎯 Participation à des projets associatifs grâce à la Fondation Theodo (Ada Tech School, Code Phoenix, Article 1…)\n\n🎉 Soirées mensuelles, keynotes et week-end d’entreprise annuel\n\nLe package :\n\n📈 Actionnariat salarié pour être associé à la réussite du groupe\n\n💸 Prime d’intéressement indexée sur la croissance de Theodo\n\n🖥 Budget équipement (ordinateur, smartphone, écouteurs…)\n\n🧒 Des avantages fournis par notre CSE (sport avec Gymlib,...)\n\n🏖 5 semaines + 8 à 12 RTT/an\n\n🩺 Mutuelle (SideCare) prise en charge à 50%\n\n🍽 Carte ticket-restaurants Swile\n\nPrêt à nous rejoindre ?\n\nFind more English Speaking Jobs in France on Arbeitnow",
+      "original_url": "https://www.arbeitnow.fr/jobs/companies/theodo/plateform-security-engineer-cdi-paris-theodo-cloud-337556",
+      "linkedin_url": null,
+      "career_url": null,
+      "apply_url": "https://www.arbeitnow.fr/jobs/companies/theodo/plateform-security-engineer-cdi-paris-theodo-cloud-337556",
+      "posting_id": "arbeitnow:plateform-security-engineer-cdi-paris-theodo-cloud-337556",
+      "posted_at": "2026-12-24T00:27:14+00:00",
+      "discovered_at": "2026-12-24T03:16:34+00:00",
+      "updated_at": "2026-12-24T03:16:34+00:00",
+      "last_seen_at": "2026-12-24T03:16:34+00:00",
+      "classification": "EXTERNAL_ATS_ONLY",
+      "classification_reasons": [
+        "application through external system (https://www.arbeitnow.fr/jobs/companies/theodo/plateform-security-engineer-cdi-paris-theodo-cloud-337556)"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 67,
+        "category": "Moderate Match",
+        "primary": false,
+        "matched_skills": [
+          "AWS",
+          "GCP",
+          "Azure",
+          "IAM",
+          "CI/CD",
+          "DevSecOps",
+          "Kubernetes",
+          "Terraform",
+          "Cloud Networking"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: AWS, GCP, Azure, IAM, DevSecOps, Kubernetes, Terraform, Cloud Networking; experience requirement not stated; onsite outside India",
+        "gaps": "",
+        "breakdown": {
+          "title": 0.457,
+          "skills": 0.942,
+          "cloud": 1.0,
+          "experience": 0.5,
+          "seniority": 0.8,
+          "location": 0.35,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "Platform Engineer",
+        "filter_reasons": [
+          "classification EXTERNAL_ATS_ONLY",
+          "no verified recruiter email",
+          "no saved evidence sentence"
+        ]
+      },
+      "fingerprints": {
+        "url": "b537ffede61f8f792dc0bebe29509824f503b08f",
+        "posting_id": "4f535db90ca504682c682cbac91fee7725588ecb",
+        "company_title": "e5e9dc38cad15823b4269dd455fcdaf03c548fca",
+        "description": "f90f32d67c5a6e28b41e72bc04d1e4b1577ccb13"
+      },
+      "sources_seen": [
+        "arbeitnow"
+      ],
+      "urls_seen": [
+        "https://www.arbeitnow.fr/jobs/companies/theodo/plateform-security-engineer-cdi-paris-theodo-cloud-337556"
       ],
       "notification": {},
       "evidence_type": "api_description",
