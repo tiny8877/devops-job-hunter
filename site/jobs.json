@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T05:03:06+00:00",
-  "last_successful_scan": "2026-12-24T04:56:06+00:00",
-  "last_run": "2026-12-24T04:56:06+00:00",
+  "generated_at": "2026-12-24T10:38:32+00:00",
+  "last_successful_scan": "2026-12-24T10:38:16+00:00",
+  "last_run": "2026-12-24T10:38:16+00:00",
   "stats": {
-    "total_discovered": 677,
+    "total_discovered": 682,
     "confirmed_email_jobs": 77,
     "listed_jobs": 37,
     "review_jobs": 29,
@@ -14,8 +14,8 @@
     "strong_matches": 0,
     "average_match_score": 67.6,
     "by_classification": {
-      "NO_EMAIL_FOUND": 126,
-      "EXTERNAL_ATS_ONLY": 419,
+      "NO_EMAIL_FOUND": 127,
+      "EXTERNAL_ATS_ONLY": 423,
       "EMAIL_CONTACT_FOUND_NOT_APPLICATION_CONFIRMED": 15,
       "EMAIL_APPLICATION_CONFIRMED": 77,
       "EXPIRED_OR_CLOSED": 24,
@@ -26,12 +26,12 @@
       {
         "name": "Arbeitnow",
         "key": "arbeitnow",
-        "last_run": "2026-12-24T05:02:27+00:00",
-        "last_success": "2026-12-24T05:02:27+00:00",
+        "last_run": "2026-12-24T10:38:23+00:00",
+        "last_success": "2026-12-24T10:38:23+00:00",
         "last_status": "ok",
         "last_error": null,
         "last_note": null,
-        "discovered": 130,
+        "discovered": 134,
         "listed": 0
       },
       {
@@ -59,8 +59,8 @@
       {
         "name": "Hacker News",
         "key": "hn_whoishiring",
-        "last_run": "2026-12-24T05:02:05+00:00",
-        "last_success": "2026-12-24T05:02:05+00:00",
+        "last_run": "2026-12-24T10:38:21+00:00",
+        "last_success": "2026-12-24T10:38:21+00:00",
         "last_status": "ok",
         "last_error": null,
         "last_note": null,
@@ -92,12 +92,12 @@
       {
         "name": "LinkedIn posts",
         "key": "linkedin_posts",
-        "last_run": "2026-12-24T04:56:06+00:00",
-        "last_success": "2026-12-24T04:56:06+00:00",
+        "last_run": "2026-12-24T10:38:16+00:00",
+        "last_success": "2026-12-24T10:38:16+00:00",
         "last_status": "ok",
         "last_error": null,
-        "last_note": "89 post(s) used search-indexed text because the original page is not fetchable under LinkedIn's robots.txt",
-        "discovered": 163,
+        "last_note": "2 post(s) used search-indexed text because the original page is not fetchable under LinkedIn's robots.txt",
+        "discovered": 164,
         "listed": 37
       },
       {

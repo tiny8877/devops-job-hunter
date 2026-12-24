@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T05:03:06+00:00",
+  "updated_at": "2026-12-24T10:38:32+00:00",
   "jobs": {
     "2981bb0c7ac8d692": {
       "id": "2981bb0c7ac8d692",
@@ -26,7 +26,7 @@
       "posted_at": "2026-12-16T16:37:54+00:00",
       "discovered_at": "2026-12-21T17:09:59+00:00",
       "updated_at": "2026-12-21T17:09:59+00:00",
-      "last_seen_at": "2026-12-24T05:02:51+00:00",
+      "last_seen_at": "2026-12-24T10:38:26+00:00",
       "classification": "NO_EMAIL_FOUND",
       "classification_reasons": [
         "no email address in the posting"
@@ -10150,7 +10150,7 @@
       "posted_at": "2026-12-19T03:31:24+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-23T10:58:04+00:00",
-      "last_seen_at": "2026-12-24T05:02:52+00:00",
+      "last_seen_at": "2026-12-24T10:38:27+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/microsoft-cloud-infrastructure-architect-zurich-240408)"
@@ -10649,7 +10649,7 @@
       "posted_at": "2026-12-18T12:31:49+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-23T10:58:04+00:00",
-      "last_seen_at": "2026-12-24T05:02:52+00:00",
+      "last_seen_at": "2026-12-24T10:38:27+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/iot-embedded-systems-engineer-bern-25128)"
@@ -11747,7 +11747,7 @@
       "posted_at": "2026-12-18T12:31:49+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-23T10:58:04+00:00",
-      "last_seen_at": "2026-12-24T05:02:52+00:00",
+      "last_seen_at": "2026-12-24T10:38:27+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/cloud-and-platform-engineer-zurich-261365)"
@@ -11838,7 +11838,7 @@
       "posted_at": "2026-12-18T12:31:49+00:00",
       "discovered_at": "2026-12-21T17:10:01+00:00",
       "updated_at": "2026-12-23T10:58:04+00:00",
-      "last_seen_at": "2026-12-24T05:02:52+00:00",
+      "last_seen_at": "2026-12-24T10:38:27+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-infrastructure-engineer-bern-122345)"
@@ -21001,7 +21001,7 @@
       "posted_at": "2026-11-19T18:08:42+00:00",
       "discovered_at": "2026-12-21T17:10:03+00:00",
       "updated_at": "2026-12-24T03:16:34+00:00",
-      "last_seen_at": "2026-12-24T05:02:55+00:00",
+      "last_seen_at": "2026-12-24T10:38:27+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://himalayas.app/companies/swile/jobs/senior-site-reliability-engineer-sre-9096089273?utm_source=api)"
@@ -39202,7 +39202,7 @@
       "posted_at": "2026-12-01T13:53:26+00:00",
       "discovered_at": "2026-12-21T18:28:46+00:00",
       "updated_at": "2026-12-21T18:28:46+00:00",
-      "last_seen_at": "2026-12-24T05:02:51+00:00",
+      "last_seen_at": "2026-12-24T10:38:26+00:00",
       "classification": "EMAIL_APPLICATION_CONFIRMED",
       "classification_reasons": [
         "explicit instruction 'Share your resume' next to ritu@yptllc.com",
@@ -45487,7 +45487,7 @@
       "posted_at": "2026-12-21T21:31:26+00:00",
       "discovered_at": "2026-12-21T23:24:18+00:00",
       "updated_at": "2026-12-21T23:24:18+00:00",
-      "last_seen_at": "2026-12-24T05:02:52+00:00",
+      "last_seen_at": "2026-12-24T10:38:28+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/callista-group-ag/senior-devops-engineer-genai-rag-zurich-22387)"
@@ -45572,7 +45572,7 @@
       "posted_at": "2026-12-21T18:30:57+00:00",
       "discovered_at": "2026-12-21T23:24:18+00:00",
       "updated_at": "2026-12-21T23:24:18+00:00",
-      "last_seen_at": "2026-12-24T05:02:52+00:00",
+      "last_seen_at": "2026-12-24T10:38:28+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/senior-applikations-entwickler-business-data-analyst-devops-22192-80-100-winterthur-195751)"
@@ -51857,7 +51857,7 @@
       "posted_at": "2026-12-22T15:40:22+00:00",
       "discovered_at": "2026-12-22T23:08:45+00:00",
       "updated_at": "2026-12-22T23:08:45+00:00",
-      "last_seen_at": "2026-12-24T05:02:52+00:00",
+      "last_seen_at": "2026-12-24T10:38:28+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/nsc-global/ot-infrastructure-specialist-penzberg-103147)"
@@ -52243,7 +52243,7 @@
       "posted_at": "2026-12-22T21:55:19+00:00",
       "discovered_at": "2026-12-22T23:08:45+00:00",
       "updated_at": "2026-12-22T23:08:45+00:00",
-      "last_seen_at": "2026-12-24T05:02:52+00:00",
+      "last_seen_at": "2026-12-24T10:38:28+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/schubergphilis/kubernetes-platform-engineer-rotterdam-69751)"
@@ -52334,7 +52334,7 @@
       "posted_at": "2026-12-22T21:31:33+00:00",
       "discovered_at": "2026-12-22T23:08:45+00:00",
       "updated_at": "2026-12-22T23:08:45+00:00",
-      "last_seen_at": "2026-12-24T05:02:52+00:00",
+      "last_seen_at": "2026-12-24T10:38:28+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/priva/software-engineer-cloud-de-lier-194915)"
@@ -52421,7 +52421,7 @@
       "posted_at": "2026-12-22T15:55:26+00:00",
       "discovered_at": "2026-12-22T23:08:45+00:00",
       "updated_at": "2026-12-22T23:08:45+00:00",
-      "last_seen_at": "2026-12-24T05:02:52+00:00",
+      "last_seen_at": "2026-12-24T10:38:28+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/hudl/software-engineer-ii-embedded-platform-den-bosch-392450)"
@@ -54491,7 +54491,7 @@
       "posted_at": "2026-12-23T10:00:50+00:00",
       "discovered_at": "2026-12-23T10:58:04+00:00",
       "updated_at": "2026-12-23T10:58:04+00:00",
-      "last_seen_at": "2026-12-24T05:02:52+00:00",
+      "last_seen_at": "2026-12-24T10:38:27+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/wettercom-group-gmbh/ai-transformation-lead-ai-platform-enablement-munich-320923)"
@@ -54568,7 +54568,7 @@
       "posted_at": "2026-12-23T09:40:11+00:00",
       "discovered_at": "2026-12-23T10:58:04+00:00",
       "updated_at": "2026-12-23T10:58:04+00:00",
-      "last_seen_at": "2026-12-24T05:02:52+00:00",
+      "last_seen_at": "2026-12-24T10:38:28+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/wemolo/senior-product-manager-all-genders-core-parking-platform-munchen-276360)"
@@ -54735,7 +54735,7 @@
       "posted_at": "2026-12-23T08:30:51+00:00",
       "discovered_at": "2026-12-23T10:58:04+00:00",
       "updated_at": "2026-12-23T10:58:04+00:00",
-      "last_seen_at": "2026-12-24T05:02:52+00:00",
+      "last_seen_at": "2026-12-24T10:38:27+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/senior-net-software-engineer-aws-bern-291503)"
@@ -54820,7 +54820,7 @@
       "posted_at": "2026-12-23T09:31:29+00:00",
       "discovered_at": "2026-12-23T10:58:04+00:00",
       "updated_at": "2026-12-23T10:58:04+00:00",
-      "last_seen_at": "2026-12-24T05:02:52+00:00",
+      "last_seen_at": "2026-12-24T10:38:28+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/unive/functioneel-applicatiebeheerder-backend-platform-assen-427738)"
@@ -55372,7 +55372,7 @@
       "posted_at": "2026-12-23T12:01:02+00:00",
       "discovered_at": "2026-12-23T12:54:40+00:00",
       "updated_at": "2026-12-23T12:54:40+00:00",
-      "last_seen_at": "2026-12-24T05:02:52+00:00",
+      "last_seen_at": "2026-12-24T10:38:27+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/rhymeq-technologies-gmbh/lead-software-engineer-platform-karlsruhe-116800)"
@@ -55459,7 +55459,7 @@
       "posted_at": "2026-12-23T11:30:54+00:00",
       "discovered_at": "2026-12-23T12:54:40+00:00",
       "updated_at": "2026-12-23T12:54:40+00:00",
-      "last_seen_at": "2026-12-24T05:02:52+00:00",
+      "last_seen_at": "2026-12-24T10:38:27+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/pcb-arts-gmbh/embedded-systems-engineer-furth-263992)"
@@ -55546,7 +55546,7 @@
       "posted_at": "2026-12-23T11:00:41+00:00",
       "discovered_at": "2026-12-23T12:54:41+00:00",
       "updated_at": "2026-12-23T12:54:41+00:00",
-      "last_seen_at": "2026-12-24T05:02:51+00:00",
+      "last_seen_at": "2026-12-24T10:38:27+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/data-engineer-azure-databricks-data-lakehouse-zurich-448388)"
@@ -55631,7 +55631,7 @@
       "posted_at": "2026-12-23T11:00:41+00:00",
       "discovered_at": "2026-12-23T12:54:41+00:00",
       "updated_at": "2026-12-23T12:54:41+00:00",
-      "last_seen_at": "2026-12-24T05:02:51+00:00",
+      "last_seen_at": "2026-12-24T10:38:27+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/upgreat-ag/systems-engineer-it-operations-80-100-m-w-bern-429952)"
@@ -56006,7 +56006,7 @@
       "posted_at": "2026-12-23T14:00:51+00:00",
       "discovered_at": "2026-12-23T17:54:51+00:00",
       "updated_at": "2026-12-23T17:54:51+00:00",
-      "last_seen_at": "2026-12-24T05:02:51+00:00",
+      "last_seen_at": "2026-12-24T10:38:27+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/wurth-cloud-services-gmbh/devsecops-engineer-berlin-390897)"
@@ -56115,7 +56115,7 @@
       "posted_at": "2026-12-23T14:00:51+00:00",
       "discovered_at": "2026-12-23T17:54:51+00:00",
       "updated_at": "2026-12-23T17:54:51+00:00",
-      "last_seen_at": "2026-12-24T05:02:52+00:00",
+      "last_seen_at": "2026-12-24T10:38:27+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/accenture/consultant-hybrid-cloud-agentic-ai-all-genders-frankfurt-am-main-329602)"
@@ -56214,7 +56214,7 @@
       "posted_at": "2026-12-23T13:01:10+00:00",
       "discovered_at": "2026-12-23T17:54:51+00:00",
       "updated_at": "2026-12-23T17:54:51+00:00",
-      "last_seen_at": "2026-12-24T05:02:52+00:00",
+      "last_seen_at": "2026-12-24T10:38:27+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/wabcon/test-automation-engineer-python-vorstellung-auf-cto-ebene-dresden-493073)"
@@ -56316,7 +56316,7 @@
       "posted_at": "2026-12-23T12:31:53+00:00",
       "discovered_at": "2026-12-23T17:54:51+00:00",
       "updated_at": "2026-12-23T17:54:51+00:00",
-      "last_seen_at": "2026-12-24T05:02:52+00:00",
+      "last_seen_at": "2026-12-24T10:38:27+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-devsecops-engineer-nurnberg-mittelfranken-8560)"
@@ -56427,7 +56427,7 @@
       "posted_at": "2026-12-23T12:31:53+00:00",
       "discovered_at": "2026-12-23T17:54:51+00:00",
       "updated_at": "2026-12-23T17:54:51+00:00",
-      "last_seen_at": "2026-12-24T05:02:52+00:00",
+      "last_seen_at": "2026-12-24T10:38:27+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-385201)"
@@ -56532,7 +56532,7 @@
       "posted_at": "2026-12-23T12:31:53+00:00",
       "discovered_at": "2026-12-23T17:54:51+00:00",
       "updated_at": "2026-12-23T17:54:51+00:00",
-      "last_seen_at": "2026-12-24T05:02:52+00:00",
+      "last_seen_at": "2026-12-24T10:38:27+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-376347)"
@@ -56936,7 +56936,7 @@
       "posted_at": "2026-12-23T15:31:34+00:00",
       "discovered_at": "2026-12-23T17:54:51+00:00",
       "updated_at": "2026-12-23T17:54:51+00:00",
-      "last_seen_at": "2026-12-24T05:02:51+00:00",
+      "last_seen_at": "2026-12-24T10:38:27+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.ch/jobs/companies/oepfelbaum-it-management-ag/senior-devops-engineer-zurich-22801)"
@@ -57042,7 +57042,7 @@
       "posted_at": "2026-12-23T21:31:54+00:00",
       "discovered_at": "2026-12-23T22:57:59+00:00",
       "updated_at": "2026-12-23T22:57:59+00:00",
-      "last_seen_at": "2026-12-24T05:02:51+00:00",
+      "last_seen_at": "2026-12-24T10:38:27+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/working-student-data-engineering-mlops-munich-363574)"
@@ -57262,7 +57262,7 @@
       "posted_at": "2026-12-23T18:55:26+00:00",
       "discovered_at": "2026-12-23T22:57:59+00:00",
       "updated_at": "2026-12-23T22:58:00+00:00",
-      "last_seen_at": "2026-12-24T05:02:52+00:00",
+      "last_seen_at": "2026-12-24T10:38:28+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/algolia/senior-product-manager-core-platform-london-95168)"
@@ -57348,7 +57348,7 @@
       "posted_at": "2026-12-23T21:55:45+00:00",
       "discovered_at": "2026-12-23T22:57:59+00:00",
       "updated_at": "2026-12-23T22:57:59+00:00",
-      "last_seen_at": "2026-12-24T05:02:52+00:00",
+      "last_seen_at": "2026-12-24T10:38:27+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/ddome/senior-product-manager-platform-data-73247)"
@@ -57437,7 +57437,7 @@
       "posted_at": "2026-12-23T18:55:35+00:00",
       "discovered_at": "2026-12-23T22:57:59+00:00",
       "updated_at": "2026-12-23T22:57:59+00:00",
-      "last_seen_at": "2026-12-24T05:02:52+00:00",
+      "last_seen_at": "2026-12-24T10:38:27+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/decathlontechnology/devops-network-engineer-lille-btwin-village-nord-124183)"
@@ -57532,7 +57532,7 @@
       "posted_at": "2026-12-23T17:20:09+00:00",
       "discovered_at": "2026-12-23T22:58:00+00:00",
       "updated_at": "2026-12-23T22:58:00+00:00",
-      "last_seen_at": "2026-12-24T05:02:52+00:00",
+      "last_seen_at": "2026-12-24T10:38:28+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/exotec/senior-hardware-devops-engineer-linux-bare-metal-lille-126286)"
@@ -57632,7 +57632,7 @@
       "posted_at": "2026-12-23T18:31:35+00:00",
       "discovered_at": "2026-12-23T22:58:00+00:00",
       "updated_at": "2026-12-23T22:58:00+00:00",
-      "last_seen_at": "2026-12-24T05:02:52+00:00",
+      "last_seen_at": "2026-12-24T10:38:27+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.nl/jobs/companies/hiltermann-lease-bv/cloud-engineer-hoofddorp-160031)"
@@ -58258,7 +58258,7 @@
       "posted_at": "2026-12-24T00:40:10+00:00",
       "discovered_at": "2026-12-24T03:16:34+00:00",
       "updated_at": "2026-12-24T03:16:34+00:00",
-      "last_seen_at": "2026-12-24T05:02:51+00:00",
+      "last_seen_at": "2026-12-24T10:38:27+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/codesphere/senior-agentic-platform-engineer-karlsruhe-430648)"
@@ -58352,7 +58352,7 @@
       "posted_at": "2026-12-24T00:27:14+00:00",
       "discovered_at": "2026-12-24T03:16:34+00:00",
       "updated_at": "2026-12-24T03:16:34+00:00",
-      "last_seen_at": "2026-12-24T05:02:51+00:00",
+      "last_seen_at": "2026-12-24T10:38:27+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/theodo/secops-engineer-cdi-theodo-cloud-paris-130394)"
@@ -58450,7 +58450,7 @@
       "posted_at": "2026-12-24T00:27:14+00:00",
       "discovered_at": "2026-12-24T03:16:34+00:00",
       "updated_at": "2026-12-24T03:16:34+00:00",
-      "last_seen_at": "2026-12-24T05:02:52+00:00",
+      "last_seen_at": "2026-12-24T10:38:27+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.fr/jobs/companies/theodo/plateform-security-engineer-cdi-paris-theodo-cloud-337556)"
@@ -61759,7 +61759,7 @@
       "posted_at": "2026-12-24T03:55:38+00:00",
       "discovered_at": "2026-12-24T05:02:51+00:00",
       "updated_at": "2026-12-24T05:02:51+00:00",
-      "last_seen_at": "2026-12-24T05:02:51+00:00",
+      "last_seen_at": "2026-12-24T10:38:26+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/isaraerospace/senior-devops-engineer-parsdorf-bavaria-184110)"
@@ -61869,7 +61869,7 @@
       "posted_at": "2026-12-24T03:55:38+00:00",
       "discovered_at": "2026-12-24T05:02:51+00:00",
       "updated_at": "2026-12-24T05:02:51+00:00",
-      "last_seen_at": "2026-12-24T05:02:51+00:00",
+      "last_seen_at": "2026-12-24T10:38:26+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/isaraerospace/senior-agent-platform-engineer-parsdorf-bavaria-253324)"
@@ -61965,7 +61965,7 @@
       "posted_at": "2026-12-24T03:20:14+00:00",
       "discovered_at": "2026-12-24T05:02:51+00:00",
       "updated_at": "2026-12-24T05:02:51+00:00",
-      "last_seen_at": "2026-12-24T05:02:51+00:00",
+      "last_seen_at": "2026-12-24T10:38:26+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.com/jobs/companies/fioneer/remote-test-automation-engineer-with-devops-skills-germany-91275)"
@@ -62051,7 +62051,7 @@
       "posted_at": "2026-12-24T03:40:15+00:00",
       "discovered_at": "2026-12-24T05:02:51+00:00",
       "updated_at": "2026-12-24T05:02:51+00:00",
-      "last_seen_at": "2026-12-24T05:02:51+00:00",
+      "last_seen_at": "2026-12-24T10:38:27+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/onhires/business-development-manager-trading-platform-solutions-london-301232)"
@@ -62131,7 +62131,7 @@
       "posted_at": "2026-12-24T03:40:13+00:00",
       "discovered_at": "2026-12-24T05:02:51+00:00",
       "updated_at": "2026-12-24T05:02:51+00:00",
-      "last_seen_at": "2026-12-24T05:02:51+00:00",
+      "last_seen_at": "2026-12-24T10:38:27+00:00",
       "classification": "EXTERNAL_ATS_ONLY",
       "classification_reasons": [
         "application through external system (https://www.arbeitnow.co.uk/jobs/companies/wayve/engineering-manager-model-development-platform-london-367836)"
@@ -62211,7 +62211,7 @@
       "posted_at": "2026-12-24T03:55:29+00:00",
       "discovered_at": "2026-12-24T05:02:51+00:00",
       "updated_at": "2026-12-24T05:02:51+00:00",
-      "last_seen_at": "2026-12-24T05:02:51+00:00",
+      "last_seen_at": "2026-12-24T10:38:27+00:00",
       "classification": "NEEDS_MANUAL_VERIFICATION",
       "classification_reasons": [
         "email application mentioned but no address present in the readable text"
@@ -63101,6 +63101,481 @@
       "evidence_type": "api_description",
       "engagement": "job",
       "contact": {}
+    },
+    "bb04af91b790ba38": {
+      "id": "bb04af91b790ba38",
+      "source": "linkedin_posts",
+      "source_type": "linkedin_post",
+      "title": "Experienced AWS DevOps Engineer",
+      "company": "Unknown company",
+      "location": "India",
+      "work_mode": "unknown",
+      "experience_text": "6-9 Years",
+      "exp_min": 6.0,
+      "exp_max": 9.0,
+      "skills": [
+        "AWS"
+      ],
+      "certifications": [],
+      "description": "DevOps Engineer AWS Experience Wanted\nWe are looking for experienced AWS DevOps Engineers. Location: Pan India 💼 Experience: 6-9 Years (Notice Period: Immediate to 15 Days)",
+      "original_url": "https://www.linkedin.com/posts/sarudheshna-ayyappan-100741226_hiring-devops-aws-activity-7539303665938079745-ZKeS",
+      "linkedin_url": "https://www.linkedin.com/posts/sarudheshna-ayyappan-100741226_hiring-devops-aws-activity-7539303665938079745-ZKeS",
+      "career_url": null,
+      "apply_url": null,
+      "posting_id": "linkedin:7539303665938079745",
+      "posted_at": "2026-12-17T12:21:07+00:00",
+      "discovered_at": "2026-12-24T10:38:26+00:00",
+      "updated_at": "2026-12-24T10:38:26+00:00",
+      "last_seen_at": "2026-12-24T10:38:26+00:00",
+      "classification": "NO_EMAIL_FOUND",
+      "classification_reasons": [
+        "no email address in the posting"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 65,
+        "category": "Moderate Match",
+        "primary": false,
+        "matched_skills": [
+          "AWS"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: AWS; title close to 'DevOps Engineer'; needs 6+ yrs (candidate 3.4); in India",
+        "gaps": "needs 6+ yrs (candidate 3.4); full skill list not visible in the indexed post text: open the post to check",
+        "breakdown": {
+          "title": 0.95,
+          "skills": 0.5,
+          "cloud": 1.0,
+          "experience": 0.22,
+          "seniority": 0.8,
+          "location": 0.85,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "DevOps Engineer",
+        "filter_reasons": [
+          "classification NO_EMAIL_FOUND",
+          "no verified recruiter email",
+          "no saved evidence sentence"
+        ]
+      },
+      "fingerprints": {
+        "url": "493fd94efde58fa8462ea3bbd8b3180838b6c22d",
+        "posting_id": "bb04af91b790ba3832a9dd090be74682cfe14310",
+        "description": "d8329825a8ec983280e3baedc18ef651732c8c3b"
+      },
+      "sources_seen": [
+        "linkedin_posts"
+      ],
+      "urls_seen": [
+        "https://www.linkedin.com/posts/sarudheshna-ayyappan-100741226_hiring-devops-aws-activity-7539303665938079745-ZKeS"
+      ],
+      "notification": {},
+      "evidence_type": "search_snippet",
+      "engagement": "job",
+      "contact": {}
+    },
+    "2a3a32cb6f992ad6": {
+      "id": "2a3a32cb6f992ad6",
+      "source": "arbeitnow",
+      "source_type": "public_board",
+      "title": "Senior Automation Engineer, Device Farms",
+      "company": "Supercell",
+      "location": "London",
+      "work_mode": "onsite",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [
+        "Observability",
+        "Java",
+        "Terraform",
+        "CI/CD"
+      ],
+      "certifications": [],
+      "description": "Senior Automation Engineer, Device Farms\nWe're looking for an experienced engineer who has built and operated a physical mobile device farm to join Supercell's Central Automation team in London.\n\nWe already have an initial proof of concept. Your focus will be turning it into a dependable production service that game teams can use across development, testing and automation. This means working across both software and physical infrastructure: provisioning devices, maintaining them, controlling their state, monitoring reliability and making them accessible through practical APIs and tools.\n\nOver time, the farm should support more advanced use cases such as performance and audio testing, AI-assisted workflows and scenarios involving multiple synchronized devices. Because the work requires regular access to physical hardware, this role is based in London with some travel to Helsinki.\n\nABOUT THE TEAM\n\nSupercell’s Central Automation team helps game teams build, test and release games with confidence. We work closely with developers, QA specialists and game teams to understand where automation can create the most value and build solutions that fit how teams actually work.\n\nWe are a small, autonomous team, so ownership and sound technical judgment matter. We value pragmatic solutions, close collaboration and engineers who can move an emerging initiative toward a reliable, maintainable service.\n\nWHAT YOU'LL DO\n\nBuild and operate an internal physical device farm supporting multiple Supercell games and automation workflows.\n\nDevelop the current proof of concept into a reliable production service.\n\nManage device provisioning, configuration, connectivity, maintenance and lifecycle.\n\nMake devices available in known and repeatable states, such as specific OS versions, application builds or thermal conditions.\n\nBuild APIs, orchestration and tooling that make the farm easy for other teams and systems to use.\n\nEstablish monitoring, failure recovery, capacity management and clear service expectations.\n\nWork with game teams, QA and automation engineers to understand their testing and development needs.\n\nHelp evolve the platform toward performance testing, audio testing and synchronized multi-device scenarios..\n\nWHAT WE'RE LOOKING FOR\n\nDirect experience building and operating a physical mobile device farm or comparable device infrastructure. Depth of ownership matters more than the size of the fleet.\n\nStrong understanding of mobile device provisioning, management and troubleshooting.\n\nHands-on experience with Android; iOS experience is a strong advantage.\n\nExperience turning infrastructure from a prototype into a reliable, maintainable service.\n\nExperience building mobile automation with Appium and Java,managing infrastructure with Terraform.\n\nUnderstanding of observability, service reliability, hardware failure recovery and operational support.\n\nComfort working directly with physical hardware in our London office.\n\nA proactive and self-sufficient working style, with the ability to make progress while requirements are still developing.\n\nStrong communication skills and an interest in working closely with teams across the company.\n\nNICE TO HAVE\n\nExperience with real-time games or other latency-sensitive, multi-client systems.\n\nExperience orchestrating multiple synchronized devices.\n\nKnowledge of mobile performance, thermal, network or audio testing.\n\nExperience with robotics, embedded systems or hardware test infrastructure.\n\nFamiliarity with CI/CD and mobile automation frameworks.\n\nC++ experience.\n\nExperience supporting AI agents or AI-assisted testing workflows.\n\nYou do not need to be an AI specialist. We are primarily looking for deep device-farm and hardware expertise, with an interest in how the infrastructure could support new automation approaches over time.\n\nIf you have directly built or operated physical device infrastructure but don’t cover every nice-to-have, we would still be excited to hear from you.\n\n–––\n\nThat's it about the role! Below, we've gathered some things we feel are important for you to know. Totally optional, but a highly recommended read. \n\nOnce you're ready to apply, just send us your application through the form on the bottom of the page. \n\n–––\n\nAbout Supercell \n\nSupercell is a games company from Helsinki, Finland, with offices also in San Francisco, Seoul, Shanghai, and London. You might know us as the makers of Hay Day, Clash of Clans, Boom Beach, Clash Royale, and Brawl Stars. Our mission is to create great games that as many people as possible play for years and that are remembered forever.\n\nSo, how do we make great games? By putting together the best teams and giving them the freedom and independence to succeed. And by taking risks, failing, sharing learnings, and killing lots of projects. \n\nHey, You Might Love It Here!\n\nIndependent cells and trust are at the core of our culture. But it takes more than that to make great games. We take good care of our people, providing them with the compensation, work environment, and resources they need to succeed while having fun along the way.\n\nYou Are Not Your Job Title ™\n\nHere, you won’t need to focus on chasing titles or climbing ladders. Internally, our job titles don’t include prefixes like Senior, Junior, Principal, or Director. Recognition isn’t tied to your title, as it doesn't define the impact you can have around here.\n\nBenefits and Compensation \n\nLuring you in with glitter, glamour, and gems isn't what we're about. We want you to enjoy your time here fully, so we structure our compensation and benefits with that in mind. It starts with perceiving you as a human being, not a resource.\n\nRelocation? Yes!\n\nNo matter where you’re moving from, our dedicated mobility team and partners will support you throughout your move. We’ll ensure the process is as smooth as possible for you and anyone joining you – whether they’re family members of the human or animal kind!\n\nNot Sure if You Should Apply? \n\nMany candidates with great skills and experience second-guess themselves. The bar is high, but if this role excites you, apply! We’re here to help you succeed. Also, we're happy to learn about any specific accommodations you may need to fully engage in our recruitment process.\n\nWishing you all the best,\nThe Supercell Recruitment team\n\nFind Jobs in United Kingdom on Arbeitnow",
+      "original_url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/senior-automation-engineer-device-farms-london-418721",
+      "linkedin_url": null,
+      "career_url": null,
+      "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/senior-automation-engineer-device-farms-london-418721",
+      "posting_id": "arbeitnow:senior-automation-engineer-device-farms-london-418721",
+      "posted_at": "2026-12-24T06:40:16+00:00",
+      "discovered_at": "2026-12-24T10:38:26+00:00",
+      "updated_at": "2026-12-24T10:38:26+00:00",
+      "last_seen_at": "2026-12-24T10:38:26+00:00",
+      "classification": "EXTERNAL_ATS_ONLY",
+      "classification_reasons": [
+        "application through external system (https://www.arbeitnow.co.uk/jobs/companies/supercell/senior-automation-engineer-device-farms-london-418721)"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 48,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [
+          "Observability",
+          "Terraform",
+          "CI/CD"
+        ],
+        "missing_skills": [
+          "Java"
+        ],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: Terraform; experience requirement not stated; onsite outside India",
+        "gaps": "Missing: Java; senior level is above candidate's mid level",
+        "breakdown": {
+          "title": 0.518,
+          "skills": 0.492,
+          "cloud": 0.5,
+          "experience": 0.5,
+          "seniority": 0.65,
+          "location": 0.35,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "Infrastructure Automation Engineer",
+        "filter_reasons": [
+          "classification EXTERNAL_ATS_ONLY",
+          "no verified recruiter email",
+          "no saved evidence sentence",
+          "match score 48 < 60"
+        ]
+      },
+      "fingerprints": {
+        "url": "867a624cc4ed7c3fadf5011dc62e1236e08f5840",
+        "posting_id": "2a3a32cb6f992ad6e4c5d3104e25866a6a7e054d",
+        "company_title": "8604ad0515fd24468731cee791c40b6e1603885f",
+        "description": "be66951d86e26609d173d89292f10626575f79ff"
+      },
+      "sources_seen": [
+        "arbeitnow"
+      ],
+      "urls_seen": [
+        "https://www.arbeitnow.co.uk/jobs/companies/supercell/senior-automation-engineer-device-farms-london-418721"
+      ],
+      "notification": {},
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
+    },
+    "66ec9d9e4f7fbcd2": {
+      "id": "66ec9d9e4f7fbcd2",
+      "source": "arbeitnow",
+      "source_type": "public_board",
+      "title": "Security Platform Lead",
+      "company": "Hiya",
+      "location": "London, UK",
+      "work_mode": "onsite",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [
+        "CI/CD",
+        "AWS"
+      ],
+      "certifications": [],
+      "description": "Security Platform Lead\nAbout Hiya\n\nAt Hiya, we’re making business calls more trusted, useful, and effective.\n\nVoice remains one of the most important ways businesses communicate with their customers, but the value of a call depends on trust. When customers do not recognize who is calling or why, important conversations are missed, customer relationships suffer, and business outcomes are harder to achieve.\n\nHiya helps businesses create trusted calling experiences that benefit both sides of the conversation: enterprises can reach customers with confidence, and customers can answer with confidence. Our products support branded business calling, trusted caller identity, call performance insights, customer engagement, and voice security capabilities that help businesses strengthen relationships and improve outcomes.\n\nAbout the Position\n\nThe Security Platform Lead is a leadership and individual contributor role responsible for maturing our security posture across all engineering departments. You will lead the design and implementation of automated, platform-based security solutions, enabling teams to build secure software while maintaining velocity. You will partner closely with Core Tech, Product, and Engineering leadership to define our security roadmap and culture.\n\nWe’re excited about you because you are a trailblazer who balances high-level strategy with hands-on technical execution. You are comfortable building from near-scratch, thrive on educating others, and possess a “platform” mindset that prioritizes empowering developers over acting as a gatekeeper.\n\nWhat You’ll Do\n\nDefine and execute a multi-quarter security roadmap for the entire engineering organization.\n\nDevelop and maintain platform-level security tools that enable automated, self-service security for feature teams.\n\nPartner with Core Tech to integrate security primitives into our standard CI/CD and cloud deployment workflows.\n\nConduct cross-team discovery to assess current security posture and identify high-risk technical debt.\n\nMentor junior and peer engineers, fostering a culture where security is integrated into the “you build it, you run it” philosophy.\n\nStay ahead of evolving threat landscapes, specifically regarding supply chain risks and large-scale AI infrastructure.\n\nOwn and mature our existing detection, SIEM, and incident-response tooling as part of building out the broader security platform — this role inherits live systems, it isn’t a blank canvas.\n\nAct as a security collaborator to IT on AI-usage risk (data exposure via connectors/agents, prompt injection) — distinct from, and in addition to, securing the AI systems Hiya builds as a product.\n\nQualities that will make you successful:\n\nDeep understanding of cloud-native architecture (AWS) and modern security best practices.\n\nProven experience designing “self-service” platforms that developers actually want to use.\n\nStrong communication skills—the ability to turn complex security concerns into decisions engineers and stakeholders can act on.\n\nHigh proficiency in at least one modern language and familiarity with agent-based/AI-assisted development tools.\n\nPragmatism—knowing when to accept calculated tech debt in favor of high-impact outcomes.\n\nA leadership style rooted in empathy, collaborative debate, and commitment to team decisions.\n\nBuilds systems, documentation, and team capability that outlast you — we’re wary of highly productive engineers who leave behind bespoke, unmaintainable tooling that has to be scrapped when they move on.\n\nThe person in this role must embody Hiya’s key values of Serving our customers, Doing rather than observing, Improving ourselves and our business, Owning and holding ourselves accountable for success, and Leading by showing up with a point of view, engaging in open discussion, listening respectfully to others opinions and committing to decisions.\n\nThe requirements listed in the job descriptions are guidelines. You don’t have to satisfy every requirement or meet every qualification listed. If your skills are transferable we would still love to hear from you.\n\nHow We Work\n\nHiya is not a passive environment. We expect people to take ownership, form opinions, and engage directly with hard problems.\n\nWe work with a high degree of transparency and autonomy. Context is shared openly, and decisions are discussed, challenged, and then made. Once a call is made, we commit and move forward.\n\nYou’ll be expected to work through ambiguity, weigh tradeoffs, and take responsibility for results, while keeping a high bar for quality and customer trust.\n\nEvery team member at Hiya is expected to live our core values:\n\nServe, our customers and partners by holding a high bar for trust and quality\n\nOwn, share in success and open up to failures\n\nLead, listen, show up with a point of view but commit entirely once a decision has been made\n\nImprove, even if it means changing course or contradicting ourselves\n\nDo, rather than observe\n\nHow We Invest in You\n\nCompensation & Ownership\nEquity Compensation: ownership aligned with your impact and the company’s growth\n\nWe offer an L&D budget to support your growth and real internal mobility so career pathing isn’t just a talking point — because we’re building this with people who own the outcome.\n\nCome Work With Us!\n\nWe're building a team with diverse perspectives, identities, and professional experiences. We evaluate candidates through a business lens and believe that diversity and unique viewpoints make our company stronger, more dynamic, and a great place to build a career.\n\nWe've been recognized by Built In, GeekWire, Comparably, G2, Forbes, and Deloitte Technology Fast 500 for our culture, innovation, leadership, compensation, and more. At Hiya, we're a people-centric company focused on helping each employee grow both personally and professionally. We create a culture of support and empowerment that challenges the status quo, resulting in an energized team that's passionate about their work. You'll love working here if you're looking for an innovative challenge that's disrupting an industry. Come join us!\n\nHiya is an equal opportunity employer. We celebrate diversity and are committed to building an inclusive environment for all employees.\n\nFind more English Speaking Jobs in United Kingdom on Arbeitnow",
+      "original_url": "https://www.arbeitnow.co.uk/jobs/companies/hiya/security-platform-lead-london-67968",
+      "linkedin_url": null,
+      "career_url": null,
+      "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/hiya/security-platform-lead-london-67968",
+      "posting_id": "arbeitnow:security-platform-lead-london-67968",
+      "posted_at": "2026-12-24T06:40:15+00:00",
+      "discovered_at": "2026-12-24T10:38:26+00:00",
+      "updated_at": "2026-12-24T10:38:26+00:00",
+      "last_seen_at": "2026-12-24T10:38:26+00:00",
+      "classification": "EXTERNAL_ATS_ONLY",
+      "classification_reasons": [
+        "application through external system (https://www.arbeitnow.co.uk/jobs/companies/hiya/security-platform-lead-london-67968)"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 56,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [
+          "AWS",
+          "CI/CD"
+        ],
+        "missing_skills": [],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: AWS; experience requirement not stated; onsite outside India; relevant experience: incident",
+        "gaps": "lead level is above candidate's mid level",
+        "breakdown": {
+          "title": 0.424,
+          "skills": 0.65,
+          "cloud": 1.0,
+          "experience": 0.5,
+          "seniority": 0.3,
+          "location": 0.35,
+          "projects": 0.333,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "Platform Engineer",
+        "filter_reasons": [
+          "classification EXTERNAL_ATS_ONLY",
+          "no verified recruiter email",
+          "no saved evidence sentence",
+          "match score 56 < 60"
+        ]
+      },
+      "fingerprints": {
+        "url": "d2996a6fdc405a8bb86553035767c4efdaffc9b8",
+        "posting_id": "66ec9d9e4f7fbcd23fd182e6a6bd802b8fa36f22",
+        "company_title": "2088abd4e966ef3f05d026ace8731f41eb47a5ba",
+        "description": "45378c78cedb47decf967930e4ea3c50cca2883b"
+      },
+      "sources_seen": [
+        "arbeitnow"
+      ],
+      "urls_seen": [
+        "https://www.arbeitnow.co.uk/jobs/companies/hiya/security-platform-lead-london-67968"
+      ],
+      "notification": {},
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
+    },
+    "328a49d996e10248": {
+      "id": "328a49d996e10248",
+      "source": "arbeitnow",
+      "source_type": "public_board",
+      "title": "Forward Deployed Engineer – Google Cloud & Gemini Enterprise",
+      "company": "SFEIR",
+      "location": "Paris",
+      "work_mode": "onsite",
+      "experience_text": null,
+      "exp_min": null,
+      "exp_max": null,
+      "skills": [
+        "GCP",
+        "AWS",
+        "Databricks",
+        "BigQuery",
+        "IAM",
+        "Cloud Networking",
+        "Terraform",
+        "Python",
+        "GKE",
+        "Infrastructure as Code",
+        "CI/CD",
+        "GitHub Actions"
+      ],
+      "certifications": [],
+      "description": "Forward Deployed Engineer – Google Cloud & Gemini Enterprise\nEn tant que Forward Deployed Engineer (Google Cloud / Gemini), tu n'es pas dans un laboratoire : tu es notre force de frappe déployée au cœur du SI de nos clients pour industrialiser l'écosystème IA de Google Cloud. Chez SFEIR, tu incarnes l'Architecte qui transforme l'ambiguïté technologique en impact métier.\n\nSFEIR en 30 secondes\n\n950 consultants passionnés par la tech et augmentés par l'IA\n\n8 agences en France, au Luxembourg et à Bruxelles\n\n15 ans de partenariat Google Cloud — 150 certifiés Google Cloud, 30 Google Authorized Trainers, 7 Google Developer Experts (GDE)\n\nPartenaire Anthropic Preferred (+300 certifiés) + AWS, Scaleway, S3NS, Databricks, Snowflake, Confluent, DBT\n\n+90 clients actifs et +5 000 personnes formées par an via SFEIR Institute\n\nTa mission\n\nDéploiement & immersion — intervenir directement chez nos clients pour intégrer et industrialiser les briques Gemini Enterprise et Vertex AI au cœur de leur SI.\n\nOrchestration Multi-Agents à l'échelle — concevoir des systèmes autonomes d'entreprise s'appuyant sur Vertex AI Agent Builder, le protocole Agent2Agent (A2A), MCP et le grounding sur les données d'entreprise (BigQuery, Google Search, connecteurs tiers).\n\nÉvaluation, gouvernance & sécurité GCP — construire des pipelines d'évaluation (Vertex AI Gen AI Evaluation Service), sécuriser les flux (IAM, VPC Service Controls, Cloud Armor, résilience des données) et garantir la conformité des systèmes non déterministes.\n\nFinOps IA & performance — optimiser le compromis latence / qualité / coût via le Context Caching, le Provisioned Throughput et le routage entre Gemini Flash et Gemini Pro.\n\nCapitalisation (Land → Expand → Abstract) — industrialiser et transformer les solutions créées pour un client en blueprints Terraform / Vertex AI réutilisables.\n\nTon terrain de jeu\n\nStack Google Cloud IA : Vertex AI, Gemini Enterprise / Google Workspace, Agent Development Kit (ADK), Vertex AI Search & Conversation, Model Garden, BigQuery.\n\nEngineering & MLOps : Python, Cloud Run, GKE, Terraform / IaC, LangGraph, pipelines CI/CD (Cloud Build / GitHub Actions), observabilité (Cloud Trace, Cloud Logging, Langfuse).\n\nTes outils au quotidien : Gemini Code Assist, Gemini CLI, Claude Code, Cursor. Ton environnement s'appuie sur notre proximité directe avec les équipes d'ingénierie Google Cloud et nos GDE.\n\nDes projets qui sortent : déploiements Gemini Enterprise à grande échelle, plateformes multi-agents connectées au patrimoine data GCP (BigQuery / AlloyDB), APIs GenAI unifiées et sécurisées. Du concret, pas des PoC qui finissent au placard.\n\nCe qu'on cherche chez toi\n\nLes incontournables :\n\n4 ans minimum d'expérience en Cloud Engineering, Software Engineering ou ML/AI Engineering.\n\nUne expérience concrète sur Google Cloud Platform et le déploiement de systèmes LLM / agents IA en production.\n\nLe mindset :\n\nImpact : tu comprends les enjeux d'un SI d'entreprise et tu sais embarquer aussi bien les équipes techniques que les sponsors exécutifs. Tu maîtrises la sécurité Cloud et tu encadres strictement l'autonomie des agents selon le niveau de risque métier.\n\nL'esprit 10x : tu automatises l'infra comme le code et tu utilises les assistants IA au quotidien pour rester concentré sur l'architecture à forte valeur.\n\nTon évolution\n\nUne trajectoire au choix : Staff Engineer / Principal Engineer ou Engineering Manager\n\nSFEIR Institute & C4E : accès illimité à nos formations et certifications (Google Cloud Professional ML Engineer, Generative AI Leader, Dev Augmenté) et accompagnement vers le programme GDE.\n\nLe programme AI Champions : 6 mois pour rejoindre notre cercle d'ambassadeurs IA et propulser ton impact, en interne comme en externe.\n\nPrêt(e) à devenir un(e) Sfeirian 10x ?\n\nSFEIR collecte vos données à caractère personnel afin de traiter votre candidature. Pour en savoir plus sur la gestion de vos données personnelles et pour exercer vos droits, nous vous invitons à consulter notre Politique de confidentialité.\n\nFind more English Speaking Jobs in France on Arbeitnow",
+      "original_url": "https://www.arbeitnow.fr/jobs/companies/sfeir/forward-deployed-engineer-google-cloud-gemini-enterprise-paris-478574",
+      "linkedin_url": null,
+      "career_url": null,
+      "apply_url": "https://www.arbeitnow.fr/jobs/companies/sfeir/forward-deployed-engineer-google-cloud-gemini-enterprise-paris-478574",
+      "posting_id": "arbeitnow:forward-deployed-engineer-google-cloud-gemini-enterprise-paris-478574",
+      "posted_at": "2026-12-24T06:27:25+00:00",
+      "discovered_at": "2026-12-24T10:38:26+00:00",
+      "updated_at": "2026-12-24T10:38:26+00:00",
+      "last_seen_at": "2026-12-24T10:38:26+00:00",
+      "classification": "EXTERNAL_ATS_ONLY",
+      "classification_reasons": [
+        "application through external system (https://www.arbeitnow.fr/jobs/companies/sfeir/forward-deployed-engineer-google-cloud-gemini-enterprise-paris-478574)"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 65,
+        "category": "Moderate Match",
+        "primary": false,
+        "matched_skills": [
+          "GCP",
+          "AWS",
+          "Databricks",
+          "BigQuery",
+          "IAM",
+          "Cloud Networking",
+          "Terraform",
+          "Python",
+          "Infrastructure as Code",
+          "CI/CD",
+          "GitHub Actions"
+        ],
+        "missing_skills": [
+          "GKE"
+        ],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: GCP, AWS, Databricks, BigQuery, IAM, Cloud Networking, Terraform, Python; experience requirement not stated; onsite outside India",
+        "gaps": "Missing: GKE",
+        "breakdown": {
+          "title": 0.351,
+          "skills": 0.928,
+          "cloud": 1.0,
+          "experience": 0.5,
+          "seniority": 0.8,
+          "location": 0.35,
+          "projects": 0.0,
+          "certifications": 0.7
+        },
+        "caps_applied": [],
+        "closest_target_role": "Cloud DevOps Engineer",
+        "filter_reasons": [
+          "classification EXTERNAL_ATS_ONLY",
+          "no verified recruiter email",
+          "no saved evidence sentence"
+        ]
+      },
+      "fingerprints": {
+        "url": "7daf31c6babc52c0dcbb11eddba8c741a1a5ad90",
+        "posting_id": "328a49d996e102487fef564e00484a76cc70ba05",
+        "company_title": "4be63bfaefbb13df809b2bf41892be870f60b5fe",
+        "description": "4737d8a29aca54c5af8da110f6574dada2d766d2"
+      },
+      "sources_seen": [
+        "arbeitnow"
+      ],
+      "urls_seen": [
+        "https://www.arbeitnow.fr/jobs/companies/sfeir/forward-deployed-engineer-google-cloud-gemini-enterprise-paris-478574"
+      ],
+      "notification": {},
+      "evidence_type": "api_description",
+      "engagement": "job",
+      "contact": {}
+    },
+    "10938b7f313ebcf5": {
+      "id": "10938b7f313ebcf5",
+      "source": "arbeitnow",
+      "source_type": "public_board",
+      "title": "Staff Engineer Platform",
+      "company": "Malt",
+      "location": "Paris",
+      "work_mode": "hybrid",
+      "experience_text": "15+ years",
+      "exp_min": 15.0,
+      "exp_max": null,
+      "skills": [
+        "SRE",
+        "Java",
+        "GCP",
+        "ELK",
+        "Kafka",
+        "BigQuery",
+        "Kubernetes",
+        "GKE",
+        "Docker",
+        "Helm",
+        "Terraform",
+        "GitLab CI",
+        "ArgoCD",
+        "SonarQube",
+        "Observability",
+        "Datadog",
+        "Grafana",
+        "Prometheus",
+        "Python"
+      ],
+      "certifications": [],
+      "description": "Staff Engineer Platform\n🪐 Discover our galaxy\n\nJoin the Future of Work ! Malt is Europe's leading freelance marketplace, connecting over 1,000,000 talented freelancers with 100,000+ companies. Founded in 2013, we're transforming how work gets done through our tech-powered, human-centered platform. What makes us different:\n\n- A diverse team of 600 Malters across 6 European countries\n\n- A culture that champions equality (50% of our Comex are women) and inclusive growth\n\n- Backed by top investors including ISAI, Serena Capital, Eurazeo Growth, Goldman Sachs, and BPI\n\n- A mission to give everyone the freedom to work differently\n\nReady to help shape the future of work? Your next chapter starts here! 🪐\n\nAt Malt we believe that Ambition is the Way, so all lists of missions and responsibilities are non-exhaustive.\n\nKey responsibilities \n\nSet the Long-Term Platform Tech Strategy: Define the 2–3 year technical vision and roadmap for Malt's engineering platform — backend, frontend — alongside platform leads, ensuring architectural consistency, security, and high reliability across all engineering squads. Agentic capabilities are a central pillar of that vision, not a side project.\n\nArchitect Platform Foundations: Partner closely with Backend, Frontend, and SRE leads to design and build our company-wide platform foundations — from core shared infrastructure through to our agentic layer, consolidating existing POCs into unified, enterprise-grade capabilities.\n\nPioneer Agentic DevEx Workflows: Prototype, scale, and embed autonomous AI agents into the software development lifecycle (e.g., agentic MR reviews, automated code quality, and security fixes) so product teams can focus strictly on core product logic.\n\nDeliver Platform-as-a-Product: Provide product engineers with self-service tools, reusable components, clear guardrails, and documentation making both our platform foundations and our autonomous workflows the natural, default way to ship software at Malt.\n\nBuild, Hands-On: Contribute directly to the platform. You'll write production code on the systems you design: the hardest parts, the reference implementations, the things nobody else can unblock.\n\nRaise the Bar: Drive the adoption of best practices, coding standards, and high-quality engineering processes, including thorough code and architecture reviews. Foster operational excellence across the platform.\n\nMentor and Coach: Provide technical guidance and mentorship to engineers across the platform team, particularly Senior and mid-level engineers, helping them develop their skills, master agentic patterns, and advance their careers.\n\nDrive Technical Alignment & Change Management: Act as a technical catalyst, influencing and aligning backend, frontend, and engineering leads around transformative AI agent paradigms without relying on top-down authority.\n\nAbout you \n\nTechnical Expertise: You have 15+ years of professional experience in software engineering, including a proven track record operating at a Staff or Principal level in high-scale platform environments. You're highly proficient in Kotlin or Java, comfortable across GCP and modern web frameworks (e.g. Nuxt/VueJS), and at ease navigating complex backend architecture, APIs, and data models.\n\nAI-Driven Innovator: Passionate about AI topics, you regularly keep up to date with the latest developments. You have already built product-grade agentic workflows within the software development lifecycle: systems engineers rely on daily to review, test, or ship code, not demos or POCs.\n\nClear leadership: You excel at working effectively in uncertain and evolving environments, managing the interaction between technical objectives and business priorities.\n\nPlatform as a Product Mindset: You think beyond the code. Your product is the developer experience: you're curious about the \"why\" behind the workflows, core components you build, proactive in proposing improvements, and you own delivery from A to Z: including the adoption, not just the architecture.\n\nResourceful: You always find a way of getting things done, even under severe staffing constraints.\n\nImpactful: You demonstrate excellent ownership and problem-solving skills, with a high degree of agency in driving solutions.\n\nStrong interpersonal abilities: You possess excellent written and oral communication skills in English (French is a valuable bonus).\n\nOur Tech Stack \n\nBack end: Kotlin, Java, Spring Boot, Spring Security, Gradle\n\nFront end: TypeScript, Vue 3, Nuxt, Pinia, SCSS, in a pnpm and Turborepo workspace\n\nData and messaging: PostgreSQL, MongoDB, Elasticsearch, Redis, RabbitMQ, Kafka, BigQuery\n\nCloud and infrastructure: Google Cloud, Kubernetes (GKE), Docker, Helm, Terraform, Cloudflare\n\nDelivery: GitLab CI, ArgoCD, SonarQube, Renovate\n\nObservability: Datadog, Grafana, Prometheus, Sentry, OpenTelemetry\n\nTesting: Kotest, Testcontainers, Vitest, Playwright\n\nAI and automation: Python, Vertex AI, Qdrant, Langfuse, Temporal, n8n\n\nAI tools for engineers: Claude Code, Cursor, Gemini\n\nHow to join the mission? \n\nInitial Screening Call (45m): First exchange with Luke Singh (Tech & Product Recruiter) to explore your background, career aspirations, and answer any initial questions.\n\nManager Interview (60m): Deep dive into your technical background, domain experience, and alignment with Anaïs Ghelfi (Hiring Manager & Engineering Director).\n\nTechnical Business Case & Debrief (2h): Practical architecture exercise and debrief with Staff Engineers to evaluate your systems design and agentic architecture mastery.\n\nExecutive & Culture Fit Interview (2h): Final conversation with Claire (CTO) to discuss Malt’s long-term vision, followed by an informal coffee chat with Raphaël Ouazana & Pierre Reynaud.\n\nA note on applications\n\nWe know that applying for a new role takes time, thought and effort, and we genuinely appreciate every candidate who considers joining us.\n\nDue to the volume of applications we receive, we’re unfortunately unable to respond to every individual email or inquiry. However, we’re committed to ensuring that everyone who formally applies receives an update on the outcome of their application, whether that’s good news or not-so-good news.\n\nWe believe that every candidate deserves a positive experience, and that starts with respecting the time you’ve invested in us.\n\nMalt is the perfect space to thrive personally and professionally 💫\n\n- Onboarding: Before easing into your new role, you’ll spend your first week learning about our culture, products, and services with other new joiners at our office in Paris\n\n- Equity: Every Malter is entitled to stock options \n\n- Lunch vouchers (legal benefit): €9/day on your Swile card\n\n- Transportation (legal benefit): 50% reimbursement (any type of transport)\n\n- Healthcare insurance (legal benefit) \n\n- RTT: From 8 to 12 days off per year\n\n- Sports: Company participation to a Gymlib (Wellpass) membership\n\n- Malt sabbatical: Every four years, all Malters are entitled to a one month fully paid sabbatical leave\n\n- Free books: If you’re interested in learning more about any topic relevant to Malt’s business, just tell us the books you’d like to read, and we’ll order them for you—without any questions asked or approval processes to follow\n\n- Remote work: Hybrid policy balancing on-site and home office\n\n- Team building events organized every year\n\nReady? Get your ticket to Malt 🪐 \n\nAt Malt, we are committed to fostering an inclusive and diverse workplace. We recruit based on skills, experience, and potential, without any form of discrimination related to age, gender, sexual orientation, ethnicity, religion, or disability. Our mission is to create a work environment where everyone feels valued, respected, and safe to thrive.\n\nYour profile may be subject to background screening. For more information see our candidate privacy policy.\n\nFind more English Speaking Jobs in France on Arbeitnow",
+      "original_url": "https://www.arbeitnow.fr/jobs/companies/malt/staff-engineer-platform-paris-3343",
+      "linkedin_url": null,
+      "career_url": null,
+      "apply_url": "https://www.arbeitnow.fr/jobs/companies/malt/staff-engineer-platform-paris-3343",
+      "posting_id": "arbeitnow:staff-engineer-platform-paris-3343",
+      "posted_at": "2026-12-24T06:27:18+00:00",
+      "discovered_at": "2026-12-24T10:38:26+00:00",
+      "updated_at": "2026-12-24T10:38:26+00:00",
+      "last_seen_at": "2026-12-24T10:38:26+00:00",
+      "classification": "EXTERNAL_ATS_ONLY",
+      "classification_reasons": [
+        "application through external system (https://www.arbeitnow.fr/jobs/companies/malt/staff-engineer-platform-paris-3343)"
+      ],
+      "recruiter_email": null,
+      "all_emails": [],
+      "application_instructions": null,
+      "evidence": {},
+      "match": {
+        "score": 59,
+        "category": "Reject",
+        "primary": false,
+        "matched_skills": [
+          "GCP",
+          "BigQuery",
+          "Kubernetes",
+          "Docker",
+          "Helm",
+          "Terraform",
+          "SonarQube",
+          "Observability",
+          "Grafana",
+          "Python"
+        ],
+        "missing_skills": [
+          "Java",
+          "ELK",
+          "GKE",
+          "GitLab CI",
+          "ArgoCD",
+          "Datadog",
+          "Prometheus"
+        ],
+        "matched_certifications": [],
+        "missing_certifications": [],
+        "explanation": "Skills: GCP, BigQuery, Kubernetes, Helm, Terraform, SonarQube, Grafana, Python; title close to 'Platform Engineer'; needs 15+ yrs (candidate 3.4); hybrid outside India; relevant experience: healthcare",
+        "gaps": "Missing: Java, ELK, GKE, GitLab CI, ArgoCD, Datadog, Prometheus; needs 15+ yrs (candidate 3.4); staff level is above candidate's mid level",
+        "breakdown": {
+          "title": 1.0,
+          "skills": 0.697,
+          "cloud": 1.0,
+          "experience": 0.0,
+          "seniority": 0.3,
+          "location": 0.35,
+          "projects": 0.333,
+          "certifications": 0.7
+        },
+        "caps_applied": [
+          "capped at 59: needs 15+ yrs, candidate has 3.4"
+        ],
+        "closest_target_role": "Platform Engineer",
+        "filter_reasons": [
+          "classification EXTERNAL_ATS_ONLY",
+          "no contact method (email, LinkedIn DM or WhatsApp) in the post",
+          "match score 59 < 60"
+        ]
+      },
+      "fingerprints": {
+        "url": "bcee6b6715c1ecbb1d9bb3f043de4bcbdeb08b30",
+        "posting_id": "10938b7f313ebcf529e725e8cfd5cec335e35b2c",
+        "company_title": "26368b32938a95975ff86cb4edde90141ee7c8a0",
+        "description": "66a6b83ef21d0841b9da6dc73d8bed457232cef6"
+      },
+      "sources_seen": [
+        "arbeitnow"
+      ],
+      "urls_seen": [
+        "https://www.arbeitnow.fr/jobs/companies/malt/staff-engineer-platform-paris-3343"
+      ],
+      "notification": {},
+      "evidence_type": "api_description",
+      "engagement": "freelance",
+      "contact": {
+        "method": null,
+        "email": null,
+        "whatsapp": [],
+        "dm": false
+      }
     }
   }
 }
