@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T15:43:22+00:00",
-  "last_successful_scan": "2026-12-26T15:42:25+00:00",
-  "last_run": "2026-12-26T15:42:25+00:00",
+  "generated_at": "2026-12-26T19:44:35+00:00",
+  "last_successful_scan": "2026-12-26T19:44:18+00:00",
+  "last_run": "2026-12-26T19:44:18+00:00",
   "stats": {
     "total_discovered": 776,
     "confirmed_email_jobs": 78,
@@ -26,8 +26,8 @@
       {
         "name": "Arbeitnow",
         "key": "arbeitnow",
-        "last_run": "2026-12-26T15:42:42+00:00",
-        "last_success": "2026-12-26T15:42:42+00:00",
+        "last_run": "2026-12-26T19:44:27+00:00",
+        "last_success": "2026-12-26T19:44:27+00:00",
         "last_status": "ok",
         "last_error": null,
         "last_note": null,
@@ -59,8 +59,8 @@
       {
         "name": "Hacker News",
         "key": "hn_whoishiring",
-        "last_run": "2026-12-26T15:42:34+00:00",
-        "last_success": "2026-12-26T15:42:34+00:00",
+        "last_run": "2026-12-26T19:44:25+00:00",
+        "last_success": "2026-12-26T19:44:25+00:00",
         "last_status": "ok",
         "last_error": null,
         "last_note": null,
@@ -92,8 +92,8 @@
       {
         "name": "LinkedIn posts",
         "key": "linkedin_posts",
-        "last_run": "2026-12-26T15:42:25+00:00",
-        "last_success": "2026-12-26T15:42:25+00:00",
+        "last_run": "2026-12-26T19:44:18+00:00",
+        "last_success": "2026-12-26T19:44:18+00:00",
         "last_status": "ok",
         "last_error": null,
         "last_note": "3 post(s) used search-indexed text because the original page is not fetchable under LinkedIn's robots.txt",
